@@ -4,6 +4,9 @@ __pycache__/
 *.pyc
 .DS_Store
 data/cache/
+data/json/
+data/logs/
+data/raw/
 data/*.sqlite
 data/*.db
 *.egg-info/
@@ -12,4 +15,3 @@ build/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-data/logs/

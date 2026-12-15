@@ -1,9 +1,14 @@
 import os
 from dataclasses import dataclass
 from pathlib import Path
+
 from dotenv import load_dotenv
 
 load_dotenv()
+
+
+class MissingCredentials(RuntimeError):
+    """Raised when staging API credentials are required but not configured."""
 
 
 @dataclass(frozen=True)
@@ -17,6 +22,21 @@ class Settings:
     cache_dir: Path
     log_dir: Path
     log_level: str
+    preqt_base_url: str = "https://apistaging.preqt.club"
+    preqt_email: str = ""
+    preqt_password: str = ""
+    state_db_path: Path = Path("data/state.sqlite")
+    anthropic_api_key: str = ""
+    llm_model: str = "claude-sonnet-4-6"
+
+
+def require_credentials(settings: Settings) -> None:
+    """Validate Preqt credentials before a non-dry-run staging push."""
+    if not settings.preqt_email or not settings.preqt_password:
+        raise MissingCredentials(
+            "PREQT_EMAIL and PREQT_PASSWORD must be set in .env to push to staging "
+            "(not needed for enrich or post --dry-run)"
+        )
 
 
 def load_settings() -> Settings:
@@ -36,4 +56,12 @@ def load_settings() -> Settings:
         cache_dir=Path(os.environ.get("CACHE_DIR", "data/cache")),
         log_dir=Path(os.environ.get("LOG_DIR", "data/logs")),
         log_level=os.environ.get("LOG_LEVEL", "INFO"),
+        preqt_base_url=os.environ.get(
+            "PREQT_BASE_URL", "https://apistaging.preqt.club"
+        ).rstrip("/"),
+        preqt_email=os.environ.get("PREQT_EMAIL", "").strip(),
+        preqt_password=os.environ.get("PREQT_PASSWORD", "").strip(),
+        state_db_path=Path(os.environ.get("STATE_DB_PATH", "data/state.sqlite")),
+        anthropic_api_key=os.environ.get("ANTHROPIC_API_KEY", "").strip(),
+        llm_model=os.environ.get("LLM_MODEL", "claude-sonnet-4-6").strip(),
     )

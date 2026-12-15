@@ -59,6 +59,14 @@ VERIFIED_BANKER_ALIASES: dict[str, tuple[str, Optional[str]]] = {
     "unistone capital": ("Unistone Capital Private Limited", "INM000012449"),
     "pantone": ("Pantomath Capital Advisors Private Limited", None),
     "pantomath capital advisors": ("Pantomath Capital Advisors Private Limited", "INM000012110"),
+    "dsp merrill lynch": ("DSP Merrill Lynch Limited", None),
+    "enam financial consultants": ("Enam Financial Consultants Private Limited", None),
+    "jm morgan stanley": ("JM Morgan Stanley Private Limited", None),
+    "allianz securities": ("Allianz Securities Limited", None),
+    "khandwala securities": ("Khandwala Securities Limited", None),
+    "keynote corporate services": ("Keynote Corporate Services Limited", None),
+    "chartered capital and investment": ("Chartered Capital And Investment Limited", None),
+    "microsec capital": ("Microsec Capital Limited", None),
 }
 
 _SUFFIX_RE = re.compile(

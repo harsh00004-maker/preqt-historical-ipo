@@ -16,21 +16,37 @@ import logging
 from pathlib import Path
 from typing import Any, Optional
 
-from sqlalchemy import (
-    Boolean,
-    Float,
-    ForeignKey,
-    Integer,
-    String,
-    Text,
-    UniqueConstraint,
-    create_engine,
-    delete,
-    select,
-)
-from sqlalchemy.orm import DeclarativeBase, Mapped, Session, mapped_column
+from sqlalchemy import create_engine, delete, select
+from sqlalchemy.orm import Session
 
-from .models import IpoRecord
+from .models import BoardType, IpoRecord, Provenanced
+from .orm import (
+    Base,
+    DealSyncRow,
+    DuplicateCandidateRow,
+    IpoMerchantBankerRow,
+    IpoRow,
+    IpoSourceRow,
+    MerchantBankerRow,
+    YearRunRow,
+)
+from .validator import validate_record
+
+__all__ = [
+    "Base",
+    "DealSyncRow",
+    "DuplicateCandidateRow",
+    "IpoMerchantBankerRow",
+    "IpoRow",
+    "IpoSourceRow",
+    "MerchantBankerRow",
+    "RecordStore",
+    "YearRunRow",
+    "compute_content_hash",
+    "dump_json",
+    "load_records_from_json",
+    "save_raw_payload",
+]
 
 log = logging.getLogger(__name__)
 
@@ -44,119 +60,8 @@ _HASH_EXCLUDE = {
 }
 
 
-class Base(DeclarativeBase):
-    pass
-
-
-class IpoRow(Base):
-    __tablename__ = "ipo_records"
-
-    ipo_id: Mapped[str] = mapped_column(String, primary_key=True)
-    slug: Mapped[str] = mapped_column(String, index=True)
-    company_name: Mapped[str] = mapped_column(String, index=True)
-    board_type: Mapped[str] = mapped_column(String, index=True)
-    issue_year: Mapped[Optional[int]] = mapped_column(Integer, index=True, nullable=True)
-    isin: Mapped[Optional[str]] = mapped_column(String, index=True, nullable=True)
-    exchange_symbol: Mapped[Optional[str]] = mapped_column(String, index=True, nullable=True)
-    validation_status: Mapped[str] = mapped_column(String, index=True, default="unverified")
-    sync_status: Mapped[str] = mapped_column(String, index=True, default="new")
-    content_hash: Mapped[str] = mapped_column(String)
-    first_seen_at: Mapped[str] = mapped_column(String)
-    last_updated_at: Mapped[str] = mapped_column(String)
-    valid: Mapped[bool] = mapped_column(Boolean, default=True)
-    data: Mapped[str] = mapped_column(Text)  # full IpoRecord as JSON
-
-
-class MerchantBankerRow(Base):
-    __tablename__ = "merchant_bankers"
-
-    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    normalized_name: Mapped[str] = mapped_column(String, unique=True, index=True)
-    sebi_registration_no: Mapped[Optional[str]] = mapped_column(String, index=True, nullable=True)
-    website: Mapped[Optional[str]] = mapped_column(String, nullable=True)
-    review_status: Mapped[str] = mapped_column(String, default="pending_review")
-    created_at: Mapped[str] = mapped_column(String)
-    updated_at: Mapped[str] = mapped_column(String)
-
-
-class IpoMerchantBankerRow(Base):
-    __tablename__ = "ipo_merchant_bankers"
-    __table_args__ = (
-        UniqueConstraint("ipo_id", "raw_name", "source", name="uq_ipo_mb_raw_source"),
-    )
-
-    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    ipo_id: Mapped[str] = mapped_column(ForeignKey("ipo_records.ipo_id", ondelete="CASCADE"), index=True)
-    merchant_banker_id: Mapped[int] = mapped_column(
-        ForeignKey("merchant_bankers.id", ondelete="CASCADE"), index=True
-    )
-    raw_name: Mapped[str] = mapped_column(String)
-    role: Mapped[str] = mapped_column(String, default="BRLM")
-    source: Mapped[str] = mapped_column(String, index=True)
-    source_url: Mapped[Optional[str]] = mapped_column(String, nullable=True)
-    source_identifier: Mapped[Optional[str]] = mapped_column(String, nullable=True)
-    confidence: Mapped[float] = mapped_column(Float, default=1.0)
-    review_status: Mapped[str] = mapped_column(String, default="pending_review")
-
-
-class IpoSourceRow(Base):
-    __tablename__ = "ipo_sources"
-    __table_args__ = (
-        UniqueConstraint("ipo_id", "source", "source_identifier", name="uq_ipo_source_ident"),
-    )
-
-    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    ipo_id: Mapped[str] = mapped_column(ForeignKey("ipo_records.ipo_id", ondelete="CASCADE"), index=True)
-    source: Mapped[str] = mapped_column(String, index=True)
-    source_url: Mapped[Optional[str]] = mapped_column(String, nullable=True)
-    source_identifier: Mapped[Optional[str]] = mapped_column(String, nullable=True)
-    raw_payload_path: Mapped[Optional[str]] = mapped_column(String, nullable=True)
-    fetched_at: Mapped[Optional[str]] = mapped_column(String, nullable=True)
-
-
-class DuplicateCandidateRow(Base):
-    __tablename__ = "duplicate_candidates"
-    __table_args__ = (
-        UniqueConstraint("ipo_id_a", "ipo_id_b", name="uq_dup_pair"),
-    )
-
-    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    ipo_id_a: Mapped[str] = mapped_column(ForeignKey("ipo_records.ipo_id", ondelete="CASCADE"), index=True)
-    ipo_id_b: Mapped[str] = mapped_column(ForeignKey("ipo_records.ipo_id", ondelete="CASCADE"), index=True)
-    match_score: Mapped[float] = mapped_column(Float)
-    match_reasons: Mapped[str] = mapped_column(Text)  # JSON list of reasons
-    status: Mapped[str] = mapped_column(String, default="pending", index=True)
-    created_at: Mapped[str] = mapped_column(String)
-
-
-class YearRunRow(Base):
-    __tablename__ = "year_runs"
-
-    year: Mapped[int] = mapped_column(Integer, primary_key=True)
-    discovered_count: Mapped[int] = mapped_column(Integer, default=0)
-    processed_count: Mapped[int] = mapped_column(Integer, default=0)
-    success_count: Mapped[int] = mapped_column(Integer, default=0)
-    failed_count: Mapped[int] = mapped_column(Integer, default=0)
-    duplicate_count: Mapped[int] = mapped_column(Integer, default=0)
-    missing_count: Mapped[int] = mapped_column(Integer, default=0)
-    validation_status: Mapped[str] = mapped_column(String, default="UNVERIFIED")
-    status: Mapped[str] = mapped_column(String, default="PENDING")  # PENDING|PARTIAL|COMPLETE|FAILED
-    last_run: Mapped[Optional[str]] = mapped_column(String, nullable=True)
-    notes: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
-
-
-class DealSyncRow(Base):
-    """Tracks synchronization between historical PostgreSQL and Preqt deals."""
-
-    __tablename__ = "deals_sync"
-
-    slug: Mapped[str] = mapped_column(String, primary_key=True)
-    ipo_id: Mapped[str] = mapped_column(String, index=True)
-    deal_id: Mapped[Optional[str]] = mapped_column(String, nullable=True)
-    last_step: Mapped[int] = mapped_column(Integer, default=0)
-    sync_status: Mapped[str] = mapped_column(String, default="new", index=True)
-    last_synced_hash: Mapped[Optional[str]] = mapped_column(String, nullable=True)
-    updated_at: Mapped[str] = mapped_column(String)
+def _field(item: Any, key: str, default: Any = None) -> Any:
+    return item.get(key, default) if isinstance(item, dict) else getattr(item, key, default)
 
 
 def compute_content_hash(record: IpoRecord) -> str:
@@ -176,6 +81,67 @@ def _infer_issue_year(record: IpoRecord) -> Optional[int]:
         if isinstance(val, str) and len(val) >= 4 and val[:4].isdigit():
             return int(val[:4])
     return None
+
+
+def _merge_records(existing: IpoRecord, incoming: IpoRecord) -> IpoRecord:
+    """Non-destructively gap-fill ``existing`` with non-empty fields from ``incoming``."""
+    merged = existing.model_copy(deep=True)
+
+    if not merged.isin and incoming.isin:
+        merged.isin = incoming.isin
+    if not merged.exchange_symbol and incoming.exchange_symbol:
+        merged.exchange_symbol = incoming.exchange_symbol
+    if not merged.issue_year and incoming.issue_year:
+        merged.issue_year = incoming.issue_year
+    if merged.board_type == BoardType.UNKNOWN and incoming.board_type != BoardType.UNKNOWN:
+        merged.board_type = incoming.board_type
+
+    for field_name in type(merged).model_fields:
+        ex_slot = getattr(merged, field_name, None)
+        in_slot = getattr(incoming, field_name, None)
+        if not isinstance(ex_slot, Provenanced) or not isinstance(in_slot, Provenanced):
+            continue
+        if in_slot.value is None or in_slot.value == []:
+            continue
+        if ex_slot.value is None or ex_slot.value == []:
+            setattr(merged, field_name, in_slot.model_copy(deep=True))
+        elif field_name == "documents" and isinstance(ex_slot.value, list):
+            seen_urls = {d.url for d in ex_slot.value}
+            for doc in in_slot.value:
+                if doc.url not in seen_urls:
+                    ex_slot.value.append(doc)
+                    seen_urls.add(doc.url)
+        elif field_name == "lead_managers" and isinstance(ex_slot.value, list):
+            seen_lms = {lm.strip().lower() for lm in ex_slot.value}
+            for lm in in_slot.value:
+                if lm.strip().lower() not in seen_lms:
+                    ex_slot.value.append(lm)
+                    seen_lms.add(lm.strip().lower())
+        elif field_name == "listed_at" and isinstance(ex_slot.value, list):
+            for exch in in_slot.value:
+                if exch not in ex_slot.value:
+                    ex_slot.value.append(exch)
+
+    seen_refs = {(r.source, r.source_identifier) for r in merged.source_references}
+    for ref in incoming.source_references or []:
+        key = (ref.source, ref.source_identifier)
+        if key not in seen_refs:
+            merged.source_references.append(ref.model_copy(deep=True))
+            seen_refs.add(key)
+
+    seen_mbs = {(m.raw_name.strip().lower(), m.source) for m in merged.merchant_banker_assignments}
+    for mb in incoming.merchant_banker_assignments or []:
+        key = (mb.raw_name.strip().lower(), mb.source)
+        if key not in seen_mbs:
+            merged.merchant_banker_assignments.append(mb.model_copy(deep=True))
+            seen_mbs.add(key)
+
+    for k, v in (incoming.extras or {}).items():
+        merged.extras.setdefault(k, v)
+
+    if compute_content_hash(merged) != compute_content_hash(existing):
+        validate_record(merged)
+    return merged
 
 
 class RecordStore:
@@ -260,23 +226,22 @@ class RecordStore:
                 )
 
         for item in assignments:
-            get = (lambda k, d=None: item.get(k, d)) if isinstance(item, dict) else (lambda k, d=None: getattr(item, k, d))
-            raw_name = (get("raw_name") or "").strip()
+            raw_name = (_field(item, "raw_name") or "").strip()
             if not raw_name:
                 continue
-            source = str(get("source") or "sebi")
+            source = str(_field(item, "source") or "sebi")
             dedup_key = (raw_name.lower(), source)
             if dedup_key in seen_mb_keys:
                 continue
             seen_mb_keys.add(dedup_key)
 
-            norm_name = (get("normalized_name") or raw_name).strip()
-            review_status = str(get("review_status") or "pending_review")
+            norm_name = (_field(item, "normalized_name") or raw_name).strip()
+            review_status = str(_field(item, "review_status") or "pending_review")
             mb = self._get_or_create_mb(
                 s,
                 normalized_name=norm_name,
-                sebi_reg=get("sebi_registration_no"),
-                website=get("website"),
+                sebi_reg=_field(item, "sebi_registration_no"),
+                website=_field(item, "website"),
                 review_status=review_status,
                 now_iso=now_iso,
             )
@@ -285,11 +250,11 @@ class RecordStore:
                     ipo_id=record.ipo_id,
                     merchant_banker_id=mb.id,
                     raw_name=raw_name,
-                    role=str(get("role") or "BRLM"),
+                    role=str(_field(item, "role") or "BRLM"),
                     source=source,
-                    source_url=get("source_url"),
-                    source_identifier=get("source_identifier"),
-                    confidence=float(get("confidence") or 1.0),
+                    source_url=_field(item, "source_url"),
+                    source_identifier=_field(item, "source_identifier"),
+                    confidence=float(_field(item, "confidence") or 1.0),
                     review_status=review_status,
                 )
             )
@@ -313,19 +278,23 @@ class RecordStore:
                 )
             )
 
-    def upsert(self, record: IpoRecord, *, now_iso: str) -> str:
-        """Insert or update by ipo_id. Returns 'created' | 'updated' | 'unchanged'."""
+    def upsert(self, record: IpoRecord, *, now_iso: str, overwrite: bool = False) -> str:
+        """Insert or update by ipo_id. Returns 'created' | 'updated' | 'unchanged'.
+
+        When ``overwrite=False`` (default), existing non-empty fields are preserved
+        and only missing fields / new relations are gap-filled from ``record``.
+        """
         issue_year = _infer_issue_year(record)
         if issue_year and not record.issue_year:
             record.issue_year = issue_year
 
-        new_hash = compute_content_hash(record)
-        board_str = str(
-            record.board_type.value if hasattr(record.board_type, "value") else record.board_type
-        )
         with Session(self.engine) as s:
             row = s.get(IpoRow, record.ipo_id)
             if row is None:
+                new_hash = compute_content_hash(record)
+                board_str = str(
+                    record.board_type.value if hasattr(record.board_type, "value") else record.board_type
+                )
                 record.first_seen_at = now_iso
                 record.last_updated_at = now_iso
                 record.content_hash = new_hash
@@ -352,9 +321,21 @@ class RecordStore:
                 s.commit()
                 return "created"
 
+            if not overwrite:
+                existing_rec = IpoRecord.model_validate_json(row.data)
+                merged = _merge_records(existing_rec, record)
+                record.__dict__.update(merged.__dict__)
+                issue_year = _infer_issue_year(record) or row.issue_year
+                if issue_year and not record.issue_year:
+                    record.issue_year = issue_year
+
+            new_hash = compute_content_hash(record)
             if row.content_hash == new_hash:
                 return "unchanged"
 
+            board_str = str(
+                record.board_type.value if hasattr(record.board_type, "value") else record.board_type
+            )
             record.first_seen_at = row.first_seen_at
             record.last_updated_at = now_iso
             record.content_hash = new_hash
@@ -386,6 +367,16 @@ class RecordStore:
         with Session(self.engine) as s:
             rows = s.scalars(select(IpoRow).where(IpoRow.issue_year == year)).all()
             return [IpoRecord.model_validate_json(r.data) for r in rows]
+
+    def delete_record(self, ipo_id: str) -> bool:
+        """Delete an IPO record by ID (cascades to relations)."""
+        with Session(self.engine) as s:
+            row = s.get(IpoRow, ipo_id)
+            if not row:
+                return False
+            s.delete(row)
+            s.commit()
+            return True
 
     def get_all_records(self) -> list[IpoRecord]:
         with Session(self.engine) as s:
@@ -497,12 +488,34 @@ class RecordStore:
 
 
 def dump_json(record: IpoRecord, out_dir: str | Path) -> Path:
-    """Write the full canonical record to ``<out_dir>/<ipo_id>.json``."""
-    out_dir = Path(out_dir)
-    out_dir.mkdir(parents=True, exist_ok=True)
-    path = out_dir / f"{record.ipo_id}.json"
+    """Write the full canonical record to ``<out_dir>/<year>/<ipo_id>.json``."""
+    year = _infer_issue_year(record)
+    target_dir = Path(out_dir) / str(year) if year else Path(out_dir) / "unknown"
+    target_dir.mkdir(parents=True, exist_ok=True)
+    path = target_dir / f"{record.ipo_id}.json"
     path.write_text(record.model_dump_json(indent=2), encoding="utf-8")
     return path
+
+
+def load_records_from_json(
+    json_dir: str | Path,
+    year: Optional[int] = None,
+) -> list[IpoRecord]:
+    """Load canonical ``IpoRecord`` objects from ``<json_dir>/<year>/*.json``."""
+    root = Path(json_dir)
+    if year is not None:
+        search_dir = root / str(year)
+        files = sorted(search_dir.glob("*.json")) if search_dir.exists() else []
+    else:
+        files = sorted(root.rglob("*.json")) if root.exists() else []
+
+    records: list[IpoRecord] = []
+    for f in files:
+        try:
+            records.append(IpoRecord.model_validate_json(f.read_text(encoding="utf-8")))
+        except Exception as exc:  # noqa: BLE001
+            log.warning("failed loading JSON %s: %s", f, exc)
+    return records
 
 
 def save_raw_payload(

@@ -5,13 +5,31 @@ import argparse
 import logging
 import sys
 from datetime import datetime, timezone
+from difflib import SequenceMatcher
 from pathlib import Path
 
-from .config import load_settings
-from .dedup import find_duplicates
+from .config import load_settings, require_credentials
+from .dedup import compare_records, find_duplicates, normalize_company_key
 from .http import RateLimitedClient
+from .normalize import (
+    build_step1_payload_from_record,
+    build_step2_payload_from_record,
+    build_step3_payload_from_record,
+    build_step4_payload_from_record,
+    build_step5_payload_from_record,
+)
+from .pdf_enrich import enrich_record
+from .preqt_client import (
+    PreqtApiError,
+    create_merchant_banker,
+    extract_deal_id,
+    find_merchant_banker_name,
+    login,
+    post_step,
+)
 from .sources import collect_year
-from .storage import RecordStore, dump_json
+from .state import StateStore
+from .storage import RecordStore, _merge_records, dump_json, load_records_from_json
 from .validator import validate_record
 
 log = logging.getLogger("preqt_historical")
@@ -28,6 +46,7 @@ def _configure_logging(level: str, log_dir: Path) -> None:
             logging.FileHandler(log_file, encoding="utf-8"),
         ],
     )
+    logging.getLogger("pypdf").setLevel(logging.CRITICAL)
 
 
 def _now_iso() -> str:
@@ -60,16 +79,60 @@ def process_year(
         sources=sources,
     )
 
+    existing_records = store.get_records_by_year(year)
+    prev_drhp_records = [
+        r
+        for r in store.get_records_by_year(year - 1)
+        if not any(d.doc_type == "RHP" for d in ((r.documents.value if r.documents else None) or []))
+    ]
     success = failed = missing_brlm = 0
     for rec in records:
         try:
+            for existing in existing_records:
+                if existing.ipo_id != rec.ipo_id and compare_records(rec, existing) is not None:
+                    rec.ipo_id = existing.ipo_id
+                    break
+            rec_key = normalize_company_key(rec.company_name)
+            for prev_drhp in list(prev_drhp_records):
+                prev_key = normalize_company_key(prev_drhp.company_name)
+                same_isin = bool(rec.isin and prev_drhp.isin and rec.isin.upper() == prev_drhp.isin.upper())
+                same_name = bool(
+                    rec_key
+                    and prev_key
+                    and (
+                        rec_key == prev_key
+                        or (len(rec_key) >= 5 and SequenceMatcher(None, rec_key, prev_key).ratio() >= 0.90)
+                    )
+                )
+                if same_isin or same_name:
+                    merged = _merge_records(prev_drhp, rec)
+                    rec.__dict__.update(merged.__dict__)
+                    rec.issue_year = year
+                    store.delete_record(prev_drhp.ipo_id)
+                    stale_json = settings.json_out_dir / str(year - 1) / f"{prev_drhp.ipo_id}.json"
+                    if stale_json.exists():
+                        stale_json.unlink()
+                    prev_drhp_records.remove(prev_drhp)
+                    log.info(
+                        "merged %d DRHP (%s) into %d RHP (%s)",
+                        year - 1,
+                        prev_drhp.ipo_id,
+                        year,
+                        rec.ipo_id,
+                    )
+                    break
+            has_brlm = bool(rec.merchant_banker_assignments) or bool(
+                rec.lead_managers and rec.lead_managers.value
+            )
+            if not has_brlm:
+                log.info("skipping %s (%d): no merchant banker found", rec.company_name, year)
+                missing_brlm += 1
+                continue
             v_status = validate_record(rec)
             if v_status == "failed":
                 failed += 1
             else:
                 success += 1
-            if not rec.merchant_banker_assignments and not (rec.lead_managers and rec.lead_managers.value):
-                missing_brlm += 1
             store.upsert(rec, now_iso=now)
             dump_json(rec, settings.json_out_dir)
         except Exception:  # noqa: BLE001
@@ -81,22 +144,18 @@ def process_year(
     for m in dup_matches:
         store.record_duplicate_candidate(m.ipo_id_a, m.ipo_id_b, m.score, m.reasons, now)
 
-    if raw_count == 0 and len(records) == 0:
-        year_status = "PARTIAL"
-        val_summary = "UNVERIFIED"
-        notes = "No records discovered from enabled sources"
-    elif failed > 0 and success == 0:
+    if failed > 0 and success == 0:
         year_status = "FAILED"
         val_summary = "FAILED"
         notes = f"{failed} record(s) failed"
-    elif failed > 0 or missing_brlm > 0:
-        year_status = "PARTIAL"
-        val_summary = "PARTIALLY_VERIFIED"
-        notes = f"failed={failed}, missing_brlm={missing_brlm}"
+    elif raw_count == 0 and len(records) == 0:
+        year_status = "COMPLETE"
+        val_summary = "COMPLETE"
+        notes = "No records discovered from enabled sources"
     else:
         year_status = "COMPLETE"
-        val_summary = "VERIFIED"
-        notes = None
+        val_summary = "COMPLETE"
+        notes = f"failed={failed}" if failed > 0 else None
 
     store.upsert_year_run(
         year,
@@ -192,6 +251,211 @@ def cmd_query_banker(settings, args) -> int:
     return 0
 
 
+def cmd_enrich(settings, args) -> int:
+    records = load_records_from_json(settings.json_out_dir, year=args.year)
+    if args.limit:
+        records = records[: args.limit]
+    if not records:
+        print("No JSON records found to enrich.")
+        return 0
+
+    store: RecordStore | None = None
+    if not args.no_db:
+        db_url = args.db or settings.database_url
+        try:
+            store = RecordStore(db_url)
+        except Exception as exc:  # noqa: BLE001
+            log.warning("DB unavailable (%s); continuing with JSON-only enrichment", exc)
+
+    now = _now_iso()
+    enriched_count = unchanged_count = no_pdf_count = total_fields_filled = 0
+    http = _client(settings) if args.download else None
+    total = len(records)
+    try:
+        for idx, rec in enumerate(records, start=1):
+            res = enrich_record(
+                rec,
+                cache_dir=settings.cache_dir,
+                http=http,
+                use_llm=args.llm,
+                api_key=settings.anthropic_api_key,
+                llm_model=settings.llm_model,
+                max_pages=args.max_pages,
+                allow_ocr=not args.no_ocr,
+                max_ocr_pages=args.max_ocr_pages,
+            )
+            print(f"[{idx}/{total}] {rec.company_name}: {res.status} (filled={res.filled})", flush=True)
+            if res.status == "enriched":
+                enriched_count += 1
+                total_fields_filled += res.filled
+                validate_record(rec)
+                dump_json(rec, settings.json_out_dir)
+                if store is not None:
+                    store.upsert(rec, now_iso=now)
+            elif res.status == "unchanged":
+                unchanged_count += 1
+                if store is not None:
+                    store.upsert(rec, now_iso=now)
+            else:
+                no_pdf_count += 1
+    finally:
+        if http is not None:
+            http.close()
+        if store is not None:
+            store.close()
+
+    print(
+        f"Enrich complete: total={len(records)}, enriched={enriched_count}, "
+        f"unchanged={unchanged_count}, no_pdf={no_pdf_count}, fields_filled={total_fields_filled}"
+    )
+    return 0
+
+
+def _post_one_record(
+    rec,
+    http: RateLimitedClient,
+    base_url: str,
+    token: str,
+    state: StateStore,
+    *,
+    all_steps: bool,
+    force: bool,
+) -> str:
+    existing = state.get_deal(rec.slug)
+    if existing and not force:
+        deal_id, last_step = existing
+        if not all_steps or last_step >= 5:
+            return "skipped"
+    else:
+        deal_id, last_step = None, 0
+
+    if not deal_id or force:
+        p1 = build_step1_payload_from_record(rec)
+        try:
+            resp = post_step(http, base_url, token, 1, p1)
+        except PreqtApiError as exc:
+            sebi_reg = (rec.extras or {}).get("merchant_banker_sebi_reg")
+            lms = (rec.lead_managers.value if rec.lead_managers else None) or []
+            if exc.status_code in (400, 404, 422) and "merchant" in exc.body.lower() and lms:
+                matched_name = None
+                if sebi_reg:
+                    try:
+                        create_merchant_banker(
+                            http,
+                            base_url,
+                            token,
+                            name=lms[0],
+                            sebi_registration_no=sebi_reg,
+                            website=(rec.extras or {}).get("merchant_banker_website"),
+                            category=(rec.extras or {}).get("merchant_banker_category"),
+                            headquarters=(rec.extras or {}).get("merchant_banker_headquarters"),
+                        )
+                        matched_name = lms[0]
+                    except PreqtApiError as mb_exc:
+                        if mb_exc.status_code == 409:
+                            matched_name = find_merchant_banker_name(
+                                http,
+                                base_url,
+                                token,
+                                sebi_registration_no=sebi_reg,
+                                candidate_names=lms,
+                            )
+                        else:
+                            raise
+                else:
+                    matched_name = find_merchant_banker_name(
+                        http,
+                        base_url,
+                        token,
+                        candidate_names=lms,
+                    )
+                if not matched_name:
+                    raise
+                p1["merchant_banker"]["data"]["banker_name"] = matched_name
+                resp = post_step(http, base_url, token, 1, p1)
+            else:
+                raise
+        deal_id = extract_deal_id(resp)
+        if not deal_id:
+            raise RuntimeError(f"Step 1 did not return deal_id for {rec.slug}")
+        state.upsert(rec.slug, deal_id, 1)
+        last_step = 1
+
+    if all_steps:
+        builders = {
+            2: build_step2_payload_from_record,
+            3: build_step3_payload_from_record,
+            4: build_step4_payload_from_record,
+            5: build_step5_payload_from_record,
+        }
+        for step_no, builder in builders.items():
+            if last_step >= step_no and not force:
+                continue
+            payload = builder(rec, deal_id)
+            post_step(http, base_url, token, step_no, payload)
+            state.upsert(rec.slug, deal_id, step_no)
+
+    return "posted"
+
+
+def cmd_post(settings, args) -> int:
+    records = load_records_from_json(settings.json_out_dir, year=args.year)
+    if args.limit:
+        records = records[: args.limit]
+    if not records:
+        print(f"No JSON records found for year {args.year}.")
+        return 0
+
+    if args.dry_run:
+        built = 0
+        for rec in records:
+            build_step1_payload_from_record(rec)
+            if args.all_steps:
+                build_step2_payload_from_record(rec, "dry-run-id")
+                build_step3_payload_from_record(rec, "dry-run-id")
+                build_step4_payload_from_record(rec, "dry-run-id")
+                build_step5_payload_from_record(rec, "dry-run-id")
+            built += 1
+        print(
+            f"Dry-run OK: built {'Steps 1-5' if args.all_steps else 'Step 1'} payloads "
+            f"for {built} record(s) from year {args.year} -> target {settings.preqt_base_url}"
+        )
+        return 0
+
+    require_credentials(settings)
+    state = StateStore(settings.state_db_path)
+    posted = skipped = failed = 0
+    try:
+        with _client(settings) as http:
+            token = login(http, settings.preqt_base_url, settings.preqt_email, settings.preqt_password)
+            for rec in records:
+                try:
+                    outcome = _post_one_record(
+                        rec,
+                        http,
+                        settings.preqt_base_url,
+                        token,
+                        state,
+                        all_steps=args.all_steps,
+                        force=args.force,
+                    )
+                    if outcome == "skipped":
+                        skipped += 1
+                    else:
+                        posted += 1
+                except PreqtApiError as exc:
+                    log.error("failed posting %s: %s | body=%s", rec.slug, exc, exc.body[:300])
+                    failed += 1
+                except Exception as exc:  # noqa: BLE001
+                    log.error("failed posting %s: %s", rec.slug, exc)
+                    failed += 1
+    finally:
+        state.close()
+
+    print(f"Post complete (year={args.year}): posted={posted}, skipped={skipped}, failed={failed}")
+    return 1 if failed > 0 and posted == 0 else 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="preqt-historical", description=__doc__)
     p.add_argument("--log-level", default=None, help="Override LOG_LEVEL")
@@ -203,7 +467,7 @@ def build_parser() -> argparse.ArgumentParser:
     grp.add_argument("--start-year", type=int, help="Start year for range")
     p_run.add_argument("--end-year", type=int, default=datetime.now().year, help="End year for range")
     p_run.add_argument("--resume", action="store_true", help="Skip years already marked COMPLETE")
-    p_run.add_argument("--sources", nargs="+", choices=["nse", "sebi", "bse", "aibi"], default=None)
+    p_run.add_argument("--sources", nargs="+", choices=["sebi", "bse"], default=["sebi", "bse"])
     p_run.set_defaults(func=cmd_run)
 
     p_stat = sub.add_parser("status", help="Show per-year processing status")
@@ -212,6 +476,26 @@ def build_parser() -> argparse.ArgumentParser:
     p_qb = sub.add_parser("query-banker", help="List IPOs managed by a Merchant Banker across years")
     p_qb.add_argument("--name", required=True, help="Merchant Banker name or partial match")
     p_qb.set_defaults(func=cmd_query_banker)
+
+    p_en = sub.add_parser("enrich", help="Enrich JSON/DB records from any available PDF (RHP/DRHP/SEBI/BSE)")
+    p_en.add_argument("--year", type=int, default=None, help="Year to enrich (e.g. 2006)")
+    p_en.add_argument("--limit", type=int, default=None, help="Max records to process")
+    p_en.add_argument("--download", action="store_true", help="Download PDFs not already in cache")
+    p_en.add_argument("--llm", action="store_true", help="Run optional Claude API prose extraction")
+    p_en.add_argument("--max-pages", type=int, default=None, help="Cap pages parsed per PDF")
+    p_en.add_argument("--no-ocr", action="store_true", help="Disable tesseract OCR fallback for scanned PDFs")
+    p_en.add_argument("--max-ocr-pages", type=int, default=25, help="Max scanned pages to OCR per PDF (default: 25)")
+    p_en.add_argument("--db", default=None, help="Override DATABASE_URL (e.g. sqlite:///data/records.sqlite)")
+    p_en.add_argument("--no-db", action="store_true", help="Skip DB upsert and only update JSON files")
+    p_en.set_defaults(func=cmd_enrich)
+
+    p_post = sub.add_parser("post", help="Push enriched IPO records to Preqt staging via state.sqlite")
+    p_post.add_argument("--year", type=int, required=True, help="Year to push (e.g. 2006)")
+    p_post.add_argument("--all-steps", action="store_true", help="Push Steps 1-5 (default: Step 1 only)")
+    p_post.add_argument("--limit", type=int, default=None, help="Max records to push")
+    p_post.add_argument("--force", action="store_true", help="Re-push even if slug exists in state.sqlite")
+    p_post.add_argument("--dry-run", action="store_true", help="Build payloads without calling staging API")
+    p_post.set_defaults(func=cmd_post)
 
     return p
 

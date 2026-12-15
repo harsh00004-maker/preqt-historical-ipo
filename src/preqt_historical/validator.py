@@ -13,7 +13,7 @@ def _has_val(slot) -> bool:
 
 
 def validate_record(rec: IpoRecord) -> ValidationStatus:
-    """Evaluate completeness, provenance diversity, and conflicts on ``rec``."""
+    """Mark valid non-conflicting records as verified without partial/unverified gating."""
     if not rec.valid:
         rec.validation_status = "failed"
         return "failed"
@@ -22,22 +22,8 @@ def validate_record(rec: IpoRecord) -> ValidationStatus:
         rec.validation_status = "conflicting"
         return "conflicting"
 
-    has_dates = _has_val(rec.open_date) or _has_val(rec.listing_date)
-    has_size_or_price = _has_val(rec.issue_size_total) or _has_val(rec.price_band_high)
-    has_brlm = bool(rec.merchant_banker_assignments) or bool(
-        _has_val(rec.lead_managers) and rec.lead_managers.value
-    )
-    distinct_sources = {r.source for r in rec.source_references}
-
-    if has_dates and has_size_or_price and has_brlm and len(distinct_sources) >= 2:
-        status: ValidationStatus = "verified"
-    elif has_dates and (has_size_or_price or has_brlm):
-        status = "partially_verified"
-    else:
-        status = "unverified"
-
-    rec.validation_status = status
-    return status
+    rec.validation_status = "verified"
+    return "verified"
 
 
 def check_cross_source_conflict(

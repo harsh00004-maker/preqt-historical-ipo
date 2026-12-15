@@ -110,7 +110,7 @@ def test_store_banker_query_and_dedup(tmp_path: Path):
         assert store.upsert(r2, now_iso=now) == "created"
 
         dump_json(r1, tmp_path / "json")
-        assert (tmp_path / "json" / f"{r1.ipo_id}.json").exists()
+        assert (tmp_path / "json" / "2005" / f"{r1.ipo_id}.json").exists()
 
         jm_history = store.query_by_merchant_banker("JM Financial")
         assert [row["issue_year"] for row in jm_history] == [2005, 2006]
@@ -132,5 +132,160 @@ def test_store_banker_query_and_dedup(tmp_path: Path):
         dups = find_duplicates([r1, r1_dup])
         assert len(dups) == 1
         assert store.record_duplicate_candidate(dups[0].ipo_id_a, dups[0].ipo_id_b, dups[0].score, dups[0].reasons, now)
+    finally:
+        store.close()
+
+
+def test_collect_year_deduplicates_sebi_and_bse_without_isin(tmp_path: Path, monkeypatch):
+    from preqt_historical.sources import registry
+
+    sebi_cand = HistoricalIssueCandidate(
+        company_name="Vikran Engineering Limited",
+        year=2025,
+        source="sebi",
+        source_identifier="sebi-vikran",
+        source_url="https://sebi.gov.in/vikran.html",
+        board_type=BoardType.MAINBOARD,
+        documents=[("RHP", "https://sebi.gov.in/vikran-rhp.pdf")],
+        lead_managers=["Pantomath Capital Advisors Private Limited"],
+    )
+    bse_cand = HistoricalIssueCandidate(
+        company_name="Vikran Engineering Ltd",
+        year=2025,
+        source="bse",
+        source_identifier="544496",
+        source_url="https://bseindia.com/vikran",
+        board_type=BoardType.MAINBOARD,
+        issue_price_final=97.0,
+        listing_date="2025-09-03",
+        isin="INE000000001",
+    )
+
+    class FakeCollector:
+        def __init__(self, name, items):
+            self.name = name
+            self._items = items
+
+        def discover_year(self, http, year):
+            return self._items
+
+    monkeypatch.setattr(
+        registry,
+        "DEFAULT_COLLECTORS",
+        (FakeCollector("sebi", [sebi_cand]), FakeCollector("bse", [bse_cand])),
+    )
+
+    records, raw_count = registry.collect_year(
+        http=None,  # type: ignore[arg-type]
+        year=2025,
+        raw_dir=tmp_path / "raw",
+        now_iso="2026-12-14T12:00:00+00:00",
+    )
+    assert raw_count == 2
+    assert len(records) == 1
+    assert records[0].issue_price_final.value == 97.0
+    assert records[0].lead_managers.value == ["Pantomath Capital Advisors Private Limited"]
+
+
+def test_process_year_skips_records_without_merchant_banker(tmp_path: Path, monkeypatch):
+    from types import SimpleNamespace
+
+    from preqt_historical import run as run_mod
+
+    with_brlm = candidate_to_record(
+        HistoricalIssueCandidate(
+            company_name="With Banker Ltd",
+            year=2025,
+            source="sebi",
+            source_identifier="with-brlm",
+            source_url="https://sebi.gov.in/with",
+            lead_managers=["JM Financial Limited"],
+        ),
+        now_iso="2026-12-14T12:00:00+00:00",
+    )
+    without_brlm = candidate_to_record(
+        HistoricalIssueCandidate(
+            company_name="Without Banker Ltd",
+            year=2025,
+            source="bse",
+            source_identifier="no-brlm",
+            source_url="https://bseindia.com/no",
+        ),
+        now_iso="2026-12-14T12:00:00+00:00",
+    )
+
+    monkeypatch.setattr(
+        run_mod,
+        "collect_year",
+        lambda *args, **kwargs: ([with_brlm, without_brlm], 2),
+    )
+
+    store = RecordStore(tmp_path / "test.sqlite")
+    settings = SimpleNamespace(
+        raw_data_dir=tmp_path / "raw",
+        json_out_dir=tmp_path / "json",
+    )
+    try:
+        status = run_mod.process_year(store, None, settings, 2025)  # type: ignore[arg-type]
+        assert status == "COMPLETE"
+        saved = store.get_records_by_year(2025)
+        assert [r.company_name for r in saved] == ["With Banker Ltd"]
+    finally:
+        store.close()
+
+
+def test_cross_year_drhp_to_rhp_merge(tmp_path: Path, monkeypatch):
+    from types import SimpleNamespace
+
+    from preqt_historical import run as run_mod
+
+    drhp_2006 = candidate_to_record(
+        HistoricalIssueCandidate(
+            company_name="Future Retail India Limited",
+            year=2006,
+            source="sebi",
+            source_identifier="sebi-2006-future",
+            source_url="https://sebi.gov.in/2006/future.html",
+            documents=[("DRHP", "https://sebi.gov.in/2006/future-drhp.pdf")],
+            lead_managers=["JM Financial Limited"],
+            company_about="Retail chain across India.",
+        ),
+        now_iso="2026-12-14T12:00:00+00:00",
+    )
+    rhp_2007 = candidate_to_record(
+        HistoricalIssueCandidate(
+            company_name="Future Retail India Ltd",
+            year=2007,
+            source="sebi",
+            source_identifier="sebi-2007-future",
+            source_url="https://sebi.gov.in/2007/future.html",
+            documents=[("RHP", "https://sebi.gov.in/2007/future-rhp.pdf")],
+            open_date="2007-02-10",
+            close_date="2007-02-14",
+            issue_price_final=180.0,
+            lead_managers=["JM Financial Limited"],
+        ),
+        now_iso="2026-12-14T13:00:00+00:00",
+    )
+
+    store = RecordStore(tmp_path / "test.sqlite")
+    settings = SimpleNamespace(
+        raw_data_dir=tmp_path / "raw",
+        json_out_dir=tmp_path / "json",
+    )
+    try:
+        store.upsert(drhp_2006, now_iso="2026-12-14T12:00:00+00:00")
+        dump_json(drhp_2006, settings.json_out_dir)
+        assert (settings.json_out_dir / "2006" / f"{drhp_2006.ipo_id}.json").exists()
+
+        monkeypatch.setattr(run_mod, "collect_year", lambda *a, **kw: ([rhp_2007], 1))
+        status = run_mod.process_year(store, None, settings, 2007)  # type: ignore[arg-type]
+        assert status == "COMPLETE"
+        assert store.get_records_by_year(2006) == []
+        assert not (settings.json_out_dir / "2006" / f"{drhp_2006.ipo_id}.json").exists()
+        saved_2007 = store.get_records_by_year(2007)
+        assert len(saved_2007) == 1
+        assert saved_2007[0].open_date.value == "2007-02-10"
+        assert saved_2007[0].company_about.value == "Retail chain across India."
     finally:
         store.close()
