@@ -398,6 +398,319 @@ def extract_promoters(pp: ParsedProspectus) -> Optional[Extracted]:
     return None
 
 
+_PERIOD_RE = re.compile(
+    r"(?:"
+    r"(?:March|June|September|December)\s+\d{1,2}\s*,?\s*\d{4}"
+    r"|(?:Fiscal|FY)\s*['’]?\d{2,4}(?:-\d{2,4})?"
+    r"|\b\d{4}-\d{2,4}\b"
+    r")",
+    re.IGNORECASE,
+)
+
+_FIN_METRIC_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("Revenue", re.compile(r"^(?:revenue\s+from\s+operations|total\s+(?:income|revenue))\b", re.IGNORECASE)),
+    (
+        "PAT",
+        re.compile(
+            r"^(?:restated\s+)?(?:profit\s*(?:/\s*\(loss\)\s*)?(?:after\s+tax|for\s+the\s+(?:year|period))|net\s+profit|pat)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    ("Net Worth", re.compile(r"^(?:net\s+worth|total\s+equity|shareholders['’]?\s+funds?)\b", re.IGNORECASE)),
+    ("EBITDA", re.compile(r"^(?:ebitda|restated\s+ebitda)\b", re.IGNORECASE)),
+    ("Total Borrowings", re.compile(r"^(?:total\s+(?:borrowings|debt))\b", re.IGNORECASE)),
+)
+
+
+_BARE_YEAR_RE = re.compile(r"^20[1-3]\d$")
+
+
+def _detect_unit_multiplier(text: str) -> float:
+    low = text.lower()
+    if re.search(r"(?:₹|rs\.?|inr|amount[s]?)\s*(?:are\s+)?in\s*millions?\b", low) or "in million" in low:
+        return 1e6
+    if re.search(r"(?:₹|rs\.?|inr|amount[s]?)\s*(?:are\s+)?in\s*(?:lakhs?|lacs?)\b", low) or "in lakh" in low or "in lac" in low:
+        return 1e5
+    if re.search(r"(?:₹|rs\.?|inr|amount[s]?)\s*(?:are\s+)?in\s*thousands?\b", low) or "in thousand" in low:
+        return 1e3
+    return _CR_IN_RUPEES
+
+
+def _parse_fin_number(token: str) -> Optional[float]:
+    s = token.strip()
+    if not s or s in ("-", "–", "—", "nil", "Nil", "NIL", "NA", "N/A"):
+        return None
+    if s.endswith("%"):
+        return None
+    if _BARE_YEAR_RE.fullmatch(s):
+        return None
+    neg = s.startswith("(") and s.endswith(")")
+    if neg:
+        s = s[1:-1].strip()
+    s = s.replace(",", "")
+    try:
+        val = float(s)
+    except ValueError:
+        return None
+    return -val if neg else val
+
+
+def _parse_wrapped_financial_table(text: str) -> list[FinancialRow]:
+    """Parse modern SEBI RHP financial summary tables where cells wrap across lines."""
+    lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+    if not lines:
+        return []
+
+    best_rows: list[FinancialRow] = []
+    for idx, line in enumerate(lines):
+        if not re.match(r"^particulars\b", line, re.IGNORECASE):
+            continue
+
+        # Header window: join up to 22 lines until we hit a metric or non-year numeric line
+        header_lines: list[str] = []
+        body_start = idx + 1
+        for j in range(idx + 1, min(idx + 22, len(lines))):
+            cand = lines[j]
+            if any(pat.match(cand) for _, pat in _FIN_METRIC_PATTERNS):
+                body_start = j
+                break
+            if re.match(r"^\(?[0-9,]+(?:\.[0-9]+)?\)?$", cand) and not _BARE_YEAR_RE.fullmatch(cand):
+                body_start = j
+                break
+            header_lines.append(cand)
+            body_start = j + 1
+
+        header_blob = " ".join(header_lines)
+        periods = [re.sub(r"\s+", " ", p).strip() for p in _PERIOD_RE.findall(header_blob)]
+        # Deduplicate periods while preserving order
+        seen_p: set[str] = set()
+        uniq_periods: list[str] = []
+        for p in periods:
+            if p not in seen_p:
+                seen_p.add(p)
+                uniq_periods.append(p)
+        if len(uniq_periods) < 2:
+            continue
+        uniq_periods = uniq_periods[:4]
+        n_cols = len(uniq_periods)
+
+        context = "\n".join(lines[max(0, idx - 8) : min(len(lines), body_start + 1)])
+        mult = _detect_unit_multiplier(context)
+
+        rows: list[FinancialRow] = []
+        seen_metrics: set[str] = set()
+        k = body_start
+        limit = min(body_start + 80, len(lines))
+        while k < limit:
+            cur = lines[k]
+            if re.match(r"^particulars\b", cur, re.IGNORECASE):
+                break
+            matched_metric: Optional[str] = None
+            for metric_name, pat in _FIN_METRIC_PATTERNS:
+                if pat.match(cur) and metric_name not in seen_metrics:
+                    matched_metric = metric_name
+                    break
+            if not matched_metric:
+                k += 1
+                continue
+
+            # Check if numbers are on the same line after the label
+            inline_nums = re.findall(r"\(?[0-9,]+(?:\.[0-9]+)?\)?%?", cur)
+            # Filter out footnote refs like (5) or (1) if they are single digits in parens
+            inline_vals = [
+                t for t in inline_nums if not re.fullmatch(r"\(\d{1,2}\)", t)
+            ]
+            collected: list[str] = []
+            if len(inline_vals) >= n_cols:
+                collected = inline_vals[:n_cols]
+                k += 1
+            else:
+                k += 1
+                while k < limit and len(collected) < n_cols:
+                    nxt = lines[k]
+                    if any(pat.match(nxt) for _, pat in _FIN_METRIC_PATTERNS):
+                        break
+                    if re.fullmatch(r"(?:\(?[0-9,]+(?:\.[0-9]+)?\)?%?|-|–|—|nil|na|n/a)", nxt, re.IGNORECASE):
+                        collected.append(nxt)
+                    k += 1
+
+            if len(collected) == n_cols:
+                added = False
+                for p, raw_tok in zip(uniq_periods, collected):
+                    val = _parse_fin_number(raw_tok)
+                    if val is not None:
+                        rows.append(
+                            FinancialRow(
+                                period=p,
+                                metric=matched_metric,
+                                value=round(val * mult, 2),
+                                raw=raw_tok,
+                            )
+                        )
+                        added = True
+                if added:
+                    seen_metrics.add(matched_metric)
+
+        if len(seen_metrics) >= 2 and len(rows) > len(best_rows):
+            best_rows = rows
+        elif not best_rows and rows:
+            best_rows = rows
+
+    return best_rows
+
+
+def _extract_financials_with_pymupdf(pp: ParsedProspectus) -> list[FinancialRow]:
+    """Use PyMuPDF ``find_tables()`` on financial summary pages for exact cell alignment."""
+    if not pp.pdf_path or not pp.pdf_path.exists():
+        return []
+    try:
+        import pymupdf
+    except ImportError:
+        return []
+
+    target_pages: list[int] = []
+    for idx, page_txt in enumerate(pp.pages):
+        low = page_txt.lower()
+        if (
+            "summary of restated" in low
+            or "summary of financial" in low
+            or "reconciliation of net worth" in low
+            or ("particulars" in low and ("revenue from operations" in low or "total income" in low))
+        ):
+            target_pages.append(idx)
+    for sec in ("summary_of_offer", "restated_financial"):
+        span = pp.sections.get(sec)
+        if span:
+            for p_idx in range(span[0], min(span[1], span[0] + 8)):
+                if p_idx not in target_pages:
+                    target_pages.append(p_idx)
+
+    best_rows: list[FinancialRow] = []
+    best_metrics = 0
+    try:
+        doc = pymupdf.open(str(pp.pdf_path))
+    except Exception:
+        return []
+
+    try:
+        for p_idx in target_pages[:15]:
+            if p_idx >= len(doc):
+                continue
+            page = doc[p_idx]
+            page_txt = pp.pages[p_idx] if p_idx < len(pp.pages) else ""
+            mult = _detect_unit_multiplier(page_txt[:1500])
+            try:
+                tables = page.find_tables()
+            except Exception:
+                continue
+            for tbl in tables.tables:
+                grid = tbl.extract()
+                if not grid or len(grid) < 3:
+                    continue
+                # Find header row containing period labels
+                period_cols: list[tuple[int, str]] = []
+                header_end_row = 0
+                for r_i, row in enumerate(grid[:4]):
+                    row_periods: list[tuple[int, str]] = []
+                    for c_i, cell in enumerate(row):
+                        if not cell:
+                            continue
+                        cell_s = re.sub(r"\s+", " ", str(cell)).strip()
+                        m = _PERIOD_RE.search(cell_s)
+                        if m:
+                            row_periods.append((c_i, re.sub(r"\s+", " ", m.group(0)).strip()))
+                    if len(row_periods) >= 2:
+                        period_cols = row_periods[:4]
+                        header_end_row = r_i + 1
+                        # Check header rows for unit override
+                        hdr_txt = " ".join(str(c or "") for r in grid[: r_i + 2] for c in r)
+                        if any(u in hdr_txt.lower() for u in ("lakh", "lac", "million", "thousand", "crore")):
+                            mult = _detect_unit_multiplier(hdr_txt)
+                        break
+                if len(period_cols) < 2:
+                    continue
+
+                rows: list[FinancialRow] = []
+                seen_metrics: set[str] = set()
+                for row in grid[header_end_row:]:
+                    label = re.sub(r"\s+", " ", str(row[0] or "")).strip()
+                    if not label:
+                        continue
+                    matched_metric: Optional[str] = None
+                    for metric_name, pat in _FIN_METRIC_PATTERNS:
+                        if pat.match(label) and metric_name not in seen_metrics:
+                            matched_metric = metric_name
+                            break
+                    if not matched_metric:
+                        continue
+                    added = False
+                    for c_i, period_lbl in period_cols:
+                        if c_i >= len(row) or not row[c_i]:
+                            continue
+                        raw_tok = re.sub(r"\s+", " ", str(row[c_i])).strip()
+                        val = _parse_fin_number(raw_tok)
+                        if val is not None:
+                            rows.append(
+                                FinancialRow(
+                                    period=period_lbl,
+                                    metric=matched_metric,
+                                    value=round(val * mult, 2),
+                                    raw=raw_tok,
+                                )
+                            )
+                            added = True
+                    if added:
+                        seen_metrics.add(matched_metric)
+
+                if len(seen_metrics) > best_metrics or (
+                    len(seen_metrics) == best_metrics and len(rows) > len(best_rows)
+                ):
+                    best_metrics = len(seen_metrics)
+                    best_rows = rows
+                    if best_metrics >= 3:
+                        return best_rows
+    finally:
+        doc.close()
+
+    return best_rows
+
+
+def extract_financials(pp: ParsedProspectus) -> Optional[Extracted]:
+    """Extract restated financials from Summary / Financial sections of the prospectus."""
+    table_rows = _extract_financials_with_pymupdf(pp)
+    if len({r.metric for r in table_rows}) >= 2:
+        return Extracted(table_rows, confidence=0.85)
+
+    candidate_texts: list[str] = []
+    for sec in ("summary_of_offer", "restated_financial", "basis_for_issue_price"):
+        txt = pp.section_text(sec, max_pages=15)
+        if txt:
+            candidate_texts.append(txt)
+
+    # Also scan any pages explicitly titled Summary of Restated / Financial Information
+    for idx, page in enumerate(pp.pages):
+        low = page.lower()
+        if (
+            "summary of restated" in low
+            or "summary of financial" in low
+            or "reconciliation of net worth" in low
+        ):
+            chunk = "\n".join(pp.pages[idx : min(idx + 3, len(pp.pages))])
+            candidate_texts.append(chunk)
+
+    best: list[FinancialRow] = table_rows
+    for txt in candidate_texts:
+        rows = _parse_wrapped_financial_table(txt)
+        if len(rows) > len(best):
+            best = rows
+            if len({r.metric for r in best}) >= 3:
+                break
+
+    if not best:
+        return None
+    return Extracted(best, confidence=0.75)
+
+
 def extract_company_about(pp: ParsedProspectus) -> Optional[Extracted]:
     sec = pp.section_text("our_business", max_pages=3)
     if not sec:
@@ -629,6 +942,7 @@ def extract_fields(
         "promoters": extract_promoters,
         "company_about": extract_company_about,
         "industry": extract_industry,
+        "financials": extract_financials,
     }
     for field, fn in dispatch.items():
         if target_fields is not None and field not in target_fields:

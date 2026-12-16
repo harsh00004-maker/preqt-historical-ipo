@@ -188,7 +188,7 @@ class SebiHistoricalCollector:
 
                         raw_title = link_el.text(strip=True) or cols[1]
                         if re.search(
-                            r"\b(?:addendum|corrigendum|public\s+notice|notice\s+to\s+investors|changes\s+in\s+drhp)\b",
+                            r"\b(?:addendum|corrigendum|public\s+notice|notice\s+to\s+investors|changes\s+in\s+drhp|reit|invit|real\s+estate\s+investment\s+trust|infrastructure\s+investment\s+trust)\b",
                             raw_title,
                             re.IGNORECASE,
                         ):

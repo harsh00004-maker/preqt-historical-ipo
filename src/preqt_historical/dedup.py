@@ -15,7 +15,7 @@ from typing import Optional
 from .models import IpoRecord
 
 _CORP_NOISE = re.compile(
-    r"\b(limited|ltd\.?|private|pvt\.?|ipo|fpo|india|industries|enterprises)\b",
+    r"\b(limited|ltd\.?|private|pvt\.?|ipo|fpo|rhp|drhp|india|industries|enterprises)\b",
     re.IGNORECASE,
 )
 

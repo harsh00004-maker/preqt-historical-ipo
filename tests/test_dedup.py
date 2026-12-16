@@ -1,7 +1,7 @@
 """Unit tests for multi-attribute IPO record deduplication."""
 from __future__ import annotations
 
-from preqt_historical.dedup import compare_records, find_duplicates
+from preqt_historical.dedup import compare_records, find_duplicates, normalize_company_key
 
 
 def test_compare_records_same_ipo_id_returns_none(record_factory):
@@ -44,3 +44,24 @@ def test_find_duplicates_returns_unique_pairs(record_factory):
     dups = find_duplicates([r1, r2, r3])
     assert len(dups) == 1
     assert {dups[0].ipo_id_a, dups[0].ipo_id_b} == {"ipo-1", "ipo-2"}
+
+
+def test_normalize_company_key_strips_rhp_and_drhp(record_factory):
+    assert normalize_company_key("Regaal Resources Limited RHP") == "regaal resources"
+    assert normalize_company_key("All Time Plastics Limited DRHP") == "all time plastics"
+
+    r1 = record_factory(
+        ipo_id="ipo-1",
+        slug="regaal-resources-limited-rhp",
+        company_name="Regaal Resources Limited RHP",
+        open_date="2025-08-12",
+    )
+    r2 = record_factory(
+        ipo_id="ipo-2",
+        slug="regaal-resources-limited",
+        company_name="REGAAL RESOURCES LIMITED",
+        open_date="2025-08-12",
+    )
+    match = compare_records(r1, r2)
+    assert match is not None
+    assert {match.ipo_id_a, match.ipo_id_b} == {"ipo-1", "ipo-2"}

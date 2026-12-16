@@ -8,6 +8,9 @@ from datetime import datetime, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
 
+import httpx
+
+from .backfill_listing_price import enrich_listing_price_from_bhavcopy
 from .config import load_settings, require_credentials
 from .dedup import compare_records, find_duplicates, normalize_company_key
 from .http import RateLimitedClient
@@ -86,58 +89,73 @@ def process_year(
         if not any(d.doc_type == "RHP" for d in ((r.documents.value if r.documents else None) or []))
     ]
     success = failed = missing_brlm = 0
-    for rec in records:
-        try:
-            for existing in existing_records:
-                if existing.ipo_id != rec.ipo_id and compare_records(rec, existing) is not None:
-                    rec.ipo_id = existing.ipo_id
-                    break
-            rec_key = normalize_company_key(rec.company_name)
-            for prev_drhp in list(prev_drhp_records):
-                prev_key = normalize_company_key(prev_drhp.company_name)
-                same_isin = bool(rec.isin and prev_drhp.isin and rec.isin.upper() == prev_drhp.isin.upper())
-                same_name = bool(
-                    rec_key
-                    and prev_key
-                    and (
-                        rec_key == prev_key
-                        or (len(rec_key) >= 5 and SequenceMatcher(None, rec_key, prev_key).ratio() >= 0.90)
+    bhav_cache = settings.cache_dir / "bhavcopy"
+    with httpx.Client() as bhav_client:
+        for rec in records:
+            try:
+                for existing in existing_records:
+                    if existing.ipo_id != rec.ipo_id and compare_records(rec, existing) is not None:
+                        rec.ipo_id = existing.ipo_id
+                        break
+                rec_key = normalize_company_key(rec.company_name)
+                for prev_drhp in list(prev_drhp_records):
+                    prev_key = normalize_company_key(prev_drhp.company_name)
+                    same_isin = bool(rec.isin and prev_drhp.isin and rec.isin.upper() == prev_drhp.isin.upper())
+                    same_name = bool(
+                        rec_key
+                        and prev_key
+                        and (
+                            rec_key == prev_key
+                            or (len(rec_key) >= 5 and SequenceMatcher(None, rec_key, prev_key).ratio() >= 0.90)
+                        )
                     )
+                    if same_isin or same_name:
+                        merged = _merge_records(prev_drhp, rec)
+                        rec.__dict__.update(merged.__dict__)
+                        rec.issue_year = year
+                        store.delete_record(prev_drhp.ipo_id)
+                        stale_json = settings.json_out_dir / str(year - 1) / f"{prev_drhp.ipo_id}.json"
+                        if stale_json.exists():
+                            stale_json.unlink()
+                        prev_drhp_records.remove(prev_drhp)
+                        log.info(
+                            "merged %d DRHP (%s) into %d RHP (%s)",
+                            year - 1,
+                            prev_drhp.ipo_id,
+                            year,
+                            rec.ipo_id,
+                        )
+                        break
+                has_brlm = bool(rec.merchant_banker_assignments) or bool(
+                    rec.lead_managers and rec.lead_managers.value
                 )
-                if same_isin or same_name:
-                    merged = _merge_records(prev_drhp, rec)
-                    rec.__dict__.update(merged.__dict__)
-                    rec.issue_year = year
-                    store.delete_record(prev_drhp.ipo_id)
-                    stale_json = settings.json_out_dir / str(year - 1) / f"{prev_drhp.ipo_id}.json"
-                    if stale_json.exists():
-                        stale_json.unlink()
-                    prev_drhp_records.remove(prev_drhp)
-                    log.info(
-                        "merged %d DRHP (%s) into %d RHP (%s)",
-                        year - 1,
-                        prev_drhp.ipo_id,
-                        year,
-                        rec.ipo_id,
-                    )
-                    break
-            has_brlm = bool(rec.merchant_banker_assignments) or bool(
-                rec.lead_managers and rec.lead_managers.value
-            )
-            if not has_brlm:
-                log.info("skipping %s (%d): no merchant banker found", rec.company_name, year)
-                missing_brlm += 1
-                continue
-            v_status = validate_record(rec)
-            if v_status == "failed":
+                if not has_brlm:
+                    log.info("skipping %s (%d): no merchant banker found", rec.company_name, year)
+                    missing_brlm += 1
+                    continue
+                enrich_listing_price_from_bhavcopy(rec, cache_dir=bhav_cache, client=bhav_client)
+                if rec.documents and rec.documents.value and (
+                    not rec.financials.value or not rec.extras.get("revenue_in_cr")
+                ):
+                    try:
+                        enrich_record(
+                            rec,
+                            cache_dir=settings.cache_dir,
+                            http=http,
+                            use_llm=False,
+                        )
+                    except Exception:  # noqa: BLE001
+                        log.warning("pdf enrich failed for %s (%d)", rec.company_name, year)
+                v_status = validate_record(rec)
+                if v_status == "failed":
+                    failed += 1
+                else:
+                    success += 1
+                store.upsert(rec, now_iso=now)
+                dump_json(rec, settings.json_out_dir)
+            except Exception:  # noqa: BLE001
+                log.exception("failed processing %s (%d)", rec.company_name, year)
                 failed += 1
-            else:
-                success += 1
-            store.upsert(rec, now_iso=now)
-            dump_json(rec, settings.json_out_dir)
-        except Exception:  # noqa: BLE001
-            log.exception("failed processing %s (%d)", rec.company_name, year)
-            failed += 1
 
     year_records = store.get_records_by_year(year)
     dup_matches = find_duplicates(year_records)

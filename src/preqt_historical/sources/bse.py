@@ -33,7 +33,13 @@ _BSE_HEADERS = {
 }
 
 
+_ALLOWED_BSE_IR_FLAGS = frozenset({"IPO", "FPO"})
+
+
 def _parse_bse_item(item: dict[str, Any], year: int) -> Optional[HistoricalIssueCandidate]:
+    ir_flag = str(item.get("IR_flag") or "").strip().upper()
+    if ir_flag and ir_flag not in _ALLOWED_BSE_IR_FLAGS:
+        return None
     company = (
         item.get("Scrip_Name")
         or item.get("CompanyName")
@@ -200,6 +206,39 @@ def _extract_ipo_no(item: dict[str, Any], source_url: str) -> Optional[str]:
     return None
 
 
+def _collect_dicts(obj: Any, out: list[dict[str, Any]]) -> None:
+    if isinstance(obj, dict):
+        out.append(obj)
+        for v in obj.values():
+            if isinstance(v, (dict, list)):
+                _collect_dicts(v, out)
+    elif isinstance(obj, list):
+        for item in obj:
+            if isinstance(item, (dict, list)):
+                _collect_dicts(item, out)
+
+
+def _parse_bse_lead_managers(raw: str) -> list[str]:
+    """Parse BSE lead-manager strings.
+
+    BSE encodes multiple BRLMs separated by ``#``, with each entry formatted as
+    ``<Banker Name>^<Address, Pincode, Phone, Email, Contact>``.
+    """
+    if "^" in raw or "#" in raw:
+        out: list[str] = []
+        for block in raw.split("#"):
+            name = block.split("^", 1)[0].strip()
+            if name and name not in out:
+                out.append(name)
+        return out
+    out = []
+    for part in raw.replace(";", ",").split(","):
+        name = part.strip()
+        if name and name not in out:
+            out.append(name)
+    return out
+
+
 def _enrich_bse_from_ipo_apis(http: RateLimitedClient, cand: HistoricalIssueCandidate, ipo_no: str) -> None:
     """Fetch BSE GetMkt_ISSUE_BBS_IPO + ipo_details_ng JSON for Lead Managers, Price Band, and RHP ZIP/PDF."""
     rows: list[dict[str, Any]] = []
@@ -208,36 +247,39 @@ def _enrich_bse_from_ipo_apis(http: RateLimitedClient, cand: HistoricalIssueCand
             resp = http.get(url, params={param_name: ipo_no}, headers=_BSE_HEADERS)
             if resp.status_code >= 400 or not resp.text:
                 continue
-            data = resp.json()
-            if isinstance(data, list):
-                rows.extend(r for r in data if isinstance(r, dict))
-            elif isinstance(data, dict):
-                if isinstance(data.get("Table"), list):
-                    rows.extend(r for r in data["Table"] if isinstance(r, dict))
-                else:
-                    rows.append(data)
+            _collect_dicts(resp.json(), rows)
         except Exception as exc:  # noqa: BLE001
             log.debug("BSE detail API %s failed for IPO_NO=%s: %s", url, ipo_no, exc)
 
     doc_urls: list[tuple[str, str]] = []
     for row in rows:
+        role_hint = " ".join(
+            str(row.get(rk, "")) for rk in row if any(t in rk.lower() for t in ("type", "role", "cat", "desig"))
+        ).lower()
         for k, v in row.items():
             if not v or not isinstance(v, str):
                 continue
             kl = k.lower()
             vs = v.strip()
-            if ("lead" in kl or "brlm" in kl or "merchant" in kl or "bookrunning" in kl) and len(vs) >= 3:
-                for part in vs.replace(";", ",").split(","):
-                    name = part.strip()
-                    if name and name not in cand.lead_managers:
+            if (
+                "lead" in kl
+                or "brlm" in kl
+                or "merchant" in kl
+                or "bookrunning" in kl
+                or ("lm" in kl and "url" not in kl)
+                or ("name" in kl and any(t in role_hint for t in ("lead", "brlm", "merchant", "book")))
+            ) and len(vs) >= 3 and ".pdf" not in vs.lower() and ".zip" not in vs.lower():
+                for name in _parse_bse_lead_managers(vs):
+                    if name not in cand.lead_managers:
                         cand.lead_managers.append(name)
-            elif ("rhp" in kl or "prospectus" in kl or "doc" in kl or "pdf" in kl) and (
-                ".pdf" in vs.lower() or ".zip" in vs.lower()
-            ):
-                if "gid" in kl or "gip" in kl or "gid" in vs.lower() or "gip" in vs.lower():
+            elif ".pdf" in vs.lower() or ".zip" in vs.lower():
+                has_prospectus = any(t in kl or t in vs.lower() for t in ("prospectus", "rhp", "drhp"))
+                if ("gid" in kl or "gip" in kl or "gid" in vs.lower() or "gip" in vs.lower()) and not (
+                    has_prospectus or vs.lower().endswith(".zip")
+                ):
                     continue
                 full = urljoin("https://www.bseindia.com/", vs)
-                dt = "RHP" if "rhp" in kl or "rhp" in vs.lower() or "prospectus" in kl else "PDF"
+                dt = "RHP" if has_prospectus else "PDF"
                 if all(u != full for _, u in doc_urls):
                     doc_urls.append((dt, full))
 
@@ -254,7 +296,7 @@ def _enrich_bse_from_ipo_apis(http: RateLimitedClient, cand: HistoricalIssueCand
     if doc_urls:
         doc_urls.sort(key=lambda d: 0 if d[0] == "RHP" else 1)
         cand.documents.extend(doc_urls)
-        pdf_meta: SebiPdfMetadata = fetch_and_parse_sebi_pdf(http, doc_urls[0][1])
+        pdf_meta: SebiPdfMetadata = fetch_and_parse_sebi_pdf(http, doc_urls[0][1], headers=_BSE_HEADERS)
         _apply_pdf_meta_to_candidate(cand, pdf_meta)
 
 
@@ -263,6 +305,8 @@ def _enrich_bse_from_detail(http: RateLimitedClient, cand: HistoricalIssueCandid
     ipo_no = _extract_ipo_no({}, cand.source_url or "")
     if ipo_no:
         _enrich_bse_from_ipo_apis(http, cand, ipo_no)
+        if any(dt == "RHP" for dt, _ in cand.documents):
+            return
     if not cand.source_url or cand.source_url == _BSE_HOME:
         return
     try:

@@ -44,6 +44,7 @@ class ParsedProspectus:
     sections: dict[str, tuple[int, int]] = field(default_factory=dict)
     toc_end: int = 0
     doc_type: str = "PDF"
+    pdf_path: Optional[Path] = None
 
     @property
     def num_pages(self) -> int:
@@ -203,4 +204,5 @@ def parse_pdf(
         sections=sections,
         toc_end=toc_end,
         doc_type=doc_type,
+        pdf_path=pdf_path,
     )

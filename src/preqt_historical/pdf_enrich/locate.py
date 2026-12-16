@@ -43,6 +43,9 @@ def locate_pdf_urls(rec) -> list[tuple[str, str]]:
         seen_urls.add(clean)
         dt_upper = (doc_type or "PDF").upper()
         prio = _DOC_PRIORITY.get(dt_upper, 7)
+        low_u = clean.lower()
+        if prio >= 7 and any(t in low_u for t in ("price", "band", "corrigendum", "addendum", "advert")):
+            prio = 9
         candidates.append((prio, dt_upper, clean))
 
     docs_slot = getattr(rec, "documents", None)
@@ -121,7 +124,15 @@ def download_pdf(
     if http is None:
         return None
     try:
-        resp = http.get(url)
+        hdrs = (
+            {
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+                "Referer": "https://www.bseindia.com/",
+            }
+            if "bseindia.com" in url.lower()
+            else {}
+        )
+        resp = http.get(url, headers=hdrs)
         if resp.status_code >= 400 or not resp.content:
             log.debug("PDF download failed (%s) for %s", resp.status_code, url)
             return None

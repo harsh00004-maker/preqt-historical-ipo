@@ -743,6 +743,7 @@ def fetch_and_parse_sebi_pdf(
     pdf_url: str,
     *,
     cache_dir: Optional[Path] = _DEFAULT_PDF_CACHE_DIR,
+    headers: Optional[dict[str, str]] = None,
 ) -> SebiPdfMetadata:
     """Download a SEBI PDF (with local disk cache) and extract cover-page + section metadata."""
     try:
@@ -755,7 +756,7 @@ def fetch_and_parse_sebi_pdf(
                 pdf_bytes = cache_path.read_bytes()
 
         if pdf_bytes is None:
-            resp = http.get(pdf_url)
+            resp = http.get(pdf_url, headers=headers or {})
             if resp.status_code >= 400 or not resp.content:
                 return SebiPdfMetadata()
             pdf_bytes = resp.content

@@ -289,3 +289,39 @@ def test_cross_year_drhp_to_rhp_merge(tmp_path: Path, monkeypatch):
         assert saved_2007[0].company_about.value == "Retail chain across India."
     finally:
         store.close()
+
+
+def test_parse_bse_lead_managers():
+    from preqt_historical.sources.bse import _parse_bse_lead_managers
+
+    single = (
+        "Kotak Mahindra Capital Company Limited^27 BKC, 1st floor, Plot No. C- 27, "
+        "Mumbai, Maharashtra, 400 051, 91224336000"
+    )
+    assert _parse_bse_lead_managers(single) == ["Kotak Mahindra Capital Company Limited"]
+
+    multi = (
+        "Axis Capital Limited^1st Floor, Mumbai, Simran Gadh"
+        "#IIFL Capital Services Limited^24th Floor, Mumbai, Dhruv Bhavsar"
+        "#Nomura Financial Advisory and Securities (India) Private Limited^Ceejay House, Mumbai"
+    )
+    assert _parse_bse_lead_managers(multi) == [
+        "Axis Capital Limited",
+        "IIFL Capital Services Limited",
+        "Nomura Financial Advisory and Securities (India) Private Limited",
+    ]
+
+    plain = "JM Financial Limited, ICICI Securities Limited"
+    assert _parse_bse_lead_managers(plain) == ["JM Financial Limited", "ICICI Securities Limited"]
+
+
+def test_parse_bse_item_filters_non_ipo_ir_flags():
+    from preqt_historical.sources.bse import _parse_bse_item
+
+    base = {"Scrip_Name": "Test Co Ltd", "Start_Dt": "2025-05-10T00:00:00", "Scrip_cd": "1234"}
+    assert _parse_bse_item({**base, "IR_flag": "IPO"}, 2025) is not None
+    assert _parse_bse_item({**base, "IR_flag": "FPO"}, 2025) is not None
+    assert _parse_bse_item({**base, "IR_flag": "RI"}, 2025) is None
+    assert _parse_bse_item({**base, "IR_flag": "OTB"}, 2025) is None
+    assert _parse_bse_item({**base, "IR_flag": "DPI"}, 2025) is None
+    assert _parse_bse_item({**base, "IR_flag": "OFS"}, 2025) is None

@@ -135,3 +135,66 @@ def test_normalize_steps_1_to_5() -> None:
     assert p5["industry_overview"]["status"] is True
 
     assert extract_deal_id({"data": {"data": {"id": "deal-1"}}}) == "deal-1"
+
+
+def test_merge_syncs_merchant_banker_extras_for_single_banker(record_factory):
+    from preqt_historical.models import MerchantBankerAssignment
+
+    rec = record_factory(
+        ipo_id="ipo-mb-1",
+        slug="mb-sync-test",
+        company_name="MB Sync Test Ltd",
+    )
+    rec.merchant_banker_assignments = [
+        MerchantBankerAssignment(
+            raw_name="Expert Global Consultants Private Limited",
+            normalized_name="Expert Global Consultants Private Limited",
+            role="BRLM",
+            source="bse",
+        )
+    ]
+    merge_into_record(
+        rec,
+        {},
+        doc_type="RHP",
+        extras={
+            "merchant_banker_sebi_reg": "INM000012874",
+            "merchant_banker_website": "https://www.expertglobal.in",
+        },
+    )
+    assert rec.merchant_banker_assignments[0].sebi_registration_no == "INM000012874"
+    assert rec.merchant_banker_assignments[0].website == "https://www.expertglobal.in"
+
+
+def test_extract_financials_wrapped_rhp_table():
+    from preqt_historical.pdf_enrich.extract import extract_financials
+    from preqt_historical.pdf_enrich.parse import ParsedProspectus
+
+    page = "\n".join([
+        "Summary of Restated Consolidated Financial Information",
+        "(₹ in million, except per share data or expressed in %)",
+        "Particulars",
+        "As at and for the Financial Year ended",
+        "March 31, 2025",
+        "March 31, 2024",
+        "March 31, 2023",
+        "Net Worth(5)",
+        "4,147.92",
+        "3,226.05",
+        "2,516.09",
+        "Revenue from operations",
+        "9,226.80",
+        "7,802.30",
+        "7,968.25",
+        "Restated profit after tax for the year",
+        "853.00",
+        "(120.50)",
+        "599.17",
+    ])
+    pp = ParsedProspectus(pages=[page], sections={"summary_of_offer": (0, 0)})
+    ex = extract_financials(pp)
+    assert ex is not None
+    rows = {(r.period, r.metric): r.value for r in ex.value}
+    assert rows[("March 31, 2025", "Revenue")] == 9_226_800_000.0
+    assert rows[("March 31, 2024", "PAT")] == -120_500_000.0
+    assert rows[("March 31, 2023", "Net Worth")] == 2_516_090_000.0

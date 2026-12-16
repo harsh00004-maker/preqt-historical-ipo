@@ -34,9 +34,34 @@ def _values_differ(existing: Any, candidate: Any) -> bool:
     return str(existing).strip() != str(candidate).strip()
 
 
+_CR_IN_RUPEES = 1e7
+
+
+def _set_cr_extra(extras: dict[str, str], key: str, cr_val: float) -> None:
+    """Set a ``*_in_cr`` extra, overwriting prior Rupee-scale (>50,000) values."""
+    existing = extras.get(key)
+    if existing is not None:
+        try:
+            if abs(float(existing)) <= 50_000:
+                return
+        except ValueError:
+            pass
+    extras[key] = str(round(cr_val, 2))
+
+
+def _is_bare_year_row(row: object) -> bool:
+    raw = (getattr(row, "raw", None) or "").strip()
+    return bool(re.fullmatch(r"20[1-3]\d", raw))
+
+
 def _derive_financial_extras(rec: IpoRecord) -> None:
-    """Populate Step-1/Step-4 scalar extras from ``rec.financials`` & sizes if absent."""
-    fin = (rec.financials.value if rec.financials else None) or []
+    """Populate Step-1/Step-4 scalar extras (in Crores) from ``rec.financials``."""
+    fin = [
+        r for r in ((rec.financials.value if rec.financials else None) or [])
+        if not _is_bare_year_row(r)
+    ]
+    if rec.financials and rec.financials.value is not None and len(fin) != len(rec.financials.value):
+        rec.financials.value = fin or None
     if fin:
         latest_by_metric: dict[str, tuple[int, float]] = {}
         for row in fin:
@@ -56,13 +81,16 @@ def _derive_financial_extras(rec: IpoRecord) -> None:
                     if prev is None or yr >= prev[0]:
                         latest_by_metric[key] = (yr, float(row.value))
 
-        for key, (_, val) in latest_by_metric.items():
-            rec.extras.setdefault(key, str(round(val, 2)))
+        for key, (_, val_rupees) in latest_by_metric.items():
+            _set_cr_extra(rec.extras, key, val_rupees / _CR_IN_RUPEES)
 
         rev = latest_by_metric.get("revenue_in_cr", (0, 0.0))[1]
         pat = latest_by_metric.get("pat_in_cr", (0, 0.0))[1]
+        nw = latest_by_metric.get("net_worth_in_cr", (0, 0.0))[1]
         if rev > 0 and pat != 0:
             rec.extras.setdefault("pat_margin", str(round((pat / rev) * 100.0, 2)))
+        if nw > 0 and pat != 0:
+            rec.extras.setdefault("roe", str(round((pat / nw) * 100.0, 2)))
 
     fresh = rec.fresh_issue_size.value if rec.fresh_issue_size else None
     ofs = rec.offer_for_sale_size.value if rec.offer_for_sale_size else None
@@ -130,8 +158,22 @@ def merge_into_record(
             if v is not None and v != "":
                 rec.extras.setdefault(k, v)
 
+    _sync_merchant_banker_extras(rec)
     _derive_financial_extras(rec)
 
     if hasattr(rec, "recompute_still_missing"):
         rec.recompute_still_missing()
     return filled, conflicted
+
+
+def _sync_merchant_banker_extras(rec: IpoRecord) -> None:
+    """Propagate PDF-extracted SEBI reg & website to single-banker assignments."""
+    if len(rec.merchant_banker_assignments) != 1:
+        return
+    mb = rec.merchant_banker_assignments[0]
+    reg = rec.extras.get("merchant_banker_sebi_reg")
+    web = rec.extras.get("merchant_banker_website")
+    if reg and not mb.sebi_registration_no:
+        mb.sebi_registration_no = reg
+    if web and not mb.website:
+        mb.website = web
