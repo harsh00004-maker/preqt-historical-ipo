@@ -135,7 +135,12 @@ def process_year(
                     continue
                 enrich_listing_price_from_bhavcopy(rec, cache_dir=bhav_cache, client=bhav_client)
                 if rec.documents and rec.documents.value and (
-                    not rec.financials.value or not rec.extras.get("revenue_in_cr")
+                    not rec.financials.value
+                    or not rec.extras.get("revenue_in_cr")
+                    or not rec.extras.get("sale_type")
+                    or rec.issue_size_total.value is None
+                    or rec.industry.value is None
+                    or not rec.extras.get("pe_ratio")
                 ):
                     try:
                         enrich_record(

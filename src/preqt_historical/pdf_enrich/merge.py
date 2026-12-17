@@ -94,6 +94,15 @@ def _derive_financial_extras(rec: IpoRecord) -> None:
 
     fresh = rec.fresh_issue_size.value if rec.fresh_issue_size else None
     ofs = rec.offer_for_sale_size.value if rec.offer_for_sale_size else None
+    if (rec.issue_size_total is None or rec.issue_size_total.value is None) and (fresh or ofs):
+        total_amt = (fresh.amount or 0.0 if fresh else 0.0) + (ofs.amount or 0.0 if ofs else 0.0)
+        if total_amt > 0:
+            from ..models import Money, Provenanced
+            rec.issue_size_total = Provenanced(
+                value=Money(amount=total_amt, raw=f"₹{total_amt / _CR_IN_RUPEES:.2f} Cr"),
+                source="derived",
+                confidence=0.9,
+            )
     if fresh and ofs:
         rec.extras.setdefault("sale_type", "fresh_and_ofs")
     elif fresh:

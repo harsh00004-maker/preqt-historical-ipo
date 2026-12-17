@@ -293,6 +293,17 @@ def _enrich_bse_from_ipo_apis(http: RateLimitedClient, cand: HistoricalIssueCand
                         cand.price_band_high = parse_float(p2)
                     break
 
+        if cand.lot_size is None and row.get("Market_Lot"):
+            lot = parse_float(str(row["Market_Lot"]).replace(",", ""))
+            if lot and lot > 0:
+                cand.lot_size = int(lot)
+
+        if cand.issue_size_cr is None and row.get("Issue_Size_No_of_shares"):
+            shares = parse_float(str(row["Issue_Size_No_of_shares"]).replace(",", ""))
+            px = cand.issue_price_final or cand.price_band_high or cand.price_band_low
+            if shares and shares > 0 and px and px > 0:
+                cand.issue_size_cr = round((shares * px) / 1e7, 2)
+
     if doc_urls:
         doc_urls.sort(key=lambda d: 0 if d[0] == "RHP" else 1)
         cand.documents.extend(doc_urls)

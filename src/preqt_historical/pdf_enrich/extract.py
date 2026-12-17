@@ -408,15 +408,27 @@ _PERIOD_RE = re.compile(
 )
 
 _FIN_METRIC_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
-    ("Revenue", re.compile(r"^(?:revenue\s+from\s+operations|total\s+(?:income|revenue))\b", re.IGNORECASE)),
     (
-        "PAT",
+        "Revenue",
         re.compile(
-            r"^(?:restated\s+)?(?:profit\s*(?:/\s*\(loss\)\s*)?(?:after\s+tax|for\s+the\s+(?:year|period))|net\s+profit|pat)\b",
+            r"^(?:revenue\s+from\s+operations(?:\s*\(net\))?|income\s+from\s+operations|total\s+(?:income|revenue)|net\s+sales|turnover)\b",
             re.IGNORECASE,
         ),
     ),
-    ("Net Worth", re.compile(r"^(?:net\s+worth|total\s+equity|shareholders['’]?\s+funds?)\b", re.IGNORECASE)),
+    (
+        "PAT",
+        re.compile(
+            r"^(?:restated\s+)?(?:profit\s*(?:/\s*\(loss\)\s*)?(?:after\s+tax|for\s+the\s+(?:year|period))|net\s+profit(?:\s+after\s+tax)?|pat)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "Net Worth",
+        re.compile(
+            r"^(?:net\s+worth|networth|total\s+equity|shareholders['’]?\s*(?:funds?|equity)|equity\s+attributable\s+to\s+owners)\b",
+            re.IGNORECASE,
+        ),
+    ),
     ("EBITDA", re.compile(r"^(?:ebitda|restated\s+ebitda)\b", re.IGNORECASE)),
     ("Total Borrowings", re.compile(r"^(?:total\s+(?:borrowings|debt))\b", re.IGNORECASE)),
 )
@@ -728,13 +740,21 @@ def extract_company_about(pp: ParsedProspectus) -> Optional[Extracted]:
 
 def extract_industry(pp: ParsedProspectus) -> Optional[Extracted]:
     rx = re.compile(
-        r"(?:operates?\s+in\s+the|engaged\s+in\s+(?:the\s+)?business\s+of)\s+([A-Za-z0-9,&\s\-]{5,70}?)(?:\.|,|\bin\s+india)",
+        r"(?:operates?\s+in\s+the|engaged\s+in\s+(?:the\s+)?business\s+of|principally\s+engaged\s+in|speciali[sz]es?\s+in)\s+([A-Za-z0-9,&\s\-]{5,75}?)(?:\.|,|\bin\s+india|\band\s+)",
         re.I,
     )
-    for page, m in pp.search(rx, section="our_business"):
+    for sec in ("our_business", "summary_of_offer", None):
+        for page, m in (pp.search(rx, section=sec) if sec else []):
+            ind = _clean_ws(m.group(1))
+            if 4 <= len(ind) <= 75:
+                return Extracted(value=ind, page=page, confidence=0.6)
+    # Fallback: scan first 5 pages (cover / summary)
+    front = pp.full_text(0, min(5, pp.num_pages))
+    m = rx.search(front)
+    if m:
         ind = _clean_ws(m.group(1))
-        if 4 <= len(ind) <= 70:
-            return Extracted(value=ind, page=page, confidence=0.6)
+        if 4 <= len(ind) <= 75:
+            return Extracted(value=ind, page=1, confidence=0.55)
     return None
 
 
@@ -753,6 +773,19 @@ def _extract_ratio(pp: ParsedProspectus, rx: re.Pattern[str], lo: float, hi: flo
 def extract_extras(pp: ParsedProspectus) -> dict[str, str]:
     """Extract scalar financial highlights, share counts, cash flow, and BRLM info into ``extras``."""
     extras: dict[str, str] = {}
+
+    # Sale type from cover page (Fresh Issue / Offer for Sale)
+    cover = pp.full_text(0, min(3, pp.num_pages))
+    has_fresh = bool(re.search(r"\bfresh\s+issue\b", cover, re.I))
+    has_ofs = bool(re.search(r"\boffer\s+for\s+sale\b", cover, re.I)) and not bool(
+        re.search(r"\bno\s+offer\s+for\s+sale\b", cover, re.I)
+    )
+    if has_fresh and has_ofs:
+        extras["sale_type"] = "fresh_and_ofs"
+    elif has_fresh:
+        extras["sale_type"] = "fresh_only"
+    elif has_ofs:
+        extras["sale_type"] = "ofs_only"
 
     # Shareholding pre/post issue counts
     pre_shares = re.search(
@@ -776,7 +809,15 @@ def extract_extras(pp: ParsedProspectus) -> dict[str, str]:
             extras["share_holding_post_issue"] = str(int(v))
 
     # Ratios from Basis for Issue Price
-    pe = _extract_ratio(pp, re.compile(r"(?:p/e|price\s*/\s*earnings)\s+ratio[^\d]{0,30}(\d+(?:\.\d+)?)", re.I), 0.1, 1000.0)
+    pe = _extract_ratio(
+        pp,
+        re.compile(
+            r"(?:p/e|price\s*/\s*earnings(?:\s*\(?p/e\)?)?)\s*(?:ratio|multiple)?[^\d]{0,45}(\d+(?:\.\d+)?)",
+            re.I,
+        ),
+        0.5,
+        500.0,
+    )
     if pe is not None:
         extras["pe_ratio"] = str(pe)
 
