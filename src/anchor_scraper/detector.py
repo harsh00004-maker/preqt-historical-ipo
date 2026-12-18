@@ -1,0 +1,203 @@
+"""Document classification and IPO-level Anchor metadata detection."""
+from __future__ import annotations
+
+import logging
+import re
+import tempfile
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any, Optional
+
+import pymupdf
+
+from .utils import extract_page_with_ocr, is_unreadable_text, to_float, to_iso
+
+log = logging.getLogger(__name__)
+
+_ALLOC_DOC_PHRASES = (
+    "name of anchor investor",
+    "no. of equity shares allocated",
+    "number of equity shares allocated",
+    "anchor investor allocation price",
+    "finalized allocation",
+    "finalised allocation",
+    "following manner",
+    "percentage of anchor investor portion",
+    "total amount allocated",
+)
+
+_BID_DATE_RE = re.compile(
+    r"(?:anchor\s+investor\s+(?:bid(?:ding)?|offer)\s+(?:date|period)|"
+    r"meeting\s+held\s+(?:today\s*,?\s*)?(?:on\s+)?)"
+    r"[:\-]?\s*([A-Za-z]{3,9}\s+\d{1,2}\s*,?\s*\d{4}|\d{1,2}\s+[A-Za-z]{3,9}\s*,?\s*\d{4}|\d{1,2}[./-]\d{1,2}[./-]\d{4})",
+    re.I,
+)
+
+_LETTER_DATE_RE = re.compile(
+    r"(?:date\s*[:\-]?\s*)?"
+    r"([A-Za-z]{3,9}\s+\d{1,2}\s*,?\s*20\d{2}|\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]{3,9}\s*,?\s*20\d{2}|\d{1,2}[./-]\d{1,2}[./-]20\d{2})",
+    re.I,
+)
+
+_ALLOC_PRICE_RE = re.compile(
+    r"(?:anchor\s+investor\s+(?:allocation|offer|issue)\s+price\s+(?:of\s+)?|"
+    r"at\s+(?:a\s+)?(?:price\s+of\s+)?)"
+    r"(?:rs\.?|inr|₹|=|€|z|t)?\s*([\d,]+(?:\.\d{1,2})?)\s*/?-?\s*(?:per\s+equity\s+share)?",
+    re.I,
+)
+
+_TOTAL_SHARES_RE = re.compile(
+    r"(?:allocation\s+of\s+(?:an\s+)?aggregate\s+of|aggregate\s+allocation\s+of|"
+    r"finali[sz]ed\s+allocation\s+of(?:\s+an\s+aggregate\s+of)?)\s+"
+    r"([\d,]+)\s+equity\s+shares",
+    re.I,
+)
+
+_TOTAL_INVESTOR_COUNT_RE = re.compile(
+    r"(?:allocated\s+to|amongst|across)\s+(\d{1,4})\s+anchor\s+investors?\b",
+    re.I,
+)
+
+
+@dataclass
+class AnchorDocumentAnalysis:
+    is_final_allocation_doc: bool
+    doc_kind: str  # "final_allocation" | "process_or_generic" | "non_anchor"
+    pages_text: list[str]
+    is_scanned: bool
+    pages_tsv: list[list[dict[str, Any]]] = field(default_factory=list)
+    document_date: Optional[str] = None
+    anchor_bidding_date: Optional[str] = None
+    anchor_allocation_price: Optional[float] = None
+    total_anchor_shares: Optional[float] = None
+    reported_investor_count: Optional[int] = None
+    reason: str = ""
+
+
+def read_pdf_pages(
+    pdf_path: Path,
+    *,
+    max_pages: int = 40,
+    max_ocr_pages: int = 25,
+) -> tuple[list[str], list[list[dict[str, Any]]], bool]:
+    """Read per-page text with PyMuPDF, running parallel tesseract TSV OCR on scanned pages."""
+    doc = pymupdf.open(str(pdf_path))
+    try:
+        total = len(doc)
+        limit = min(total, max_pages)
+        pages = [doc[i].get_text("text") or "" for i in range(limit)]
+    finally:
+        doc.close()
+
+    pages_tsv: list[list[dict[str, Any]]] = [[] for _ in pages]
+    unreadable = [i for i, t in enumerate(pages) if is_unreadable_text(t) or "(cid:" in t]
+    is_scanned = bool(pages) and len(unreadable) > len(pages) // 2
+
+    if unreadable and max_ocr_pages > 0:
+        targets = unreadable[:max_ocr_pages]
+        with tempfile.TemporaryDirectory() as tmp_str:
+            tmp_dir = Path(tmp_str)
+            with ThreadPoolExecutor(max_workers=min(4, len(targets))) as pool:
+                futures = {
+                    pool.submit(extract_page_with_ocr, pdf_path, idx + 1, tmp_dir): idx
+                    for idx in targets
+                }
+                for fut, idx in futures.items():
+                    ocr_txt, tsv_words = fut.result()
+                    if ocr_txt.strip():
+                        pages[idx] = ocr_txt
+                    if tsv_words:
+                        pages_tsv[idx] = tsv_words
+
+    return pages, pages_tsv, is_scanned
+
+
+def analyze_anchor_document(
+    pdf_path: Path,
+    *,
+    fallback_doc_date: Optional[str] = None,
+    max_pages: int = 40,
+) -> AnchorDocumentAnalysis:
+    """Classify PDF and extract header-level Anchor Investor metadata."""
+    pages_text, pages_tsv, is_scanned = read_pdf_pages(pdf_path, max_pages=max_pages)
+    full_low = "\n".join(pages_text).lower()
+
+    if "anchor" not in full_low:
+        return AnchorDocumentAnalysis(
+            is_final_allocation_doc=False,
+            doc_kind="non_anchor",
+            pages_text=pages_text,
+            pages_tsv=pages_tsv,
+            is_scanned=is_scanned,
+            reason="Document does not mention Anchor Investors",
+        )
+
+    phrase_hits = sum(1 for p in _ALLOC_DOC_PHRASES if p in full_low)
+    has_table_cols = (
+        ("sr." in full_low or "s.no" in full_low or "no." in full_low)
+        and ("equity shares" in full_low or "shares allocated" in full_low or "amount" in full_low)
+    )
+    is_final = phrase_hits >= 2 or (phrase_hits >= 1 and has_table_cols)
+
+    if not is_final:
+        return AnchorDocumentAnalysis(
+            is_final_allocation_doc=False,
+            doc_kind="process_or_generic",
+            pages_text=pages_text,
+            pages_tsv=pages_tsv,
+            is_scanned=is_scanned,
+            reason=f"Generic/process mention only (phrase_hits={phrase_hits}, has_table_cols={has_table_cols})",
+        )
+
+    head_text = "\n".join(pages_text[:2])
+
+    doc_date = fallback_doc_date
+    for line in (pages_text[0].splitlines()[:20] if pages_text else []):
+        m_dt = _LETTER_DATE_RE.search(line)
+        if m_dt:
+            iso = to_iso(m_dt.group(1))
+            if iso:
+                doc_date = iso
+                break
+
+    bid_date = None
+    m_bid = _BID_DATE_RE.search(head_text)
+    if m_bid:
+        bid_date = to_iso(m_bid.group(1))
+    if not bid_date:
+        bid_date = doc_date
+
+    alloc_price = None
+    m_px = _ALLOC_PRICE_RE.search(head_text)
+    if m_px:
+        val = to_float(m_px.group(1))
+        if val and 1.0 <= val <= 100000.0:
+            alloc_price = val
+
+    total_shares = None
+    m_sh = _TOTAL_SHARES_RE.search(head_text)
+    if m_sh:
+        val = to_float(m_sh.group(1))
+        if val and val > 0:
+            total_shares = val
+
+    reported_count = None
+    m_cnt = _TOTAL_INVESTOR_COUNT_RE.search(head_text)
+    if m_cnt:
+        cnt = int(m_cnt.group(1))
+        if 1 <= cnt <= 2000:
+            reported_count = cnt
+
+    return AnchorDocumentAnalysis(
+        is_final_allocation_doc=True,
+        doc_kind="final_allocation",
+        pages_text=pages_text,
+        pages_tsv=pages_tsv,
+        is_scanned=is_scanned,
+        document_date=doc_date,
+        anchor_bidding_date=bid_date,
+        anchor_allocation_price=alloc_price,
+        total_anchor_shares=total_shares,
+        reported_investor_count=reported_count,
+    )

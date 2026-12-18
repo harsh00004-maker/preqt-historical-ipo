@@ -21,6 +21,7 @@ dev = ["pytest>=8.0", "ruff>=0.5"]
 
 [project.scripts]
 preqt-historical = "preqt_historical.run:main"
+anchor-scraper = "anchor_scraper.runner:main"
 
 [build-system]
 requires = ["setuptools>=68"]

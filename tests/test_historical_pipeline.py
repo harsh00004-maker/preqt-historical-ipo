@@ -199,6 +199,7 @@ def test_process_year_skips_records_without_merchant_banker(tmp_path: Path, monk
             source="sebi",
             source_identifier="with-brlm",
             source_url="https://sebi.gov.in/with",
+            documents=[("RHP", "https://sebi.gov.in/with.pdf")],
             lead_managers=["JM Financial Limited"],
         ),
         now_iso="2026-12-14T12:00:00+00:00",
@@ -210,6 +211,7 @@ def test_process_year_skips_records_without_merchant_banker(tmp_path: Path, monk
             source="bse",
             source_identifier="no-brlm",
             source_url="https://bseindia.com/no",
+            documents=[("RHP", "https://bseindia.com/no.pdf")],
         ),
         now_iso="2026-12-14T12:00:00+00:00",
     )
@@ -224,6 +226,7 @@ def test_process_year_skips_records_without_merchant_banker(tmp_path: Path, monk
     settings = SimpleNamespace(
         raw_data_dir=tmp_path / "raw",
         json_out_dir=tmp_path / "json",
+        cache_dir=tmp_path / "cache",
     )
     try:
         status = run_mod.process_year(store, None, settings, 2025)  # type: ignore[arg-type]

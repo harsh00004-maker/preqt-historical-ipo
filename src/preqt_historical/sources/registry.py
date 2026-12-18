@@ -21,6 +21,7 @@ from .base import (
     merge_candidate_into_record,
 )
 from .bse import BseHistoricalCollector
+from .chittorgarh import ChittorgarhHistoricalCollector
 from .sebi import SebiHistoricalCollector
 
 log = logging.getLogger(__name__)
@@ -28,6 +29,7 @@ log = logging.getLogger(__name__)
 DEFAULT_COLLECTORS = (
     SebiHistoricalCollector(),
     BseHistoricalCollector(),
+    ChittorgarhHistoricalCollector(),
 )
 
 

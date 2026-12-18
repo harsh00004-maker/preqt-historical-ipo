@@ -123,16 +123,21 @@ def download_pdf(
         return cached
     if http is None:
         return None
+    fetch_url = url.replace("https://nsearchives.nseindia.com/", "https://nsearchives.nseindia.in/")
     try:
-        hdrs = (
-            {
+        if "bseindia.com" in fetch_url.lower():
+            hdrs = {
                 "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
                 "Referer": "https://www.bseindia.com/",
             }
-            if "bseindia.com" in url.lower()
-            else {}
-        )
-        resp = http.get(url, headers=hdrs)
+        elif "nseindia" in fetch_url.lower():
+            hdrs = {
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+                "Referer": "https://www.nseindia.com/",
+            }
+        else:
+            hdrs = {}
+        resp = http.get(fetch_url, headers=hdrs)
         if resp.status_code >= 400 or not resp.content:
             log.debug("PDF download failed (%s) for %s", resp.status_code, url)
             return None

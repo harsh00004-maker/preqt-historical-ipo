@@ -8,9 +8,6 @@ from datetime import datetime, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
 
-import httpx
-
-from .backfill_listing_price import enrich_listing_price_from_bhavcopy
 from .config import load_settings, require_credentials
 from .dedup import compare_records, find_duplicates, normalize_company_key
 from .http import RateLimitedClient
@@ -89,78 +86,100 @@ def process_year(
         if not any(d.doc_type == "RHP" for d in ((r.documents.value if r.documents else None) or []))
     ]
     success = failed = missing_brlm = 0
-    bhav_cache = settings.cache_dir / "bhavcopy"
-    with httpx.Client() as bhav_client:
-        for rec in records:
-            try:
-                for existing in existing_records:
-                    if existing.ipo_id != rec.ipo_id and compare_records(rec, existing) is not None:
-                        rec.ipo_id = existing.ipo_id
-                        break
-                rec_key = normalize_company_key(rec.company_name)
-                for prev_drhp in list(prev_drhp_records):
-                    prev_key = normalize_company_key(prev_drhp.company_name)
-                    same_isin = bool(rec.isin and prev_drhp.isin and rec.isin.upper() == prev_drhp.isin.upper())
-                    same_name = bool(
-                        rec_key
-                        and prev_key
-                        and (
-                            rec_key == prev_key
-                            or (len(rec_key) >= 5 and SequenceMatcher(None, rec_key, prev_key).ratio() >= 0.90)
-                        )
+    total = len(records)
+    for idx, rec in enumerate(records, start=1):
+        log.info("[%d/%d] processing %s (%d)", idx, total, rec.company_name, year)
+        try:
+            for existing in existing_records:
+                if existing.ipo_id != rec.ipo_id and compare_records(rec, existing) is not None:
+                    rec.ipo_id = existing.ipo_id
+                    break
+            rec_key = normalize_company_key(rec.company_name)
+            for prev_drhp in list(prev_drhp_records):
+                prev_key = normalize_company_key(prev_drhp.company_name)
+                same_isin = bool(rec.isin and prev_drhp.isin and rec.isin.upper() == prev_drhp.isin.upper())
+                same_name = bool(
+                    rec_key
+                    and prev_key
+                    and (
+                        rec_key == prev_key
+                        or (len(rec_key) >= 5 and SequenceMatcher(None, rec_key, prev_key).ratio() >= 0.90)
                     )
-                    if same_isin or same_name:
-                        merged = _merge_records(prev_drhp, rec)
-                        rec.__dict__.update(merged.__dict__)
-                        rec.issue_year = year
-                        store.delete_record(prev_drhp.ipo_id)
-                        stale_json = settings.json_out_dir / str(year - 1) / f"{prev_drhp.ipo_id}.json"
-                        if stale_json.exists():
-                            stale_json.unlink()
-                        prev_drhp_records.remove(prev_drhp)
-                        log.info(
-                            "merged %d DRHP (%s) into %d RHP (%s)",
-                            year - 1,
-                            prev_drhp.ipo_id,
-                            year,
-                            rec.ipo_id,
-                        )
-                        break
-                has_brlm = bool(rec.merchant_banker_assignments) or bool(
-                    rec.lead_managers and rec.lead_managers.value
                 )
-                if not has_brlm:
-                    log.info("skipping %s (%d): no merchant banker found", rec.company_name, year)
-                    missing_brlm += 1
-                    continue
-                enrich_listing_price_from_bhavcopy(rec, cache_dir=bhav_cache, client=bhav_client)
-                if rec.documents and rec.documents.value and (
-                    not rec.financials.value
-                    or not rec.extras.get("revenue_in_cr")
-                    or not rec.extras.get("sale_type")
-                    or rec.issue_size_total.value is None
-                    or rec.industry.value is None
-                    or not rec.extras.get("pe_ratio")
-                ):
-                    try:
-                        enrich_record(
-                            rec,
-                            cache_dir=settings.cache_dir,
-                            http=http,
-                            use_llm=False,
-                        )
-                    except Exception:  # noqa: BLE001
-                        log.warning("pdf enrich failed for %s (%d)", rec.company_name, year)
-                v_status = validate_record(rec)
-                if v_status == "failed":
-                    failed += 1
-                else:
-                    success += 1
-                store.upsert(rec, now_iso=now)
-                dump_json(rec, settings.json_out_dir)
-            except Exception:  # noqa: BLE001
-                log.exception("failed processing %s (%d)", rec.company_name, year)
+                if same_isin or same_name:
+                    merged = _merge_records(prev_drhp, rec)
+                    rec.__dict__.update(merged.__dict__)
+                    rec.issue_year = year
+                    store.delete_record(prev_drhp.ipo_id)
+                    stale_json = settings.json_out_dir / str(year - 1) / f"{prev_drhp.ipo_id}.json"
+                    if stale_json.exists():
+                        stale_json.unlink()
+                    prev_drhp_records.remove(prev_drhp)
+                    log.info(
+                        "merged %d DRHP (%s) into %d RHP (%s)",
+                        year - 1,
+                        prev_drhp.ipo_id,
+                        year,
+                        rec.ipo_id,
+                    )
+                    break
+            has_brlm = bool(rec.merchant_banker_assignments) or bool(
+                rec.lead_managers and rec.lead_managers.value
+            )
+            if not has_brlm:
+                log.info("skipping %s (%d): no merchant banker found", rec.company_name, year)
+                missing_brlm += 1
+                continue
+            if rec.documents and rec.documents.value:
+                rhp_docs = [d for d in rec.documents.value if d.doc_type == "RHP"]
+                rec.documents.value = (rhp_docs[:1] or rec.documents.value[:1]) or None
+            if not (rec.documents and rec.documents.value):
+                log.info("[%d/%d] skipping %s (%d): no PDF found", idx, total, rec.company_name, year)
+                continue
+            pdf_count = len((rec.documents.value if rec.documents else None) or [])
+            pdf_status = "skipped"
+            pdf_filled = 0
+            if rec.documents and rec.documents.value and (
+                not rec.financials.value
+                or not rec.extras.get("revenue_in_cr")
+                or not rec.extras.get("sale_type")
+                or rec.issue_size_total.value is None
+                or rec.industry.value is None
+                or not rec.extras.get("pe_ratio")
+            ):
+                try:
+                    enrich_res = enrich_record(
+                        rec,
+                        cache_dir=settings.cache_dir,
+                        http=http,
+                        use_llm=False,
+                        max_ocr_pages=10,
+                    )
+                    pdf_status = enrich_res.status
+                    pdf_filled = enrich_res.filled
+                except Exception:  # noqa: BLE001
+                    pdf_status = "error"
+                    log.warning("pdf enrich failed for %s (%d)", rec.company_name, year)
+            v_status = validate_record(rec)
+            if v_status == "failed":
                 failed += 1
+            else:
+                success += 1
+            store.upsert(rec, now_iso=now)
+            dump_json(rec, settings.json_out_dir)
+            log.info(
+                "[%d/%d] saved %s (%s | pdfs=%d | pdf_status=%s | filled=%d)",
+                idx,
+                total,
+                rec.company_name,
+                v_status,
+                pdf_count,
+                pdf_status,
+                pdf_filled,
+            )
+        except Exception:  # noqa: BLE001
+            log.exception("failed processing %s (%d)", rec.company_name, year)
+            failed += 1
 
     year_records = store.get_records_by_year(year)
     dup_matches = find_duplicates(year_records)
@@ -222,14 +241,57 @@ def cmd_run(settings, args) -> int:
                     if prev and prev.status == "COMPLETE":
                         log.info("skipping year %d (already COMPLETE; --resume)", yr)
                         continue
-                status = process_year(
-                    store,
-                    http,
-                    settings,
-                    yr,
-                    sources=args.sources,
-                )
-                if status == "FAILED":
+                src_list = args.sources or ["sebi", "bse", "chittorgarh"]
+                total_disc = total_proc = total_fail = 0
+                any_ok = False
+                for src in src_list:
+                    log.info("starting stage %s for year %d", src, yr)
+                    status = process_year(
+                        store,
+                        http,
+                        settings,
+                        yr,
+                        sources=[src],
+                    )
+                    yr_run = store.get_year_run(yr)
+                    if yr_run:
+                        total_disc += yr_run.discovered_count
+                        total_proc += yr_run.processed_count
+                        total_fail += yr_run.failed_count
+                    if status != "FAILED":
+                        any_ok = True
+                if len(src_list) > 1:
+                    yr_records = store.get_records_by_year(yr)
+                    saved_total = len(yr_records)
+                    mainboard_cnt = sum(1 for r in yr_records if r.board_type == "mainboard")
+                    sme_cnt = sum(1 for r in yr_records if r.board_type == "sme")
+                    pdf_cnt = sum(1 for r in yr_records if r.documents and r.documents.value)
+                    dup_total = len(find_duplicates(yr_records))
+                    final_status = "COMPLETE" if any_ok else "FAILED"
+                    store.upsert_year_run(
+                        yr,
+                        discovered_count=total_disc,
+                        processed_count=total_proc,
+                        success_count=saved_total,
+                        failed_count=total_fail,
+                        duplicate_count=dup_total,
+                        missing_count=0,
+                        validation_status=final_status,
+                        status=final_status,
+                        last_run=_now_iso(),
+                        notes=f"sources={','.join(src_list)}",
+                    )
+                    log.info(
+                        "year %d ALL STAGES COMPLETE -> total=%d (mainboard=%d, sme=%d, with_pdf=%d, failed=%d, dups=%d)",
+                        yr,
+                        saved_total,
+                        mainboard_cnt,
+                        sme_cnt,
+                        pdf_cnt,
+                        total_fail,
+                        dup_total,
+                    )
+                if not any_ok:
                     rc = 1
     finally:
         store.close()
@@ -490,7 +552,7 @@ def build_parser() -> argparse.ArgumentParser:
     grp.add_argument("--start-year", type=int, help="Start year for range")
     p_run.add_argument("--end-year", type=int, default=datetime.now().year, help="End year for range")
     p_run.add_argument("--resume", action="store_true", help="Skip years already marked COMPLETE")
-    p_run.add_argument("--sources", nargs="+", choices=["sebi", "bse"], default=["sebi", "bse"])
+    p_run.add_argument("--sources", nargs="+", choices=["sebi", "bse", "chittorgarh"], default=["sebi", "bse", "chittorgarh"])
     p_run.set_defaults(func=cmd_run)
 
     p_stat = sub.add_parser("status", help="Show per-year processing status")

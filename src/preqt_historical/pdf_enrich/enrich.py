@@ -68,6 +68,8 @@ def enrich_record(
             log.warning("parse_pdf failed for %s (%s): %s", rec.ipo_id, url, exc)
             continue
 
+        log.info("parsed %s (%d pages) for %s", doc_type, pp.num_pages, rec.company_name)
+
         if first_pdf is None:
             first_pdf = url
             first_type = doc_type
@@ -88,6 +90,14 @@ def enrich_record(
             extras.update(llm_extras)
 
         filled, conflicts = merge_into_record(rec, extracted, doc_type=doc_type, extras=extras)
+        log.info(
+            "enriched %s -> filled=%d, conflicts=%d, fields=%s, extras=%s",
+            rec.company_name,
+            filled,
+            conflicts,
+            sorted(extracted.keys()),
+            sorted(extras.keys()),
+        )
         total_filled += filled
         total_conflicts += conflicts
 
