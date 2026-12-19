@@ -1,0 +1,492 @@
+{
+  "ipo_id": "hist-2025-80bc58323a",
+  "company_name": "Riddhi Display Equipments Limited",
+  "slug": "riddhi-display-equipments-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7487",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-12-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-12-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-12-11",
+    "source": "rhp",
+    "source_page": 79,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-12-12",
+    "source": "rhp",
+    "source_page": 79,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-12-12",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-15",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 95.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 100.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 9600000.0,
+      "raw": "₹0.96 Cr"
+    },
+    "source": "rhp",
+    "source_page": 119,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 65,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "PURSHOTAM SINGLA",
+      "NAMAN SINGLA",
+      "NIKUNJ SINGLA",
+      "VIJAY LAKSHMI SINGLA AND SHREYA JHALANI SINGLA"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "some of which our Company has either received, applied for or is in the process of application. Many",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to section titled ‘History and Corporate Structure of",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.bajajfinserv.in",
+    "source": "sebi",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing and supply of Display Counter",
+    "source": "rhp",
+    "source_page": 143,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31 2025",
+        "metric": "Revenue",
+        "value": 250330000.0,
+        "raw": "2,503.30"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "Revenue",
+        "value": 188608000.0,
+        "raw": "1,886.08"
+      },
+      {
+        "period": "March 31 2023",
+        "metric": "Revenue",
+        "value": 175264000.0,
+        "raw": "1,752.64"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "PAT",
+        "value": 20160000.0,
+        "raw": "201.60"
+      },
+      {
+        "period": "March 31 2023",
+        "metric": "PAT",
+        "value": 2065000.0,
+        "raw": "20.65"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Jawa Capital Services Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MAASHITLA SECURITIES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 74,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 100.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 80.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -24.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 76.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID - Riddhi Display Equipments Limited_051220252059.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Pre Issue Advt_20251203133221_051220252059.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Pre Issue and Price Band Announcement - Riddhi Display Equipments Limited_230920251501.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1DKT01011",
+  "exchange_symbol": "4345",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7487",
+      "source_identifier": "4345",
+      "raw_payload_path": "data/raw/bse/2025/4345.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7329",
+      "source_identifier": "4183",
+      "raw_payload_path": "data/raw/bse/2025/4183.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "riddhi-display-equipments-limited",
+      "raw_payload_path": "data/raw/bse/2025/riddhi-display-equipments-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Jawa Capital Services Private Limited",
+      "normalized_name": "Jawa Capital Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012777",
+      "website": "https://www.dbs.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7487",
+      "source_identifier": "4345",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012777",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.dbs.com",
+    "merchant_banker_headquarters": "Delhi",
+    "revenue_in_cr": "25.03",
+    "pat_in_cr": "2.02",
+    "pat_margin": "8.05",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "95.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "open_date",
+      "detail_page_value": "2025-12-08",
+      "drhp_value": "[bse] 2025-09-23",
+      "note": "Cross-source disagreement on open_date"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2025-12-10",
+      "drhp_value": "[bse] 2025-09-23",
+      "note": "Cross-source disagreement on close_date"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "95.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "100.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "100.0",
+      "drhp_value": "95.0",
+      "note": "source=rhp page=26"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "https://www.bajajfinserv.in",
+      "drhp_value": "https://www.riddhidisplay.com",
+      "note": "source=rhp page=72"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "95.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "100.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "100.0",
+      "drhp_value": "95.0",
+      "note": "source=rhp page=26"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "https://www.bajajfinserv.in",
+      "drhp_value": "https://www.riddhidisplay.com",
+      "note": "source=rhp page=72"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "manufacturing and supply of Display Counter",
+      "drhp_value": "manufacturing",
+      "note": "source=rhp page=143"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "de9cd86cfdd2a88c4cf4c0fca7cac16377ffedeee61d271ed0990da485662d71",
+  "valid": true,
+  "validation_errors": []
+}

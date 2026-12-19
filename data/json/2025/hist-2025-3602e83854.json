@@ -1,0 +1,590 @@
+{
+  "ipo_id": "hist-2025-3602e83854",
+  "company_name": "Nephrocare Health Services Limited",
+  "slug": "nephrocare-health-services-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7492",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-12-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-12-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-12-15",
+    "source": "sebi",
+    "source_page": 4,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-12-16",
+    "source": "sebi",
+    "source_page": 4,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 438.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 460.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 32,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 3534050000.0,
+      "raw": "₹353.405 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 3534050000.0,
+      "raw": "₹353.405 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "VIKRAM VUPPALA",
+      "BESSEMER VENTURE PARTNERS TRUST",
+      "EDORAS INVESTMENT HOLDINGS PTE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "requirements. If we are unable to provide sufficient collateral to secure the financial bank guarantees, performance",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2007,
+    "source": "rhp",
+    "source_page": 407,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "5 Floor, D Block, iLabs Centre, Plot 18, Software Units Layout, Survey No. 64, Madhapur, Shaikpet, Hyderabad - 500 081, Telangana, India",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.nephroplus.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "providing special medical practice",
+    "source": "rhp",
+    "source_page": 364,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2025",
+        "metric": "Revenue",
+        "value": 47350100000.0,
+        "raw": "4,735.01"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 75581200000.0,
+        "raw": "7,558.12"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 56615500000.0,
+        "raw": "5,661.55"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 43729500000.0,
+        "raw": "4,372.95"
+      },
+      {
+        "period": "September 30, 2025",
+        "metric": "PAT",
+        "value": 1422800000.0,
+        "raw": "142.28"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 6709600000.0,
+        "raw": "670.96"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 3513300000.0,
+        "raw": "351.33"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": -1178900000.0,
+        "raw": "(117.89)"
+      },
+      {
+        "period": "September 30, 2025",
+        "metric": "Total Borrowings",
+        "value": 20703900000.0,
+        "raw": "2,070.39"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Total Borrowings",
+        "value": 22580200000.0,
+        "raw": "2,258.02"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 24336500000.0,
+        "raw": "2,433.65"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 19620800000.0,
+        "raw": "1,962.08"
+      },
+      {
+        "period": "September 30, 2025",
+        "metric": "Net Worth",
+        "value": 71605800000.0,
+        "raw": "7,160.58"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 59420500000.0,
+        "raw": "5,942.05"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 42355200000.0,
+        "raw": "4,235.52"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 38473100000.0,
+        "raw": "3,847.31"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI Securities Limited",
+      "Ambit Private Limited",
+      "IIFL Capital Services Limited",
+      "Nomura Financial Advisory and Securities (India) Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "COMPANY SECRETARY AND COMPLIANCE OFFICER Ambit Private Limited",
+    "source": "sebi",
+    "source_page": 4,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 460.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 491.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 11.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 471.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Nephrocare Health Services Limited_RHP&GID_091220252114.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/NEPHROCAREPBAD_20251205141141.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE428V01029",
+  "exchange_symbol": "4350",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7492",
+      "source_identifier": "4350",
+      "raw_payload_path": "data/raw/bse/2025/4350.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544647",
+      "raw_payload_path": "data/raw/bse/2025/544647.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "nephrocare-health-services-limited",
+      "raw_payload_path": "data/raw/bse/2025/nephrocare-health-services-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7492",
+      "source_identifier": "4350",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Ambit Private Limited",
+      "normalized_name": "Ambit Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010585",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7492",
+      "source_identifier": "4350",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7492",
+      "source_identifier": "4350",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7492",
+      "source_identifier": "4350",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "pe_ratio": "179.42",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Hyderabad",
+    "roe": "2.19",
+    "roce": "11.99",
+    "revenue_in_cr": "7558.12",
+    "pat_in_cr": "670.96",
+    "net_worth_in_cr": "5942.05",
+    "pat_margin": "8.88",
+    "sale_type": "fresh_only"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'Ambit Private Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited']",
+      "drhp_value": "['REGISTRAR TO THE OFFER COMPANY SECRETARY AND COMPLIANCE OFFICER Ambit Private Limited', 'IIFL Capital Services Limited', 'and National Stock Exchange of India Limited', 'Public Offer Account Bank : Axis Bank Limited', 'Sponsor Banks: ICICI Bank Limited', 'and Axis Bank Limited', 'For NEPHROCARE HEALTH SERVICES LIMITED']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'Ambit Private Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited']",
+      "drhp_value": "['REGISTRAR TO THE OFFER COMPANY SECRETARY AND COMPLIANCE OFFICER Ambit Private Limited', 'IIFL Capital Services Limited', 'and National Stock Exchange of India Limited', 'Public Offer Account Bank : Axis Bank Limited', 'Sponsor Banks: ICICI Bank Limited', 'and Axis Bank Limited', 'For NEPHROCARE HEALTH SERVICES LIMITED']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "15.0",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['VIKRAM VUPPALA', 'BESSEMER VENTURE PARTNERS TRUST', 'EDORAS INVESTMENT HOLDINGS PTE']",
+      "drhp_value": "['VIKRAM VUPPALA', 'BESSEMER VENTURE PARTNERS TRUST', 'EDORAS']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'Ambit Private Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited']",
+      "drhp_value": "['ICICI Securities Limited', 'Ambit Private Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "460.0",
+      "drhp_value": "2000.0",
+      "note": "source=rhp page=151"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "5 Floor, D Block, iLabs Centre, Plot 18, Software Units Layout, Survey No. 64, Madhapur, Shaikpet, Hyderabad - 500 081, Telangana, India",
+      "drhp_value": "is located), at",
+      "note": "source=rhp page=14"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.nephroplus.com",
+      "drhp_value": "https://www.nephroplus.com",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registrar",
+      "detail_page_value": "COMPANY SECRETARY AND COMPLIANCE OFFICER Ambit Private Limited",
+      "drhp_value": "ICICI Securities Limited",
+      "note": "source=rhp page=3"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "2428d27baf18d098f949c35d49f97ccb1be9954d87ec9f82fcf15180c0205264",
+  "valid": true,
+  "validation_errors": []
+}

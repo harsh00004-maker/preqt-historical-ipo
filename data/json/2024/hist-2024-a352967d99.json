@@ -1,0 +1,416 @@
+{
+  "ipo_id": "hist-2024-a352967d99",
+  "company_name": "RUDRA GAS ENTERPRISE LIMITED",
+  "slug": "rudra-gas-enterprise-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6447",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-02-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-02-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-02-13",
+    "source": "rhp",
+    "source_page": 326,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-02-14",
+    "source": "rhp",
+    "source_page": 326,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-02-14",
+    "source": "rhp",
+    "source_page": 326,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-02-15",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 63.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 141600000.0,
+      "raw": "₹14.16 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 141624000.0,
+      "raw": "₹14.1624 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "as follows:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "relationship with them or finding new suppliers, there can be no assurance that we will be able to maintain long term",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2015,
+    "source": "rhp",
+    "source_page": 311,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "B-702, The Capital Building, Science City Road, Opp. Hetarth Party Plot, Sola, Ahmedabad-380060, Gujarat, India",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.rudragasenterprise.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific market",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2023-24",
+        "metric": "PAT",
+        "value": 33115000.0,
+        "raw": "331.15"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "PAT",
+        "value": 47411000.0,
+        "raw": "474.11"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "PAT",
+        "value": 24003000.0,
+        "raw": "240.03"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "PAT",
+        "value": 17968000.0,
+        "raw": "179.68"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "BEELINE CAPITAL ADVISORS PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "LINK INTIME INDIA PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 63.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 119.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 62.68,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 125.68,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Rudra Gas Enterprise Limited_070220241425.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0OYK01010",
+  "exchange_symbol": "544121",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6447",
+      "source_identifier": "3313",
+      "raw_payload_path": "data/raw/bse/2024/3313.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "rudra-gas-enterprise-limited",
+      "raw_payload_path": "data/raw/bse/2024/rudra-gas-enterprise-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "BEELINE CAPITAL ADVISORS PRIVATE LIMITED",
+      "normalized_name": "Beeline Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012917",
+      "website": "https://www.beelinemb.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6447",
+      "source_identifier": "3313",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "63.0",
+    "roe": "25.41",
+    "roce": "14.86",
+    "merchant_banker_sebi_reg": "INM000012917",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.beelinemb.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "pat_in_cr": "3.31"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=141600000.0 raw='₹14.16 Cr'",
+      "drhp_value": "amount=141624000.0 raw='₹14.1624 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "relationship with them or finding new suppliers, there can be no assurance that we will be able to maintain long term",
+      "drhp_value": "activities. As on the date of this Prospectus, our Company does not have a formal dividend policy.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "fresh_issue_size",
+      "detail_page_value": "amount=141624000.0 raw='₹14.1624 Cr'",
+      "drhp_value": "amount=141600000.0 raw='₹14.16 Cr'",
+      "note": "source=rhp page=7"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "0fe8bb00bb9666765b70b27bec94a61dc8477bdf45362b4282e7084e59183e81",
+  "valid": true,
+  "validation_errors": []
+}

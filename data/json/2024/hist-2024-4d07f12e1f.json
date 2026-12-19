@@ -1,0 +1,491 @@
+{
+  "ipo_id": "hist-2024-4d07f12e1f",
+  "company_name": "Unimech Aerospace and Manufacturing Limited",
+  "slug": "unimech-aerospace-and-manufacturing-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/unimech-aerospace-and-manufacturing-limited-rhp_89989.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-12-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-12-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-07-03",
+    "source": "rhp",
+    "source_page": 88,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-12-30",
+    "source": "rhp",
+    "source_page": 391,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-12-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 745.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 785.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 19,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 2500000000.0,
+      "raw": "₹250.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 2500000000.0,
+      "raw": "₹250.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 2500000000.0,
+      "raw": "₹250.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Anil Kumar P",
+      "Ramakrishna Kamojhala",
+      "Mani P",
+      "Rajanikanth Balaraman",
+      "Preetham S V"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategy, plans, revenue and profitability (including, without limitation, any financial or operating projections or forecasts) and",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2016,
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate Matters-",
+    "source": "rhp",
+    "source_page": 95,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing of high precision tooling for aero-engines",
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 300000000.0,
+        "raw": "30,"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Anand Rathi Advisors Limited",
+      "Equirus Capital Private Limited",
+      "KFin Technologies Limited",
+      "UNIMECH AEROSPACE AND MANUFACTURING LIMITED",
+      "Limited”, upon conversion of our Company from a private limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 98,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 785.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 1491.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 588.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 1373.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1734436010013.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Unimech Aerospace and Manufacturing Limited - RHP & GID_201220241908.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/UNIMECHAEROSPACEPriceband_20241219214921.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0U3I01011",
+  "exchange_symbol": "544322",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/unimech-aerospace-and-manufacturing-limited-rhp_89989.html",
+      "source_identifier": "unimech-aerospace-and-manufacturing-limited-rhp-89989-html",
+      "raw_payload_path": "data/raw/sebi/2024/unimech-aerospace-and-manufacturing-limited-rhp-89989-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6903",
+      "source_identifier": "3760",
+      "raw_payload_path": "data/raw/bse/2024/3760.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544322",
+      "raw_payload_path": "data/raw/bse/2024/544322.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "unimech-aerospace-and-manufacturing-limited",
+      "raw_payload_path": "data/raw/bse/2024/unimech-aerospace-and-manufacturing-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Anand Rathi Advisors Limited",
+      "normalized_name": "Anand Rathi Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/unimech-aerospace-and-manufacturing-limited-rhp_89989.html",
+      "source_identifier": "unimech-aerospace-and-manufacturing-limited-rhp-89989-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Equirus Capital Private Limited",
+      "normalized_name": "Equirus Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/unimech-aerospace-and-manufacturing-limited-rhp_89989.html",
+      "source_identifier": "unimech-aerospace-and-manufacturing-limited-rhp-89989-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/unimech-aerospace-and-manufacturing-limited-rhp_89989.html",
+      "source_identifier": "unimech-aerospace-and-manufacturing-limited-rhp-89989-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "UNIMECH AEROSPACE AND MANUFACTURING LIMITED",
+      "normalized_name": "UNIMECH AEROSPACE AND MANUFACTURING LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/unimech-aerospace-and-manufacturing-limited-rhp_89989.html",
+      "source_identifier": "unimech-aerospace-and-manufacturing-limited-rhp-89989-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Limited”, upon conversion of our Company from a private limited",
+      "normalized_name": "Limited”, upon conversion of our Company from a private limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/unimech-aerospace-and-manufacturing-limited-rhp_89989.html",
+      "source_identifier": "unimech-aerospace-and-manufacturing-limited-rhp-89989-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Anand Rathi Advisors Limited",
+      "normalized_name": "Anand Rathi Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6903",
+      "source_identifier": "3760",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Equirus Capital Private Limited",
+      "normalized_name": "Equirus Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6903",
+      "source_identifier": "3760",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-12-17",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "30.0",
+    "roce": "9.69",
+    "merchant_banker_sebi_reg": "INM000010478",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.anandrathiib.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "30.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['Anil Kumar P', 'Ramakrishna Kamojhala', 'Mani P', 'Rajanikanth Balaraman', 'Preetham S V']",
+      "drhp_value": "['in dematerialised form']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "strategy, plans, revenue and profitability (including, without limitation, any financial or operating projections or forecasts) and",
+      "drhp_value": "28 SECTION II – RISK FACTORS An investment in Equity Shares involves a high degree of risk. You should carefully consider all the information in this Red Herring Prospectus, including the risks and uncertainties described below, before making an investment in the Equity Shares. The risks described in this section are those that we consider to be the most significant to our business, results of operations, cash flows and financial condition as of the date of this Red Herring Prospectus. To obtain a more detailed understanding of our business and operations, please read this section in conjunction with, “Industry Overview”, “Our Business”, “Key Regulations and Policies in India”, “Restated Consolidated Financial Information”, “Management’s Discussion and Analysis of Financial Condition and Result of Operations” and “Outstanding Litigation and Material Developments” on pages 164, 204, 229, 271, 330 and 364, respectively as well as other financial and statistical information contained in this Red Herring Prospectus. Unless the context otherwise requires, in this section, references to “we”, “us” or “our” refers to our Company and our Subsidiaries on a consolidated basis. Unless the con",
+      "note": "source=rhp page=32"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "5c134f73b5efb98c57ccc9b4aae276665ef93e301211b911ceaae206f3556892",
+  "valid": true,
+  "validation_errors": []
+}

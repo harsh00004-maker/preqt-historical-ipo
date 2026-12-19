@@ -1,0 +1,440 @@
+{
+  "ipo_id": "hist-2025-66d0b50f96",
+  "company_name": "Advance Agrolife Limited",
+  "slug": "advance-agrolife-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/advance-agrolife-limited-rhp_96735.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-29",
+    "source": "rhp",
+    "source_page": 419,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-10-03",
+    "source": "rhp",
+    "source_page": 419,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-10-07",
+    "source": "rhp",
+    "source_page": 419,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 95.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 100.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 20000000.0,
+      "raw": "₹2.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 114,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "pledged"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations could also be affected by additional factors that are not presently known to us or that we currently",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2023,
+    "source": "rhp",
+    "source_page": 298,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located) each with",
+    "source": "rhp",
+    "source_page": 111,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.advanceagrolife.com",
+    "source": "rhp",
+    "source_page": 105,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "agrochemical industry",
+    "source": "rhp",
+    "source_page": 75,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 50226000000.0,
+        "raw": "5022.60"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 10087300000.0,
+        "raw": "1008.73"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Choice Capital Advisors Private Limited",
+      "Choice Capital Advisors Private Limited^Sunil Patodia Tower",
+      "Plot No. 156-158 J.B. Nagar",
+      "Andheri (East)",
+      "Mumbai – 400 099 Maharashtra",
+      "India",
+      "aal.ipo@choiceindia.com",
+      "Nimisha Joshi / Yogesh Mody"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 100.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 113.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 8.23,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 108.23,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1758513849605.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/8PriceBandAd_20250924115231.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1B0W01010",
+  "exchange_symbol": "544562",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/advance-agrolife-limited-rhp_96735.html",
+      "source_identifier": "advance-agrolife-limited-rhp-96735-html",
+      "raw_payload_path": "data/raw/sebi/2025/advance-agrolife-limited-rhp-96735-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544562",
+      "raw_payload_path": "data/raw/bse/2025/544562.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "advance-agrolife-limited",
+      "raw_payload_path": "data/raw/bse/2025/advance-agrolife-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7338",
+      "source_identifier": "4193",
+      "raw_payload_path": "data/raw/bse/2025/4193.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Choice Capital Advisors Private Limited",
+      "normalized_name": "Choice Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7338",
+      "source_identifier": "4193",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Choice Capital Advisors Private Limited",
+      "normalized_name": "Choice Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/advance-agrolife-limited-rhp_96735.html",
+      "source_identifier": "advance-agrolife-limited-rhp-96735-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-18",
+    "roe": "29.38",
+    "roce": "39.99",
+    "merchant_banker_sebi_reg": "INM000011872",
+    "revenue_in_cr": "5022.6",
+    "net_worth_in_cr": "1008.73",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.choiceindia.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "34.6"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Choice Capital Advisors Private Limited', 'Choice Capital Advisors Private Limited^Sunil Patodia Tower', 'Plot No. 156-158 J.B. Nagar', 'Andheri (East)', 'Mumbai – 400 099 Maharashtra', 'India', 'aal.ipo@choiceindia.com', 'Nimisha Joshi / Yogesh Mody']",
+      "drhp_value": "['Choice Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "open_date",
+      "detail_page_value": "2025-09-29",
+      "drhp_value": "2025-09-30",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['pledged']",
+      "drhp_value": "['OM PRAKASH CHOUDHARY', 'KEDAR CHOUDHARY', 'GEETA CHOUDHARY AND']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "agrochemical industry",
+      "drhp_value": "specific product verticals",
+      "note": "source=rhp page=66"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "5391776556c2dfee8a06d7afc5172c7244b17f4e2939f14c79e609b4616f0d4d",
+  "valid": true,
+  "validation_errors": []
+}

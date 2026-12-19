@@ -1,0 +1,478 @@
+{
+  "ipo_id": "hist-2024-e40dcce0c3",
+  "company_name": "Platinum Industries Limited",
+  "slug": "platinum-industries-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/platinum-industries-limited-rhp_81623.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-02-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-02-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-03-01",
+    "source": "rhp",
+    "source_page": 393,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-03-04",
+    "source": "rhp",
+    "source_page": 393,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-03-05",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 162.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 171.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 87,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 142980000.0,
+      "raw": "₹14.298 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 142,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 406,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "KRISHNA DUSHYANT RANA AND PARUL KRISHNA RANA"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "segment includes PVC stabilizers, CPVC additives and lubricants.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2020,
+    "source": "rhp",
+    "source_page": 227,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "s of our Company, please refer to the section titled “History",
+    "source": "rhp",
+    "source_page": 93,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.unistonecapital.com",
+    "source": "rhp",
+    "source_page": 94,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Benchmarking with Indian Peers",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 2314810000.0,
+        "raw": "2314.81"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 1881560000.0,
+        "raw": "1881.56"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 892690000.0,
+        "raw": "892.69"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 375840000.0,
+        "raw": "375.84"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 177480000.0,
+        "raw": "177.48"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 48150000.0,
+        "raw": "48.15"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Unistone Capital Private Limited",
+      "Unistone Capital Private Ltd"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 157.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 228.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 49.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 220.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2024/1708515461718.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/01. Platinum Industries Ltd - RHP_260220241934.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/FINANCIAL EXPRESS-ENGLISH-MUMBAI-STAT AD-22.-02.24-PLATINUM_260220241933.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0PT501018",
+  "exchange_symbol": "544134",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/platinum-industries-limited-rhp_81623.html",
+      "source_identifier": "platinum-industries-limited-rhp-81623-html",
+      "raw_payload_path": "data/raw/sebi/2024/platinum-industries-limited-rhp-81623-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6465",
+      "source_identifier": "3331",
+      "raw_payload_path": "data/raw/bse/2024/3331.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544134",
+      "raw_payload_path": "data/raw/bse/2024/544134.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "platinum-industries-limited",
+      "raw_payload_path": "data/raw/bse/2024/platinum-industries-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Unistone Capital Private Limited",
+      "normalized_name": "Unistone Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012449",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/platinum-industries-limited-rhp_81623.html",
+      "source_identifier": "platinum-industries-limited-rhp-81623-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Unistone Capital Private Ltd",
+      "normalized_name": "Unistone Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6465",
+      "source_identifier": "3331",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-02-21",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "31.0",
+    "roe": "90.02",
+    "roce": "28.83",
+    "merchant_banker_sebi_reg": "INM000012449",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.unistonecapital.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "231.48",
+    "pat_in_cr": "37.58",
+    "pat_margin": "16.24"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "157.0",
+      "drhp_value": "[bse] 171.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "157.0",
+      "drhp_value": "[bse] 171.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Unistone Capital Private Limited', 'Unistone Capital Private Ltd']",
+      "drhp_value": "['Unistone Capital Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=142980000.0 raw='₹14.298 Cr'",
+      "drhp_value": "amount=143000000.0 raw='₹14.3 Cr'",
+      "note": "source=rhp page=14"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "segment includes PVC stabilizers, CPVC additives and lubricants.",
+      "drhp_value": "25 and paid by us for such purpose exclusively in connection with the Issue. There can be no assurance that such third-party statistical, financial and other industry information is either complete or accurate.” on page 66 of this Red Herring Prospectus. The extent to which the market and industry data used in this Red Herring Prospectus is meaningful depends on the reader’s familiarity with and understanding of the methodologies used in compiling such data. There are no standard data gathering methodologies in the industry in which we conduct our business and methodologies, and assumptions may vary widely among different industry sources. Such data involves risks, uncertainties and numerous assumptions and is subject to change based on various factors including those discussed in chapter titled “Risk Factors” on page 38 of this Red Herring Prospectus. Accordingly, investment decisions should not be based solely on such information. Certain data in relation to our Company used in this Red Herring Prospectus has been obtained or derived from the CRISIL Report which may differ in certain respects from our Restated Financial Information as a result of, inter alia, the methodologies us",
+      "note": "source=rhp page=29"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "Benchmarking with Indian Peers",
+      "drhp_value": "manufacturing stabilizers",
+      "note": "source=rhp page=32"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "1e6bb523e53ad072514c0e765fd4517c8244383db9f4fc5456b8911ec3ea767a",
+  "valid": true,
+  "validation_errors": []
+}

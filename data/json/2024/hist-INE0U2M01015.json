@@ -1,0 +1,434 @@
+{
+  "ipo_id": "hist-INE0U2M01015",
+  "company_name": "Vdeal System",
+  "slug": "vdeal-system",
+  "detail_url": "https://www.chittorgarh.com/ipo/vdeal-system-ipo/1824/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-08-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-08-29",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-08-30",
+    "source": "rhp",
+    "source_page": 340,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-09-02",
+    "source": "rhp",
+    "source_page": 340,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-02",
+    "source": "rhp",
+    "source_page": 340,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 180799999.99999997,
+      "raw": "₹18.08 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 37000000.0,
+      "raw": "₹3.7 Cr"
+    },
+    "source": "rhp",
+    "source_page": 120,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 347,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "not involved in any other ventures"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "42 2. Our business is substantially dependent on certain key customers, from whom we derive a significant portion of our revenues. The loss of any significant customer may have a material and adverse effect on our business and results of operations. Our business is dependent on a few customers and the loss of, or a significant reduction in orders by such customers could adversely affect our business. Revenues from any of our particular customers may vary significantly from reporting period to reporting period, depending on the nature of ongoing orders and the implementation schedule for such orders. The efficiency of the sales and marketing network is critical to success of our Company. Our success lies in the strength of our relationship with the customers who have been associated with our Company. However, such concentration of our business on a few customers may adversely affect us if we do not achieve our expected margins or suffer losses on one or more of these customer contracts. Significant revenue from a few customers increases the potential volatility of our results and exposure to individual contract risks with such customers, which may have an adverse effect on our resul",
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2009,
+    "source": "rhp",
+    "source_page": 76,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and other details,",
+    "source": "rhp",
+    "source_page": 76,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.vdealsystem.com",
+    "source": "rhp",
+    "source_page": 76,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing",
+    "source": "rhp",
+    "source_page": 179,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 62875000.0,
+        "raw": "628.75"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 34183000.0,
+        "raw": "341.83"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 23173000.0,
+        "raw": "231.73"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 262508000.0,
+        "raw": "2,625.08"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 207541000.0,
+        "raw": "2,075.41"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 162396000.0,
+        "raw": "1,623.96"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 31138000.0,
+        "raw": "311.38"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 11009000.0,
+        "raw": "110.09"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 2310000.0,
+        "raw": "23.10"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 93767000.0,
+        "raw": "937.67"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 62102000.0,
+        "raw": "621.02"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 63951000.0,
+        "raw": "639.51"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Affinity Global"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Cameo Corporate Services Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 112.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/VdealSystemLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0U2M01015",
+  "exchange_symbol": "VDEAL",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/vdeal-system-ipo/1824/",
+      "source_identifier": "ch-INE0U2M01015",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0U2M01015.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Affinity Global",
+      "normalized_name": "Affinity Global",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/vdeal-system-ipo/1824/",
+      "source_identifier": "ch-INE0U2M01015",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "112.0",
+    "roe": "49.52",
+    "roce": "24.41",
+    "merchant_banker_sebi_reg": "INM000012838",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.affinityglobalcap.in",
+    "merchant_banker_headquarters": "Kolkata",
+    "net_worth_in_cr": "6.29",
+    "revenue_in_cr": "26.25",
+    "pat_in_cr": "3.11",
+    "pat_margin": "11.86"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "970b4fcaa032a643b8e96f8b62d9a13733c85709e49b6e0563ec6454c788c1b5",
+  "valid": true,
+  "validation_errors": []
+}

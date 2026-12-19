@@ -1,0 +1,482 @@
+{
+  "ipo_id": "hist-2025-32126945ce",
+  "company_name": "NILACHAL CARBO METALICKS LIMITED",
+  "slug": "nilachal-carbo-metalicks-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7277",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-09-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-09-11",
+    "source": "sebi",
+    "source_page": 275,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-09-12",
+    "source": "sebi",
+    "source_page": 275,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-09-12",
+    "source": "sebi",
+    "source_page": 275,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-16",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 85.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 221000000.0,
+      "raw": "₹22.1 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 221000000.0,
+      "raw": "₹22.1 Cr"
+    },
+    "source": "sebi",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 28152000.0,
+      "raw": "₹2.8152 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table below:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and operations, please see “Government and Other Statutory Approvals” on page 248.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2003,
+    "source": "sebi",
+    "source_page": 181,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to chapter titled “History and Corporate Matters” beginning on",
+    "source": "sebi",
+    "source_page": 60,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.suncapitalservices.co.in",
+    "source": "sebi",
+    "source_page": 62,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2025",
+        "metric": "Net Worth",
+        "value": 782968000.0,
+        "raw": "7,829.68"
+      },
+      {
+        "period": "FY 2024",
+        "metric": "Net Worth",
+        "value": 642811000.0,
+        "raw": "6,428.11"
+      },
+      {
+        "period": "FY 2023",
+        "metric": "Net Worth",
+        "value": 484630000.0,
+        "raw": "4,846.30"
+      },
+      {
+        "period": "FY 2025",
+        "metric": "Revenue",
+        "value": 2027889000.0,
+        "raw": "20,278.89"
+      },
+      {
+        "period": "FY 2024",
+        "metric": "Revenue",
+        "value": 2671265000.0,
+        "raw": "26,712.65"
+      },
+      {
+        "period": "FY 2023",
+        "metric": "Revenue",
+        "value": 2684598000.0,
+        "raw": "26,845.98"
+      },
+      {
+        "period": "FY 2025",
+        "metric": "PAT",
+        "value": 140157000.0,
+        "raw": "1,401.57"
+      },
+      {
+        "period": "FY 2024",
+        "metric": "PAT",
+        "value": 158181000.0,
+        "raw": "1,581.81"
+      },
+      {
+        "period": "FY 2023",
+        "metric": "PAT",
+        "value": 148168000.0,
+        "raw": "1,481.68"
+      },
+      {
+        "period": "FY 2025",
+        "metric": "Total Borrowings",
+        "value": 235475000.0,
+        "raw": "2,354.75"
+      },
+      {
+        "period": "FY 2024",
+        "metric": "Total Borrowings",
+        "value": 261381000.0,
+        "raw": "2,613.81"
+      },
+      {
+        "period": "FY 2023",
+        "metric": "Total Borrowings",
+        "value": 188368000.0,
+        "raw": "1,883.68"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "SUN CAPITAL ADVISORY SERVICES PVT. LTD"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Sun Capital Advisory Services Private Limited",
+    "source": "sebi",
+    "source_page": 62,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 85.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 68.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -13.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 71.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Prospectus and Corrigendum to Prospectus_050920252146.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE346R01013",
+  "exchange_symbol": "4133",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7277",
+      "source_identifier": "4133",
+      "raw_payload_path": "data/raw/bse/2025/4133.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "nilachal-carbo-metalicks-limited",
+      "raw_payload_path": "data/raw/bse/2025/nilachal-carbo-metalicks-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SUN CAPITAL ADVISORY SERVICES PVT. LTD",
+      "normalized_name": "SUN CAPITAL ADVISORY SERVICES Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012591",
+      "website": "https://www.suncapitalservices.co.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7277",
+      "source_identifier": "4133",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "17.9",
+    "roce": "22.74",
+    "merchant_banker_sebi_reg": "INM000012591",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.suncapitalservices.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "sale_type": "fresh_and_ofs",
+    "net_worth_in_cr": "78.3",
+    "revenue_in_cr": "202.79",
+    "pat_in_cr": "14.02",
+    "pat_margin": "6.91",
+    "pe_ratio": "263.75"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and operations, please see “Government and Other Statutory Approvals” on page 248.",
+      "drhp_value": "and growth prospects may decline if we cannot benefit from our relationships with them in the future.",
+      "note": "source=sebi page=None"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2025-09-11",
+      "drhp_value": "2025-09-10",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-09-16",
+      "drhp_value": "2025-09-15",
+      "note": "source=sebi page=275"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['set forth in the table below:']",
+      "drhp_value": "['as follows:']",
+      "note": "source=sebi page=77"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "specific",
+      "drhp_value": "importing high quality coking coal from different countries",
+      "note": "source=sebi page=28"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "30b5adafbbd5109ae4ffe9aaba2ee499591fd32e05fbd3b6a800e644c4c5f4ab",
+  "valid": true,
+  "validation_errors": []
+}

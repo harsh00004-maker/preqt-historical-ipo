@@ -1,0 +1,523 @@
+{
+  "ipo_id": "hist-2024-fa1c0f59bb",
+  "company_name": "Indegene Limited",
+  "slug": "indegene-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/may-2024/indegene-limited-rhp_83139.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-05-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-05-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-05-09",
+    "source": "rhp",
+    "source_page": 357,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-05-10",
+    "source": "rhp",
+    "source_page": 357,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-05-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 430.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 452.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 33,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 7600000000.0,
+      "raw": "₹760.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 7600000000.0,
+      "raw": "₹760.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence in interest rates,",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2016,
+    "source": "rhp",
+    "source_page": 208,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Indegene Limited",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.online.citibank.co",
+    "source": "rhp",
+    "source_page": 73,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "agnostic service providers with offerings in multiple industries, offering an in",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2023",
+        "metric": "EBITDA",
+        "value": 4198510000.0,
+        "raw": "4,198.51"
+      },
+      {
+        "period": "December 31, 2022",
+        "metric": "EBITDA",
+        "value": 3435420000.0,
+        "raw": "3,435.42"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 4541890000.0,
+        "raw": "4,541.89"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 2659100000.0,
+        "raw": "2,659.10"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Kotak Mahindra Capital Company Limited",
+      "Citigroup Global Markets India Private Limited",
+      "J.P. Morgan India Private Limited",
+      "Nomura Financial Advisory and Securities (India) Private Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 452.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 659.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 118.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 570.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/may-2024/1714645058946.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Indegene_Limited_RHP_Filing_version_20240502143159.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PriceBandAd_Indegene_StatAd1_FE_29April2024_20240502143159.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE065X01017",
+  "exchange_symbol": "544172",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2024/indegene-limited-rhp_83139.html",
+      "source_identifier": "indegene-limited-rhp-83139-html",
+      "raw_payload_path": "data/raw/sebi/2024/indegene-limited-rhp-83139-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6558",
+      "source_identifier": "3424",
+      "raw_payload_path": "data/raw/bse/2024/3424.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544172",
+      "raw_payload_path": "data/raw/bse/2024/544172.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "indegene-limited",
+      "raw_payload_path": "data/raw/bse/2024/indegene-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2024/indegene-limited-rhp_83139.html",
+      "source_identifier": "indegene-limited-rhp-83139-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2024/indegene-limited-rhp_83139.html",
+      "source_identifier": "indegene-limited-rhp-83139-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2024/indegene-limited-rhp_83139.html",
+      "source_identifier": "indegene-limited-rhp-83139-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2024/indegene-limited-rhp_83139.html",
+      "source_identifier": "indegene-limited-rhp-83139-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6558",
+      "source_identifier": "3424",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6558",
+      "source_identifier": "3424",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6558",
+      "source_identifier": "3424",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6558",
+      "source_identifier": "3424",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-05-02",
+    "sale_type": "fresh_and_ofs",
+    "roe": "18.23",
+    "roce": "0.61",
+    "merchant_banker_sebi_reg": "INM000008704",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.online.citibank.co",
+    "merchant_banker_headquarters": "Mumbai",
+    "ebitda_in_cr": "454.19"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'Nomura Financial Advisory and Securities (India) Private Limited']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'INDEGENE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "452.0",
+      "drhp_value": "949.0",
+      "note": "source=rhp page=351"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence in interest rates,",
+      "drhp_value": "32 For further information, see “Restated Consolidated Financial Information” on page 207. Such observations did not require any corrective adjustment in the Restated Consolidated Financial Information. We cannot assure you that our audit reports for any future periods will not contain qualifications, emphasis of matters or other observations which affect our results of operations in such future periods. 12. If we are unable to generate new engagements from our clients, it may have a negative impact on our business, cash flows and results of operations. Our business is dependent on our ability to generate engagements for providing solutions to our clients and the prices that we are able to charge for provision of such solutions. We typically enter into master service agreements (“MSAs”) with our clients ranging from one to three years, which broadly set out terms of our engagements, and we execute separate work orders for individual engagements setting out commercial terms. The MSAs are executed for provision of our services on a non-exclusive basis to our clients, and typically specify that there is no minimum commitment to purchase our services pursuant to such MSAs. Our inabilit",
+      "note": "source=rhp page=36"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "agnostic service providers with offerings in multiple industries, offering an in",
+      "drhp_value": "providing advisory",
+      "note": "source=rhp page=144"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "7cbe511334a02999c8b42cd3e043411b43dc0dafcd183dea11ccdb4c45df89a8",
+  "valid": true,
+  "validation_errors": []
+}

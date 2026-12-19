@@ -1,0 +1,617 @@
+{
+  "ipo_id": "hist-2025-99ab2043e7",
+  "company_name": "Rubicon Research Limited",
+  "slug": "rubicon-research-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/rubicon-research-limited-rhp_97101.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-10-09",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-10-13",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-10-14",
+    "source": "rhp",
+    "source_page": 504,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-10-15",
+    "source": "rhp",
+    "source_page": 504,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-16",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 461.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 485.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 5000000000.0,
+      "raw": "₹500.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 5000000000.0,
+      "raw": "₹500.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 8774990000.0,
+      "raw": "₹877.499 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "General Atlantic Singapore RR Pte"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategy, plans, revenue and profitability (including, without limitation, any financial or operating projections or forecasts) and",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1999,
+    "source": "rhp",
+    "source_page": 106,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "The details of our Registered and Corporate Office are as follows:",
+    "source": "rhp",
+    "source_page": 106,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.axiscapital.co.in",
+    "source": "rhp",
+    "source_page": 107,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related terms and",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 5409840000.0,
+        "raw": "5,409.84"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 3850030000.0,
+        "raw": "3,850.03"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 2863750000.0,
+        "raw": "2,863.75"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 12842720000.0,
+        "raw": "12,842.72"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 8538890000.0,
+        "raw": "8,538.89"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 3935190000.0,
+        "raw": "3,935.19"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 1343610000.0,
+        "raw": "1,343.61"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 910120000.0,
+        "raw": "910.12"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": -168880000.0,
+        "raw": "(168.88)"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Total Borrowings",
+        "value": 3931720000.0,
+        "raw": "3,931.72"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Total Borrowings",
+        "value": 3964110000.0,
+        "raw": "3,964.11"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Total Borrowings",
+        "value": 3179110000.0,
+        "raw": "3,179.11"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Axis Capital Limited",
+      "RUBICON RESEARCH LIMITED",
+      "JM Financial Limited",
+      "SBI Capital Markets Limited",
+      "Axis Capital Limited^1st Floor",
+      "Axis House",
+      "Wadia International Center",
+      "Pandurang Budhkar Marg Worli",
+      "Mumbai – 400 025 Maharashtra",
+      "India",
+      "rubicon.ipo@axiscap.in",
+      "Simran Gadh/ Pratik Pednekar#IIFL Capital Services Limited^24th Floor",
+      "One Lodha Place",
+      "Senapati Bapat Marg Lower Parel (West) Mumbai 400 013 Maharashtra",
+      "rubicon.ipo@iiflcap.com",
+      "Dhruv Bhavsar / Mukesh Garg#JM Financial Limited^7th Floor",
+      "Cnergy",
+      "Appasaheb Marathe Marg Prabhadevi",
+      "rrl.ipo@jmfl.com",
+      "Prachee Dhuri#SBI Capital Markets Limited^1501",
+      "15th Floor",
+      "A & B Wing Parinee Crescenzo",
+      "BKC Bandra (East) Mumbai 400 051 Maharashtra",
+      "rubicon.ipo@sbicaps.com",
+      "Prashant Patankar/ Sylvia Mendonca"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 485.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 620.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 142.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 627.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1759837350026.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Rubicon Research Limited - Addendum to RHP cum Price Band Ad_091020251029.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/RubiconResearchLimitedRHP_20251007171532.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/RubiconResearchLimitedPriceBandAd_20251007171532.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE506V01022",
+  "exchange_symbol": "544578",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/rubicon-research-limited-rhp_97101.html",
+      "source_identifier": "rubicon-research-limited-rhp-97101-html",
+      "raw_payload_path": "data/raw/sebi/2025/rubicon-research-limited-rhp-97101-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544578",
+      "raw_payload_path": "data/raw/bse/2025/544578.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "rubicon-research-limited",
+      "raw_payload_path": "data/raw/bse/2025/rubicon-research-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7377",
+      "source_identifier": "4233",
+      "raw_payload_path": "data/raw/bse/2025/4233.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7377",
+      "source_identifier": "4233",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7377",
+      "source_identifier": "4233",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7377",
+      "source_identifier": "4233",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7377",
+      "source_identifier": "4233",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/rubicon-research-limited-rhp_97101.html",
+      "source_identifier": "rubicon-research-limited-rhp-97101-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "RUBICON RESEARCH LIMITED",
+      "normalized_name": "RUBICON RESEARCH LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/rubicon-research-limited-rhp_97101.html",
+      "source_identifier": "rubicon-research-limited-rhp-97101-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/rubicon-research-limited-rhp_97101.html",
+      "source_identifier": "rubicon-research-limited-rhp-97101-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/rubicon-research-limited-rhp_97101.html",
+      "source_identifier": "rubicon-research-limited-rhp-97101-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-10-07",
+    "roe": "16.16",
+    "roce": "26.8",
+    "merchant_banker_sebi_reg": "INM000012029",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axiscapital.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "540.98",
+    "revenue_in_cr": "1284.27",
+    "pat_in_cr": "134.36",
+    "pat_margin": "10.46",
+    "pe_ratio": "34.98"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "company_about",
+      "detail_page_value": "strategy, plans, revenue and profitability (including, without limitation, any financial or operating projections or forecasts) and",
+      "drhp_value": "strategies. The following table sets forth details of our revenue from operations from the United States:",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'RUBICON RESEARCH LIMITED', 'JM Financial Limited', 'SBI Capital Markets Limited', 'Axis Capital Limited^1st Floor', 'Axis House', 'Wadia International Center', 'Pandurang Budhkar Marg Worli', 'Mumbai – 400 025 Maharashtra', 'India', 'rubicon.ipo@axiscap.in', 'Simran Gadh/ Pratik Pednekar#IIFL Capital Services Limited^24th Floor', 'One Lodha Place', 'Senapati Bapat Marg Lower Parel (West) Mumbai 400 013 Maharashtra', 'rubicon.ipo@iiflcap.com', 'Dhruv Bhavsar / Mukesh Garg#JM Financial Limited^7th Floor', 'Cnergy', 'Appasaheb Marathe Marg Prabhadevi', 'rrl.ipo@jmfl.com', 'Prachee Dhuri#SBI Capital Markets Limited^1501', '15th Floor', 'A & B Wing Parinee Crescenzo', 'BKC Bandra (East) Mumbai 400 051 Maharashtra', 'rubicon.ipo@sbicaps.com', 'Prashant Patankar/ Sylvia Mendonca']",
+      "drhp_value": "['Axis Capital Limited', 'RUBICON RESEARCH LIMITED', 'JM Financial Limited', 'SBI Capital Markets Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related terms and",
+      "drhp_value": "same industry and may have similar offerings or end use applications",
+      "note": "source=rhp page=164"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "strategy, plans, revenue and profitability (including, without limitation, any financial or operating projections or forecasts) and",
+      "drhp_value": "strategies. The following table sets forth details of our revenue from operations from the United States:",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'RUBICON RESEARCH LIMITED', 'JM Financial Limited', 'SBI Capital Markets Limited', 'Axis Capital Limited^1st Floor', 'Axis House', 'Wadia International Center', 'Pandurang Budhkar Marg Worli', 'Mumbai – 400 025 Maharashtra', 'India', 'rubicon.ipo@axiscap.in', 'Simran Gadh/ Pratik Pednekar#IIFL Capital Services Limited^24th Floor', 'One Lodha Place', 'Senapati Bapat Marg Lower Parel (West) Mumbai 400 013 Maharashtra', 'rubicon.ipo@iiflcap.com', 'Dhruv Bhavsar / Mukesh Garg#JM Financial Limited^7th Floor', 'Cnergy', 'Appasaheb Marathe Marg Prabhadevi', 'rrl.ipo@jmfl.com', 'Prachee Dhuri#SBI Capital Markets Limited^1501', '15th Floor', 'A & B Wing Parinee Crescenzo', 'BKC Bandra (East) Mumbai 400 051 Maharashtra', 'rubicon.ipo@sbicaps.com', 'Prashant Patankar/ Sylvia Mendonca']",
+      "drhp_value": "['Axis Capital Limited', 'RUBICON RESEARCH LIMITED', 'JM Financial Limited', 'SBI Capital Markets Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related terms and",
+      "drhp_value": "future at any time during the drug development process or approval process",
+      "note": "source=rhp page=38"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "67a3cc9f7ff24b048a996780cfe7dc62e3c06b8bf421477e20d3e15ee4e0c6f2",
+  "valid": true,
+  "validation_errors": []
+}

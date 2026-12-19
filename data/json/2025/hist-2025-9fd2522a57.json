@@ -1,0 +1,514 @@
+{
+  "ipo_id": "hist-2025-9fd2522a57",
+  "company_name": "Ellenbarrie Industrial Gases Limited",
+  "slug": "ellenbarrie-industrial-gases-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/ellenbarrie-industrial-gases-limited-rhp_95673.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-06-24",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-06-26",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-06-27",
+    "source": "rhp",
+    "source_page": 367,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-06-30",
+    "source": "rhp",
+    "source_page": 367,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 380.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 400.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4000000000.0,
+      "raw": "₹400.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 4000000000.0,
+      "raw": "₹400.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "held in"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "prospects and financial performance, including cancellation of existing and future orders.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "Ellenbarrie Industrial Gases Limited",
+    "source": "rhp",
+    "source_page": 74,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.ellenbarrie.com",
+    "source": "rhp",
+    "source_page": 74,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 10000000.0,
+        "raw": "1"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Motilal Oswal Investment Advisors Limited",
+      "JM Financial Limited",
+      "KFin Technologies Limited",
+      "ELLENBARRIE INDUSTRIAL GASES LIMITED",
+      "Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower",
+      "Rahimtullah",
+      "Sayani Road",
+      "Opposite Parel ST Depot",
+      "Prabhadevi Mumbai 400 025",
+      "Maharashtra",
+      "India",
+      "ellanbarrie.ipo@motilaloswal.com",
+      "Kunal Thakkar/Vaibhav Shah#IIFL Capital Services Limited^24th Floor",
+      "One Lodha Place",
+      "Senapati Bapat Marg",
+      "Lower Parel (W)",
+      "Mumbai 400 013",
+      "ellenbarrie.ipo@iiflcap.com",
+      "Anuj Damani/Mansi Sampat#JM Financial Limited^7th Floor",
+      "Cnergy Appasaheb Marathe Marg Prabhadevi Mumbai 400 025 Maharashtra",
+      "ellenbarrie.ipo@jmfl.com",
+      "Prachee Dhuri"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Kfin Technologies Limited",
+    "source": "rhp",
+    "source_page": 76,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 400.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 492.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 141.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 541.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1753782793882.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Ellenbarrie_RHP_20250620143441.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/pricebandad_20250620142947.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE236E01022",
+  "exchange_symbol": "544421",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/ellenbarrie-industrial-gases-limited-rhp_95673.html",
+      "source_identifier": "ellenbarrie-industrial-gases-limited-rhp-95673-html",
+      "raw_payload_path": "data/raw/sebi/2025/ellenbarrie-industrial-gases-limited-rhp-95673-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544421",
+      "raw_payload_path": "data/raw/bse/2025/544421.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "ellenbarrie-industrial-gases-limited",
+      "raw_payload_path": "data/raw/bse/2025/ellenbarrie-industrial-gases-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7133",
+      "source_identifier": "3987",
+      "raw_payload_path": "data/raw/bse/2025/3987.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7133",
+      "source_identifier": "3987",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7133",
+      "source_identifier": "3987",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7133",
+      "source_identifier": "3987",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/ellenbarrie-industrial-gases-limited-rhp_95673.html",
+      "source_identifier": "ellenbarrie-industrial-gases-limited-rhp-95673-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/ellenbarrie-industrial-gases-limited-rhp_95673.html",
+      "source_identifier": "ellenbarrie-industrial-gases-limited-rhp-95673-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/ellenbarrie-industrial-gases-limited-rhp_95673.html",
+      "source_identifier": "ellenbarrie-industrial-gases-limited-rhp-95673-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "ELLENBARRIE INDUSTRIAL GASES LIMITED",
+      "normalized_name": "ELLENBARRIE INDUSTRIAL GASES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/ellenbarrie-industrial-gases-limited-rhp_95673.html",
+      "source_identifier": "ellenbarrie-industrial-gases-limited-rhp-95673-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-06-18",
+    "pe_ratio": "140.74",
+    "roe": "10.0",
+    "roce": "13.71",
+    "merchant_banker_sebi_reg": "INM000011005",
+    "revenue_in_cr": "1.0",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.motilaloswalgroup.com",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['held in']",
+      "drhp_value": "['not involved in any other ventures']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "prospects and financial performance, including cancellation of existing and future orders.",
+      "drhp_value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Motilal Oswal Investment Advisors Limited', 'JM Financial Limited', 'KFin Technologies Limited', 'ELLENBARRIE INDUSTRIAL GASES LIMITED', 'Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower', 'Rahimtullah', 'Sayani Road', 'Opposite Parel ST Depot', 'Prabhadevi Mumbai 400 025', 'Maharashtra', 'India', 'ellanbarrie.ipo@motilaloswal.com', 'Kunal Thakkar/Vaibhav Shah#IIFL Capital Services Limited^24th Floor', 'One Lodha Place', 'Senapati Bapat Marg', 'Lower Parel (W)', 'Mumbai 400 013', 'ellenbarrie.ipo@iiflcap.com', 'Anuj Damani/Mansi Sampat#JM Financial Limited^7th Floor', 'Cnergy Appasaheb Marathe Marg Prabhadevi Mumbai 400 025 Maharashtra', 'ellenbarrie.ipo@jmfl.com', 'Prachee Dhuri']",
+      "drhp_value": "['Motilal Oswal Investment Advisors Limited', 'JM Financial Limited', 'KFin Technologies Limited', 'ELLENBARRIE INDUSTRIAL GASES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-07-01",
+      "drhp_value": "2018-07-02",
+      "note": "source=rhp page=235"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "6df8738a0498027327a4fc5af47c22d5e2421e34155b2837fe7d490867b23ec4",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,456 @@
+{
+  "ipo_id": "hist-2025-a977a238ab",
+  "company_name": "Gem Aromatics Limited",
+  "slug": "gem-aromatics-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/gem-aromatics-limited-rhp_96063.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2025-08-19",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-08-21",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-08-22",
+    "source": "rhp",
+    "source_page": 411,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-08-25",
+    "source": "rhp",
+    "source_page": 411,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-08-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 309.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 325.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1750000000.0,
+      "raw": "₹175.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1750000000.0,
+      "raw": "₹175.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Company to the extent: (a) that they have promoted our Company;",
+      "(b) of"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "may not lead to an increase in the value of your investment. Various risks and uncertainties, including those",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1997,
+    "source": "rhp",
+    "source_page": 103,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see",
+    "source": "rhp",
+    "source_page": 92,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 93,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "reports/",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 758000000.0,
+        "raw": "75.80"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Motilal Oswal Investment Advisors Limited",
+      "KFin Technologies Limited",
+      "Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower",
+      "Rahimtullah",
+      "Sayani Road",
+      "Opposite Parel ST Depot",
+      "Prabhadevi Mumbai – 400 025",
+      "gem.ipo@motilaloswal.com",
+      "Sukant Goel / Ronak Shah",
+      "na^na"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 94,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 325.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 325.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -5.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 319.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2025/1755077055708.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/GemAromaticsLimitedPriceBandAdvertisement_20250813184329.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE06XZ01023",
+  "exchange_symbol": "544491",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/gem-aromatics-limited-rhp_96063.html",
+      "source_identifier": "gem-aromatics-limited-rhp-96063-html",
+      "raw_payload_path": "data/raw/sebi/2025/gem-aromatics-limited-rhp-96063-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544491",
+      "raw_payload_path": "data/raw/bse/2025/544491.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "gem-aromatics-limited",
+      "raw_payload_path": "data/raw/bse/2025/gem-aromatics-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7240",
+      "source_identifier": "4095",
+      "raw_payload_path": "data/raw/bse/2025/4095.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7240",
+      "source_identifier": "4095",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/gem-aromatics-limited-rhp_96063.html",
+      "source_identifier": "gem-aromatics-limited-rhp-96063-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/gem-aromatics-limited-rhp_96063.html",
+      "source_identifier": "gem-aromatics-limited-rhp-96063-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-08-12",
+    "pe_ratio": "374.92",
+    "roce": "16.02",
+    "merchant_banker_sebi_reg": "INM000011005",
+    "net_worth_in_cr": "75.8",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.motilaloswalgroup.com",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "company_about",
+      "detail_page_value": "may not lead to an increase in the value of your investment. Various risks and uncertainties, including those",
+      "drhp_value": "activities. We cannot assure you that our approvals, licenses, permits and registrations may not be revoked or",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Motilal Oswal Investment Advisors Limited', 'KFin Technologies Limited', 'Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower', 'Rahimtullah', 'Sayani Road', 'Opposite Parel ST Depot', 'Prabhadevi Mumbai – 400 025', 'gem.ipo@motilaloswal.com', 'Sukant Goel / Ronak Shah', 'na^na']",
+      "drhp_value": "['Motilal Oswal Investment Advisors Limited', 'KFin Technologies Limited', 'GEM AROMATICS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['interested in our Company to the extent: (a) that they have promoted our Company;', '(b) of']",
+      "drhp_value": "['VIPUL PAREKH', 'KAKSHA VIPUL PAREKH', 'YASH VIPUL PAREKH AND PAREKH FAMILY TRUST']",
+      "note": "source=rhp page=3"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "reports/",
+      "drhp_value": "specialty ingredient space",
+      "note": "source=rhp page=132"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2025', metric='Net Worth', value=758000000.0, raw='75.80')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2025', metric='Net Worth', value=28398100000.0, raw='2,839.81'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=23054800000.0, raw='2,305.48'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=17953100000.0, raw='1,795.31'), FinancialRow(period='Fiscal 2025', metric='Revenue', value=50395300000.0, raw='5,039.53'), FinancialRow(period='Fiscal 2024', metric='Revenue', value=45245200000.0, raw='4,524.52'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=42479300000.0, raw='4,247.93'), FinancialRow(period='Fiscal 2025', metric='PAT', value=5338400000.0, raw='533.84'), FinancialRow(period='Fiscal 2024', metric='PAT', value=5010400000.0, raw='501.04'), FinancialRow(period='Fiscal 2023', metric='PAT', value=4467200000.0, raw='446.72'), FinancialRow(period='Fiscal 2025', metric='Total Borrowings', value=22236900000.0, raw='2,223.69'), FinancialRow(period='Fiscal 2024', metric='Total Borrowings', value=11112500000.0, raw='1,111.25'), FinancialRow(period='Fiscal 2023', metric='Total Borrowings', value=8936100000.0, raw='893.61')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "e17aedb40eca5c30bf5f2df4617926e420928542b46acd928a6532b620feeed7",
+  "valid": true,
+  "validation_errors": []
+}

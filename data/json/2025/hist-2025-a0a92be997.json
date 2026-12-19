@@ -1,0 +1,460 @@
+{
+  "ipo_id": "hist-2025-a0a92be997",
+  "company_name": "TENNECO CLEAN AIR INDIA LIMITED",
+  "slug": "tenneco-clean-air-india-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7438",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-11-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-11-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-11-17",
+    "source": "rhp",
+    "source_page": 573,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-11-18",
+    "source": "rhp",
+    "source_page": 573,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-11-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 378.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 397.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 36000000000.0,
+      "raw": "₹3600.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 36000000000.0,
+      "raw": "₹3600.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Tenneco Mauritius Holdings Limited",
+      "Tenneco (Mauritius) Limited",
+      "Federal-Mogul"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, especially information with respect to our plans and strategies, contains",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2018,
+    "source": "rhp",
+    "source_page": 153,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "The address of our Registered Office is as follows:",
+    "source": "rhp",
+    "source_page": 141,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.tennecoindia.com",
+    "source": "rhp",
+    "source_page": 141,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "report/ from the date of this Red",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2025",
+        "metric": "EBITDA",
+        "value": 22888000000.0,
+        "raw": "2,288.80"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "EBITDA",
+        "value": 21291800000.0,
+        "raw": "2,129.18"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "Citigroup Global Markets India Private Limited",
+      "HSBC Securities and Capital Markets (India) Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 397.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 498.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 94.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 491.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/RHP_20251107185639.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Pricebandad_20251107185639.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE19RI01016",
+  "exchange_symbol": "4292",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7438",
+      "source_identifier": "4292",
+      "raw_payload_path": "data/raw/bse/2025/4292.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544612",
+      "raw_payload_path": "data/raw/bse/2025/544612.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "tenneco-clean-air-india-limited",
+      "raw_payload_path": "data/raw/bse/2025/tenneco-clean-air-india-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7438",
+      "source_identifier": "4292",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7438",
+      "source_identifier": "4292",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "normalized_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010353",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7438",
+      "source_identifier": "4292",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "pe_ratio": "4.0",
+    "roe": "16.0",
+    "roce": "17.0",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "sale_type": "ofs_only",
+    "ebitda_in_cr": "2288.8"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Tenneco Mauritius Holdings Limited', 'Tenneco (Mauritius) Limited', 'Federal-Mogul']",
+      "drhp_value": "['pledged or otherwise encumbered']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, especially information with respect to our plans and strategies, contains",
+      "drhp_value": "growth, results of operations, and financial condition.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "report/ from the date of this Red",
+      "drhp_value": "report/",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'Citigroup Global Markets India Private Limited', 'HSBC Securities and Capital Markets (India) Private Limited']",
+      "drhp_value": "['JM Financial Limited', 'Citigroup Global Markets India Private Limited', 'Axis Capital Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'TENNECO CLEAN AIR INDIA LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "397.0",
+      "drhp_value": "288.85",
+      "note": "source=rhp page=339"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='June 30, 2025', metric='EBITDA', value=22888000000.0, raw='2,288.80'), FinancialRow(period='June 30, 2024', metric='EBITDA', value=21291800000.0, raw='2,129.18')]",
+      "drhp_value": "[FinancialRow(period='June 30, 2025', metric='Revenue', value=128562100000.0, raw='12,856.21'), FinancialRow(period='June 30, 2024', metric='Revenue', value=127077200000.0, raw='12,707.72'), FinancialRow(period='March 31, 2025', metric='Revenue', value=489043000000.0, raw='48,904.30'), FinancialRow(period='March 31, 2024', metric='Revenue', value=546761200000.0, raw='54,676.12'), FinancialRow(period='June 30, 2025', metric='PAT', value=16808800000.0, raw='1,680.88'), FinancialRow(period='June 30, 2024', metric='PAT', value=15030800000.0, raw='1,503.08'), FinancialRow(period='March 31, 2025', metric='PAT', value=55314300000.0, raw='5,531.43'), FinancialRow(period='March 31, 2024', metric='PAT', value=41678700000.0, raw='4,167.87'), FinancialRow(period='June 30, 2025', metric='Net Worth', value=125037500000.0, raw='12,503.75'), FinancialRow(period='June 30, 2024', metric='Net Worth', value=114221100000.0, raw='11,422.11'), FinancialRow(period='March 31, 2025', metric='Net Worth', value=125509300000.0, raw='12,550.93'), FinancialRow(period='March 31, 2024', metric='Net Worth', value=111659200000.0, raw='11,165.92')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "f79c40fbfd46a04d8993355852d041277c523cb94225628ccda89f0cb3e84358",
+  "valid": true,
+  "validation_errors": []
+}

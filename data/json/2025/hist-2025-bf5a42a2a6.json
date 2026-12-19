@@ -1,0 +1,458 @@
+{
+  "ipo_id": "hist-2025-bf5a42a2a6",
+  "company_name": "CHIRAHARIT LIMITED",
+  "slug": "chiraharit-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7352",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-09-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-10-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-10-06",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-10-07",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "listing_date": {
+    "value": "2025-10-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 21.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 6000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 310716000.0,
+      "raw": "₹31.0716 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "subject to any pledge"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and financial performance. Our proactive approach allows us to swiftly address disruptions, mitigating risks associated",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2006,
+    "source": "rhp",
+    "source_page": 259,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our company, please refer to section titled “Our History and Certain Corporate Matters” beginning on page no 153 of",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.finshoregroup.com",
+    "source": "rhp",
+    "source_page": 55,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "the efficient movement of water from Point A",
+    "source": "rhp",
+    "source_page": 119,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2024-25",
+        "metric": "Net Worth",
+        "value": 1339000.0,
+        "raw": "13.39"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "Net Worth",
+        "value": 6794000.0,
+        "raw": "67.94"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Net Worth",
+        "value": 8102000.0,
+        "raw": "81.02"
+      },
+      {
+        "period": "FY 2024-25",
+        "metric": "Revenue",
+        "value": 84694000.0,
+        "raw": "846.94"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "Revenue",
+        "value": 87842000.0,
+        "raw": "878.42"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Revenue",
+        "value": 51306000.0,
+        "raw": "513.06"
+      },
+      {
+        "period": "FY 2024-25",
+        "metric": "PAT",
+        "value": -6955000.0,
+        "raw": "(69.55)"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "PAT",
+        "value": -4808000.0,
+        "raw": "(48.08)"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "PAT",
+        "value": -7429000.0,
+        "raw": "(74.29)"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Finshore Management Services Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 21.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 16.8,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -5.04,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 15.96,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/PROSPECTUS & GID_260920252231.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE12P101018",
+  "exchange_symbol": "4206",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7352",
+      "source_identifier": "4206",
+      "raw_payload_path": "data/raw/bse/2025/4206.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "chiraharit-limited",
+      "raw_payload_path": "data/raw/bse/2025/chiraharit-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Finshore Management Services Limited",
+      "normalized_name": "Finshore Management Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012185",
+      "website": "https://www.finshoregroup.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7352",
+      "source_identifier": "4206",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "62.91",
+    "roce": "32.29",
+    "merchant_banker_sebi_reg": "INM000012185",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.finshoregroup.com",
+    "merchant_banker_headquarters": "Kolkata",
+    "net_worth_in_cr": "0.13",
+    "revenue_in_cr": "8.47",
+    "pat_in_cr": "-0.7",
+    "pat_margin": "-8.21",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "21.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Finshore Management Services Limited']",
+      "drhp_value": "['FINSHORE MANAGEMENT SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lot_size",
+      "detail_page_value": "6000",
+      "drhp_value": "8000",
+      "note": "source=rhp page=286"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Finshore Management Services Limited']",
+      "drhp_value": "['FINSHORE MANAGEMENT SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lot_size",
+      "detail_page_value": "6000",
+      "drhp_value": "8000",
+      "note": "source=rhp page=286"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "964cec3664a79f588e4bdde3ec6eead15f8edd3f45bc0fee7264f48ef883125c",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,489 @@
+{
+  "ipo_id": "hist-2024-9d8b6876c7",
+  "company_name": "R K Swamy Limited",
+  "slug": "r-k-swamy-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/r-k-swamy-limited-red-herring-prospectus_81766.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-03-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-03-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-03-07",
+    "source": "rhp",
+    "source_page": 432,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-03-11",
+    "source": "rhp",
+    "source_page": 432,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-03-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 270.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 288.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 50,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1730000000.0,
+      "raw": "₹173.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1730000000.0,
+      "raw": "₹173.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "pledged"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations, expenses and customer satisfaction.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1973,
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "R K Swamy Limited",
+    "source": "rhp",
+    "source_page": 78,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.sbicaps.com",
+    "source": "rhp",
+    "source_page": 79,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "marketing services sector where we constantly create new",
+    "source": "rhp",
+    "source_page": 212,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 22807000000.0,
+        "raw": "2,280.70"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 6254000000.0,
+        "raw": "625.40"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "SBI Capital Markets Limited",
+      "IIFL Securities Limited",
+      "Motilal Oswal Investment Advisors Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 288.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 252.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -24.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 263.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2024/1709027615784.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/R K Swamy Limited_010320241626.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisement-RKS_010320241626.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0NQ801033",
+  "exchange_symbol": "544136",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/r-k-swamy-limited-red-herring-prospectus_81766.html",
+      "source_identifier": "r-k-swamy-limited-red-herring-prospectus-81766-html",
+      "raw_payload_path": "data/raw/sebi/2024/r-k-swamy-limited-red-herring-prospectus-81766-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6476",
+      "source_identifier": "3342",
+      "raw_payload_path": "data/raw/bse/2024/3342.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544136",
+      "raw_payload_path": "data/raw/bse/2024/544136.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "r-k-swamy-limited",
+      "raw_payload_path": "data/raw/bse/2024/r-k-swamy-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/r-k-swamy-limited-red-herring-prospectus_81766.html",
+      "source_identifier": "r-k-swamy-limited-red-herring-prospectus-81766-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Securities Limited",
+      "normalized_name": "IIFL Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/r-k-swamy-limited-red-herring-prospectus_81766.html",
+      "source_identifier": "r-k-swamy-limited-red-herring-prospectus-81766-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/r-k-swamy-limited-red-herring-prospectus_81766.html",
+      "source_identifier": "r-k-swamy-limited-red-herring-prospectus-81766-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6476",
+      "source_identifier": "3342",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Securities Limited",
+      "normalized_name": "IIFL Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6476",
+      "source_identifier": "3342",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6476",
+      "source_identifier": "3342",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-02-27",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "78.07",
+    "roe": "16.0",
+    "roce": "15.0",
+    "merchant_banker_sebi_reg": "INM000003531",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.sbicaps.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "625.4"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['pledged']",
+      "drhp_value": "['interested in our Company to the extent that they have promoted our Company', 'hold Equity']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SBI Capital Markets Limited', 'IIFL Securities Limited', 'Motilal Oswal Investment Advisors Limited']",
+      "drhp_value": "['SBI Capital Markets Limited', 'IIFL Securities Limited', 'Motilal Oswal Investment Advisors Limited', 'R K SWAMY LIMITED', 'KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "operations, expenses and customer satisfaction.",
+      "drhp_value": "31 SECTION II - RISK FACTORS An investment in Equity Shares involves a high degree of risk. You should carefully consider all the information in this Red Herring Prospectus including the risks and uncertainties described below, before making an investment in the Equity Shares. The risks described in this section are those that we consider to be the most significant to our business, results of operations and financial condition as of the date of this Red Herring Prospectus. The risks described below are not the only ones relevant to us or the Equity Shares, the industry in which we operate or India and other regions we operate in. If any of the following risks, or other risks that are not currently known or are now deemed immaterial, actually occur or become material in the future, our business, operations, prospects and financial results could suffer, the price of the Equity Shares could decline, and you may lose all or part of your investment. The financial and other related implications of risks concerned, wherever quantifiable, have been disclosed in the risk factors mentioned below. However, the effects of certain risks may not be quantifiable, and accordingly, have not been di",
+      "note": "source=rhp page=35"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2021', metric='Revenue', value=22807000000.0, raw='2,280.70'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=6254000000.0, raw='625.40')]",
+      "drhp_value": "[FinancialRow(period='September 30, 2023', metric='Net Worth', value=495030000.0, raw='495.03'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=474990000.0, raw='474.99'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=434240000.0, raw='434.24'), FinancialRow(period='Fiscal 2021', metric='Net Worth', value=443890000.0, raw='443.89'), FinancialRow(period='September 30, 2023', metric='PAT', value=20670000.0, raw='20.67'), FinancialRow(period='Fiscal 2023', metric='PAT', value=41850000.0, raw='41.85'), FinancialRow(period='Fiscal 2022', metric='PAT', value=17020000.0, raw='17.02'), FinancialRow(period='Fiscal 2021', metric='PAT', value=3510000.0, raw='3.51'), FinancialRow(period='September 30, 2023', metric='Revenue', value=378890000.0, raw='378.89'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=701430000.0, raw='701.43'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=558980000.0, raw='558.98'), FinancialRow(period='Fiscal 2021', metric='Revenue', value=430110000.0, raw='430.11'), FinancialRow(period='September 30, 2023', metric='Total Borrowings', value=560000.0, raw='0.56'), FinancialRow(period='Fiscal 2023', metric='Total Borrowings', value=1680000.0, raw='1.68'), FinancialRow(period='Fiscal 2022', metric='Total Borrowings', value=3910000.0, raw='3.91'), FinancialRow(period='Fiscal 2021', metric='Total Borrowings', value=6150000.0, raw='6.15')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "c483bc171f12d9cf1daa0d7defd0ac6deaa40c9ae5fb2a8a7f723b1dd4c74207",
+  "valid": true,
+  "validation_errors": []
+}

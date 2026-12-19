@@ -1,0 +1,526 @@
+{
+  "ipo_id": "hist-2024-fa94938505",
+  "company_name": "Premier Energies Limited",
+  "slug": "premier-energies-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/premier-energies-limited-rhp_86076.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-08-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-08-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-08-30",
+    "source": "rhp",
+    "source_page": 489,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-09-02",
+    "source": "rhp",
+    "source_page": 489,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 427.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 450.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 33,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 12914000000.0,
+      "raw": "₹1291.4 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 12914000000.0,
+      "raw": "₹1291.4 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 161,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 500,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "the original promoter of our Company",
+      "there has been no change in the control of our"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and the terms of the Offer including the merits and risks involved.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate Matters –",
+    "source": "rhp",
+    "source_page": 110,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 111,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related statistical information of similar nomenclature computed and presented b",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2026",
+        "metric": "Revenue",
+        "value": 222500000000.0,
+        "raw": "22,250.00"
+      },
+      {
+        "period": "Fiscal 2026",
+        "metric": "PAT",
+        "value": 111250000000.0,
+        "raw": "11,125.00"
+      },
+      {
+        "period": "Fiscal 2026",
+        "metric": "Net Worth",
+        "value": 111250000000.0,
+        "raw": "11,125.00"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Kotak Mahindra Capital Company Limited",
+      "J.P. Morgan India Private Limited",
+      "ICICI Securities Limited",
+      "KFin Technologies Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 113,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 450.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 991.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 389.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 839.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2024/1724645965864.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/PREMIER ENERGIES LIMITED - RHP & GID_260820241145.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PriceBandad_20240823171903.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0BS701011",
+  "exchange_symbol": "544238",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/premier-energies-limited-rhp_86076.html",
+      "source_identifier": "premier-energies-limited-rhp-86076-html",
+      "raw_payload_path": "data/raw/sebi/2024/premier-energies-limited-rhp-86076-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6714",
+      "source_identifier": "3574",
+      "raw_payload_path": "data/raw/bse/2024/3574.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544238",
+      "raw_payload_path": "data/raw/bse/2024/544238.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "premier-energies-limited",
+      "raw_payload_path": "data/raw/bse/2024/premier-energies-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/premier-energies-limited-rhp_86076.html",
+      "source_identifier": "premier-energies-limited-rhp-86076-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/premier-energies-limited-rhp_86076.html",
+      "source_identifier": "premier-energies-limited-rhp-86076-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/premier-energies-limited-rhp_86076.html",
+      "source_identifier": "premier-energies-limited-rhp-86076-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/premier-energies-limited-rhp_86076.html",
+      "source_identifier": "premier-energies-limited-rhp-86076-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6714",
+      "source_identifier": "3574",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6714",
+      "source_identifier": "3574",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6714",
+      "source_identifier": "3574",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-08-26",
+    "sale_type": "fresh_and_ofs",
+    "roce": "91.0",
+    "merchant_banker_sebi_reg": "INM000008704",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "22250.0",
+    "pat_in_cr": "11125.0",
+    "net_worth_in_cr": "11125.0",
+    "pat_margin": "50.0",
+    "roe": "100.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "company_about",
+      "detail_page_value": "and the terms of the Offer including the merits and risks involved.",
+      "drhp_value": "operations. We may also have to incur additional expense to train and retain skilled labor. There can be no",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related statistical information of similar nomenclature computed and presented b",
+      "drhp_value": "related disclosures in this Red Herring Prospectus in this context",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'J.P. Morgan India Private Limited', 'ICICI Securities Limited', 'KFin Technologies Limited']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'J.P. Morgan India Private Limited', 'ICICI Securities Limited', 'KFin Technologies Limited', 'PREMIER ENERGIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "450.0",
+      "drhp_value": "1008.0",
+      "note": "source=rhp page=481"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['the original promoter of our Company', 'there has been no change in the control of our']",
+      "drhp_value": "['SURENDER PAL SINGH SALUJA AND CHIRANJEEV SINGH SALUJA']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2026', metric='Revenue', value=222500000000.0, raw='22,250.00'), FinancialRow(period='Fiscal 2026', metric='PAT', value=111250000000.0, raw='11,125.00'), FinancialRow(period='Fiscal 2026', metric='Net Worth', value=111250000000.0, raw='11,125.00')]",
+      "drhp_value": "[FinancialRow(period='June 30, 2024', metric='Revenue', value=165736700000.0, raw='16,573.67'), FinancialRow(period='June 30, 2023', metric='Revenue', value=61102300000.0, raw='6,110.23'), FinancialRow(period='Fiscal 2024', metric='Revenue', value=314379300000.0, raw='31,437.93'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=142853400000.0, raw='14,285.34'), FinancialRow(period='June 30, 2024', metric='EBITDA', value=36973600000.0, raw='3,697.36'), FinancialRow(period='June 30, 2023', metric='EBITDA', value=7666400000.0, raw='766.64'), FinancialRow(period='Fiscal 2024', metric='EBITDA', value=50531800000.0, raw='5,053.18'), FinancialRow(period='Fiscal 2023', metric='EBITDA', value=11288100000.0, raw='1,128.81'), FinancialRow(period='June 30, 2024', metric='PAT', value=19816000000.0, raw='1,981.60'), FinancialRow(period='June 30, 2023', metric='PAT', value=3132900000.0, raw='313.29'), FinancialRow(period='Fiscal 2024', metric='PAT', value=23136000000.0, raw='2,313.60'), FinancialRow(period='Fiscal 2023', metric='PAT', value=-1333600000.0, raw='(133.36)')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "0b9b267dba4f00549d544aaa0e55814e7389fd325cd39ed283dbd21d5e0979ec",
+  "valid": true,
+  "validation_errors": []
+}

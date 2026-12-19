@@ -1,0 +1,514 @@
+{
+  "ipo_id": "hist-2024-7319d9216f",
+  "company_name": "Popular Vehicles and Services Ltd",
+  "slug": "popular-vehicles-and-services-ltd",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/mar-2024/popular-vehicles-and-services-ltd-rhp_82068.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-03-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-03-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-03-15",
+    "source": "rhp",
+    "source_page": 412,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-03-18",
+    "source": "rhp",
+    "source_page": 412,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-03-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 280.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 295.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 50,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 2500000000.0,
+      "raw": "₹250.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 2500000000.0,
+      "raw": "₹250.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "held in dematerialized"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": [
+      {
+        "purpose": "John K. Paul",
+        "amount": null
+      },
+      {
+        "purpose": "Francis K. Paul",
+        "amount": null
+      },
+      {
+        "purpose": "Naveen Philip",
+        "amount": null
+      },
+      {
+        "purpose": "BanyanTree",
+        "amount": null
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "company_about": {
+    "value": "financial condition, results of operations, cash flows, and prospects.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1997,
+    "source": "rhp",
+    "source_page": 229,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Popular Vehicles and Services Limited",
+    "source": "rhp",
+    "source_page": 74,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.icicisecurities.com",
+    "source": "rhp",
+    "source_page": 75,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "report/ until the",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2023",
+        "metric": "Revenue",
+        "value": 148300000.0,
+        "raw": "14.83"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 146000000.0,
+        "raw": "14.60"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 152900000.0,
+        "raw": "15.29"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 148200000.0,
+        "raw": "14.82"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "PAT",
+        "value": 118800000.0,
+        "raw": "11.88"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 119800000.0,
+        "raw": "11.98"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 168500000.0,
+        "raw": "16.85"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 157800000.0,
+        "raw": "15.78"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI Securities Limited",
+      "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "Centrum Capital Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 292.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -18.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 276.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/mar-2024/1709639538642.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_110320241956.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/8. Price Band Ad_110320241956.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE772T01024",
+  "exchange_symbol": "544144",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/mar-2024/popular-vehicles-and-services-ltd-rhp_82068.html",
+      "source_identifier": "popular-vehicles-and-services-ltd-rhp-82068-html",
+      "raw_payload_path": "data/raw/sebi/2024/popular-vehicles-and-services-ltd-rhp-82068-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6488",
+      "source_identifier": "3356",
+      "raw_payload_path": "data/raw/bse/2024/3356.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544144",
+      "raw_payload_path": "data/raw/bse/2024/544144.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "popular-vehicles-and-services-limited",
+      "raw_payload_path": "data/raw/bse/2024/popular-vehicles-and-services-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6488",
+      "source_identifier": "3356",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "normalized_name": "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6488",
+      "source_identifier": "3356",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Centrum Capital Limited",
+      "normalized_name": "Centrum Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010445",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6488",
+      "source_identifier": "3356",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-03-05",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "34.84",
+    "roe": "10.42",
+    "roce": "8.83",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "14.6",
+    "pat_in_cr": "11.98",
+    "pat_margin": "82.05"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "2.0",
+      "drhp_value": "[bse] 295.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "2.0",
+      "drhp_value": "[bse] 295.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['held in dematerialized']",
+      "drhp_value": "['interested in our Company to the extent that they are promoters of our Company', 'to the extent of their']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)', 'Centrum Capital Limited']",
+      "drhp_value": "['ICICI Securities Limited', 'Centrum Capital Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "2.0",
+      "drhp_value": "487.54",
+      "note": "source=rhp page=233"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "d47f083ad0830181a1a8eac9c2ce9305d75882281d2d552cfa06212be68fcf0b",
+  "valid": true,
+  "validation_errors": []
+}

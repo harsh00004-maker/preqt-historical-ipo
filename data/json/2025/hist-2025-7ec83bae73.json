@@ -1,0 +1,493 @@
+{
+  "ipo_id": "hist-2025-7ec83bae73",
+  "company_name": "Stallion India Fluorochemicals Limited",
+  "slug": "stallion-india-fluorochemicals-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6942",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-01-16",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-01-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-01-21",
+    "source": "rhp",
+    "source_page": 328,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-01-22",
+    "source": "rhp",
+    "source_page": 328,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-01-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 85.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 90.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 17858700000.0,
+      "raw": "₹1785.87 Cr"
+    },
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 232500000.0,
+      "raw": "₹23.25 Cr"
+    },
+    "source": "rhp",
+    "source_page": 92,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 337,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "pledged"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": [
+      {
+        "purpose": "Shazad Sheriar Rustomji",
+        "amount": null
+      },
+      {
+        "purpose": "Manisha Shazad Rustomji",
+        "amount": null
+      },
+      {
+        "purpose": "Rohan Shazad Rustomji",
+        "amount": null
+      },
+      {
+        "purpose": "Total (B)",
+        "amount": null
+      },
+      {
+        "purpose": "Total (A+B)",
+        "amount": null
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_about": {
+    "value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2002,
+    "source": "rhp",
+    "source_page": 24,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate Matters” on page 179.",
+    "source": "rhp",
+    "source_page": 73,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.stallionfluorochemicals.com",
+    "source": "rhp",
+    "source_page": 73,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacture of industrial gases",
+    "source": "rhp",
+    "source_page": 218,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 1407315000.0,
+        "raw": "14,073.15"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 2332358000.0,
+        "raw": "23,323.58"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 2255044000.0,
+        "raw": "22,550.44"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "EBITDA",
+        "value": 255376000.0,
+        "raw": "2,553.76"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "EBITDA",
+        "value": 267048000.0,
+        "raw": "2,670.48"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "EBITDA",
+        "value": 155989000.0,
+        "raw": "1,559.89"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 165651000.0,
+        "raw": "1,656.51"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 147883000.0,
+        "raw": "1,478.83"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 97530000.0,
+        "raw": "975.30"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 1345320000.0,
+        "raw": "13,453.20"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 1179639000.0,
+        "raw": "11,796.39"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 707032000.0,
+        "raw": "7,070.32"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Sarthi Capital Advisors Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Sarthi Capital Advisors Private Limited",
+    "source": "rhp",
+    "source_page": 75,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 90.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 120.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 35.99,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 125.99,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/RHP_Stallion_20250114134200.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Price_Band_Advertisement_20250114134200.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0RYC01010",
+  "exchange_symbol": "3798",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6942",
+      "source_identifier": "3798",
+      "raw_payload_path": "data/raw/bse/2025/3798.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544342",
+      "raw_payload_path": "data/raw/bse/2025/544342.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "stallion-india-fluorochemicals-limited",
+      "raw_payload_path": "data/raw/bse/2025/stallion-india-fluorochemicals-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Sarthi Capital Advisors Private Limited",
+      "normalized_name": "Sarthi Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012011",
+      "website": "https://www.sarthi.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6942",
+      "source_identifier": "3798",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "101.46",
+    "roe": "12.54",
+    "roce": "13.96",
+    "merchant_banker_sebi_reg": "INM000012011",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.sarthi.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "sale_type": "fresh_only",
+    "revenue_in_cr": "140.73",
+    "ebitda_in_cr": "25.54",
+    "pat_in_cr": "16.57",
+    "net_worth_in_cr": "134.53",
+    "pat_margin": "11.77"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "90.0",
+      "drhp_value": "51.2",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+      "drhp_value": "Page 32 of 380 7) The supply of our products is subject to periodical fluctuations with a significant portion of our turnover concentrated in the months from February to May Our business exhibits a notable dependency on seasonal patterns, with a significant portion of our turnover concentrated in the months from February to May. This fluctuation is influenced by various factors such as industry demand fluctuations, project timelines and specific market dynamics. The details of turnover for the period from February to May is as follows: e No of Month Sales Value (₹ in lakhs) % of Total Sales From To June 2021 January 2022 8 11,439.59 53.41% February 2022 May 2022 4 9,980.28 46.59% Total for the Period 12 21,419.87 100% June 2022 January 2023 8 11,316.94 52.34% February 2023 May 2023 4 10,305.70 47.66% Total for the Period 12 21,622.64 100% June 2023 January 2024 8 16,396.82 49.69% February 2024 May 2024 4 16,602.51 50.31% Total for the Period 12 32,399.33 100% The heightened turnover during the above mentioned months exposes us to a concentration of revenue, making our financial performance vulnerable to any adverse conditions or disruptions occurring within this period. The concent",
+      "note": "source=rhp page=37"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "6db86e2da3d86dc148c4e020ab167f15e62f7beb8071b5681ae66dc87068f25e",
+  "valid": true,
+  "validation_errors": []
+}

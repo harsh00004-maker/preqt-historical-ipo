@@ -1,0 +1,480 @@
+{
+  "ipo_id": "hist-2025-d16dc27f34",
+  "company_name": "Globe Civil Projects Limited",
+  "slug": "globe-civil-projects-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/globe-civil-projects-limited-rhp_94642.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-06-24",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-06-26",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-06-27",
+    "source": "rhp",
+    "source_page": 518,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-06-30",
+    "source": "rhp",
+    "source_page": 518,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 67.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 71.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000.0,
+      "raw": "₹1.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 31,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Ved Prakash Khurana",
+      "Nipun Khurana",
+      "Vipul Khurana"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2002,
+    "source": "rhp",
+    "source_page": 367,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please see “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 121,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mefcomcap.in",
+    "source": "rhp",
+    "source_page": 122,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information and market data used in this section is derived from",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 33216200000.0,
+        "raw": "3,321.62"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 28570900000.0,
+        "raw": "2,857.09"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 1537800000.0,
+        "raw": "153.78"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 520100000.0,
+        "raw": "52.01"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "MEFCOM CAPITAL MARKETS LIMITED",
+      "Mefcom Capital Markets Limited^5th Floor",
+      "77",
+      "Sanchi Building",
+      "Nehru Place",
+      "New Delhi-110019",
+      "India",
+      "gcpl.ipo@mefcomcap.in",
+      "Akhil Mohod/ Sushant Sonawane"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFIN TECHNOLOGIES LIMITED",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 71.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 91.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 23.72,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 94.72,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2025/1750236077442.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBand_20250619132949.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0V3U01015",
+  "exchange_symbol": "544424",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/globe-civil-projects-limited-rhp_94642.html",
+      "source_identifier": "globe-civil-projects-limited-rhp-94642-html",
+      "raw_payload_path": "data/raw/sebi/2025/globe-civil-projects-limited-rhp-94642-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544424",
+      "raw_payload_path": "data/raw/bse/2025/544424.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "globe-civil-projects-limited",
+      "raw_payload_path": "data/raw/bse/2025/globe-civil-projects-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7127",
+      "source_identifier": "3981",
+      "raw_payload_path": "data/raw/bse/2025/3981.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Mefcom Capital Markets Limited",
+      "normalized_name": "Mefcom Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7127",
+      "source_identifier": "3981",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "MEFCOM CAPITAL MARKETS LIMITED",
+      "normalized_name": "MEFCOM CAPITAL MARKETS LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/globe-civil-projects-limited-rhp_94642.html",
+      "source_identifier": "globe-civil-projects-limited-rhp-94642-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-06-16",
+    "roe": "10.4",
+    "roce": "16.3",
+    "merchant_banker_sebi_reg": "INM000000016",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.mefcomcap.in",
+    "merchant_banker_headquarters": "New Delhi",
+    "revenue_in_cr": "3321.62",
+    "pat_in_cr": "153.78",
+    "pat_margin": "4.63",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "18.96"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['Ved Prakash Khurana', 'Nipun Khurana', 'Vipul Khurana']",
+      "drhp_value": "['not involved in any other venture which is in']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+      "drhp_value": "prospects, reputation and goodwill. Our efforts to protect our intellectual property may not be adequate and",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['MEFCOM CAPITAL MARKETS LIMITED', 'Mefcom Capital Markets Limited^5th Floor', '77', 'Sanchi Building', 'Nehru Place', 'New Delhi-110019', 'India', 'gcpl.ipo@mefcomcap.in', 'Akhil Mohod/ Sushant Sonawane']",
+      "drhp_value": "['MEFCOM CAPITAL MARKETS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information and market data used in this section is derived from",
+      "drhp_value": "EPC and construction sectors",
+      "note": "source=rhp page=175"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Ved Prakash Khurana', 'Nipun Khurana', 'Vipul Khurana']",
+      "drhp_value": "['not involved in any other venture which is in']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+      "drhp_value": "prospects, reputation and goodwill. Our efforts to protect our intellectual property may not be adequate and",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['MEFCOM CAPITAL MARKETS LIMITED', 'Mefcom Capital Markets Limited^5th Floor', '77', 'Sanchi Building', 'Nehru Place', 'New Delhi-110019', 'India', 'gcpl.ipo@mefcomcap.in', 'Akhil Mohod/ Sushant Sonawane']",
+      "drhp_value": "['MEFCOM CAPITAL MARKETS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information and market data used in this section is derived from",
+      "drhp_value": "EPC and construction sectors",
+      "note": "source=rhp page=175"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "8c69a53700565d914428fb266acf7746d31209c56d3187b4d14a51d4a17103f9",
+  "valid": true,
+  "validation_errors": []
+}

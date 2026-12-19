@@ -1,0 +1,486 @@
+{
+  "ipo_id": "hist-2025-ea04a776ff",
+  "company_name": "Vikran Engineering Limited",
+  "slug": "vikran-engineering-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/vikran-engineering-limited-rhp_96174.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2025-08-26",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-08-29",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-09-01",
+    "source": "rhp",
+    "source_page": 442,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-09-02",
+    "source": "rhp",
+    "source_page": 442,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 92.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 97.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 7210000000.0,
+      "raw": "₹721.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 7210000000.0,
+      "raw": "₹721.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 510000000.0,
+      "raw": "₹51.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 450,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Rakesh Ashok Markhedkar",
+      "Avinash Ashok Markhedkar",
+      "Nakul Markhedkar"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "requires significant amount of working capital and to fund our working capital requirements in the ordinary course of business",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": ", see “History and Certain Corporate Matters - Changes in",
+    "source": "rhp",
+    "source_page": 99,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.vikrangroup.com",
+    "source": "rhp",
+    "source_page": 99,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Power",
+    "source": "rhp",
+    "source_page": 210,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 0.0,
+        "raw": "0"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 10000000.0,
+        "raw": "1"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 50000000.0,
+        "raw": "5"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 60000000.0,
+        "raw": "6"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 70000000.0,
+        "raw": "7"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 410000000.0,
+        "raw": "41"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "Pantomath Capital Advisors Private Limited",
+      "Systematix Corporate Services Limited",
+      "Pantomath Capital Advisors Private Limited^Pantomath Nucleus House",
+      "Saki-Vihar Road",
+      "Andheri-East",
+      "Mumbai-400072",
+      "Maharashtra",
+      "India",
+      "vikran.ipo@pantomathgroup.com",
+      "Amit Maheshwari",
+      "Systematix Corporate Services Limited^The Capital",
+      "A-wing",
+      "No. 603–606 6th Floor",
+      "Plot No. C-70 G Block",
+      "Bandra Kurla Complex Bandra (East)",
+      "Mumbai – 400 051",
+      "amitkumar@systematixgroup.in"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 97.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 99.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -1.36,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 95.64,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2025/1755769672947.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/VIKRANRHP_20250822112222.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/BS_20250822112222.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE01R501028",
+  "exchange_symbol": "544496",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/vikran-engineering-limited-rhp_96174.html",
+      "source_identifier": "vikran-engineering-limited-rhp-96174-html",
+      "raw_payload_path": "data/raw/sebi/2025/vikran-engineering-limited-rhp-96174-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544496",
+      "raw_payload_path": "data/raw/bse/2025/544496.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "vikran-engineering-limited",
+      "raw_payload_path": "data/raw/bse/2025/vikran-engineering-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7256",
+      "source_identifier": "4111",
+      "raw_payload_path": "data/raw/bse/2025/4111.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Pantomath Capital Advisors Private Limited",
+      "normalized_name": "Pantomath Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012110",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7256",
+      "source_identifier": "4111",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Pantomath Capital Advisors Private Limited",
+      "normalized_name": "Pantomath Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012110",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/vikran-engineering-limited-rhp_96174.html",
+      "source_identifier": "vikran-engineering-limited-rhp-96174-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Systematix Corporate Services Limited",
+      "normalized_name": "Systematix Corporate Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000004224",
+      "website": "https://www.systematixgroup.in",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/vikran-engineering-limited-rhp_96174.html",
+      "source_identifier": "vikran-engineering-limited-rhp-96174-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-08-19",
+    "roe": "25.69",
+    "roce": "25.69",
+    "merchant_banker_sebi_reg": "INM000012110",
+    "revenue_in_cr": "0.0",
+    "pat_in_cr": "1.0",
+    "net_worth_in_cr": "5.0",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.pantomathgroup.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "pe_ratio": "40.17"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Pantomath Capital Advisors Private Limited', 'Systematix Corporate Services Limited', 'Pantomath Capital Advisors Private Limited^Pantomath Nucleus House', 'Saki-Vihar Road', 'Andheri-East', 'Mumbai-400072', 'Maharashtra', 'India', 'vikran.ipo@pantomathgroup.com', 'Amit Maheshwari', 'Systematix Corporate Services Limited^The Capital', 'A-wing', 'No. 603–606 6th Floor', 'Plot No. C-70 G Block', 'Bandra Kurla Complex Bandra (East)', 'Mumbai – 400 051', 'amitkumar@systematixgroup.in']",
+      "drhp_value": "['Pantomath Capital Advisors Private Limited', 'Systematix Corporate Services Limited', 'VIKRAN ENGINEERING LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Rakesh Ashok Markhedkar', 'Avinash Ashok Markhedkar', 'Nakul Markhedkar']",
+      "drhp_value": "['RAKESH ASHOK MARKHEDKAR', 'AVINASH ASHOK MARKHEDKAR AND NAKUL']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "e8a6ab9db4b0a9d66c808ce111e6cb2e03ac68700d757a023fe372e3a491a5e2",
+  "valid": true,
+  "validation_errors": []
+}

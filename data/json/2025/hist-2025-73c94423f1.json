@@ -1,0 +1,580 @@
+{
+  "ipo_id": "hist-2025-73c94423f1",
+  "company_name": "Billionbrains Garage Ventures Limited RHP",
+  "slug": "billionbrains-garage-ventures-limited-rhp",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/billionbrains-garage-ventures-limited-rhp_97661.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-11-04",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-11-07",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-11-10",
+    "source": "rhp",
+    "source_page": 456,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-11-11",
+    "source": "rhp",
+    "source_page": 456,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-11-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 95.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 100.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10600000000.0,
+      "raw": "₹1060.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 10600000000.0,
+      "raw": "₹1060.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "LALIT KESHRE",
+      "HARSH JAIN",
+      "ISHAN BANSAL AND NEERAJ SINGH"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and generate all of our revenues. Our business performance is inherently linked to the overall health",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2017,
+    "source": "rhp",
+    "source_page": 111,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 100,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 101,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "investment and wealth management industry",
+    "source": "rhp",
+    "source_page": 42,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2025",
+        "metric": "Net Worth",
+        "value": 59954490000.0,
+        "raw": "59,954.49"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Net Worth",
+        "value": 28862800000.0,
+        "raw": "28,862.80"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "Revenue",
+        "value": 9043980000.0,
+        "raw": "9,043.98"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Revenue",
+        "value": 10007940000.0,
+        "raw": "10,007.94"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "PAT",
+        "value": 3783670000.0,
+        "raw": "3,783.67"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "PAT",
+        "value": 3380130000.0,
+        "raw": "3,380.13"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "Total Borrowings",
+        "value": 2724970000.0,
+        "raw": "2,724.97"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Total Borrowings",
+        "value": 1176640000.0,
+        "raw": "1,176.64"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Kotak Mahindra Capital Company Limited",
+      "J.P. Morgan India Private Limited",
+      "Citigroup Global Markets India Private Limited",
+      "Axis Capital Limited",
+      "Motilal Oswal Investment Advisors Limited",
+      "Kotak Mahindra Capital Company Limited^1st Floor",
+      "27 BKC",
+      "Plot No. 27 G’ Block",
+      "Bandra Kurla Complex",
+      "Bandra (East) Mumbai 400 051",
+      "Maharashtra",
+      "India",
+      "groww.ipo@kotak.com",
+      "Ganesh Rane#J.P. Morgan India Private Limited^J.P. Morgan Tower",
+      "Off C.S.T. Road Kalina",
+      "Santacruz (East) Mumbai 400 098",
+      "groww_ipo@jpmorgan.com",
+      "Himanshi Arora/ Rishank Chheda#Citigroup Global Markets India Private Limited^1202",
+      "12th Floor",
+      "First International Financial Center G – Block",
+      "Bandra (East) Mumbai 400 098",
+      "groww.ipo@citi.com",
+      "Jitesh Agarwal#Axis Capital Limited^Axis House",
+      "1st Floor P.B. Marg",
+      "Worli Mumbai 400 025",
+      "groww.ipo@axiscap.in",
+      "Pratik Pednekar#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower Rahimtullah Sayani Road",
+      "Opposite Parel ST Depot",
+      "Prabhadevi Mumbai 400 025 Maharashtra",
+      "groww.ipo@motilaloswal.com",
+      "Kunal Thakkar/ Ronak Shah"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 100.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 114.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 30.94,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 130.94,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2025/1762488907799.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/RHP_20251030183647.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PRICEBAND_20251030183647.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0HOQ01053",
+  "exchange_symbol": "544603",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/billionbrains-garage-ventures-limited-rhp_97661.html",
+      "source_identifier": "billionbrains-garage-ventures-limited-rhp-97661-html",
+      "raw_payload_path": "data/raw/sebi/2025/billionbrains-garage-ventures-limited-rhp-97661-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544603",
+      "raw_payload_path": "data/raw/bse/2025/544603.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "billionbrains-garage-ventures-limited",
+      "raw_payload_path": "data/raw/bse/2025/billionbrains-garage-ventures-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7425",
+      "source_identifier": "4279",
+      "raw_payload_path": "data/raw/bse/2025/4279.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7425",
+      "source_identifier": "4279",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7425",
+      "source_identifier": "4279",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7425",
+      "source_identifier": "4279",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7425",
+      "source_identifier": "4279",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7425",
+      "source_identifier": "4279",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/billionbrains-garage-ventures-limited-rhp_97661.html",
+      "source_identifier": "billionbrains-garage-ventures-limited-rhp-97661-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/billionbrains-garage-ventures-limited-rhp_97661.html",
+      "source_identifier": "billionbrains-garage-ventures-limited-rhp-97661-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/billionbrains-garage-ventures-limited-rhp_97661.html",
+      "source_identifier": "billionbrains-garage-ventures-limited-rhp-97661-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/billionbrains-garage-ventures-limited-rhp_97661.html",
+      "source_identifier": "billionbrains-garage-ventures-limited-rhp-97661-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/billionbrains-garage-ventures-limited-rhp_97661.html",
+      "source_identifier": "billionbrains-garage-ventures-limited-rhp-97661-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-10-29",
+    "pe_ratio": "86.11",
+    "roe": "6.31",
+    "merchant_banker_sebi_reg": "INM000008704",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jpmipl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "5995.45",
+    "revenue_in_cr": "904.4",
+    "pat_in_cr": "378.37",
+    "pat_margin": "41.84"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "e4d6a7b48ea125e0925702d4702665acd8b2d06dc55aefeee9bf82c66f12b7ee",
+  "valid": true,
+  "validation_errors": []
+}

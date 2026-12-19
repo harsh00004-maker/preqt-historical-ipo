@@ -1,0 +1,532 @@
+{
+  "ipo_id": "hist-2025-4a2a50a53e",
+  "company_name": "H M ELECTRO MECH LIMITED",
+  "slug": "h-m-electro-mech-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6951",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-01-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-01-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-01-29",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-01-30",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-01-30",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-01-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 71.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 75.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "DIPAK PADMAKANT PANDYA",
+      "MAHENDRA RAMABHAI PATEL"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Natural disasters (such as typhoons, flooding and earthquakes), epidemics, pandemics such as COVID-19, man-made",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "305, Ashram Avenue, B/H. Kochrab Ashram, Paldi, Anmedabad, Gujarat, 380006, India; Website: www.hmelectromech.com; E-Mail: cs@hmelectromech.com: Telephone No: +91 079 40092538",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.hmelectromech.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "Manufacturing of Electrical and Automation Control Panels",
+    "source": "rhp",
+    "source_page": 252,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2024",
+        "metric": "Revenue",
+        "value": 453959000.0,
+        "raw": "4539.59"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 1170345000.0,
+        "raw": "11703.45"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 1014870000.0,
+        "raw": "10148.70"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 618432000.0,
+        "raw": "6184.32"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "EBITDA",
+        "value": 54582000.0,
+        "raw": "545.82"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 125588000.0,
+        "raw": "1255.88"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 89076000.0,
+        "raw": "890.76"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 34945000.0,
+        "raw": "349.45"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "PAT",
+        "value": 33389000.0,
+        "raw": "333.89"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 81861000.0,
+        "raw": "818.61"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 60115000.0,
+        "raw": "601.15"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 25800000.0,
+        "raw": "258.00"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "BEELINE CAPITAL ADVISORS PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Cameo Corporate Services Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 75.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 81.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 2.04,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 77.04,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID-HM_230120250844.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_230120250844.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0DZD01015",
+  "exchange_symbol": "3807",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6951",
+      "source_identifier": "3807",
+      "raw_payload_path": "data/raw/bse/2025/3807.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "h.m.-electro-mech-limited",
+      "raw_payload_path": "data/raw/bse/2025/h.m.-electro-mech-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "BEELINE CAPITAL ADVISORS PRIVATE LIMITED",
+      "normalized_name": "Beeline Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012917",
+      "website": "https://www.beelinemb.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6951",
+      "source_identifier": "3807",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "pe_ratio": "14.63",
+    "roe": "9.87",
+    "roce": "12.41",
+    "merchant_banker_sebi_reg": "INM000012917",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.beelinemb.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "revenue_in_cr": "117.03",
+    "ebitda_in_cr": "12.56",
+    "pat_in_cr": "8.19",
+    "pat_margin": "6.99",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['DIPAK PADMAKANT PANDYA', 'MAHENDRA RAMABHAI PATEL']",
+      "drhp_value": "['DIPAK PADMAKANT PANDYA', 'MAHENDRA RAMABHAI PATEL', 'VARSHA MAHENDRA PATEL', 'MITA DIPAK PANDYA AND']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['BEELINE CAPITAL ADVISORS PRIVATE LIMITED']",
+      "drhp_value": "['Beeline Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "305, Ashram Avenue, B/H. Kochrab Ashram, Paldi, Anmedabad, Gujarat, 380006, India; Website: www.hmelectromech.com; E-Mail: cs@hmelectromech.com: Telephone No: +91 079 40092538",
+      "drhp_value": "of our Company, please refer to chapter titled",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.hmelectromech.com",
+      "drhp_value": "https://www.hmelectromech.com",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "71.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=54"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "75.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=54"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['DIPAK PADMAKANT PANDYA', 'MAHENDRA RAMABHAI PATEL']",
+      "drhp_value": "['DIPAK PADMAKANT PANDYA', 'MAHENDRA RAMABHAI PATEL', 'VARSHA MAHENDRA PATEL', 'MITA DIPAK PANDYA AND']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['BEELINE CAPITAL ADVISORS PRIVATE LIMITED']",
+      "drhp_value": "['Beeline Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "305, Ashram Avenue, B/H. Kochrab Ashram, Paldi, Anmedabad, Gujarat, 380006, India; Website: www.hmelectromech.com; E-Mail: cs@hmelectromech.com: Telephone No: +91 079 40092538",
+      "drhp_value": "of our Company, please refer to chapter titled",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.hmelectromech.com",
+      "drhp_value": "https://www.hmelectromech.com",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "Manufacturing of Electrical and Automation Control Panels",
+      "drhp_value": "providing services relating to designing",
+      "note": "source=rhp page=41"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "71.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=54"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "75.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=54"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "8f46252c0fc61cfea19316375579e189a5709a706ab8f871164f047f84b35b01",
+  "valid": true,
+  "validation_errors": []
+}

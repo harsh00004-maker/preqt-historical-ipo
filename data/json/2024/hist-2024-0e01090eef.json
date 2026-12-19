@@ -1,0 +1,522 @@
+{
+  "ipo_id": "hist-2024-0e01090eef",
+  "company_name": "EPACK Durable Limited",
+  "slug": "epack-durable-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/epack-durable-limited-rhp_80663.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-01-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-01-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-01-24",
+    "source": "rhp",
+    "source_page": 417,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2024-01-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 218.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 230.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4000000000.0,
+      "raw": "₹400.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 4000000000.0,
+      "raw": "₹400.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "BAJRANG BOTHRA",
+      "LAXMI PAT BOTHRA",
+      "SANJAY SINGHANIA"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": [
+      {
+        "purpose": "Bajrang Bothra",
+        "amount": null
+      },
+      {
+        "purpose": "Laxmi Pat Bothra",
+        "amount": null
+      },
+      {
+        "purpose": "Sanjay Singhania",
+        "amount": null
+      },
+      {
+        "purpose": "Ajay DD Singhania",
+        "amount": null
+      },
+      {
+        "purpose": "Pinky Ajay Singhania",
+        "amount": null
+      },
+      {
+        "purpose": "Preity Singhania",
+        "amount": null
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "company_about": {
+    "value": "is presently concentrated among a few significant customers, the loss of any one of our key customers or a",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2019,
+    "source": "rhp",
+    "source_page": 86,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain",
+    "source": "rhp",
+    "source_page": 86,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.epackdurable.com",
+    "source": "rhp",
+    "source_page": 86,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related terms",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 47831000000.0,
+        "raw": "4,783.10"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Axis Capital Limited",
+      "DAM Capital Advisors Limited",
+      "KFin Technologies Limited",
+      "ICICI Securities Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 87,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 85.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 225.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -22.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 207.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2024/1705485099785.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_170120242004.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Issue Closure Date Advertisement_230120241234.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0G5901015",
+  "exchange_symbol": "544095",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/epack-durable-limited-rhp_80663.html",
+      "source_identifier": "epack-durable-limited-rhp-80663-html",
+      "raw_payload_path": "data/raw/sebi/2024/epack-durable-limited-rhp-80663-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6406",
+      "source_identifier": "3273",
+      "raw_payload_path": "data/raw/bse/2024/3273.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544095",
+      "raw_payload_path": "data/raw/bse/2024/544095.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "epack-durable-limited",
+      "raw_payload_path": "data/raw/bse/2024/epack-durable-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/epack-durable-limited-rhp_80663.html",
+      "source_identifier": "epack-durable-limited-rhp-80663-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/epack-durable-limited-rhp_80663.html",
+      "source_identifier": "epack-durable-limited-rhp-80663-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/epack-durable-limited-rhp_80663.html",
+      "source_identifier": "epack-durable-limited-rhp-80663-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "AXIS CAPITAL LIMITED",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6406",
+      "source_identifier": "3273",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6406",
+      "source_identifier": "3273",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6406",
+      "source_identifier": "3273",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-01-17",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "139.96",
+    "roe": "0.67",
+    "merchant_banker_sebi_reg": "INM000012029",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axiscapital.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "4783.1"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "85.0",
+      "drhp_value": "[bse] 230.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "85.0",
+      "drhp_value": "[bse] 230.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "is presently concentrated among a few significant customers, the loss of any one of our key customers or a",
+      "drhp_value": "if we cannot manage our supply of such components and react quickly to market changes. We believe that",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'DAM Capital Advisors Limited', 'KFin Technologies Limited', 'ICICI Securities Limited']",
+      "drhp_value": "['Axis Capital Limited', 'DAM Capital Advisors Limited', 'KFin Technologies Limited', 'EPACK DURABLE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2024-01-24",
+      "drhp_value": "2024-01-23",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2024-01-30",
+      "drhp_value": "2024-01-29",
+      "note": "source=rhp page=417"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "b21b5ab35ab6d39f2f7a4fd218c3a9ebafabb6c7620b5cc3e07ef696a1a68b98",
+  "valid": true,
+  "validation_errors": []
+}

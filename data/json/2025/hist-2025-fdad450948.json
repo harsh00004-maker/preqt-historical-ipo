@@ -1,0 +1,442 @@
+{
+  "ipo_id": "hist-2025-fdad450948",
+  "company_name": "WAGONS LEARNING LIMITED",
+  "slug": "wagons-learning-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7060",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-05-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-05-05",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-05-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "refund_date": {
+    "value": "2025-05-08",
+    "source": "sebi",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-05-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_date": {
+    "value": "2025-05-09",
+    "source": "sebi",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "price_band_low": {
+    "value": 78.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 82.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 11.99,
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 38.01,
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 11.99,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Uday Jagannath Shetty",
+      "Raviraj Poojary"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "7. The Company has issued Phantom Stocks to its employees. Whenever the Phantom",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "Office No. 302, Tower 2, Montreal Business Center, Pallod Farms, Baner, Pune – 411045, Maharshtra, India. Tel No: +91-8149006055; E-mail: compliance@wagonslearning.com; Website: www.wagonslearning.com; Contact Person: Neeru Saini, Company Secretary & Compliance Officer",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.wagonslearning.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2024",
+        "metric": "Revenue",
+        "value": 33057800000.0,
+        "raw": "3305.78"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 33376800000.0,
+        "raw": "3,337.68"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 16105800000.0,
+        "raw": "1,610.58"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 9791400000.0,
+        "raw": "979.14"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "EBITDA",
+        "value": 8441500000.0,
+        "raw": "844.15"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 8126500000.0,
+        "raw": "812.65"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 1206000000.0,
+        "raw": "120.60"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 256400000.0,
+        "raw": "25.64"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "PAT",
+        "value": 5543900000.0,
+        "raw": "554.39"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 5612100000.0,
+        "raw": "561.21"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 709200000.0,
+        "raw": "70.92"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 93700000.0,
+        "raw": "9.37"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "KHANDWALA SECURITIES LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "CAMEO CORPORATE SERVICESS LIMITED",
+    "source": "sebi",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/PriceBandAd-Wagons_300420251124.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": null,
+  "exchange_symbol": "3915",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7060",
+      "source_identifier": "3915",
+      "raw_payload_path": "data/raw/bse/2025/3915.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "KHANDWALA SECURITIES LIMITED",
+      "normalized_name": "Khandwala Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000001899",
+      "website": "https://www.kslindia.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7060",
+      "source_identifier": "3915",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "pe_ratio": "24.7",
+    "roe": "33.74",
+    "roce": "27.33",
+    "merchant_banker_sebi_reg": "INM000001899",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.kslindia.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "3337.68",
+    "ebitda_in_cr": "812.65",
+    "pat_in_cr": "561.21",
+    "pat_margin": "16.81",
+    "sale_type": "ofs_only"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "fa05bc972577b0cb75826db0be3230f4fa47092c7790902f3823d5c4b048aa53",
+  "valid": true,
+  "validation_errors": []
+}

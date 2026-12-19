@@ -1,0 +1,563 @@
+{
+  "ipo_id": "hist-2025-9060e272f0",
+  "company_name": "PRARUH TECHNOLOGIES LTD",
+  "slug": "praruh-technologies-ltd",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7328",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-09-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-09-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-09-29",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-09-30",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-09-30",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 60.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 63.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000.0,
+      "raw": "₹1.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 249,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Vishal Prakash - Please refer to chapter “Our Management” beginning on page no 148 of this Red Herring Prospectus for details"
+    ],
+    "source": "rhp",
+    "source_page": 166,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "P/E Ratio based on the Basic & Diluted EPS of 86.65 /- for the period ending March 31, 2025 [EBITDA CAGR % EBITDA CAGR indicate our compounded growth of the business |",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2019,
+    "source": "rhp",
+    "source_page": 118,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "A-58, Sector -6, NOIDA, Gautam Budh Nagar, Uttar Pradesh - 201301",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.praruh.in",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "consultancy in the field of information technology",
+    "source": "rhp",
+    "source_page": 178,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2024-25",
+        "metric": "Revenue",
+        "value": 2302980000.0,
+        "raw": "23,029.80"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "Revenue",
+        "value": 1374750000.0,
+        "raw": "13,747.50"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Revenue",
+        "value": 946596000.0,
+        "raw": "9,465.96"
+      },
+      {
+        "period": "FY 2024-25",
+        "metric": "EBITDA",
+        "value": 100959000.0,
+        "raw": "1,009.59"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "EBITDA",
+        "value": 90984000.0,
+        "raw": "909.84"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "EBITDA",
+        "value": 57614000.0,
+        "raw": "576.14"
+      },
+      {
+        "period": "FY 2024-25",
+        "metric": "PAT",
+        "value": 79971000.0,
+        "raw": "799.71"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "PAT",
+        "value": 52995000.0,
+        "raw": "529.95"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "PAT",
+        "value": 30303000.0,
+        "raw": "303.03"
+      },
+      {
+        "period": "FY 2024-25",
+        "metric": "Net Worth",
+        "value": 682532000.0,
+        "raw": "6,825.32"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "Net Worth",
+        "value": 367636000.0,
+        "raw": "3,676.36"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Net Worth",
+        "value": 55322000.0,
+        "raw": "553.22"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Corporate Makers Capital Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MAASHITLA SECURITIES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 63.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 63.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 1.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 64.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_Praruh final_230920252244.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/11. Pre Issue & Price Band Advertisement_20250922145804_230920252244.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum_240920252052.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0TI501017",
+  "exchange_symbol": "4182",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7328",
+      "source_identifier": "4182",
+      "raw_payload_path": "data/raw/bse/2025/4182.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "praruh-technologies-limited",
+      "raw_payload_path": "data/raw/bse/2025/praruh-technologies-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Corporate Makers Capital Limited",
+      "normalized_name": "Corporate Makers Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013095",
+      "website": "https://www.corporatemakers.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7328",
+      "source_identifier": "4182",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000013095",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.corporatemakers.in",
+    "merchant_banker_headquarters": "New Delhi",
+    "revenue_in_cr": "230.3",
+    "ebitda_in_cr": "10.1",
+    "pat_in_cr": "8.0",
+    "net_worth_in_cr": "68.25",
+    "pat_margin": "3.47",
+    "roe": "11.72",
+    "sale_type": "fresh_only",
+    "pe_ratio": "6.65"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "15.0",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "P/E Ratio based on the Basic & Diluted EPS of 86.65 /- for the period ending March 31, 2025 [EBITDA CAGR % EBITDA CAGR indicate our compounded growth of the business |",
+      "drhp_value": "and driving continuous development. With suppliers, we focus on building long-term, transparent relationships that ensure a steady",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Corporate Makers Capital Limited']",
+      "drhp_value": "['CORPORATE MAKERS CAPITAL LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "63.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=63"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "A-58, Sector -6, NOIDA, Gautam Budh Nagar, Uttar Pradesh - 201301",
+      "drhp_value": "of our Company, please refer to the section title “History and",
+      "note": "source=rhp page=53"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.praruh.in",
+      "drhp_value": "https://www.praruh.in",
+      "note": "source=rhp page=53"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "60.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=264"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "63.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=264"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "15.0",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "P/E Ratio based on the Basic & Diluted EPS of 86.65 /- for the period ending March 31, 2025 [EBITDA CAGR % EBITDA CAGR indicate our compounded growth of the business |",
+      "drhp_value": "and driving continuous development. With suppliers, we focus on building long-term, transparent relationships that ensure a steady",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Corporate Makers Capital Limited']",
+      "drhp_value": "['CORPORATE MAKERS CAPITAL LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "63.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=63"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "A-58, Sector -6, NOIDA, Gautam Budh Nagar, Uttar Pradesh - 201301",
+      "drhp_value": "of our Company, please refer to the section title “History and",
+      "note": "source=rhp page=53"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.praruh.in",
+      "drhp_value": "https://www.praruh.in",
+      "note": "source=rhp page=53"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "consultancy in the field of information technology",
+      "drhp_value": "a broad spectrum of services",
+      "note": "source=rhp page=118"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "60.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=264"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "63.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=264"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "dd0a97a439287e558648b7896ea3cded49fe0cb041c07685d1eb7f627529101e",
+  "valid": true,
+  "validation_errors": []
+}

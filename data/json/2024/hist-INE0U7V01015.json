@@ -1,0 +1,431 @@
+{
+  "ipo_id": "hist-INE0U7V01015",
+  "company_name": "C2C Advanced Systems",
+  "slug": "c2c-advanced-systems",
+  "detail_url": "https://www.chittorgarh.com/ipo/c2c-advanced-systems-ipo/1909/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-11-22",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-11-26",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-12-02",
+    "source": "rhp",
+    "source_page": 260,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-12-03",
+    "source": "rhp",
+    "source_page": 260,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-12-03",
+    "source": "rhp",
+    "source_page": 261,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-12-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 280,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 280,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 600,
+    "source": "rhp",
+    "source_page": 7,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 990699999.9999999,
+      "raw": "₹99.07 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 990694000.0,
+      "raw": "₹99.0694 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "lower than the price determined at"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "The following information is qualified in its entirety by, and should be read together with, the detailed financial and",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2000,
+    "source": "rhp",
+    "source_page": 181,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "CORPORATE OFFICE",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.fbil.org.in",
+    "source": "rhp",
+    "source_page": 21,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "delivering bespoke software",
+    "source": "rhp",
+    "source_page": 124,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 41058900000.0,
+        "raw": "4,105.89"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 8048700000.0,
+        "raw": "804.87"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 346900000.0,
+        "raw": "34.69"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 18564500000.0,
+        "raw": "1856.45"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 3862000000.0,
+        "raw": "386.20"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": -2083000000.0,
+        "raw": "(208.30)"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 12276900000.0,
+        "raw": "1227.69"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 2875200000.0,
+        "raw": "287.52"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": -2382100000.0,
+        "raw": "(238.21)"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 76458300000.0,
+        "raw": "7,645.83"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 2521400000.0,
+        "raw": "252.14"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": -1365700000.0,
+        "raw": "(136.57)"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Mark Corporate"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 226.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/C2CAdvancedSystemsLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0U7V01015",
+  "exchange_symbol": "C2C",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/c2c-advanced-systems-ipo/1909/",
+      "source_identifier": "ch-INE0U7V01015",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0U7V01015.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Mark Corporate",
+      "normalized_name": "Mark Corporate",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/c2c-advanced-systems-ipo/1909/",
+      "source_identifier": "ch-INE0U7V01015",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "214.0",
+    "roce": "50.0",
+    "revenue_in_cr": "4105.89",
+    "ebitda_in_cr": "1856.45",
+    "pat_in_cr": "1227.69",
+    "net_worth_in_cr": "7645.83",
+    "pat_margin": "29.9",
+    "roe": "16.06"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "72b850bc12c73dc69bfc251cca6e49ce09baf5f611eb574087f8fd1078fa029a",
+  "valid": true,
+  "validation_errors": []
+}

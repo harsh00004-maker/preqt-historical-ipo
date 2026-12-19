@@ -1,0 +1,406 @@
+{
+  "ipo_id": "hist-2025-19158b1062",
+  "company_name": "MAHAMAYA LIFESCIENCES LIMITED",
+  "slug": "mahamaya-lifesciences-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7436",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-11-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-11-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-11-14",
+    "source": "rhp",
+    "source_page": 310,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-11-17",
+    "source": "rhp",
+    "source_page": 310,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-11-17",
+    "source": "rhp",
+    "source_page": 310,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-11-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 108.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 114.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000.0,
+      "raw": "₹1.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 25,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table below:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations and financial position and temper our corporate governance.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2017,
+    "source": "rhp",
+    "source_page": 160,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "CORPORATE OFFICE",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mahamayalifesciences.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "the manufacturing of pesticide formulations",
+    "source": "rhp",
+    "source_page": 25,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 83007200000.0,
+        "raw": "8,300.72"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 53497000000.0,
+        "raw": "5,349.70"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Oneview Corporate Advisors Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "NAME AND LOGO CONTACT PERSON TELEPHONE AND EMAIL KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 114.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 116.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 116.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum to RHP_101120252010.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_101120250951.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0U9D01019",
+  "exchange_symbol": "4290",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7436",
+      "source_identifier": "4290",
+      "raw_payload_path": "data/raw/bse/2025/4290.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "mahamaya-lifesciences-limited",
+      "raw_payload_path": "data/raw/bse/2025/mahamaya-lifesciences-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Oneview Corporate Advisors Private Limited",
+      "normalized_name": "Oneview Corporate Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011930",
+      "website": "https://www.oneviewadvisors.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7436",
+      "source_identifier": "4290",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "7.97",
+    "roce": "7.3",
+    "merchant_banker_sebi_reg": "INM000011930",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.oneviewadvisors.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "8300.72",
+    "net_worth_in_cr": "5349.7",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "1.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "operations and financial position and temper our corporate governance.",
+      "drhp_value": "Some of the information in this section including information with respect to our plans and strategies contains forward-looking",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Oneview Corporate Advisors Private Limited']",
+      "drhp_value": "['Oneview Corporate Advisors Pvt. Ltd.', 'KFin Technologies Limited', 'MAHAMAYA LIFESCIENCES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2025', metric='Revenue', value=83007200000.0, raw='8,300.72'), FinancialRow(period='March 31, 2025', metric='Net Worth', value=53497000000.0, raw='5,349.70')]",
+      "drhp_value": "[FinancialRow(period='June 30, 2025', metric='Revenue', value=84039000000.0, raw='8,403.90'), FinancialRow(period='March 31, 2025', metric='Revenue', value=267173100000.0, raw='26,717.31'), FinancialRow(period='March 31, 2024', metric='Revenue', value=162827500000.0, raw='16,282.75'), FinancialRow(period='March 31, 2023', metric='Revenue', value=137399100000.0, raw='13,739.91'), FinancialRow(period='June 30, 2025', metric='EBITDA', value=8036400000.0, raw='803.64'), FinancialRow(period='March 31, 2025', metric='EBITDA', value=24644400000.0, raw='2,464.44'), FinancialRow(period='March 31, 2024', metric='EBITDA', value=13358400000.0, raw='1,335.84'), FinancialRow(period='March 31, 2023', metric='EBITDA', value=8913700000.0, raw='891.37'), FinancialRow(period='June 30, 2025', metric='PAT', value=4103800000.0, raw='410.38'), FinancialRow(period='March 31, 2025', metric='PAT', value=12943100000.0, raw='1,294.31'), FinancialRow(period='March 31, 2024', metric='PAT', value=5218600000.0, raw='521.86'), FinancialRow(period='March 31, 2023', metric='PAT', value=3750600000.0, raw='375.06')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "febf5d2855da89ba07ef17cae14d4315ecc1fa86508d24ad24e35601b27a255f",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,450 @@
+{
+  "ipo_id": "hist-2024-7ff269520e",
+  "company_name": "Manba Finance Limited",
+  "slug": "manba-finance-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2024/manba-finance-limited-rhp_86780.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-09-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-26",
+    "source": "rhp",
+    "source_page": 410,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-09-27",
+    "source": "rhp",
+    "source_page": 410,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 114.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 120.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 125,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1055900000.0,
+      "raw": "₹105.59 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": 418,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 418,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set out below:"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "objectives as well as harm our business, results of operations and financial condition.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2005,
+    "source": "rhp",
+    "source_page": 273,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and Corporate Office is located, each with wide circulation, at least",
+    "source": "rhp",
+    "source_page": 95,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.manbafinance.com",
+    "source": "rhp",
+    "source_page": 89,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "local market",
+    "source": "rhp",
+    "source_page": 41,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 1915861000.0,
+        "raw": "19,158.61"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 1333164000.0,
+        "raw": "13,331.64"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 1065906000.0,
+        "raw": "10,659.06"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 314197000.0,
+        "raw": "3,141.97"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 165801000.0,
+        "raw": "1,658.01"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 97402000.0,
+        "raw": "974.02"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Hem Securities Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 120.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 150.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 37.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 157.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2024/1726725137217.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/MANBA FINANCE LIMITED - RHP & GID_190920241706.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBand_20240918161701.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE939X01013",
+  "exchange_symbol": "544262",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2024/manba-finance-limited-rhp_86780.html",
+      "source_identifier": "manba-finance-limited-rhp-86780-html",
+      "raw_payload_path": "data/raw/sebi/2024/manba-finance-limited-rhp-86780-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6780",
+      "source_identifier": "3637",
+      "raw_payload_path": "data/raw/bse/2024/3637.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544262",
+      "raw_payload_path": "data/raw/bse/2024/544262.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "manba-finance-limited",
+      "raw_payload_path": "data/raw/bse/2024/manba-finance-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Hem Securities Limited",
+      "normalized_name": "Hem Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010981",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2024/manba-finance-limited-rhp_86780.html",
+      "source_identifier": "manba-finance-limited-rhp-86780-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HEM SECURITIES LIMITED",
+      "normalized_name": "Hem Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010981",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6780",
+      "source_identifier": "3637",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-09-16",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "18.13",
+    "roe": "17.0",
+    "roce": "3.95",
+    "merchant_banker_sebi_reg": "INM000010981",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.hemsecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "191.59",
+    "pat_in_cr": "31.42",
+    "pat_margin": "16.4"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['set out below:']",
+      "drhp_value": "['complemented by a professional Senior Management']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "objectives as well as harm our business, results of operations and financial condition.",
+      "drhp_value": "To obtain a complete understanding of our Company and its business, prospective investors should read this",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "d9d7e4611c50c5e7cf4ede6933dda3aebfe408f2c61fb8eed8ea69df0063af1c",
+  "valid": true,
+  "validation_errors": []
+}

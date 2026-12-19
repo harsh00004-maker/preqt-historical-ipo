@@ -1,0 +1,463 @@
+{
+  "ipo_id": "hist-INE0TFB01017",
+  "company_name": "Avi Ansh Textile",
+  "slug": "avi-ansh-textile",
+  "detail_url": "https://www.chittorgarh.com/ipo/avi-ansh-textile-ipo/1863/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-09-20",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-24",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-25",
+    "source": "rhp",
+    "source_page": 237,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-09-26",
+    "source": "rhp",
+    "source_page": 237,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-26",
+    "source": "rhp",
+    "source_page": 237,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 42,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 259899999.99999997,
+      "raw": "₹25.99 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 13144000.0,
+      "raw": "₹1.3144 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Anil Kumar Jain",
+      "Geeta Jain",
+      "Avi Jain",
+      "G A Alloys Private Limited",
+      "S J Metals Private Limited",
+      "A K Jain"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "– Our Manufacturing capabilities” on page 113.",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2008,
+    "source": "rhp",
+    "source_page": 157,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "402, 4th floor, Aggarwal Cyber Plaza-1 Netaji Subhash Place, Pitampura, North West,",
+    "source": "rhp",
+    "source_page": 48,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 48,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "domestic as well as global market",
+    "source": "rhp",
+    "source_page": 113,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 158722000.0,
+        "raw": "1,587.22"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 125674000.0,
+        "raw": "1,256.74"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 122962000.0,
+        "raw": "1,229.62"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 107634000.0,
+        "raw": "1,076.34"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 1421465000.0,
+        "raw": "14,214.65"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 1214957000.0,
+        "raw": "12,149.57"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 1201676000.0,
+        "raw": "12,016.76"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 726430000.0,
+        "raw": "7,264.30"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 33135000.0,
+        "raw": "331.35"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 2874000.0,
+        "raw": "28.74"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 15555000.0,
+        "raw": "155.55"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 6820000.0,
+        "raw": "68.20"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 448121000.0,
+        "raw": "4,481.21"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 319346000.0,
+        "raw": "3,193.46"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 265987000.0,
+        "raw": "2,659.87"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 337546000.0,
+        "raw": "3,375.46"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "3Dimension Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Skyline Financial Services Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 62.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/AviAnshTextileLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0TFB01017",
+  "exchange_symbol": "AVIANSH",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/avi-ansh-textile-ipo/1863/",
+      "source_identifier": "ch-INE0TFB01017",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0TFB01017.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "3Dimension Capital",
+      "normalized_name": "3Dimension Capital",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/avi-ansh-textile-ipo/1863/",
+      "source_identifier": "ch-INE0TFB01017",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "62.0",
+    "roe": "20.88",
+    "roce": "15.88",
+    "merchant_banker_sebi_reg": "INM000012528",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.3dcsl.com",
+    "merchant_banker_headquarters": "New Delhi",
+    "net_worth_in_cr": "15.87",
+    "revenue_in_cr": "142.15",
+    "pat_in_cr": "3.31",
+    "pat_margin": "2.33"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "c1f3c28e3ea8322f629c25a5c461803d08fae3c3cc20f0f75cd90a630b37b765",
+  "valid": true,
+  "validation_errors": []
+}

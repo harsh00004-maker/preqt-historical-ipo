@@ -1,0 +1,387 @@
+{
+  "ipo_id": "hist-2024-c81dc0e93c",
+  "company_name": "SATTRIX INFORMATION SECURITY LIMITED",
+  "slug": "sattrix-information-security-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6593",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-06-05",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-06-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-06-10",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "refund_date": {
+    "value": "2024-06-11",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-06-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_date": {
+    "value": "2024-06-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 121.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 217800000.0,
+      "raw": "₹21.78 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "lower than the Issue price"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "This chapter should be read in conjunction with, and is qualified in its entirety by, the more detailed information",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "Address: 28 Damubhai Colony Bhattha Paldi, Ahmedabad, Gujarat, India,",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.sattrix.com",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing technological",
+    "source": "rhp",
+    "source_page": 36,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "lead_managers": {
+    "value": [
+      "ISK Advisors Private Ltd"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SATTRIX INFORMATION SECURITY LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": "SME Platform of BSE Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_price_final": {
+    "value": 121.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 150.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 36.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 157.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Sattrix Information Security Limited_030620241532.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0QUV01010",
+  "exchange_symbol": "544189",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6593",
+      "source_identifier": "3457",
+      "raw_payload_path": "data/raw/bse/2024/3457.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "sattrix-information-security-limited",
+      "raw_payload_path": "data/raw/bse/2024/sattrix-information-security-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ISK Advisors Private Ltd",
+      "normalized_name": "ISK Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012625",
+      "website": "https://www.iskadvisors.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6593",
+      "source_identifier": "3457",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "121.0",
+    "roe": "18.99",
+    "roce": "20.93",
+    "merchant_banker_sebi_reg": "INM000012625",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.iskadvisors.com",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2024-06-07",
+      "drhp_value": "2024-06-05",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['lower than the Issue price']",
+      "drhp_value": "['set forth in']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "This chapter should be read in conjunction with, and is qualified in its entirety by, the more detailed information",
+      "drhp_value": "21 SECTION III- RISK FACTORS An investment in Equity Shares involves a high degree of financial risk. You should carefully consider all information in this Prospectus, including the risks described below, before making an investment in our Equity Shares. The risk factors set forth below do not purport to be complete or comprehensive in terms of all the risk factors that may arise in connection with our business or any decision to purchase, own or dispose of the Equity Shares. This section addresses general risks associated with the industry in which we operate and specific risks associated with our Company. Any of the following risks, as well as the other risks and uncertainties discussed in this Prospectus, could have a material adverse effect on our business and could cause the trading price of our Equity Shares to decline and you may lose all or part of your investment. In addition, the risks set out in this Prospectus are not exhaustive. Additional risks and uncertainties, whether known or unknown, may in the future have material adverse effect on our business, financial condition and results of operations, or which we currently deem immaterial, may arise or become material in ",
+      "note": "source=rhp page=24"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "fd720d60b53d49d216264edbc680686dcc69b7916d50d2928372568c71a51f73",
+  "valid": true,
+  "validation_errors": []
+}

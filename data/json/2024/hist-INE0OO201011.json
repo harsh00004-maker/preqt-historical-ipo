@@ -1,0 +1,422 @@
+{
+  "ipo_id": "hist-INE0OO201011",
+  "company_name": "WOL 3D India",
+  "slug": "wol-3d-india",
+  "detail_url": "https://www.chittorgarh.com/ipo/wol-3d-ipo/1859/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-09-23",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-25",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-26",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-09-26",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-27",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-30",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 270,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 270,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 255600000.0,
+      "raw": "₹25.56 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Rahul Virendra Chandalia",
+      "Saloni Rahul Chandalia",
+      "Pradeep Shripal Jain",
+      "Swati Pradeep Jain"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "83 2. Funding to meet working capital requirements Our business requires working capital majorly for investment in trade receivables, inventories and payment to trade payables and funding day to day operations. Our Company proposes to utilize ₹ 1,450.00 lakhs of the Net Proceeds in Fiscal 2025 towards our Company’s working capital requirements. The balance portion of our Company working capital requirement shall be met from the working capital facilities availed and internal accruals. Details of Estimation of Working Capital requirement are as follows: (Rs. In Lakhs) S. No. Particulars Actual (Restated) March 31, 2022 March 31, 2023 March 31, 2024 March 31, 2025 I Current Assets Inventories 613.23 681.63 1,680.65 2,679.50 Trade receivables 187.83 449.15 400.95 1,471.84 Short term loans and Advances 42.28 118.94 135.27 377.39 Other Current Assets 10.94 18.05 44.48 150.96 Total (A) 854.28 1,267.77 2,261.34 4,679.69 II Current Liabilities Trade payables 71.79 - 509.88 470.99 Other Current Liabilities 85.67 118.39 166.96 226.44 Short Term Provisions 7.21 23.26 137.97 264.18 Total (B) 164.67 141.65 814.81 961.60 III Total Working Capital Gap (A-B) 689.61 1,126.12 1446.54 3,718.09 IV Fun",
+    "source": "rhp",
+    "source_page": 86,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1988,
+    "source": "rhp",
+    "source_page": 175,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Wol 3D India Limited",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "www.wol3d.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing 3D Printing solutions which attracts tax liability such as Goods",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 56680000.0,
+        "raw": "566.80"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 32625000.0,
+        "raw": "326.25"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 237132000.0,
+        "raw": "2,371.32"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 203703000.0,
+        "raw": "2,037.03"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 24056000.0,
+        "raw": "240.56"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 8442000.0,
+        "raw": "84.42"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 67898000.0,
+        "raw": "678.98"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 50978000.0,
+        "raw": "509.78"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Hem Securities"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Statutory Auditor Bigshare Services Private Limited",
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 150.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://hemadmin.hemsecurities.com/images/Files/InvestmentBanking/1299.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0OO201011",
+  "exchange_symbol": "WOL3D",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/wol-3d-ipo/1859/",
+      "source_identifier": "ch-INE0OO201011",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0OO201011.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Hem Securities",
+      "normalized_name": "Hem Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010981",
+      "website": "https://www.hemsecurities.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/wol-3d-ipo/1859/",
+      "source_identifier": "ch-INE0OO201011",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "roe": "47.43",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000010981",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.hemsecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "5.67",
+    "revenue_in_cr": "23.71",
+    "pat_in_cr": "2.41",
+    "pat_margin": "10.14"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_SME']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=255600000.0 raw='₹25.56 Cr'",
+      "drhp_value": "amount=6452000000.0 raw='₹645.2 Cr'",
+      "note": "source=rhp page=230"
+    }
+  ],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "6fd22d391a9dc66f2204d4c69df7de857e4cbc769560a3643795b5635092851d",
+  "valid": true,
+  "validation_errors": []
+}

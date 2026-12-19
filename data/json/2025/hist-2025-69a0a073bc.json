@@ -1,0 +1,431 @@
+{
+  "ipo_id": "hist-2025-69a0a073bc",
+  "company_name": "MANOJ JEWELLERS LIMITED",
+  "slug": "manoj-jewellers-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7062",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-05-05",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-05-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-05-08",
+    "source": "rhp",
+    "source_page": 217,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-05-09",
+    "source": "rhp",
+    "source_page": 217,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-05-09",
+    "source": "rhp",
+    "source_page": 217,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-05-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 54.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 162000000.0,
+      "raw": "₹16.2 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 162000000.0,
+      "raw": "₹16.2 Cr"
+    },
+    "source": "rhp",
+    "source_page": 74,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "also the director of the Company"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 93.45,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "28 SECTION III – RISK FACTORS An investment in Equity Shares involves a high degree of financial risk. Investors should carefully consider all information in this Prospectus, including the risks described below, before making an investment in our Equity Shares. If any of the following risks, or other risks that are not currently known or are now deemed immaterial, actually occur, our business, results of operations, cash flows and financial condition could suffer, the price of the Equity Shares could decline, and you may lose all or part of your investment. In making an investment decision, prospective investors must rely on their own examination of us and the terms of the Issue including the merits and risks involved. Investors should consult their tax, financial and legal advisors about particular consequences to them of an investment in the Issue. The risk factors set forth below do not purport to be complete or comprehensive in terms of all the risk factors that may arise in connection with our business or any decision to purchase, own or dispose of the Equity Shares. This section addresses general risks associated with the industry in which we operate and specific risks associ",
+    "source": "rhp",
+    "source_page": 28,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "AND SHOW ROOM ONE OF OUR COMPANY",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.manojjewellerslimited.com",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31 , 2024",
+        "metric": "Net Worth",
+        "value": 135654000.0,
+        "raw": "1,356.54"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "Net Worth",
+        "value": 97988000.0,
+        "raw": "979.88"
+      },
+      {
+        "period": "December 31 , 2024",
+        "metric": "Revenue",
+        "value": 429720000.0,
+        "raw": "4,297.20"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "Revenue",
+        "value": 433842000.0,
+        "raw": "4338.42"
+      },
+      {
+        "period": "December 31 , 2024",
+        "metric": "PAT",
+        "value": 37666000.0,
+        "raw": "376.66"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "PAT",
+        "value": 32413000.0,
+        "raw": "324.13"
+      },
+      {
+        "period": "December 31 , 2024",
+        "metric": "Total Borrowings",
+        "value": 188211000.0,
+        "raw": "1882.11"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "Total Borrowings",
+        "value": 153840000.0,
+        "raw": "1538.40"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Jawa Capital Services Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Skyline Financial Services Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 54.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 53.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -0.23,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 53.77,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Prospectus & GID_300420251642.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0MV001018",
+  "exchange_symbol": "3917",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7062",
+      "source_identifier": "3917",
+      "raw_payload_path": "data/raw/bse/2025/3917.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "manoj-jewellers-limited",
+      "raw_payload_path": "data/raw/bse/2025/manoj-jewellers-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Jawa Capital Services Private Limited",
+      "normalized_name": "Jawa Capital Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012777",
+      "website": "https://www.manojjewellerslimited.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7062",
+      "source_identifier": "3917",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "51.73",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012777",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.manojjewellerslimited.com",
+    "merchant_banker_headquarters": "Delhi",
+    "net_worth_in_cr": "9.8",
+    "revenue_in_cr": "43.38",
+    "pat_in_cr": "3.24",
+    "pat_margin": "7.47",
+    "roe": "33.08",
+    "sale_type": "fresh_only"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "e0ad2ab797ef7d7cf1996c2a7c7c118932ee8e1c7b696f0715bb68e8d0d3ebdb",
+  "valid": true,
+  "validation_errors": []
+}

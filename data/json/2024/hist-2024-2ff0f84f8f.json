@@ -1,0 +1,502 @@
+{
+  "ipo_id": "hist-2024-2ff0f84f8f",
+  "company_name": "QUALITEK LABS LIMITED",
+  "slug": "qualitek-labs-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6407",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-01-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-01-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-01-23",
+    "source": "rhp",
+    "source_page": 317,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-01-24",
+    "source": "rhp",
+    "source_page": 317,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-01-24",
+    "source": "rhp",
+    "source_page": 317,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-01-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 100.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 196400000.0,
+      "raw": "₹19.64 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Alok Kumar Agarwal",
+      "Antaryami Nayak",
+      "Kamal Grover",
+      "TIC Services Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 100.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategies effectively. Even though we have successfully executed our business strategies in",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "at Office No. D-153",
+    "source": "rhp",
+    "source_page": 13,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "industry": {
+    "value": "provides testing",
+    "source": "rhp",
+    "source_page": 25,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2023",
+        "metric": "Net Worth",
+        "value": 118746000.0,
+        "raw": "1187.46"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 98652000.0,
+        "raw": "986.52"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 18961000.0,
+        "raw": "189.61"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": -2296000.0,
+        "raw": "(22.96)"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Revenue",
+        "value": 124892000.0,
+        "raw": "1248.92"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 191366000.0,
+        "raw": "1,913.66"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 119657000.0,
+        "raw": "1,196.57"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 63549000.0,
+        "raw": "635.49"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "PAT",
+        "value": 20093000.0,
+        "raw": "200.93"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 29691000.0,
+        "raw": "296.91"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 11357000.0,
+        "raw": "113.57"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 4611000.0,
+        "raw": "46.11"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Total Borrowings",
+        "value": 249959000.0,
+        "raw": "2499.59"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 234467000.0,
+        "raw": "2344.67"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 172868000.0,
+        "raw": "1728.68"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 112182000.0,
+        "raw": "1121.82"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Oneview Corporate Advisors Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Skyline Financial Services Pvt. Ltd",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 100.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 190.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 99.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 199.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_170120241741.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Issue Closure Ad_230120241243.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0Q1R01012",
+  "exchange_symbol": "544091",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6407",
+      "source_identifier": "3274",
+      "raw_payload_path": "data/raw/bse/2024/3274.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "qualitek-labs-limited",
+      "raw_payload_path": "data/raw/bse/2024/qualitek-labs-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Oneview Corporate Advisors Private Limited",
+      "normalized_name": "Oneview Corporate Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6407",
+      "source_identifier": "3274",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "100.0",
+    "roe": "16.92",
+    "net_worth_in_cr": "9.87",
+    "revenue_in_cr": "19.14",
+    "pat_in_cr": "2.97",
+    "pat_margin": "15.52"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=196400000.0 raw='₹19.64 Cr'",
+      "drhp_value": "amount=196440000.0 raw='₹19.644 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Oneview Corporate Advisors Private Limited']",
+      "drhp_value": "['ONEVIEW CORPORATE ADVISORS PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2024-01-23",
+      "drhp_value": "2024-01-22",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2024-01-29",
+      "drhp_value": "2024-01-25",
+      "note": "source=rhp page=317"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "strategies effectively. Even though we have successfully executed our business strategies in",
+      "drhp_value": "50 the terms of such contracts, at a price and manner as prescribed by SEBI. Additionally, the requirement on Promoters to provide an exit opportunity to such dissenting shareholders may deter the Promoters from agreeing to the variation of the proposed utilization of the Net Proceeds, even if such variation is in our interest. This may restrict our ability to respond to any change in our business or financial condition by re-deploying the unutilized portion of the Net Proceeds, if any, or varying the terms of any contract, which may adversely affect our business and results of operations. Various risks and uncertainties, including those set forth in this section “Risk Factors”, may limit or delay our efforts to use the Net Proceeds to achieve profitable growth in our business. For details see, “Objects of the Issue” on page 100. The fund requirement and deployment are based on internal management estimates and have not been appraised by any bank or financial institution. Accordingly, within the parameters as mentioned in the chapter titled ‘Objects of the Issue’ beginning on page 100 of this Prospectus, the management will have significant flexibility in applying the proceeds rece",
+      "note": "source=rhp page=53"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "2d0e6be2db7b15fd8e80ff6c324f86d22bdee11c6ece47db649bb0a78032141d",
+  "valid": true,
+  "validation_errors": []
+}

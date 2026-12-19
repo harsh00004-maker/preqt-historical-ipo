@@ -1,0 +1,477 @@
+{
+  "ipo_id": "hist-2024-628a18a011",
+  "company_name": "KRN Heat Exchanger and Refrigeration Limited",
+  "slug": "krn-heat-exchanger-and-refrigeration-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2024/krn-heat-exchanger-and-refrigeration-limited-rhp_86708.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-09-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-30",
+    "source": "rhp",
+    "source_page": 404,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2021-03-31",
+    "source": "rhp",
+    "source_page": 431,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-10-01",
+    "source": "rhp",
+    "source_page": 405,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-10-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 209.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 220.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 95399999.99999999,
+      "raw": "₹9.54 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "held in dematerialized form"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following discussion, including information with respect to our plans",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2023,
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see the chapter",
+    "source": "rhp",
+    "source_page": 99,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "www.krnheatexchanger.com",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "related information contained in this section is derived from the D&B Report tit",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 1316471000.0,
+        "raw": "13,164.71"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 595701000.0,
+        "raw": "5957.01"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 255315000.0,
+        "raw": "2553.15"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 3082831000.0,
+        "raw": "30,828.31"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 2474808000.0,
+        "raw": "24,748.08"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 1561146000.0,
+        "raw": "15,611.46"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 390686000.0,
+        "raw": "3,906.86"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 323135000.0,
+        "raw": "3,231.35"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 105904000.0,
+        "raw": "1,059.04"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "HOLANI CONSULTANTS PRIVATE LIMITED"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 220.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 470.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 258.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 478.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2024/1726469612929.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/RHP_KRN_20240923120729.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBand_20240923120729.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Corrigendum_20240923120729.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0Q3J01015",
+  "exchange_symbol": "544263",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2024/krn-heat-exchanger-and-refrigeration-limited-rhp_86708.html",
+      "source_identifier": "krn-heat-exchanger-and-refrigeration-limited-rhp-86708-html",
+      "raw_payload_path": "data/raw/sebi/2024/krn-heat-exchanger-and-refrigeration-limited-rhp-86708-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6786",
+      "source_identifier": "3641",
+      "raw_payload_path": "data/raw/bse/2024/3641.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544263",
+      "raw_payload_path": "data/raw/bse/2024/544263.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "krn-heat-exchanger-and-refrigeration-limited",
+      "raw_payload_path": "data/raw/bse/2024/krn-heat-exchanger-and-refrigeration-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "HOLANI CONSULTANTS PRIVATE LIMITED",
+      "normalized_name": "Holani Consultants Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012467",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2024/krn-heat-exchanger-and-refrigeration-limited-rhp_86708.html",
+      "source_identifier": "krn-heat-exchanger-and-refrigeration-limited-rhp-86708-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Holani Consultants Private Limited",
+      "normalized_name": "Holani Consultants Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012467",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6786",
+      "source_identifier": "3641",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-09-16",
+    "sale_type": "fresh_and_ofs",
+    "roe": "39.83",
+    "roce": "31.21",
+    "merchant_banker_sebi_reg": "INM000012467",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.holaniconsultants.co.in",
+    "net_worth_in_cr": "131.65",
+    "revenue_in_cr": "308.28",
+    "pat_in_cr": "39.07",
+    "pat_margin": "12.67"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "220.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=95399999.99999999 raw='₹9.54 Cr'",
+      "drhp_value": "amount=95400000.0 raw='₹9.54 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['held in dematerialized form']",
+      "drhp_value": "['pledged']",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "357a8d5020ce16a9f7e0f7fc418f909ae482a06255b3e0f18f103f81ca5912ae",
+  "valid": true,
+  "validation_errors": []
+}

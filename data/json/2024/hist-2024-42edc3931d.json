@@ -1,0 +1,511 @@
+{
+  "ipo_id": "hist-2024-42edc3931d",
+  "company_name": "Bharti Hexacom Limited",
+  "slug": "bharti-hexacom-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/mar-2024/bharti-hexacom-limited-rhp_82540.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-04-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-04-05",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-04-08",
+    "source": "rhp",
+    "source_page": 439,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-04-10",
+    "source": "rhp",
+    "source_page": 439,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-04-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 542.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 570.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 26,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4737000000.0,
+      "raw": "₹473.7 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Bharti Airtel Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "To obtain a complete understanding of our Company, prospective investors should read this section in conjunction",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1995,
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and Corporate Office of our Company is located at Bharti Crescent, 1, Nelson Mandela",
+    "source": "rhp",
+    "source_page": 85,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.sbicaps.com",
+    "source": "rhp",
+    "source_page": 86,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "wide ARPU as a result of factors such as regulatory intervention or competition",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": null,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "SBI Capital Markets Limited",
+      "Axis Capital Limited",
+      "IIFL Securities Limited",
+      "Kfin Technologies Limited",
+      "BOB Capital Markets Limited",
+      "ICICI Securities Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 88,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 570.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 755.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 243.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 813.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/mar-2024/1711455735825.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Bharti Hexacom Limited_020420241141.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Bharti PriceBand Ad_R_29_020420241141.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE343G01021",
+  "exchange_symbol": "544162",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/mar-2024/bharti-hexacom-limited-rhp_82540.html",
+      "source_identifier": "bharti-hexacom-limited-rhp-82540-html",
+      "raw_payload_path": "data/raw/sebi/2024/bharti-hexacom-limited-rhp-82540-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6512",
+      "source_identifier": "3382",
+      "raw_payload_path": "data/raw/bse/2024/3382.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544162",
+      "raw_payload_path": "data/raw/bse/2024/544162.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "bharti-hexacom-limited",
+      "raw_payload_path": "data/raw/bse/2024/bharti-hexacom-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/mar-2024/bharti-hexacom-limited-rhp_82540.html",
+      "source_identifier": "bharti-hexacom-limited-rhp-82540-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/mar-2024/bharti-hexacom-limited-rhp_82540.html",
+      "source_identifier": "bharti-hexacom-limited-rhp-82540-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Securities Limited",
+      "normalized_name": "IIFL Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/mar-2024/bharti-hexacom-limited-rhp_82540.html",
+      "source_identifier": "bharti-hexacom-limited-rhp-82540-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kfin Technologies Limited",
+      "normalized_name": "Kfin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/mar-2024/bharti-hexacom-limited-rhp_82540.html",
+      "source_identifier": "bharti-hexacom-limited-rhp-82540-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6512",
+      "source_identifier": "3382",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "AXIS CAPITAL LIMITED",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6512",
+      "source_identifier": "3382",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BOB Capital Markets Limited",
+      "normalized_name": "BOB Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6512",
+      "source_identifier": "3382",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6512",
+      "source_identifier": "3382",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Securities Limited",
+      "normalized_name": "IIFL Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6512",
+      "source_identifier": "3382",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-03-22",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "82.16",
+    "roe": "13.0",
+    "roce": "5.0",
+    "merchant_banker_sebi_reg": "INM000003531",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.sbicaps.com",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['Bharti Airtel Limited']",
+      "drhp_value": "['the']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SBI Capital Markets Limited', 'Axis Capital Limited', 'IIFL Securities Limited', 'Kfin Technologies Limited', 'BOB Capital Markets Limited', 'ICICI Securities Limited']",
+      "drhp_value": "['SBI Capital Markets Limited', 'Axis Capital Limited', 'IIFL Securities Limited', 'Kfin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "570.0",
+      "drhp_value": "331.0",
+      "note": "source=rhp page=431"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "wide ARPU as a result of factors such as regulatory intervention or competition",
+      "drhp_value": "Rajasthan",
+      "note": "source=rhp page=197"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "cbe9d17ca0f7ca2f04b6e811f8336a760f240dfcb77aba65d411f0e582ef46b2",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,497 @@
+{
+  "ipo_id": "hist-2025-f08a97e8b7",
+  "company_name": "META INFOTECH LIMITED",
+  "slug": "meta-infotech-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7155",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-07-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-07-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-07-09",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-07-10",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-07-10",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 153.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 161.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 800,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.00 Cr"
+    },
+    "source": "derived",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 500000000.0,
+      "raw": "₹50.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 500000000.0,
+      "raw": "₹50.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 47,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Venu Gopal Peruri"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations are, currently, concentrated in India and our revenues are predominantly generated from India. Usually our company",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1997,
+    "source": "rhp",
+    "source_page": 245,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Meta Infotech Limited",
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.bshindi.com",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "same line of business as ours",
+    "source": "rhp",
+    "source_page": 34,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 445507000.0,
+        "raw": "4,455.07"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 300492000.0,
+        "raw": "3,004.92"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 195414000.0,
+        "raw": "1,954.14"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 2200178000.0,
+        "raw": "22,001.78"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 1530466000.0,
+        "raw": "15,304.66"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 1095433000.0,
+        "raw": "10,954.33"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 145014000.0,
+        "raw": "1,450.14"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 105078000.0,
+        "raw": "1,050.78"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 65432000.0,
+        "raw": "654.32"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Total Borrowings",
+        "value": 173469000.0,
+        "raw": "1,734.69"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Total Borrowings",
+        "value": 7713000.0,
+        "raw": "77.13"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Total Borrowings",
+        "value": 75993000.0,
+        "raw": "759.93"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "HEM SECURITIES LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Statutory Auditor KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 161.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 225.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 75.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 236.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_030720251727.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_030720251727.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE162901016",
+  "exchange_symbol": "4008",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7155",
+      "source_identifier": "4008",
+      "raw_payload_path": "data/raw/bse/2025/4008.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "meta-infotech-limited",
+      "raw_payload_path": "data/raw/bse/2025/meta-infotech-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "HEM SECURITIES LIMITED",
+      "normalized_name": "Hem Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010981",
+      "website": "https://www.hemsecurities.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7155",
+      "source_identifier": "4008",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "roe": "32.55",
+    "roce": "37.81",
+    "merchant_banker_sebi_reg": "INM000010981",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.hemsecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "44.55",
+    "revenue_in_cr": "220.02",
+    "pat_in_cr": "14.5",
+    "pat_margin": "6.59",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "https://www.bshindi.com",
+      "drhp_value": "www.metainfotech.com/",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "153.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=293"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "161.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=293"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "https://www.bshindi.com",
+      "drhp_value": "www.metainfotech.com/",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "153.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=293"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "161.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=293"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "60a158884610c55315997d73372d5620f2fbefb3778ef3a0a95e6e7e2f04a471",
+  "valid": true,
+  "validation_errors": []
+}

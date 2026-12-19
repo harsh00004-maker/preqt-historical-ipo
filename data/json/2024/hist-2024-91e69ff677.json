@@ -1,0 +1,489 @@
+{
+  "ipo_id": "hist-2024-91e69ff677",
+  "company_name": "Le Travenues Technology Limited",
+  "slug": "le-travenues-technology-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6598",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-06-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-06-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-06-13",
+    "source": "rhp",
+    "source_page": 484,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-06-14",
+    "source": "rhp",
+    "source_page": 484,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-06-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 88.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 93.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 161,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4070600000.0,
+      "raw": "₹407.06 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1200000000.0,
+      "raw": "₹120.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 159,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, especially information with respect to our plans and strategies,",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2006,
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Second floor, Veritas Building",
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.axiscapital.co.in",
+    "source": "rhp",
+    "source_page": 91,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "report",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 19961600000.0,
+        "raw": "1,996.16"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 20490700000.0,
+        "raw": "2,049.07"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 2932900000.0,
+        "raw": "293.29"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 11515300000.0,
+        "raw": "1,151.53"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 3208900000.0,
+        "raw": "320.89"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Net Worth",
+        "value": 217200000.0,
+        "raw": "21.72"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Axis Capital Limited",
+      "DAM Capital Advisors Limited",
+      "JM Financial Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "REGISTRAR TO THE OFFER Link Intime India Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 93.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 135.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 68.99,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 161.99,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/IXIGO_070620241059.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Le Travenues Technology Limited - Addendum to the RHP_070620241118.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PriceBandAd_20240606145852.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0HV901016",
+  "exchange_symbol": "544192",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6598",
+      "source_identifier": "3462",
+      "raw_payload_path": "data/raw/bse/2024/3462.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544192",
+      "raw_payload_path": "data/raw/bse/2024/544192.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "le-travenues-technology-limited",
+      "raw_payload_path": "data/raw/bse/2024/le-travenues-technology-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6598",
+      "source_identifier": "3462",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6598",
+      "source_identifier": "3462",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6598",
+      "source_identifier": "3462",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "187.83",
+    "roe": "15.26",
+    "merchant_banker_sebi_reg": "INM000012029",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axiscapital.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "1996.16",
+    "pat_in_cr": "2049.07",
+    "net_worth_in_cr": "293.29",
+    "pat_margin": "102.65"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=4070600000.0 raw='₹407.06 Cr'",
+      "drhp_value": "amount=1200000000.0 raw='₹120.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, especially information with respect to our plans and strategies,",
+      "drhp_value": "grows, we may also enter into additional contracts with banks and credit card companies, which may increase our",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'DAM Capital Advisors Limited', 'JM Financial Limited']",
+      "drhp_value": "['Axis Capital Limited', 'DAM Capital Advisors Limited', 'JM Financial Limited', 'LE TRAVENUES TECHNOLOGY LIMITED', 'Link Intime India Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2023', metric='Revenue', value=20220000000.0, raw='2022'), FinancialRow(period='Fiscal 2023', metric='PAT', value=20230000000.0, raw='2023'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=20220000000.0, raw='2022'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=19961600000.0, raw='1,996.16'), FinancialRow(period='Fiscal 2022', metric='PAT', value=20490700000.0, raw='2,049.07'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=2932900000.0, raw='293.29'), FinancialRow(period='Fiscal 2021', metric='Revenue', value=11515300000.0, raw='1,151.53'), FinancialRow(period='Fiscal 2021', metric='PAT', value=3208900000.0, raw='320.89'), FinancialRow(period='Fiscal 2021', metric='Net Worth', value=217200000.0, raw='21.72')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2023', metric='Revenue', value=20220000000.0, raw='2022'), FinancialRow(period='Fiscal 2023', metric='PAT', value=20230000000.0, raw='2023'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=20220000000.0, raw='2022')]",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2024-06-18",
+      "drhp_value": "2024-12-31",
+      "note": "source=rhp page=280"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "report",
+      "drhp_value": "range of 250 kilometers to 1",
+      "note": "source=rhp page=205"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "0d4dba1678ba83076f6a8dce8e764f246ac911275c77be1e4a5672df485c7f92",
+  "valid": true,
+  "validation_errors": []
+}

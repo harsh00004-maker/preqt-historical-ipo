@@ -1,0 +1,366 @@
+{
+  "ipo_id": "hist-INE0TO501019",
+  "company_name": "HVAX Technologies",
+  "slug": "hvax-technologies",
+  "detail_url": "https://www.chittorgarh.com/ipo/hvax-technologies-ipo/1876/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-09-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-10-01",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-10-03",
+    "source": "rhp",
+    "source_page": 242,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-10-04",
+    "source": "rhp",
+    "source_page": 242,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-10-04",
+    "source": "rhp",
+    "source_page": 242,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-10-07",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 271,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 271,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 335300000.0,
+      "raw": "₹33.53 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "NIRBHAYNARAYAN SINGH AND PRAYAGDATT MISHRA"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "continuity. Any disruption or failure to maintain these relationships could have adverse effects on our business,",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2015,
+    "source": "rhp",
+    "source_page": 217,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Shop No. 5, Krishna Palace, Opp. Police Station,",
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.hvax.in",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "designing",
+    "source": "rhp",
+    "source_page": 131,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2022",
+        "metric": "Revenue",
+        "value": 95929200000.0,
+        "raw": "9,592.92"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "Fedex Securities"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFIN Technologies Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": "Emerge Platform of NSE Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "issue_price_final": {
+    "value": 458.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.com/emerge/corporates/content/HVAXTechnologiesLimited_RHP.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/HVAXTechnologiesLimited_RHP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0TO501019",
+  "exchange_symbol": "HVAX",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/hvax-technologies-ipo/1876/",
+      "source_identifier": "ch-INE0TO501019",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0TO501019.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Fedex Securities",
+      "normalized_name": "Fedex Securities",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/hvax-technologies-ipo/1876/",
+      "source_identifier": "ch-INE0TO501019",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "399.0",
+    "roe": "39.29",
+    "roce": "25.17",
+    "merchant_banker_sebi_reg": "INM000010163",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.fedsec.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "9592.92"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "e64de8e0b1c9e6645af5bcbb4143250f5d8e69f0c4b6ff6822e31e14fdfe4ac9",
+  "valid": true,
+  "validation_errors": []
+}

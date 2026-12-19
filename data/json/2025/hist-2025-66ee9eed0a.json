@@ -1,0 +1,448 @@
+{
+  "ipo_id": "hist-2025-66ee9eed0a",
+  "company_name": "NUKLEUS OFFICE SOLUTIONS LIMITED",
+  "slug": "nukleus-office-solutions-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6987",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-02-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-02-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-02-28",
+    "source": "rhp",
+    "source_page": 65,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-03-03",
+    "source": "rhp",
+    "source_page": 65,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-03-03",
+    "source": "rhp",
+    "source_page": 65,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-03-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 234.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 249210000.0,
+      "raw": "₹24.921 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 300,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "NIPUN GUPTA AND PUJA GUPTA"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "requirements. We also plan to leverage the same platform and integrate with the other third party modules",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2005,
+    "source": "rhp",
+    "source_page": 177,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "1102, Barakhamba Tower, 22 Barakhamba Road, Connaught Place, New",
+    "source": "rhp",
+    "source_page": 5,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "industry": {
+    "value": "trading of securities",
+    "source": "rhp",
+    "source_page": 177,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2024",
+        "metric": "Net Worth",
+        "value": 87069000.0,
+        "raw": "870.69"
+      },
+      {
+        "period": "December 31, 2023",
+        "metric": "Net Worth",
+        "value": 17089000.0,
+        "raw": "170.89"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 41952000.0,
+        "raw": "419.52"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 10004000.0,
+        "raw": "100.04"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "Revenue",
+        "value": 213413000.0,
+        "raw": "2,134.13"
+      },
+      {
+        "period": "December 31, 2023",
+        "metric": "Revenue",
+        "value": 117702000.0,
+        "raw": "1,177.02"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 171276000.0,
+        "raw": "1,712.76"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 108807000.0,
+        "raw": "1,088.07"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "PAT",
+        "value": 15113000.0,
+        "raw": "151.13"
+      },
+      {
+        "period": "December 31, 2023",
+        "metric": "PAT",
+        "value": 7086000.0,
+        "raw": "70.86"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 11972000.0,
+        "raw": "119.72"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 6727000.0,
+        "raw": "67.27"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Sundae Capital Advisors Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 234.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 187.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -37.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 196.55,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Prospectus & GID_210220251059.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0VYX01018",
+  "exchange_symbol": "3843",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6987",
+      "source_identifier": "3843",
+      "raw_payload_path": "data/raw/bse/2025/3843.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "nukleus-office-solutions-limited",
+      "raw_payload_path": "data/raw/bse/2025/nukleus-office-solutions-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Sundae Capital Advisors Private Limited",
+      "normalized_name": "Sundae Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012494",
+      "website": "https://www.sundaecapital.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6987",
+      "source_identifier": "3843",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "44.4",
+    "roe": "23.43",
+    "roce": "12.07",
+    "net_worth_in_cr": "4.2",
+    "revenue_in_cr": "17.13",
+    "pat_in_cr": "1.2",
+    "pat_margin": "6.99",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "762d52027c2771c8ffa1b6e7eda4c139b4f4b05e261e4ada5e3fe545fd545171",
+  "valid": true,
+  "validation_errors": []
+}

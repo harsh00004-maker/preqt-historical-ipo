@@ -1,0 +1,488 @@
+{
+  "ipo_id": "hist-2024-b77a3edfce",
+  "company_name": "Deepak Builders and Engineers India Limited",
+  "slug": "deepak-builders-and-engineers-india-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/oct-2024/deepak-builders-and-engineers-india-limited-rhp_87578.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-10-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-10-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-10-24",
+    "source": "rhp",
+    "source_page": 391,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2024-10-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 192.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 203.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 73,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 5694400000.000001,
+      "raw": "₹569.44 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 60.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "in dematerialised form"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and results of operations.” on page 38. We believe that our contract portfolio will continue to be",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1992,
+    "source": "rhp",
+    "source_page": 272,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Deepak Builders & Engineers India Limited",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.deepakbuilders.co.in",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "construction industry where there are low entry barriers",
+    "source": "rhp",
+    "source_page": 66,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 18514700000.0,
+        "raw": "1,851.47"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 433900000.0,
+        "raw": "43.39"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 28251700000.0,
+        "raw": "2,825.17"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 9337900000.0,
+        "raw": "933.79"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 22300000.0,
+        "raw": "2.23"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 20655200000.0,
+        "raw": "2,065.52"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Fedex Securities Private Limited",
+      "Kfin Technologies Limited",
+      "DEEPAK BUILDERS & ENGINEERS INDIA LIMITED"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 98,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 203.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 198.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -41.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 161.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2024/1729049931333.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Deepak Builders RHP & GID_171020241756.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/finaladvt_20241016132023.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0OPA01019",
+  "exchange_symbol": "544276",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2024/deepak-builders-and-engineers-india-limited-rhp_87578.html",
+      "source_identifier": "deepak-builders-and-engineers-india-limited-rhp-87578-html",
+      "raw_payload_path": "data/raw/sebi/2024/deepak-builders-and-engineers-india-limited-rhp-87578-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6811",
+      "source_identifier": "3665",
+      "raw_payload_path": "data/raw/bse/2024/3665.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544276",
+      "raw_payload_path": "data/raw/bse/2024/544276.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "deepak-builders-and-engineers-india-limited",
+      "raw_payload_path": "data/raw/bse/2024/deepak-builders-and-engineers-india-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Fedex Securities Private Limited",
+      "normalized_name": "Fedex Securities Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2024/deepak-builders-and-engineers-india-limited-rhp_87578.html",
+      "source_identifier": "deepak-builders-and-engineers-india-limited-rhp-87578-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Kfin Technologies Limited",
+      "normalized_name": "Kfin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2024/deepak-builders-and-engineers-india-limited-rhp_87578.html",
+      "source_identifier": "deepak-builders-and-engineers-india-limited-rhp-87578-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "DEEPAK BUILDERS & ENGINEERS INDIA LIMITED",
+      "normalized_name": "DEEPAK BUILDERS & ENGINEERS INDIA LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2024/deepak-builders-and-engineers-india-limited-rhp_87578.html",
+      "source_identifier": "deepak-builders-and-engineers-india-limited-rhp-87578-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Fedex Securities Private Limited",
+      "normalized_name": "Fedex Securities Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6811",
+      "source_identifier": "3665",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-10-15",
+    "sale_type": "fresh_and_ofs",
+    "roe": "11.4",
+    "roce": "17.6",
+    "merchant_banker_sebi_reg": "INM000010163",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.fedsec.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "1851.47",
+    "pat_in_cr": "43.39",
+    "net_worth_in_cr": "2825.17",
+    "pat_margin": "2.34"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=5694400000.000001 raw='₹569.44 Cr'",
+      "drhp_value": "amount=5694400000.0 raw='₹569.44 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['in dematerialised form']",
+      "drhp_value": "['set out']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and results of operations.” on page 38. We believe that our contract portfolio will continue to be",
+      "drhp_value": "may adversely affect our operations and profitability",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2024', metric='Revenue', value=18514700000.0, raw='1,851.47'), FinancialRow(period='Fiscal 2024', metric='PAT', value=433900000.0, raw='43.39'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=28251700000.0, raw='2,825.17'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=9337900000.0, raw='933.79'), FinancialRow(period='Fiscal 2022', metric='PAT', value=22300000.0, raw='2.23'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=20655200000.0, raw='2,065.52')]",
+      "drhp_value": "[FinancialRow(period='June 30, 2024', metric='Net Worth', value=1558120000.0, raw='1,558.12'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=1412520000.0, raw='1,412.52'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=893470000.0, raw='893.47'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=703380000.0, raw='703.38')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "65cafdd3866e41b8c79d387628d8c4ab1569ca8cb16d7e499af8e2887148b248",
+  "valid": true,
+  "validation_errors": []
+}

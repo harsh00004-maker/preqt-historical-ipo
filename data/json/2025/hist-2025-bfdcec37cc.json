@@ -1,0 +1,443 @@
+{
+  "ipo_id": "hist-2025-bfdcec37cc",
+  "company_name": "SSMD AGROTECH INDIA LIMITED",
+  "slug": "ssmd-agrotech-india-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7461",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-11-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-11-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-11-27",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "refund_date": {
+    "value": "2025-11-28",
+    "source": "rhp",
+    "source_page": 78,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-11-28",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "listing_date": {
+    "value": "2025-12-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 114.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 121.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 30000000.0,
+      "raw": "₹3.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in the transactions entered"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "plans and/or may have an adverse bearing on our expected revenues and earnings.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2023,
+    "source": "rhp",
+    "source_page": 89,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "CORPORATE OFFICE CONTACT PERSON",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "industry": {
+    "value": "delivering quality food products",
+    "source": "rhp",
+    "source_page": 150,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "2022-23",
+        "metric": "Net Worth",
+        "value": 296600000.0,
+        "raw": "29.66"
+      },
+      {
+        "period": "2023-24",
+        "metric": "Net Worth",
+        "value": 366400000.0,
+        "raw": "36.64"
+      },
+      {
+        "period": "FY 2024-25",
+        "metric": "Net Worth",
+        "value": 663000000.0,
+        "raw": "66.30"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "3DIMENSION CAPITAL SERVICES LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 121.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 73.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -44.35,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 76.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendume to RHP_241120252129.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Ad  and Corrigendum to issue_241120252129.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1U2R01013",
+  "exchange_symbol": "4319",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7461",
+      "source_identifier": "4319",
+      "raw_payload_path": "data/raw/bse/2025/4319.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "ssmd-agrotech-india-limited",
+      "raw_payload_path": "data/raw/bse/2025/ssmd-agrotech-india-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "3DIMENSION CAPITAL SERVICES LIMITED",
+      "normalized_name": "3DIMENSION CAPITAL SERVICES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7461",
+      "source_identifier": "4319",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "36.0",
+    "roce": "50.0",
+    "net_worth_in_cr": "66.3",
+    "sale_type": "fresh_only",
+    "pe_ratio": "1.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "open_date",
+      "detail_page_value": "2025-11-25",
+      "drhp_value": "2025-11-24",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2025-11-27",
+      "drhp_value": "2025-11-26",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['interested in the transactions entered']",
+      "drhp_value": "['subject to any pledge']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-12-02",
+      "drhp_value": "2025-12-01",
+      "note": "source=rhp page=78"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "121.0",
+      "drhp_value": "29.0",
+      "note": "source=rhp page=86"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "plans and/or may have an adverse bearing on our expected revenues and earnings.",
+      "drhp_value": "42 | P a g e December 12, 2025) Such agreements may be terminated upon the expiry of their tenure and may not be renewed. If these agreements are terminated or revoked or if we are unable to renew these agreements on commercially reasonable terms or at all, we may suffer significant disruptions to our operations and incur considerable costs to relocate and move our operations elsewhere. Any inability on our part to timely identify a suitable location to relocate could have an adverse impact on our business. The effect of non-registration of an instrument is that the title to the property does not transfer in favor of the transferee and therefore, making the instrument unenforceable. The Company has not experienced any conflict of interest between the lessor of the immovable properties which are significant for us, with our Company, its directors, shareholders, promoter, promoter group, key managerial personnel or group company, if any. Any potential future conflict of interest, if any may adversely impact the operations of our Company. For further details, please refer chapter titled “Our Business” beginning on page 145 of this Red Herring Prospectus. 10. Our Company has recently e",
+      "note": "source=rhp page=47"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='2022-23', metric='Net Worth', value=296600000.0, raw='29.66'), FinancialRow(period='2023-24', metric='Net Worth', value=366400000.0, raw='36.64'), FinancialRow(period='FY 2024-25', metric='Net Worth', value=663000000.0, raw='66.30')]",
+      "drhp_value": "[FinancialRow(period='FY 22-23', metric='Net Worth', value=296600000.0, raw='29.66'), FinancialRow(period='FY 23-24', metric='Net Worth', value=714000000.0, raw='71.40'), FinancialRow(period='FY 24-25', metric='Net Worth', value=6919000000.0, raw='691.90')]",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "114.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=78"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "121.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=78"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "ff6b2bcc4ffe522e125b9975fbf485ce15cdc0d18cd60a66d7f5947aab851d30",
+  "valid": true,
+  "validation_errors": []
+}

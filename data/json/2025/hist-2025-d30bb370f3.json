@@ -1,0 +1,571 @@
+{
+  "ipo_id": "hist-2025-d30bb370f3",
+  "company_name": "Oswal Pumps Limited",
+  "slug": "oswal-pumps-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/oswal-pumps-limited-rhp_94507.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-06-13",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-06-17",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-06-18",
+    "source": "rhp",
+    "source_page": 502,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-06-19",
+    "source": "rhp",
+    "source_page": 502,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-06-19",
+    "source": "rhp",
+    "source_page": 502,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-06-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 584.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 614.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "rhp",
+    "source_page": 88,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 8900000000.0,
+      "raw": "₹890.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 8900000000.0,
+      "raw": "₹890.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 511,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Company to the extent: (i) that they have promoted our Company; (ii) of the"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "– Strengths–One of the largest suppliers of solar powered agricultural pumps under the PM Kusum Scheme, well positioned",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2003,
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located, each with wide circulation, and advertised at least two Working Days prior to the Bid/Offer Opening Date and",
+    "source": "rhp",
+    "source_page": 103,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 97,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific pump types or sizes",
+    "source": "rhp",
+    "source_page": 217,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 75857100000.0,
+        "raw": "7,585.71"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 38503600000.0,
+        "raw": "3,850.36"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 36038400000.0,
+        "raw": "3,603.84"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 9766500000.0,
+        "raw": "976.65"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 3419900000.0,
+        "raw": "341.99"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 1692900000.0,
+        "raw": "169.29"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Axis Capital Limited",
+      "CLSA India Private Limited",
+      "JM Financial Limited",
+      "Nuvama Wealth Management Limited",
+      "Nuvama Wealth Management Limited^801-804",
+      "Wing A Building No. 3",
+      "Inspire BKC G Block",
+      "Bandra Kurla Complex Bandra East",
+      "Mumbai400051 Maharashtra",
+      "India Tel: +91 22 4009 4400",
+      "oswalpumps@nuvama.com",
+      "Lokesh Shah",
+      "Axis Capital Limited^1st floor",
+      "Axis HousePandurang Budhkar Marg",
+      "Worli Mumbai 400 025 Maharashtra",
+      "India",
+      "oswalpumps.ipo@axiscap.in#CLSA India Private Limited^8/F Dalamal HouseNariman Point Mumbai 400 021 Maharashtra",
+      "oswalpumps.ipo@clsa.com#IIFL Capital Services Limited^24th Floor",
+      "One Lodha Place",
+      "Senapati Bapat Marg Lower Parel (West) Mumbai 400 013 Maharashtra",
+      "oswalpumps.ipo@iiflcap.com#JM Financial Limited^7th Floor",
+      "Cnergy Appasaheb Marathe Marg Prabhadevi Mumbai 400 025 Maharashtra",
+      "oswalpumps.ipo@jmfl.com"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 614.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 632.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 10.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 624.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2025/1749548769705.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/RHP_20250610150105.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBandAdvt_20250610150105.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0BYP01024",
+  "exchange_symbol": "544418",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/oswal-pumps-limited-rhp_94507.html",
+      "source_identifier": "oswal-pumps-limited-rhp-94507-html",
+      "raw_payload_path": "data/raw/sebi/2025/oswal-pumps-limited-rhp-94507-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544418",
+      "raw_payload_path": "data/raw/bse/2025/544418.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "oswal-pumps-limited",
+      "raw_payload_path": "data/raw/bse/2025/oswal-pumps-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7114",
+      "source_identifier": "3967",
+      "raw_payload_path": "data/raw/bse/2025/3967.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7114",
+      "source_identifier": "3967",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "CLSA India Private Limited",
+      "normalized_name": "CLSA India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7114",
+      "source_identifier": "3967",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7114",
+      "source_identifier": "3967",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7114",
+      "source_identifier": "3967",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/oswal-pumps-limited-rhp_94507.html",
+      "source_identifier": "oswal-pumps-limited-rhp-94507-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "CLSA India Private Limited",
+      "normalized_name": "CLSA India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/oswal-pumps-limited-rhp_94507.html",
+      "source_identifier": "oswal-pumps-limited-rhp-94507-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/oswal-pumps-limited-rhp_94507.html",
+      "source_identifier": "oswal-pumps-limited-rhp-94507-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/oswal-pumps-limited-rhp_94507.html",
+      "source_identifier": "oswal-pumps-limited-rhp-94507-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-06-09",
+    "pe_ratio": "66.79",
+    "roe": "8.28",
+    "roce": "27.01",
+    "merchant_banker_sebi_reg": "INM000010940",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.mca.gov.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "7585.71",
+    "pat_in_cr": "976.65",
+    "pat_margin": "12.87"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "company_about",
+      "detail_page_value": "– Strengths–One of the largest suppliers of solar powered agricultural pumps under the PM Kusum Scheme, well positioned",
+      "drhp_value": "requirements, changes in technology, fund requirements in the operations of Oswal Solar, competitive landscape as",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'CLSA India Private Limited', 'JM Financial Limited', 'Nuvama Wealth Management Limited', 'Nuvama Wealth Management Limited^801-804', 'Wing A Building No. 3', 'Inspire BKC G Block', 'Bandra Kurla Complex Bandra East', 'Mumbai400051 Maharashtra', 'India Tel: +91 22 4009 4400', 'oswalpumps@nuvama.com', 'Lokesh Shah', 'Axis Capital Limited^1st floor', 'Axis HousePandurang Budhkar Marg', 'Worli Mumbai 400 025 Maharashtra', 'India', 'oswalpumps.ipo@axiscap.in#CLSA India Private Limited^8/F Dalamal HouseNariman Point Mumbai 400 021 Maharashtra', 'oswalpumps.ipo@clsa.com#IIFL Capital Services Limited^24th Floor', 'One Lodha Place', 'Senapati Bapat Marg Lower Parel (West) Mumbai 400 013 Maharashtra', 'oswalpumps.ipo@iiflcap.com#JM Financial Limited^7th Floor', 'Cnergy Appasaheb Marathe Marg Prabhadevi Mumbai 400 025 Maharashtra', 'oswalpumps.ipo@jmfl.com']",
+      "drhp_value": "['Axis Capital Limited', 'CLSA India Private Limited', 'JM Financial Limited', 'Nuvama Wealth Management Limited', 'OSWAL PUMPS LIMITED', 'AND SINGH ENGCON PRIVATE LIMITED', 'IIFL Capital Services Limited', 'INM000010940 Axis Capital Limited', 'INM000012029 CLSA India Private Limited', 'INM000010361 Nuvama Wealth Management Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "614.0",
+      "drhp_value": "629.0",
+      "note": "source=rhp page=494"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "– Strengths–One of the largest suppliers of solar powered agricultural pumps under the PM Kusum Scheme, well positioned",
+      "drhp_value": "requirements, changes in technology, fund requirements in the operations of Oswal Solar, competitive landscape as",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'CLSA India Private Limited', 'JM Financial Limited', 'Nuvama Wealth Management Limited', 'Nuvama Wealth Management Limited^801-804', 'Wing A Building No. 3', 'Inspire BKC G Block', 'Bandra Kurla Complex Bandra East', 'Mumbai400051 Maharashtra', 'India Tel: +91 22 4009 4400', 'oswalpumps@nuvama.com', 'Lokesh Shah', 'Axis Capital Limited^1st floor', 'Axis HousePandurang Budhkar Marg', 'Worli Mumbai 400 025 Maharashtra', 'India', 'oswalpumps.ipo@axiscap.in#CLSA India Private Limited^8/F Dalamal HouseNariman Point Mumbai 400 021 Maharashtra', 'oswalpumps.ipo@clsa.com#IIFL Capital Services Limited^24th Floor', 'One Lodha Place', 'Senapati Bapat Marg Lower Parel (West) Mumbai 400 013 Maharashtra', 'oswalpumps.ipo@iiflcap.com#JM Financial Limited^7th Floor', 'Cnergy Appasaheb Marathe Marg Prabhadevi Mumbai 400 025 Maharashtra', 'oswalpumps.ipo@jmfl.com']",
+      "drhp_value": "['Axis Capital Limited', 'CLSA India Private Limited', 'JM Financial Limited', 'Nuvama Wealth Management Limited', 'OSWAL PUMPS LIMITED', 'AND SINGH ENGCON PRIVATE LIMITED', 'IIFL Capital Services Limited', 'INM000010940 Axis Capital Limited', 'INM000012029 CLSA India Private Limited', 'INM000010361 Nuvama Wealth Management Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "614.0",
+      "drhp_value": "629.0",
+      "note": "source=rhp page=494"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "7c8a3c6b22ff06ebf16e79449dd15b682db7e9028d6ff0fbd3c2685913452de6",
+  "valid": true,
+  "validation_errors": []
+}

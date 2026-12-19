@@ -1,0 +1,392 @@
+{
+  "ipo_id": "hist-INE0SFW01015",
+  "company_name": "Freshara Agro Exports",
+  "slug": "freshara-agro-exports",
+  "detail_url": "https://www.chittorgarh.com/ipo/freshara-agro-exports-ipo/1887/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-10-17",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-10-21",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-10-22",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-10-23",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-10-24",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 24,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "rhp",
+    "source_page": 8,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 753900000.0,
+      "raw": "₹75.39 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 753900000.0,
+      "raw": "₹75.39 Cr"
+    },
+    "source": "rhp",
+    "source_page": 11,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 60.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "provided below:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "48 paid-up share capital of our Company. As a result, they will have the ability to influence matters requiring shareholders’ approval, including the ability to appoint Directors to our Board and the right to approve significant actions at Board and at shareholders’ meetings, including the issue of Equity Shares and dividend payments, business plans, mergers and acquisitions, any consolidation or joint venture arrangements, any amendment to our Memorandum of Association and Articles of Association, and any other business decisions. We cannot assure you that our Promoters and Promoter Group will not have conflicts of interest with other shareholders or with our Company. Any such conflict may adversely affect our ability to execute our business strategy or to operate our business. For further details regarding our shareholding, please refer to chapter titled “Capital Structure” beginning on Page 67 of this Prospectus. 42. We are susceptible to risks relating to unionization of our employees employed by us. None of our employees are currently represented by a recognized collective bargaining agreement. We cannot assure you that our employees will not unionize, or attempt to unionize i",
+    "source": "rhp",
+    "source_page": 47,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2023,
+    "source": "rhp",
+    "source_page": 177,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is situated) at least two working days prior to the",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.fresharaagroexports.com",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information disclosed",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "2022-23",
+        "metric": "Revenue",
+        "value": 1259945000.0,
+        "raw": "12,599.45"
+      },
+      {
+        "period": "2022-23",
+        "metric": "EBITDA",
+        "value": 174930000.0,
+        "raw": "1,749.30"
+      },
+      {
+        "period": "2021-22",
+        "metric": "EBITDA",
+        "value": 49541000.0,
+        "raw": "495.41"
+      },
+      {
+        "period": "2022-23",
+        "metric": "PAT",
+        "value": 90820000.0,
+        "raw": "908.20"
+      },
+      {
+        "period": "2021-22",
+        "metric": "PAT",
+        "value": 9736000.0,
+        "raw": "97.36"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "GYR Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "PURVA SHAREGISTRY (INDIA) PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 116.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/FresharaAgroExportsLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0SFW01015",
+  "exchange_symbol": "FRESHARA",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/freshara-agro-exports-ipo/1887/",
+      "source_identifier": "ch-INE0SFW01015",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0SFW01015.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "GYR Capital",
+      "normalized_name": "GYR Capital",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/freshara-agro-exports-ipo/1887/",
+      "source_identifier": "ch-INE0SFW01015",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "110.0",
+    "roe": "29.67",
+    "roce": "12.31",
+    "merchant_banker_sebi_reg": "INM000012810",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.gyrcapitaladvisors.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "125.99",
+    "ebitda_in_cr": "17.49",
+    "pat_in_cr": "9.08",
+    "pat_margin": "7.21"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "9cf782fccde3f7c5e3f5f5341413f98ab4cc99e87bca2e12db3966a58e86fa5d",
+  "valid": true,
+  "validation_errors": []
+}

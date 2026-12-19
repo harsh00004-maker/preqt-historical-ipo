@@ -1,0 +1,412 @@
+{
+  "ipo_id": "hist-2024-14237911ce",
+  "company_name": "DINDIGUL FARM PRODUCT LIMITED",
+  "slug": "dindigul-farm-product-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6613",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-06-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-06-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-06-25",
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-06-26",
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-06-26",
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-06-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 51.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 54.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 249300000.0,
+      "raw": "₹24.93 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "R RAJASEKARAN",
+      "RAJADHARSHINI RAJASEKARAN AND INDRAYANI BIOTECH LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "1. We have incurred net losses during Fiscal 2022 and Fiscal 2021 and our inability to achieve",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2010,
+    "source": "rhp",
+    "source_page": 192,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "2/52-3, Pillaiyarnatham Pithalaipatty Post, Dindigul, Tamil Nadu, India, 624002",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.ennutrica.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "wide competition for market share of various products can result in aggressive p",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2022-23",
+        "metric": "Revenue",
+        "value": 207200000.0,
+        "raw": "20.72"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "BEELINE CAPITAL ADVISORS PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 54.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 102.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 53.73,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 107.73,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/DINDIGUL FARM PRODUCT LIMITED_180620241644.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Priceband AD_20240613204538_180620241644.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0S6R01027",
+  "exchange_symbol": "544201",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6613",
+      "source_identifier": "3477",
+      "raw_payload_path": "data/raw/bse/2024/3477.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "dindigul-farm-product-limited",
+      "raw_payload_path": "data/raw/bse/2024/dindigul-farm-product-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "BEELINE CAPITAL ADVISORS PRIVATE LIMITED",
+      "normalized_name": "Beeline Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012917",
+      "website": "https://www.beelinemb.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6613",
+      "source_identifier": "3477",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "29.36",
+    "roe": "149.36",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012917",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.beelinemb.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "revenue_in_cr": "20.72"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "1. We have incurred net losses during Fiscal 2022 and Fiscal 2021 and our inability to achieve",
+      "drhp_value": "requirements and technology advancement and the details of such Plant and Machinery to be procured from the",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['BEELINE CAPITAL ADVISORS PRIVATE LIMITED']",
+      "drhp_value": "['Beeline Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "54.0",
+      "drhp_value": "50.0",
+      "note": "source=rhp page=222"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "51.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=70"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "54.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=70"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "35e7d7d4cdd988a42bef8d3a3b99fd938e571d2b7222d52e0c38b16ee2bebbd1",
+  "valid": true,
+  "validation_errors": []
+}

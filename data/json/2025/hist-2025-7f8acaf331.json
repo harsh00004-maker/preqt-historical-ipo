@@ -1,0 +1,546 @@
+{
+  "ipo_id": "hist-2025-7f8acaf331",
+  "company_name": "All Time Plastics Limited",
+  "slug": "all-time-plastics-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7224",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-08-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-08-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-08-12",
+    "source": "rhp",
+    "source_page": 480,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-08-13",
+    "source": "rhp",
+    "source_page": 480,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-08-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 260.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 275.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 2800000000.0,
+      "raw": "₹280.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 2800000000.0,
+      "raw": "₹280.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE",
+      "NSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "KAILESH PUNAMCHAND SHAH",
+      "BHUPESH PUNAMCHAND SHAH AND NILESH"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2025,
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "B-30, Royal industria! Estate, Wadala, Mumbai — 400 031, Maharashtra, India; Tel: (+91 22) 6620 8900; Contact Person: Antony Pius Alapat, Company Secretary and Compliance Officer, E-mail: companysecretary@alltimeplastics.com; Website: www.alltimeplastics.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.alltimeplastics.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "manufacturing plastic molded articles",
+    "source": "rhp",
+    "source_page": 179,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 24877900000.0,
+        "raw": "2,487.79"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 20192100000.0,
+        "raw": "2,019.21"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 15764600000.0,
+        "raw": "1,576.46"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 55816700000.0,
+        "raw": "5,581.67"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 51285300000.0,
+        "raw": "5,128.53"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 44348600000.0,
+        "raw": "4,434.86"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Intensive Fiscal Services Private Limited",
+      "DAM Capital Advisors Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 104,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 275.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 314.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 8.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 283.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/AllTimePlasticsPBadFE_20250804143520.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2025/1754306766805.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0GV601021",
+  "exchange_symbol": "4079",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7224",
+      "source_identifier": "4079",
+      "raw_payload_path": "data/raw/bse/2025/4079.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544479",
+      "raw_payload_path": "data/raw/bse/2025/544479.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "all-time-plastics-limited",
+      "raw_payload_path": "data/raw/bse/2025/all-time-plastics-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/all-time-plastics-limited-rhp_95805.html",
+      "source_identifier": "all-time-plastics-limited-rhp-95805-html",
+      "raw_payload_path": "data/raw/sebi/2025/all-time-plastics-limited-rhp-95805-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Intensive Fiscal Services Private Limited",
+      "normalized_name": "Intensive Fiscal Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7224",
+      "source_identifier": "4079",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7224",
+      "source_identifier": "4079",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Intensive Fiscal Services Private Limited",
+      "normalized_name": "Intensive Fiscal Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/all-time-plastics-limited-rhp_95805.html",
+      "source_identifier": "all-time-plastics-limited-rhp-95805-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/all-time-plastics-limited-rhp_95805.html",
+      "source_identifier": "all-time-plastics-limited-rhp-95805-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/all-time-plastics-limited-rhp_95805.html",
+      "source_identifier": "all-time-plastics-limited-rhp-95805-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-08-01",
+    "roe": "19.01",
+    "roce": "16.99",
+    "merchant_banker_sebi_reg": "INM000011112",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.intensivefiscal.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "2487.79",
+    "revenue_in_cr": "5581.67",
+    "pe_ratio": "80.69"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "275.0",
+      "drhp_value": "248.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "15.0",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Intensive Fiscal Services Private Limited', 'DAM Capital Advisors Limited']",
+      "drhp_value": "['Intensive Fiscal Services Private Limited', 'DAM Capital Advisors Limited', 'KFin Technologies Limited', 'ALL TIME PLASTICS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "B-30, Royal industria! Estate, Wadala, Mumbai — 400 031, Maharashtra, India; Tel: (+91 22) 6620 8900; Contact Person: Antony Pius Alapat, Company Secretary and Compliance Officer, E-mail: companysecretary@alltimeplastics.com; Website: www.alltimeplastics.com",
+      "drhp_value": "are as follows:",
+      "note": "source=rhp page=102"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.alltimeplastics.com",
+      "drhp_value": "https://www.intensivefiscal.com",
+      "note": "source=rhp page=103"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+      "drhp_value": "23 industry trends and evolving technologies to meet our customers’ demands could have a material adverse effect on our business, financial condition, results of operations and cash flows; 7. We are currently dependent on the continued efforts and contributions of our Promoters for the success of our business and if they cease to be involved in or decrease their involvement in our business prior to us having a succession plan in place, it could have a material adverse effect our business, financial condition, results of operations and cash flows; 8. We engage in a competitive business and if we fail to compete effectively, it would have a material adverse effect on our business, financial condition, results of operations and cash flows ; 9. The Offer consists of a Fresh Issue of Equity Shares aggregating up to ₹2,800.00 million and an Offer for Sale of up to 4,385,562 Equity Shares of face value ₹2 each by the Selling Shareholders. Our Company will not receive any proceeds from the Offer for Sale; and 10. We are required to obtain and maintain a number of statutory and regulatory approvals for undertaking our business. A majority of our approvals, licenses, registrations and permit",
+      "note": "source=rhp page=23"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "275.0",
+      "drhp_value": "248.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "15.0",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Intensive Fiscal Services Private Limited', 'DAM Capital Advisors Limited']",
+      "drhp_value": "['Intensive Fiscal Services Private Limited', 'DAM Capital Advisors Limited', 'KFin Technologies Limited', 'ALL TIME PLASTICS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "B-30, Royal industria! Estate, Wadala, Mumbai — 400 031, Maharashtra, India; Tel: (+91 22) 6620 8900; Contact Person: Antony Pius Alapat, Company Secretary and Compliance Officer, E-mail: companysecretary@alltimeplastics.com; Website: www.alltimeplastics.com",
+      "drhp_value": "are as follows:",
+      "note": "source=rhp page=102"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.alltimeplastics.com",
+      "drhp_value": "https://www.intensivefiscal.com",
+      "note": "source=rhp page=103"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+      "drhp_value": "23 industry trends and evolving technologies to meet our customers’ demands could have a material adverse effect on our business, financial condition, results of operations and cash flows; 7. We are currently dependent on the continued efforts and contributions of our Promoters for the success of our business and if they cease to be involved in or decrease their involvement in our business prior to us having a succession plan in place, it could have a material adverse effect our business, financial condition, results of operations and cash flows; 8. We engage in a competitive business and if we fail to compete effectively, it would have a material adverse effect on our business, financial condition, results of operations and cash flows ; 9. The Offer consists of a Fresh Issue of Equity Shares aggregating up to ₹2,800.00 million and an Offer for Sale of up to 4,385,562 Equity Shares of face value ₹2 each by the Selling Shareholders. Our Company will not receive any proceeds from the Offer for Sale; and 10. We are required to obtain and maintain a number of statutory and regulatory approvals for undertaking our business. A majority of our approvals, licenses, registrations and permit",
+      "note": "source=rhp page=23"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "f47c156a0b4991ca31d8ea65ff8784d83942fc1760c91795178749abe2e71579",
+  "valid": true,
+  "validation_errors": []
+}

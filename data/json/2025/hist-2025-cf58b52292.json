@@ -1,0 +1,531 @@
+{
+  "ipo_id": "hist-2025-cf58b52292",
+  "company_name": "Jaro Institute of Technology Management and Research Limited",
+  "slug": "jaro-institute-of-technology-management-and-research-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jaro-institute-of-technology-management-and-research-limited-rhp_98099.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "open_date": {
+    "value": "2025-09-23",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-25",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2024-09-26",
+    "source": "rhp",
+    "source_page": 83,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-09-29",
+    "source": "rhp",
+    "source_page": 439,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 846.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 890.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1700000000.0,
+      "raw": "₹170.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1700000000.0,
+      "raw": "₹170.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 2800000000.0,
+      "raw": "₹280.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 446,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Sanjay Namdeo Salunkhe",
+      "Balkrishna Namdeo Salunkhe"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "depends heavily on our Partner Institutions as they are responsible for the academic content of their degree programs",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2009,
+    "source": "rhp",
+    "source_page": 105,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located), each with wide circulation, at",
+    "source": "rhp",
+    "source_page": 100,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.nuvama.com",
+    "source": "rhp",
+    "source_page": 94,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related disclosure in this Red Herring Prospectus in this context",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "EBITDA",
+        "value": 8358100000.0,
+        "raw": "835.81"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 17154700000.0,
+        "raw": "1,715.47"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Nuvama Wealth Management Limited",
+      "Motilal Oswal Investment Advisors Limited",
+      "JARO INSTITUTE OF TECHNOLOGY MANAGEMENT AND RESEARCH LIMITED",
+      "Systematix Corporate Services Limited",
+      "Systematix Corporate Services Limited^The Capital",
+      "A-Wing",
+      "No. 603-606",
+      "6th Floor",
+      "Plot No. C-70",
+      "G-Block",
+      "Bandra-Kurla Complex",
+      "Bandra (East)",
+      "Mumbai 400 051.",
+      "mb.ipo@systematixgroup.in",
+      "Jinal Sanghvi/Kuldeep Singh",
+      "Nuvama Wealth Management Limited^801-804",
+      "Wing A",
+      "Building No. 3",
+      "Inspire BKC",
+      "G Block",
+      "Bandra Kurla Complex",
+      "Bandra East",
+      "Mumbai 400051.]",
+      "jaro@nuvama.com#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower",
+      "Rahimtullah Sayani Road Opposite Parel ST Depot",
+      "Prabhadevi",
+      "Mumbai 400 025 Maharashtra",
+      "India.",
+      "jaro@motilaloswal.com"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 890.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 890.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -144.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 745.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2025/1764670898794.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/RHP_JARO_20250918195426.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/FinancialExpress_20250918183416.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE00YJ01010",
+  "exchange_symbol": "544534",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jaro-institute-of-technology-management-and-research-limited-rhp_98099.html",
+      "source_identifier": "jaro-institute-of-technology-management-and-research-limited",
+      "raw_payload_path": "data/raw/sebi/2025/jaro-institute-of-technology-management-and-research-limited.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544534",
+      "raw_payload_path": "data/raw/bse/2025/544534.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "jaro-institute-of-technology-management-and-research-limited",
+      "raw_payload_path": "data/raw/bse/2025/jaro-institute-of-technology-management-and-research-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7315",
+      "source_identifier": "4170",
+      "raw_payload_path": "data/raw/bse/2025/4170.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Systematix Corporate Services Limited",
+      "normalized_name": "Systematix Corporate Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000004224",
+      "website": "https://www.systematixgroup.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7315",
+      "source_identifier": "4170",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7315",
+      "source_identifier": "4170",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jaro-institute-of-technology-management-and-research-limited-rhp_98099.html",
+      "source_identifier": "jaro-institute-of-technology-management-and-research-limited",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jaro-institute-of-technology-management-and-research-limited-rhp_98099.html",
+      "source_identifier": "jaro-institute-of-technology-management-and-research-limited",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JARO INSTITUTE OF TECHNOLOGY MANAGEMENT AND RESEARCH LIMITED",
+      "normalized_name": "JARO INSTITUTE OF TECHNOLOGY MANAGEMENT AND RESEARCH LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jaro-institute-of-technology-management-and-research-limited-rhp_98099.html",
+      "source_identifier": "jaro-institute-of-technology-management-and-research-limited",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Systematix Corporate Services Limited",
+      "normalized_name": "Systematix Corporate Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000004224",
+      "website": "https://www.systematixgroup.in",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jaro-institute-of-technology-management-and-research-limited-rhp_98099.html",
+      "source_identifier": "jaro-institute-of-technology-management-and-research-limited",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-18",
+    "roe": "42.1",
+    "roce": "42.7",
+    "merchant_banker_sebi_reg": "INM000013004",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.nuvama.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "ebitda_in_cr": "835.81",
+    "net_worth_in_cr": "1715.47"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "company_about",
+      "detail_page_value": "depends heavily on our Partner Institutions as they are responsible for the academic content of their degree programs",
+      "drhp_value": "depends heavily on our Partner Institutions as they are responsible for the academic content of their degree programs and",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Nuvama Wealth Management Limited', 'Motilal Oswal Investment Advisors Limited', 'JARO INSTITUTE OF TECHNOLOGY MANAGEMENT AND RESEARCH LIMITED', 'Systematix Corporate Services Limited', 'Systematix Corporate Services Limited^The Capital', 'A-Wing', 'No. 603-606', '6th Floor', 'Plot No. C-70', 'G-Block', 'Bandra-Kurla Complex', 'Bandra (East)', 'Mumbai 400 051.', 'mb.ipo@systematixgroup.in', 'Jinal Sanghvi/Kuldeep Singh', 'Nuvama Wealth Management Limited^801-804', 'Wing A', 'Building No. 3', 'Inspire BKC', 'G Block', 'Bandra Kurla Complex', 'Bandra East', 'Mumbai 400051.]', 'jaro@nuvama.com#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower', 'Rahimtullah Sayani Road Opposite Parel ST Depot', 'Prabhadevi', 'Mumbai 400 025 Maharashtra', 'India.', 'jaro@motilaloswal.com']",
+      "drhp_value": "['Nuvama Wealth Management Limited', 'Motilal Oswal Investment Advisors Limited', 'JARO INSTITUTE OF TECHNOLOGY MANAGEMENT AND RESEARCH LIMITED', 'Systematix Corporate Services Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "890.0",
+      "drhp_value": "82.0",
+      "note": "source=rhp page=428"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "depends heavily on our Partner Institutions as they are responsible for the academic content of their degree programs",
+      "drhp_value": "depends heavily on our Partner Institutions as they are responsible for the academic content of their degree programs and",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Nuvama Wealth Management Limited', 'Motilal Oswal Investment Advisors Limited', 'JARO INSTITUTE OF TECHNOLOGY MANAGEMENT AND RESEARCH LIMITED', 'Systematix Corporate Services Limited', 'Systematix Corporate Services Limited^The Capital', 'A-Wing', 'No. 603-606', '6th Floor', 'Plot No. C-70', 'G-Block', 'Bandra-Kurla Complex', 'Bandra (East)', 'Mumbai 400 051.', 'mb.ipo@systematixgroup.in', 'Jinal Sanghvi/Kuldeep Singh', 'Nuvama Wealth Management Limited^801-804', 'Wing A', 'Building No. 3', 'Inspire BKC', 'G Block', 'Bandra Kurla Complex', 'Bandra East', 'Mumbai 400051.]', 'jaro@nuvama.com#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower', 'Rahimtullah Sayani Road Opposite Parel ST Depot', 'Prabhadevi', 'Mumbai 400 025 Maharashtra', 'India.', 'jaro@motilaloswal.com']",
+      "drhp_value": "['Nuvama Wealth Management Limited', 'Motilal Oswal Investment Advisors Limited', 'JARO INSTITUTE OF TECHNOLOGY MANAGEMENT AND RESEARCH LIMITED', 'Systematix Corporate Services Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "890.0",
+      "drhp_value": "82.0",
+      "note": "source=rhp page=428"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "ab792cd094a8565101206b202c7657594b041922a307c2ee4d28134274648969",
+  "valid": true,
+  "validation_errors": []
+}

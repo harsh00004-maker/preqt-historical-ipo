@@ -1,0 +1,592 @@
+{
+  "ipo_id": "hist-2025-6a4e8e2f8b",
+  "company_name": "PARK MEDI WORLD LIMITED",
+  "slug": "park-medi-world-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/park-medi-world-limited_98190.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2025-12-10",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-12-12",
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-12-16",
+    "source": "rhp",
+    "source_page": 519,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 154.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 162.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 7700000000.0,
+      "raw": "₹770.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 7700000000.0,
+      "raw": "₹770.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 1500000000.0,
+      "raw": "₹150.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "the members of this society"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1986,
+    "source": "rhp",
+    "source_page": 317,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Park Medi World Limited",
+    "source": "rhp",
+    "source_page": 92,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 93,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "establishing",
+    "source": "rhp",
+    "source_page": 321,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2024",
+        "metric": "Net Worth",
+        "value": 99000700000.0,
+        "raw": "9,900.07"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 106958300000.0,
+        "raw": "10,695.83"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 88279500000.0,
+        "raw": "8,827.95"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "Revenue",
+        "value": 70747700000.0,
+        "raw": "7,074.77"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 142597400000.0,
+        "raw": "14,259.74"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 126308400000.0,
+        "raw": "12,630.84"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "PAT",
+        "value": 11288100000.0,
+        "raw": "1,128.81"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 21320700000.0,
+        "raw": "2,132.07"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 15199600000.0,
+        "raw": "1,519.96"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "Total Borrowings",
+        "value": 64896200000.0,
+        "raw": "6,489.62"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Total Borrowings",
+        "value": 68206700000.0,
+        "raw": "6,820.67"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 68671300000.0,
+        "raw": "6,867.13"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Nuvama Wealth Management Limited",
+      "Private Limited",
+      "DAM Capital Advisors Limited",
+      "Kfin Technologies Limited",
+      "Nuvama Wealth Management Limited^801-804 Wing A Building No 3 Inspire BKC",
+      "G Block Bandra Kurla Complex Bandra East",
+      "Mumbai 400 051 Maharashtra",
+      "India",
+      "parkhospitals.ipo@nuvama.com",
+      "Pari Vaya/Gaurav Rathi#CLSA India Private Limited^8/F Dalamal House Nariman Point Mumbai 400 021 Maharashtra",
+      "parkmediworld.ipo@clsa.com",
+      "Prachi Chandgothia/Siddhant Thakur#DAM Capital Advisors Limited^Altimus 2202",
+      "level 22",
+      "Pandurang Budhkar Marg",
+      "Worli",
+      "Mumbai 400018",
+      "Maharashtra",
+      "parkhospitals.ipo@damcapital.in",
+      "Chandresh Sharma/Shital Shah#Intensive Fiscal Services Private Limited^914",
+      "9th Floor",
+      "Raheja Chambers",
+      "Free Press Journal Marg",
+      "Nariman Point",
+      "Mumbai 400 021",
+      "park.ipo@intensivefiscal.com",
+      "Harish Khajanchi/Anand Rawal"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFIN Technologies Limited",
+    "source": "rhp",
+    "source_page": 95,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 162.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 155.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -13.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 148.15,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2025/1764926414913.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PARKHOSPSPBAD_20251205174303.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE119201023",
+  "exchange_symbol": "544645",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/park-medi-world-limited_98190.html",
+      "source_identifier": "park-medi-world-limited-98190-html",
+      "raw_payload_path": "data/raw/sebi/2025/park-medi-world-limited-98190-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544645",
+      "raw_payload_path": "data/raw/bse/2025/544645.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "park-medi-world-limited",
+      "raw_payload_path": "data/raw/bse/2025/park-medi-world-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7493",
+      "source_identifier": "4351",
+      "raw_payload_path": "data/raw/bse/2025/4351.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7493",
+      "source_identifier": "4351",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "CLSA India Private Limited",
+      "normalized_name": "CLSA India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7493",
+      "source_identifier": "4351",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7493",
+      "source_identifier": "4351",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Intensive Fiscal Services Private Limited",
+      "normalized_name": "Intensive Fiscal Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7493",
+      "source_identifier": "4351",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/park-medi-world-limited_98190.html",
+      "source_identifier": "park-medi-world-limited-98190-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Private Limited",
+      "normalized_name": "Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/park-medi-world-limited_98190.html",
+      "source_identifier": "park-medi-world-limited-98190-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/park-medi-world-limited_98190.html",
+      "source_identifier": "park-medi-world-limited-98190-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kfin Technologies Limited",
+      "normalized_name": "Kfin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/park-medi-world-limited_98190.html",
+      "source_identifier": "park-medi-world-limited-98190-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-12-05",
+    "pe_ratio": "101.54",
+    "roe": "11.64",
+    "roce": "9.55",
+    "merchant_banker_sebi_reg": "INM000013004",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.mca.gov.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "10695.83",
+    "revenue_in_cr": "14259.74",
+    "pat_in_cr": "2132.07",
+    "pat_margin": "14.95"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "fresh_issue_size",
+      "detail_page_value": "amount=7700000000.0 raw='₹770.0 Cr'",
+      "drhp_value": "amount=1500000000.0 raw='₹150.0 Cr'",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Nuvama Wealth Management Limited', 'Private Limited', 'DAM Capital Advisors Limited', 'Kfin Technologies Limited', 'Nuvama Wealth Management Limited^801-804 Wing A Building No 3 Inspire BKC', 'G Block Bandra Kurla Complex Bandra East', 'Mumbai 400 051 Maharashtra', 'India', 'parkhospitals.ipo@nuvama.com', 'Pari Vaya/Gaurav Rathi#CLSA India Private Limited^8/F Dalamal House Nariman Point Mumbai 400 021 Maharashtra', 'parkmediworld.ipo@clsa.com', 'Prachi Chandgothia/Siddhant Thakur#DAM Capital Advisors Limited^Altimus 2202', 'level 22', 'Pandurang Budhkar Marg', 'Worli', 'Mumbai 400018', 'Maharashtra', 'parkhospitals.ipo@damcapital.in', 'Chandresh Sharma/Shital Shah#Intensive Fiscal Services Private Limited^914', '9th Floor', 'Raheja Chambers', 'Free Press Journal Marg', 'Nariman Point', 'Mumbai 400 021', 'park.ipo@intensivefiscal.com', 'Harish Khajanchi/Anand Rawal']",
+      "drhp_value": "['Nuvama Wealth Management Limited', 'Private Limited', 'DAM Capital Advisors Limited', 'Kfin Technologies Limited', 'CLSA India Private Limited', 'KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "162.0",
+      "drhp_value": "414.0",
+      "note": "source=rhp page=510"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "323475521cdc8d521fc52fe76ee108ada822b7a973a52d9dd90f5bf4e7d45f94",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,480 @@
+{
+  "ipo_id": "hist-2025-4440ea96f9",
+  "company_name": "Denta Water and Infra Solutions Limited",
+  "slug": "denta-water-and-infra-solutions-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/denta-water-and-infra-solutions-limited-rhp_90910.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-01-22",
+    "source": "rhp",
+    "source_page": 371,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-01-24",
+    "source": "rhp",
+    "source_page": 371,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-01-27",
+    "source": "rhp",
+    "source_page": 371,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-01-28",
+    "source": "rhp",
+    "source_page": 371,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-01-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 279.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 294.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 11,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 20000000.0,
+      "raw": "₹2.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 89,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 378,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Sowbhagyamma",
+      "Sujith T R",
+      "C Mruthyunjaya"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "The address and certain other details of our Registered Office are as follows:",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.integratedindia.in",
+    "source": "rhp",
+    "source_page": 81,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "same regional markets as us",
+    "source": "rhp",
+    "source_page": 319,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 16425600000.0,
+        "raw": "1,642.56"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 23859800000.0,
+        "raw": "2,385.98"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 5972500000.0,
+        "raw": "597.25"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 86200000.0,
+        "raw": "8.62"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "SMC CAPITALS LIMITED",
+      "SMC Capitals Limited^A- 401/402",
+      "Lotus Corporate Park",
+      "Off Western Express Highway",
+      "Jai Coach Signal",
+      "Goregaon (East)",
+      "Mumbai – 400063 Maharashtra",
+      "India",
+      "denta.ipo@smccapitals.com",
+      "Suhas Satardekar/ Sarvesh Saxena"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "INTEGRATED REGISTRY MANAGEMENT SERVICES PRIVATE LIMITED",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 294.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 330.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 52.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 346.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2025/1737109190616.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Dentarhp16012025_20250120161123.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/DentaPriceBandAdvertisement_20250120161123.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0R4L01018",
+  "exchange_symbol": "544345",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/denta-water-and-infra-solutions-limited-rhp_90910.html",
+      "source_identifier": "denta-water-and-infra-solutions-limited-rhp-90910-html",
+      "raw_payload_path": "data/raw/sebi/2025/denta-water-and-infra-solutions-limited-rhp-90910-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544345",
+      "raw_payload_path": "data/raw/bse/2025/544345.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "denta-water-and-infra-solutions-limited",
+      "raw_payload_path": "data/raw/bse/2025/denta-water-and-infra-solutions-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6948",
+      "source_identifier": "3804",
+      "raw_payload_path": "data/raw/bse/2025/3804.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SMC Capitals Limited",
+      "normalized_name": "SMC Capitals Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6948",
+      "source_identifier": "3804",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "SMC CAPITALS LIMITED",
+      "normalized_name": "SMC CAPITALS LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/denta-water-and-infra-solutions-limited-rhp_90910.html",
+      "source_identifier": "denta-water-and-infra-solutions-limited-rhp-90910-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-01-17",
+    "roe": "12.84",
+    "roce": "25.0",
+    "merchant_banker_sebi_reg": "INM000011427",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.smccapitals.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "1642.56",
+    "revenue_in_cr": "2385.98",
+    "pat_in_cr": "597.25",
+    "pat_margin": "25.03",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "38.41"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['Sowbhagyamma', 'Sujith T R', 'C Mruthyunjaya']",
+      "drhp_value": "['pledged or otherwise encumbered as on the']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+      "drhp_value": "which are considered expedient and as approved periodically by our Board, subject to compliance with necessary",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SMC CAPITALS LIMITED', 'SMC Capitals Limited^A- 401/402', 'Lotus Corporate Park', 'Off Western Express Highway', 'Jai Coach Signal', 'Goregaon (East)', 'Mumbai – 400063 Maharashtra', 'India', 'denta.ipo@smccapitals.com', 'Suhas Satardekar/ Sarvesh Saxena']",
+      "drhp_value": "['SMC CAPITALS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Sowbhagyamma', 'Sujith T R', 'C Mruthyunjaya']",
+      "drhp_value": "['pledged or otherwise encumbered as on the']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+      "drhp_value": "which are considered expedient and as approved periodically by our Board, subject to compliance with necessary",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SMC CAPITALS LIMITED', 'SMC Capitals Limited^A- 401/402', 'Lotus Corporate Park', 'Off Western Express Highway', 'Jai Coach Signal', 'Goregaon (East)', 'Mumbai – 400063 Maharashtra', 'India', 'denta.ipo@smccapitals.com', 'Suhas Satardekar/ Sarvesh Saxena']",
+      "drhp_value": "['SMC CAPITALS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "same regional markets as us",
+      "drhp_value": "Sewerage Infrastructure",
+      "note": "source=rhp page=174"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "538cb75c6559568e90aa72a0516b9e68a11dd00cd19a5f3208453231e783d4c8",
+  "valid": true,
+  "validation_errors": []
+}

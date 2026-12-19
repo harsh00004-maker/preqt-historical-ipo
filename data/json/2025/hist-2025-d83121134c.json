@@ -1,0 +1,489 @@
+{
+  "ipo_id": "hist-2025-d83121134c",
+  "company_name": "PARADEEP PARIVAHAN LIMITED",
+  "slug": "paradeep-parivahan-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7003",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-03-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-03-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-03-21",
+    "source": "rhp",
+    "source_page": 275,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-03-21",
+    "source": "rhp",
+    "source_page": 275,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-03-21",
+    "source": "rhp",
+    "source_page": 275,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-03-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 93.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 98.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "fully paid-up",
+      "none of the Equity Shares held by our"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "021-22 10.12 Revenue Growth rate informs the management of annual growth rate in revenue of the company in consideration to previous period",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2020,
+    "source": "rhp",
+    "source_page": 186,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Room No 204 Above OBC bank Street Port Town Paradeep, Jagatsinghpur -754142, Odisha, India",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.paradeeppanvahan.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "infrastructure sector",
+    "source": "rhp",
+    "source_page": 33,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2023-24",
+        "metric": "Revenue",
+        "value": 211620300000.0,
+        "raw": "21,162.03"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Revenue",
+        "value": 202808400000.0,
+        "raw": "20,280.84"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "Revenue",
+        "value": 188691000000.0,
+        "raw": "18,869.10"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "Revenue",
+        "value": 1856820000000.0,
+        "raw": "1,85,682.00"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "EBITDA",
+        "value": 34298000000.0,
+        "raw": "3429.80"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "EBITDA",
+        "value": 25121300000.0,
+        "raw": "2512.13"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "EBITDA",
+        "value": 20946700000.0,
+        "raw": "2094.67"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "EBITDA",
+        "value": 289050000000.0,
+        "raw": "28,905.00"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "PAT",
+        "value": 15021600000.0,
+        "raw": "1,502.16"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "PAT",
+        "value": 6555300000.0,
+        "raw": "655.53"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "PAT",
+        "value": 2842900000.0,
+        "raw": "284.29"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "PAT",
+        "value": 202980000000.0,
+        "raw": "20,298.00"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 98.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 78.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -15.68,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 82.32,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_130320251223.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_130320251223.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0SMW01011",
+  "exchange_symbol": "3859",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7003",
+      "source_identifier": "3859",
+      "raw_payload_path": "data/raw/bse/2025/3859.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "paradeep-parivahan-limited",
+      "raw_payload_path": "data/raw/bse/2025/paradeep-parivahan-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED",
+      "normalized_name": "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012537",
+      "website": "https://www.shareindia.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7003",
+      "source_identifier": "3859",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roce": "7.89",
+    "merchant_banker_sebi_reg": "INM000012537",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.shareindia.com",
+    "merchant_banker_headquarters": "Noida",
+    "revenue_in_cr": "185682.0",
+    "ebitda_in_cr": "28905.0",
+    "pat_in_cr": "20298.0",
+    "pat_margin": "10.93",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "93.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "021-22 10.12 Revenue Growth rate informs the management of annual growth rate in revenue of the company in consideration to previous period",
+      "drhp_value": "Some of the information in this section, including information with respect to our plans and strategies,",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Room No 204 Above OBC bank Street Port Town Paradeep, Jagatsinghpur -754142, Odisha, India",
+      "drhp_value": "s of our Company, please refer to the section titled \"Our History and",
+      "note": "source=rhp page=57"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.paradeeppanvahan.com",
+      "drhp_value": "https://www.paradeepparivahan.com",
+      "note": "source=rhp page=57"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "021-22 10.12 Revenue Growth rate informs the management of annual growth rate in revenue of the company in consideration to previous period",
+      "drhp_value": "Some of the information in this section, including information with respect to our plans and strategies,",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Room No 204 Above OBC bank Street Port Town Paradeep, Jagatsinghpur -754142, Odisha, India",
+      "drhp_value": "s of our Company, please refer to the section titled \"Our History and",
+      "note": "source=rhp page=57"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.paradeeppanvahan.com",
+      "drhp_value": "https://www.paradeepparivahan.com",
+      "note": "source=rhp page=57"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "a917805c2c8c9ebdbc48da33d040416b290d5074d11760d0022fa8f07d5b1781",
+  "valid": true,
+  "validation_errors": []
+}

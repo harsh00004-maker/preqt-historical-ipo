@@ -1,0 +1,470 @@
+{
+  "ipo_id": "hist-2025-eba4aee947",
+  "company_name": "BEEZAASAN EXPLOTECH LIMITED",
+  "slug": "beezaasan-explotech-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6978",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-02-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-02-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-02-27",
+    "source": "rhp",
+    "source_page": 357,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-02-28",
+    "source": "rhp",
+    "source_page": 357,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-02-28",
+    "source": "rhp",
+    "source_page": 357,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-03-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 165.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 175.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 800,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000.0,
+      "raw": "₹1.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 89,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "as follows: March 31",
+      "2022 15"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 100.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Notes: Return on Net Worth (%) = Profit for the period! year / Average Net Worth at the end of the period/year. (Continued next page...)",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1983,
+    "source": "rhp",
+    "source_page": 168,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Sth Floor, 511, Pramukh Tangent Complex, Sargasan Cross Road, $.G. Highway, Gandhinagar, Gujarat 382421, India | Corporate Office: Opposite LIC Office, Palace Road Himatnagar Dist; Sabarkantha, Himatnagar, Gujarat 383001, India.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.beezaasan.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "setting up of infrastructural projects",
+    "source": "rhp",
+    "source_page": 227,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 1863585000.0,
+        "raw": "18,635.85"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 2279180000.0,
+        "raw": "22,791.80"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 1409490000.0,
+        "raw": "14,094.90"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 48662000.0,
+        "raw": "486.62"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 29357000.0,
+        "raw": "293.57"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 27425000.0,
+        "raw": "274.25"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "SMART HORIZON CAPITAL ADVISORS PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFIN TECHNOLOGIES LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 175.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 146.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -21.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 153.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_Beezaasan Explotech Limited_170220251453.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Pre Issue Advertisment_Beezaasan_170220251453.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE13VU01016",
+  "exchange_symbol": "3835",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6978",
+      "source_identifier": "3835",
+      "raw_payload_path": "data/raw/bse/2025/3835.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "beezaasan-explotech-limited",
+      "raw_payload_path": "data/raw/bse/2025/beezaasan-explotech-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SMART HORIZON CAPITAL ADVISORS PRIVATE LIMITED",
+      "normalized_name": "SMART HORIZON CAPITAL ADVISORS PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013183",
+      "website": "https://www.shcapl.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6978",
+      "source_identifier": "3835",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "98.35",
+    "roe": "30.67",
+    "roce": "17.79",
+    "revenue_in_cr": "186.36",
+    "pat_in_cr": "4.87",
+    "pat_margin": "2.61",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Notes: Return on Net Worth (%) = Profit for the period! year / Average Net Worth at the end of the period/year. (Continued next page...)",
+      "drhp_value": "and could severely diminish seller and consumer confidence in and use of our services.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "175.0",
+      "drhp_value": "19.0",
+      "note": "source=rhp page=58"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Sth Floor, 511, Pramukh Tangent Complex, Sargasan Cross Road, $.G. Highway, Gandhinagar, Gujarat 382421, India | Corporate Office: Opposite LIC Office, Palace Road Himatnagar Dist; Sabarkantha, Himatnagar, Gujarat 383001, India.",
+      "drhp_value": "Corporate Office",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.beezaasan.com",
+      "drhp_value": "https://www.rbi.org.in",
+      "note": "source=rhp page=24"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Notes: Return on Net Worth (%) = Profit for the period! year / Average Net Worth at the end of the period/year. (Continued next page...)",
+      "drhp_value": "and could severely diminish seller and consumer confidence in and use of our services.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "175.0",
+      "drhp_value": "19.0",
+      "note": "source=rhp page=58"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Sth Floor, 511, Pramukh Tangent Complex, Sargasan Cross Road, $.G. Highway, Gandhinagar, Gujarat 382421, India | Corporate Office: Opposite LIC Office, Palace Road Himatnagar Dist; Sabarkantha, Himatnagar, Gujarat 383001, India.",
+      "drhp_value": "Corporate Office",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.beezaasan.com",
+      "drhp_value": "https://www.rbi.org.in",
+      "note": "source=rhp page=24"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "setting up of infrastructural projects",
+      "drhp_value": "industry which is capital intensive in nature",
+      "note": "source=rhp page=58"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "60194da86611b10f593170d4a16896306130c9b57f9b40226f2e9f233101a599",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,543 @@
+{
+  "ipo_id": "hist-2024-85e239dea1",
+  "company_name": "Entero Healthcare Solutions Limited",
+  "slug": "entero-healthcare-solutions-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/entero-healthcare-solutions-limited-rhp_81170.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-02-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-02-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-02-14",
+    "source": "rhp",
+    "source_page": 507,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2024-02-16",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 1195.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 1258.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 11,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000000.0,
+      "raw": "₹1000.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 10000000000.0,
+      "raw": "₹1000.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "PRABHAT AGRAWAL",
+      "PREM SETHI",
+      "AND ORBIMED ASIA III MAURITIUS LIMITED"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 20.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2023,
+    "source": "rhp",
+    "source_page": 238,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "address of our Company, see ‘History and Certain",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.icicisecurities.com",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "report",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 355900000.00000006,
+        "raw": "35.59"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 19200000.0,
+        "raw": "1.92"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 31600000.0,
+        "raw": "3.16"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI SECURITIES LIMITED",
+      "DAM CAPITAL ADVISORS LIMITED",
+      "JEFFERIES INDIA PRIVATE LIMITED",
+      "JM FINANCIAL LIMITED",
+      "SBI CAPITAL MARKETS LIMITED"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 87,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 1258.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 1245.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -108.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 1149.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2024/1707289598503.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_080220242158.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/ENTERO HEALTHCARE Price Band Ad_080220242158.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE010601016",
+  "exchange_symbol": "544122",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/entero-healthcare-solutions-limited-rhp_81170.html",
+      "source_identifier": "entero-healthcare-solutions-limited-rhp-81170-html",
+      "raw_payload_path": "data/raw/sebi/2024/entero-healthcare-solutions-limited-rhp-81170-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6448",
+      "source_identifier": "3314",
+      "raw_payload_path": "data/raw/bse/2024/3314.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544122",
+      "raw_payload_path": "data/raw/bse/2024/544122.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "entero-healthcare-solutions-limited",
+      "raw_payload_path": "data/raw/bse/2024/entero-healthcare-solutions-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ICICI SECURITIES LIMITED",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/entero-healthcare-solutions-limited-rhp_81170.html",
+      "source_identifier": "entero-healthcare-solutions-limited-rhp-81170-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "DAM CAPITAL ADVISORS LIMITED",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/entero-healthcare-solutions-limited-rhp_81170.html",
+      "source_identifier": "entero-healthcare-solutions-limited-rhp-81170-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JEFFERIES INDIA PRIVATE LIMITED",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/entero-healthcare-solutions-limited-rhp_81170.html",
+      "source_identifier": "entero-healthcare-solutions-limited-rhp-81170-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM FINANCIAL LIMITED",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/entero-healthcare-solutions-limited-rhp_81170.html",
+      "source_identifier": "entero-healthcare-solutions-limited-rhp-81170-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI CAPITAL MARKETS LIMITED",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/entero-healthcare-solutions-limited-rhp_81170.html",
+      "source_identifier": "entero-healthcare-solutions-limited-rhp-81170-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6448",
+      "source_identifier": "3314",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6448",
+      "source_identifier": "3314",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6448",
+      "source_identifier": "3314",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6448",
+      "source_identifier": "3314",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6448",
+      "source_identifier": "3314",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-02-07",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "177.21",
+    "roe": "1.76",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "35.59",
+    "pat_in_cr": "1.92",
+    "net_worth_in_cr": "3.16",
+    "pat_margin": "5.39"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI SECURITIES LIMITED', 'DAM CAPITAL ADVISORS LIMITED', 'JEFFERIES INDIA PRIVATE LIMITED', 'JM FINANCIAL LIMITED', 'SBI CAPITAL MARKETS LIMITED']",
+      "drhp_value": "['ICICI SECURITIES LIMITED', 'DAM CAPITAL ADVISORS LIMITED', 'JEFFERIES INDIA PRIVATE LIMITED', 'JM FINANCIAL LIMITED', 'SBI CAPITAL MARKETS LIMITED', 'ENTERO HEALTHCARE SOLUTIONS LIMITED', 'Our Company was incorporated as “Entero Healthcare Solutions Private Limited” as a private limited', 'PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1258.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=323"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+      "drhp_value": "44 5. Our operations are subject to high working capital requirements, and have incurred substantial indebtedness. Our inability to maintain an optimal level of working capital or financing required may impact our operations and profitability adversely. Our business may require significant amount of working capital, and a major portion of our working capital is utilized towards inventories. As of September 30, 2023, our working capital was ₹7,826.51 million. As on November 30, 2023, we had a total sanctioned limit of working capital facilities of ₹ 4,077.00 million, including fund-based and non-fund based sub-limits. The table below sets forth details relating to our working capital turnover ratio as of the periods/years indicated: Particulars As of September 30,^ As of March 31, 2023 2022 2023 2022 2021 Working capital (₹ in millions) 7,826.51 6,235.76 6,348.18 5,316.07 4,026.76 Working capital turnover ratio* 3.01 2.82 6.34 6.04 5.39 *Working capital turnover ratio is computed by dividing revenue from operations (grossed up for GST) by average working capital. “Average working capital” is calculated as the average of working capital as at the end of financial year/period and work",
+      "note": "source=rhp page=44"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "b00456fe0c95e464a311a98636813801e3c0a34eedfb157112c3465aa5805a30",
+  "valid": true,
+  "validation_errors": []
+}

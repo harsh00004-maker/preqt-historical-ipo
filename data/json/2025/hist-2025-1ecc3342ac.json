@@ -1,0 +1,642 @@
+{
+  "ipo_id": "hist-2025-1ecc3342ac",
+  "company_name": "WeWork India Management Limited",
+  "slug": "wework-india-management-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/wework-india-management-limited-rhp_96907.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-10-03",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-10-07",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-10-08",
+    "source": "rhp",
+    "source_page": 528,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-10-09",
+    "source": "rhp",
+    "source_page": 528,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 615.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 648.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 23,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 35000000.0,
+      "raw": "₹3.5 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 507,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Jitendra Mohandas Virwani",
+      "Karan Virwani",
+      "Embassy Buildcon LLP"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2016,
+    "source": "rhp",
+    "source_page": 137,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "WeWork India Management Limited",
+    "source": "rhp",
+    "source_page": 126,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.jmfl.com",
+    "source": "rhp",
+    "source_page": 127,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "developing",
+    "source": "rhp",
+    "source_page": 342,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "ICICI Securities Limited",
+      "Jefferies India Private Limited",
+      "Kotak Mahindra Capital Company Limited",
+      "JM Financial Limited^7th Floor",
+      "Cnergy",
+      "Appasaheb Marathe Marg",
+      "Prabhadevi",
+      "Mumbai 400 025",
+      "Maharashtra",
+      "India",
+      "WeWork.ipo@jmfl.com",
+      "Prachee Dhuri#ICICI Securities Limited^ICICI Venture House",
+      "wework.ipo@icicisecurities.com",
+      "Rahul Sharma / Abhijit Diwan#Jefferies India Private Limited^Level 16",
+      "Express Towers",
+      "Nariman Point",
+      "Mumbai 400 021",
+      "WeWork.IPO@jefferies.com",
+      "Suhani Bhareja#Kotak Mahindra Capital Company Limited^27 BKC",
+      "1st Floor",
+      "Plot No. C –27",
+      "G” Block",
+      "Bandra Kurla Complex",
+      "Bandra (East)",
+      "Mumbai 400 051",
+      "Wework.ipo@kotak.com",
+      "Ganesh Rane#360 ONE WAM Limited^360 One Centre",
+      "Kamala City",
+      "Senapati Bapat Marg",
+      "Lower Parel",
+      "Mumbai 400 013",
+      "WeWork.IPO@360.One",
+      "Prashant Mody"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 648.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 646.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -23.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 624.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_011020251654.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1759139505624.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Priceband_20250929162835.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE085001019",
+  "exchange_symbol": "544570",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/wework-india-management-limited-rhp_96907.html",
+      "source_identifier": "wework-india-management-limited-rhp-96907-html",
+      "raw_payload_path": "data/raw/sebi/2025/wework-india-management-limited-rhp-96907-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544570",
+      "raw_payload_path": "data/raw/bse/2025/544570.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "wework-india-management-limited",
+      "raw_payload_path": "data/raw/bse/2025/wework-india-management-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7364",
+      "source_identifier": "4218",
+      "raw_payload_path": "data/raw/bse/2025/4218.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7364",
+      "source_identifier": "4218",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7364",
+      "source_identifier": "4218",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7364",
+      "source_identifier": "4218",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7364",
+      "source_identifier": "4218",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "360 ONE WAM Limited",
+      "normalized_name": "360 ONE WAM Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7364",
+      "source_identifier": "4218",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/wework-india-management-limited-rhp_96907.html",
+      "source_identifier": "wework-india-management-limited-rhp-96907-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/wework-india-management-limited-rhp_96907.html",
+      "source_identifier": "wework-india-management-limited-rhp-96907-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/wework-india-management-limited-rhp_96907.html",
+      "source_identifier": "wework-india-management-limited-rhp-96907-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/wework-india-management-limited-rhp_96907.html",
+      "source_identifier": "wework-india-management-limited-rhp-96907-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-29",
+    "pe_ratio": "59.38",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "roe": "100.05",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['Jitendra Mohandas Virwani', 'Karan Virwani', 'Embassy Buildcon LLP']",
+      "drhp_value": "['held in dematerialised']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'ICICI Securities Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'JM Financial Limited^7th Floor', 'Cnergy', 'Appasaheb Marathe Marg', 'Prabhadevi', 'Mumbai 400 025', 'Maharashtra', 'India', 'WeWork.ipo@jmfl.com', 'Prachee Dhuri#ICICI Securities Limited^ICICI Venture House', 'wework.ipo@icicisecurities.com', 'Rahul Sharma / Abhijit Diwan#Jefferies India Private Limited^Level 16', 'Express Towers', 'Nariman Point', 'Mumbai 400 021', 'WeWork.IPO@jefferies.com', 'Suhani Bhareja#Kotak Mahindra Capital Company Limited^27 BKC', '1st Floor', 'Plot No. C –27', 'G” Block', 'Bandra Kurla Complex', 'Bandra (East)', 'Mumbai 400 051', 'Wework.ipo@kotak.com', 'Ganesh Rane#360 ONE WAM Limited^360 One Centre', 'Kamala City', 'Senapati Bapat Marg', 'Lower Parel', 'Mumbai 400 013', 'WeWork.IPO@360.One', 'Prashant Mody']",
+      "drhp_value": "['JM Financial Limited', 'ICICI Securities Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'WEWORK INDIA MANAGEMENT LIMITED', 'OUR PROMOTERS: JITENDRA MOHANDAS VIRWANI, KARAN VIRWANI AND EMBASSY BUILDCON LLP']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "648.0",
+      "drhp_value": "643.0",
+      "note": "source=rhp page=518"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+      "drhp_value": "45 SECTION II – RISK FACTORS An investment in our Equity Shares involves a high degree of risk. You should carefully consider all the information in this Red Herring Prospectus, including the risks and uncertainties described below, before making an investment in our Equity Shares. The risks and uncertainties described in this section are not the only risks that we currently face. The risks described in this section are those that we consider to be the most significant to our business, results of operations, financial condition and cash flows as at the date of this Red Herring Prospectus. Additional risks and uncertainties not presently known to us or which we currently deem immaterial may arise or may become material in the future and may also have an adverse effect on our business. If any or a combination of the following risks, or other risks that are not currently known or currently deemed immaterial, occurs, our business, financial condition, results of operations and cash flows could suffer. The price of our Equity Shares could decline, and you may lose all or part of your investment. Furthermore, some events may be material collectively rather than individually. This Red Her",
+      "note": "source=rhp page=49"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Jitendra Mohandas Virwani', 'Karan Virwani', 'Embassy Buildcon LLP']",
+      "drhp_value": "['held in dematerialised']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'ICICI Securities Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'JM Financial Limited^7th Floor', 'Cnergy', 'Appasaheb Marathe Marg', 'Prabhadevi', 'Mumbai 400 025', 'Maharashtra', 'India', 'WeWork.ipo@jmfl.com', 'Prachee Dhuri#ICICI Securities Limited^ICICI Venture House', 'wework.ipo@icicisecurities.com', 'Rahul Sharma / Abhijit Diwan#Jefferies India Private Limited^Level 16', 'Express Towers', 'Nariman Point', 'Mumbai 400 021', 'WeWork.IPO@jefferies.com', 'Suhani Bhareja#Kotak Mahindra Capital Company Limited^27 BKC', '1st Floor', 'Plot No. C –27', 'G” Block', 'Bandra Kurla Complex', 'Bandra (East)', 'Mumbai 400 051', 'Wework.ipo@kotak.com', 'Ganesh Rane#360 ONE WAM Limited^360 One Centre', 'Kamala City', 'Senapati Bapat Marg', 'Lower Parel', 'Mumbai 400 013', 'WeWork.IPO@360.One', 'Prashant Mody']",
+      "drhp_value": "['JM Financial Limited', 'ICICI Securities Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'WEWORK INDIA MANAGEMENT LIMITED', 'OUR PROMOTERS: JITENDRA MOHANDAS VIRWANI, KARAN VIRWANI AND EMBASSY BUILDCON LLP']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "648.0",
+      "drhp_value": "643.0",
+      "note": "source=rhp page=518"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+      "drhp_value": "45 SECTION II – RISK FACTORS An investment in our Equity Shares involves a high degree of risk. You should carefully consider all the information in this Red Herring Prospectus, including the risks and uncertainties described below, before making an investment in our Equity Shares. The risks and uncertainties described in this section are not the only risks that we currently face. The risks described in this section are those that we consider to be the most significant to our business, results of operations, financial condition and cash flows as at the date of this Red Herring Prospectus. Additional risks and uncertainties not presently known to us or which we currently deem immaterial may arise or may become material in the future and may also have an adverse effect on our business. If any or a combination of the following risks, or other risks that are not currently known or currently deemed immaterial, occurs, our business, financial condition, results of operations and cash flows could suffer. The price of our Equity Shares could decline, and you may lose all or part of your investment. Furthermore, some events may be material collectively rather than individually. This Red Her",
+      "note": "source=rhp page=49"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Jitendra Mohandas Virwani', 'Karan Virwani', 'Embassy Buildcon LLP']",
+      "drhp_value": "['held in dematerialised']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'ICICI Securities Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'JM Financial Limited^7th Floor', 'Cnergy', 'Appasaheb Marathe Marg', 'Prabhadevi', 'Mumbai 400 025', 'Maharashtra', 'India', 'WeWork.ipo@jmfl.com', 'Prachee Dhuri#ICICI Securities Limited^ICICI Venture House', 'wework.ipo@icicisecurities.com', 'Rahul Sharma / Abhijit Diwan#Jefferies India Private Limited^Level 16', 'Express Towers', 'Nariman Point', 'Mumbai 400 021', 'WeWork.IPO@jefferies.com', 'Suhani Bhareja#Kotak Mahindra Capital Company Limited^27 BKC', '1st Floor', 'Plot No. C –27', 'G” Block', 'Bandra Kurla Complex', 'Bandra (East)', 'Mumbai 400 051', 'Wework.ipo@kotak.com', 'Ganesh Rane#360 ONE WAM Limited^360 One Centre', 'Kamala City', 'Senapati Bapat Marg', 'Lower Parel', 'Mumbai 400 013', 'WeWork.IPO@360.One', 'Prashant Mody']",
+      "drhp_value": "['JM Financial Limited', 'ICICI Securities Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'WEWORK INDIA MANAGEMENT LIMITED', 'OUR PROMOTERS: JITENDRA MOHANDAS VIRWANI, KARAN VIRWANI AND EMBASSY BUILDCON LLP']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "648.0",
+      "drhp_value": "643.0",
+      "note": "source=rhp page=518"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+      "drhp_value": "45 SECTION II – RISK FACTORS An investment in our Equity Shares involves a high degree of risk. You should carefully consider all the information in this Red Herring Prospectus, including the risks and uncertainties described below, before making an investment in our Equity Shares. The risks and uncertainties described in this section are not the only risks that we currently face. The risks described in this section are those that we consider to be the most significant to our business, results of operations, financial condition and cash flows as at the date of this Red Herring Prospectus. Additional risks and uncertainties not presently known to us or which we currently deem immaterial may arise or may become material in the future and may also have an adverse effect on our business. If any or a combination of the following risks, or other risks that are not currently known or currently deemed immaterial, occurs, our business, financial condition, results of operations and cash flows could suffer. The price of our Equity Shares could decline, and you may lose all or part of your investment. Furthermore, some events may be material collectively rather than individually. This Red Her",
+      "note": "source=rhp page=49"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Jitendra Mohandas Virwani', 'Karan Virwani', 'Embassy Buildcon LLP']",
+      "drhp_value": "['held in dematerialised']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'ICICI Securities Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'JM Financial Limited^7th Floor', 'Cnergy', 'Appasaheb Marathe Marg', 'Prabhadevi', 'Mumbai 400 025', 'Maharashtra', 'India', 'WeWork.ipo@jmfl.com', 'Prachee Dhuri#ICICI Securities Limited^ICICI Venture House', 'wework.ipo@icicisecurities.com', 'Rahul Sharma / Abhijit Diwan#Jefferies India Private Limited^Level 16', 'Express Towers', 'Nariman Point', 'Mumbai 400 021', 'WeWork.IPO@jefferies.com', 'Suhani Bhareja#Kotak Mahindra Capital Company Limited^27 BKC', '1st Floor', 'Plot No. C –27', 'G” Block', 'Bandra Kurla Complex', 'Bandra (East)', 'Mumbai 400 051', 'Wework.ipo@kotak.com', 'Ganesh Rane#360 ONE WAM Limited^360 One Centre', 'Kamala City', 'Senapati Bapat Marg', 'Lower Parel', 'Mumbai 400 013', 'WeWork.IPO@360.One', 'Prashant Mody']",
+      "drhp_value": "['JM Financial Limited', 'ICICI Securities Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'WEWORK INDIA MANAGEMENT LIMITED', 'OUR PROMOTERS: JITENDRA MOHANDAS VIRWANI, KARAN VIRWANI AND EMBASSY BUILDCON LLP']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "648.0",
+      "drhp_value": "643.0",
+      "note": "source=rhp page=518"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+      "drhp_value": "45 SECTION II – RISK FACTORS An investment in our Equity Shares involves a high degree of risk. You should carefully consider all the information in this Red Herring Prospectus, including the risks and uncertainties described below, before making an investment in our Equity Shares. The risks and uncertainties described in this section are not the only risks that we currently face. The risks described in this section are those that we consider to be the most significant to our business, results of operations, financial condition and cash flows as at the date of this Red Herring Prospectus. Additional risks and uncertainties not presently known to us or which we currently deem immaterial may arise or may become material in the future and may also have an adverse effect on our business. If any or a combination of the following risks, or other risks that are not currently known or currently deemed immaterial, occurs, our business, financial condition, results of operations and cash flows could suffer. The price of our Equity Shares could decline, and you may lose all or part of your investment. Furthermore, some events may be material collectively rather than individually. This Red Her",
+      "note": "source=rhp page=49"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Jitendra Mohandas Virwani', 'Karan Virwani', 'Embassy Buildcon LLP']",
+      "drhp_value": "['held in dematerialised']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'ICICI Securities Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'JM Financial Limited^7th Floor', 'Cnergy', 'Appasaheb Marathe Marg', 'Prabhadevi', 'Mumbai 400 025', 'Maharashtra', 'India', 'WeWork.ipo@jmfl.com', 'Prachee Dhuri#ICICI Securities Limited^ICICI Venture House', 'wework.ipo@icicisecurities.com', 'Rahul Sharma / Abhijit Diwan#Jefferies India Private Limited^Level 16', 'Express Towers', 'Nariman Point', 'Mumbai 400 021', 'WeWork.IPO@jefferies.com', 'Suhani Bhareja#Kotak Mahindra Capital Company Limited^27 BKC', '1st Floor', 'Plot No. C –27', 'G” Block', 'Bandra Kurla Complex', 'Bandra (East)', 'Mumbai 400 051', 'Wework.ipo@kotak.com', 'Ganesh Rane#360 ONE WAM Limited^360 One Centre', 'Kamala City', 'Senapati Bapat Marg', 'Lower Parel', 'Mumbai 400 013', 'WeWork.IPO@360.One', 'Prashant Mody']",
+      "drhp_value": "['JM Financial Limited', 'ICICI Securities Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'WEWORK INDIA MANAGEMENT LIMITED', 'OUR PROMOTERS: JITENDRA MOHANDAS VIRWANI, KARAN VIRWANI AND EMBASSY BUILDCON LLP']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "648.0",
+      "drhp_value": "643.0",
+      "note": "source=rhp page=518"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+      "drhp_value": "45 SECTION II – RISK FACTORS An investment in our Equity Shares involves a high degree of risk. You should carefully consider all the information in this Red Herring Prospectus, including the risks and uncertainties described below, before making an investment in our Equity Shares. The risks and uncertainties described in this section are not the only risks that we currently face. The risks described in this section are those that we consider to be the most significant to our business, results of operations, financial condition and cash flows as at the date of this Red Herring Prospectus. Additional risks and uncertainties not presently known to us or which we currently deem immaterial may arise or may become material in the future and may also have an adverse effect on our business. If any or a combination of the following risks, or other risks that are not currently known or currently deemed immaterial, occurs, our business, financial condition, results of operations and cash flows could suffer. The price of our Equity Shares could decline, and you may lose all or part of your investment. Furthermore, some events may be material collectively rather than individually. This Red Her",
+      "note": "source=rhp page=49"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "developing",
+      "drhp_value": "different aspects of design",
+      "note": "source=rhp page=292"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "78acb5ebae32aac0c67cc7e2a034ba1d278d1c03398d8b1d5a01a692d8600297",
+  "valid": true,
+  "validation_errors": []
+}

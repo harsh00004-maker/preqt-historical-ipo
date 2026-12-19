@@ -1,0 +1,467 @@
+{
+  "ipo_id": "hist-2025-ea6650f6d1",
+  "company_name": "Pace Digitek Limited",
+  "slug": "pace-digitek-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/pace-digitek-limited-rhp_96742.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-26",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-30",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-10-01",
+    "source": "rhp",
+    "source_page": 521,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2025-10-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 208.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 219.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 8191480000.0,
+      "raw": "₹819.148 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 8191480000.0,
+      "raw": "₹819.148 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": 550,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "in dematerialized form as on the date of this Red Herring"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Unless otherwise stated, references in this section to “we”, “our” or “us” (including in the context of any financial",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2007,
+    "source": "rhp",
+    "source_page": 447,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "are as follows:",
+    "source": "rhp",
+    "source_page": 102,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.pacedigitek.com",
+    "source": "rhp",
+    "source_page": 102,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Report",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 163000000.0,
+        "raw": "16.30"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 163000000.0,
+        "raw": "16.30"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 30000000.0,
+        "raw": "3"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 146300000.0,
+        "raw": "14.63"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 146300000.0,
+        "raw": "14.63"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 20000000.0,
+        "raw": "2"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 9500000.0,
+        "raw": "0.95"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 9500000.0,
+        "raw": "0.95"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 10000000.0,
+        "raw": "1"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Unistone Capital Private Limited",
+      "Unistone Capital Private Limited^A/305",
+      "Dynasty Business Park Andheri Kurla Road",
+      "Andheri East",
+      "Mumbai 400 059",
+      "Maharashtra",
+      "India",
+      "mb@unistonecapital.com",
+      "Brijesh Parekh"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 106,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 219.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 226.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -1.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 217.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1758518940679.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PaceDigitekLimitedRHP_20250924141248.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBandAdvertisement_20250924141248.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0S3G01027",
+  "exchange_symbol": "544550",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/pace-digitek-limited-rhp_96742.html",
+      "source_identifier": "pace-digitek-limited-rhp-96742-html",
+      "raw_payload_path": "data/raw/sebi/2025/pace-digitek-limited-rhp-96742-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544550",
+      "raw_payload_path": "data/raw/bse/2025/544550.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "pace-digitek-limited",
+      "raw_payload_path": "data/raw/bse/2025/pace-digitek-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7339",
+      "source_identifier": "4192",
+      "raw_payload_path": "data/raw/bse/2025/4192.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Unistone Capital Private Limited",
+      "normalized_name": "Unistone Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012449",
+      "website": "https://www.unistonecapital.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7339",
+      "source_identifier": "4192",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Unistone Capital Private Limited",
+      "normalized_name": "Unistone Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012449",
+      "website": "https://www.unistonecapital.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/pace-digitek-limited-rhp_96742.html",
+      "source_identifier": "pace-digitek-limited-rhp-96742-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-22",
+    "pe_ratio": "60.07",
+    "roe": "23.09",
+    "roce": "37.89",
+    "merchant_banker_sebi_reg": "INM000012449",
+    "revenue_in_cr": "16.3",
+    "pat_in_cr": "16.3",
+    "net_worth_in_cr": "3.0",
+    "pat_margin": "100.0",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.unistonecapital.com",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "fbd6a146b688ecb542437543fe6ac388dc455d6fc424aaf823ba9f41684ecfce",
+  "valid": true,
+  "validation_errors": []
+}

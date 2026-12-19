@@ -1,0 +1,620 @@
+{
+  "ipo_id": "hist-2024-a7ac367289",
+  "company_name": "Bajaj Housing Finance Limited",
+  "slug": "bajaj-housing-finance-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/bajaj-housing-finance-limited-rhp_86381.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-09-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-12",
+    "source": "rhp",
+    "source_page": 497,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-09-13",
+    "source": "rhp",
+    "source_page": 497,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-16",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 66.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 70.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 214,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 35600000000.0,
+      "raw": "₹3560.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 35600000000.0,
+      "raw": "₹3560.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 30000000000.0,
+      "raw": "₹3000.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "BAJAJ FINANCE LIMITED AND BAJAJ FINSERV LIMITED"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": [
+      {
+        "purpose": "Bajaj Finance Limited",
+        "amount": null
+      },
+      {
+        "purpose": "Bajaj Finserv Limited",
+        "amount": null
+      },
+      {
+        "purpose": "Sanjivnayan Bajaj",
+        "amount": null
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "company_about": {
+    "value": "and the terms of the Offer including the merits and risks involved.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "is located), at least two Working Days prior to the Bid/Offer Opening Date",
+    "source": "rhp",
+    "source_page": 101,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.axiscapital.co.in",
+    "source": "rhp",
+    "source_page": 95,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "general insurance",
+    "source": "rhp",
+    "source_page": 467,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2024",
+        "metric": "Revenue",
+        "value": 20635400000.0,
+        "raw": "20,635.4"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "Revenue",
+        "value": 16669500000.0,
+        "raw": "16,669.5"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 72023600000.0,
+        "raw": "72,023.6"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 52692400000.0,
+        "raw": "52,692.4"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Kotak Mahindra Capital Company Limited",
+      "BofA Securities India Limited",
+      "Axis Capital Limited",
+      "Goldman Sachs (India) Securities Private Limited",
+      "SBI Capital Markets Limited",
+      "JM Financial Limited",
+      "IIFL Securities Limited",
+      "KFin Technologies Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 70.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 150.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 94.99,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 164.99,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2024/1725261096059.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/BAJAJ HOUSING FINANCE LIMITED  - RHP & GID_050920241302.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBandad_20240904185020.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Addendum_20240904184725.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE377Y01014",
+  "exchange_symbol": "544252",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/bajaj-housing-finance-limited-rhp_86381.html",
+      "source_identifier": "bajaj-housing-finance-limited-rhp-86381-html",
+      "raw_payload_path": "data/raw/sebi/2024/bajaj-housing-finance-limited-rhp-86381-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6742",
+      "source_identifier": "3602",
+      "raw_payload_path": "data/raw/bse/2024/3602.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544252",
+      "raw_payload_path": "data/raw/bse/2024/544252.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "bajaj-housing-finance-limited",
+      "raw_payload_path": "data/raw/bse/2024/bajaj-housing-finance-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/bajaj-housing-finance-limited-rhp_86381.html",
+      "source_identifier": "bajaj-housing-finance-limited-rhp-86381-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BofA Securities India Limited",
+      "normalized_name": "BofA Securities India Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011625",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/bajaj-housing-finance-limited-rhp_86381.html",
+      "source_identifier": "bajaj-housing-finance-limited-rhp-86381-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/bajaj-housing-finance-limited-rhp_86381.html",
+      "source_identifier": "bajaj-housing-finance-limited-rhp-86381-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Goldman Sachs (India) Securities Private Limited",
+      "normalized_name": "Goldman Sachs (India) Securities Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011054",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/bajaj-housing-finance-limited-rhp_86381.html",
+      "source_identifier": "bajaj-housing-finance-limited-rhp-86381-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/bajaj-housing-finance-limited-rhp_86381.html",
+      "source_identifier": "bajaj-housing-finance-limited-rhp-86381-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/bajaj-housing-finance-limited-rhp_86381.html",
+      "source_identifier": "bajaj-housing-finance-limited-rhp-86381-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Securities Limited",
+      "normalized_name": "IIFL Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/bajaj-housing-finance-limited-rhp_86381.html",
+      "source_identifier": "bajaj-housing-finance-limited-rhp-86381-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/bajaj-housing-finance-limited-rhp_86381.html",
+      "source_identifier": "bajaj-housing-finance-limited-rhp-86381-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "BofA Securities India Limited",
+      "normalized_name": "BofA Securities India Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011625",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6742",
+      "source_identifier": "3602",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6742",
+      "source_identifier": "3602",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6742",
+      "source_identifier": "3602",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Goldman Sachs (India) Securities Private Limited",
+      "normalized_name": "Goldman Sachs (India) Securities Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011054",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6742",
+      "source_identifier": "3602",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6742",
+      "source_identifier": "3602",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6742",
+      "source_identifier": "3602",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Securities Limited",
+      "normalized_name": "IIFL Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6742",
+      "source_identifier": "3602",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-08-30",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "30.3",
+    "roe": "14.3",
+    "merchant_banker_sebi_reg": "INM000008704",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "7202.36"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'BofA Securities India Limited', 'Axis Capital Limited', 'Goldman Sachs (India) Securities Private Limited', 'SBI Capital Markets Limited', 'JM Financial Limited', 'IIFL Securities Limited', 'KFin Technologies Limited']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'BofA Securities India Limited', 'Axis Capital Limited', 'Goldman Sachs (India) Securities Private Limited', 'SBI Capital Markets Limited', 'JM Financial Limited', 'IIFL Securities Limited', 'KFin Technologies Limited', 'BAJAJ HOUSING FINANCE LIMITED', 'Corporate Identity Number: U65910PN2008PLC132228 THE PROMOTERS OF OUR COMPANY: BAJAJ FINANCE LIMITED', 'AND BAJAJ FINSERV LIMITED', 'Number: INM000011625 Axis Capital Limited', 'INM000012029 Goldman Sachs (India) Securities Private Limited', 'INM000003531 JM Financial Limited', 'INM000010361 IIFL Securities Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "70.0",
+      "drhp_value": "949.0",
+      "note": "source=rhp page=486"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "85d4972436484c4523c624b26c535c3afea4fd1db6794ede8768da2246d8ab14",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,421 @@
+{
+  "ipo_id": "hist-2024-ce60a8689e",
+  "company_name": "NISUS FINANCE SERVICES CO LIMITED",
+  "slug": "nisus-finance-services-co-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6861",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-12-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-12-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-12-09",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-12-10",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-12-10",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-12-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 170.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 180.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 800,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 820200000.0,
+      "raw": "₹82.02 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1016208000.0,
+      "raw": "₹101.6208 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 126144000.0,
+      "raw": "₹12.6144 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "AMIT ANIL GOENKA AND MRIDULA AMIT GOENKA"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and reputation could be adversely affected.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2024,
+    "source": "rhp",
+    "source_page": 131,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "CORPORATE OFFICE",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.nisusfin.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Transaction Advisory services",
+    "source": "rhp",
+    "source_page": 22,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "lead_managers": {
+    "value": [
+      "BEELINE CAPITAL ADVISORS PRIVATE LIMITED",
+      "Beeline Capital"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SKYLINE FINANCIAL SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 180.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 225.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 56.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 236.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_021220242003.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_021220242003.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/345061/SME_IPO%20BasisOfAllotment/Prospectus_20241209153116.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0DQN01013",
+  "exchange_symbol": "544296",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6861",
+      "source_identifier": "3719",
+      "raw_payload_path": "data/raw/bse/2024/3719.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "nisus-finance-services-co-limited",
+      "raw_payload_path": "data/raw/bse/2024/nisus-finance-services-co-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/nisus-finance-services-ipo/1907/",
+      "source_identifier": "ch-INE0DQN01013",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0DQN01013.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "BEELINE CAPITAL ADVISORS PRIVATE LIMITED",
+      "normalized_name": "Beeline Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012917",
+      "website": "https://www.beelinemb.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6861",
+      "source_identifier": "3719",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Beeline Capital",
+      "normalized_name": "Beeline Capital",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/nisus-finance-services-ipo/1907/",
+      "source_identifier": "ch-INE0DQN01013",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "roe": "22.81",
+    "roce": "24.2",
+    "merchant_banker_sebi_reg": "INM000012917",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.beelinemb.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "pe_ratio": "170.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and reputation could be adversely affected.",
+      "drhp_value": "Page | 30 3. The financing industry is becoming increasingly competitive, which may create significant pricing pressures for us to retain existing customers and solicit new business. Our growth will depend on our ability to compete effectively in this environment. Our business operates in a competitive market and we face competition from other players in the financing industry. Many of our competitors are large institutions, which may have a larger customer base, funding sources, branch networks and capital base compared to us. Some of our competitors may be more flexible and better positioned to take advantage of market opportunities. This competition is likely to further intensify as a result of securitization and regulatory changes. Our future success will depend, to a certain extent, on our ability to respond in a timely and effective manner to these competitive pressures. Our NBFC credit business competes based on a number of factors, including cost effective sources of funding, Loans are becoming increasingly securitized and terms such as variable (or floating) rate interest options, lower processing fees and monthly reset periods are becoming increasingly common in the India",
+      "note": "source=rhp page=33"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "170.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=63"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "180.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=63"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "889d96c350f894261138b287a7f3139550e0ff6aa7f50ccedfff36159a0f76ba",
+  "valid": true,
+  "validation_errors": []
+}

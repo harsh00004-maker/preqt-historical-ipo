@@ -1,0 +1,435 @@
+{
+  "ipo_id": "hist-2024-6166b0c63b",
+  "company_name": "Indo Farm Equipment Limited",
+  "slug": "indo-farm-equipment-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/indo-farm-equipment-limited-rhp_90121.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-12-31",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-01-02",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-01-03",
+    "source": "rhp",
+    "source_page": 419,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-01-06",
+    "source": "rhp",
+    "source_page": 419,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-01-07",
+    "source": "rhp",
+    "source_page": 419,
+    "confidence": 0.75
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 351500000.0,
+      "raw": "₹35.15 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "RANBIR SINGH KHADWALIA AND SUNITA SAINI"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Unless otherwise indicated, the industry-related information contained in this section is derived a report titled “Report",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2016,
+    "source": "rhp",
+    "source_page": 207,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Indo Farm EquipmentLimited",
+    "source": "rhp",
+    "source_page": 73,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.indofarm.in",
+    "source": "rhp",
+    "source_page": 73,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Report-Indo-",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2021-22",
+        "metric": "Revenue",
+        "value": 7200000000.0,
+        "raw": "720"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "PAT",
+        "value": 4840000000.0,
+        "raw": "484"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "Net Worth",
+        "value": 672200000.0,
+        "raw": "67.22"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Revenue",
+        "value": 7200000000.0,
+        "raw": "720"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "PAT",
+        "value": 6790000000.0,
+        "raw": "679"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Net Worth",
+        "value": 943100000.0,
+        "raw": "94.31"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "Revenue",
+        "value": 9700000000.0,
+        "raw": "970"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "PAT",
+        "value": 9640000000.0,
+        "raw": "964"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "Net Worth",
+        "value": 993800000.0,
+        "raw": "99.38"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Error! Objects cannot be created from editing field codes. Aryaman Financial Services Limited",
+      "INDO FARM EQUIPMENT LIMITED"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MAS Services Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 185.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1734942895551.PDF"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": null,
+  "exchange_symbol": null,
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/indo-farm-equipment-limited-rhp_90121.html",
+      "source_identifier": "indo-farm-equipment-limited-rhp-90121-html",
+      "raw_payload_path": "data/raw/sebi/2024/indo-farm-equipment-limited-rhp-90121-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Error! Objects cannot be created from editing field codes. Aryaman Financial Services Limited",
+      "normalized_name": "Error! Objects cannot be created from editing field codes. Aryaman Financial Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/indo-farm-equipment-limited-rhp_90121.html",
+      "source_identifier": "indo-farm-equipment-limited-rhp-90121-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "INDO FARM EQUIPMENT LIMITED",
+      "normalized_name": "INDO FARM EQUIPMENT LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/indo-farm-equipment-limited-rhp_90121.html",
+      "source_identifier": "indo-farm-equipment-limited-rhp-90121-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-12-23",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "47.42",
+    "roe": "0.74",
+    "roce": "1.73",
+    "merchant_banker_sebi_reg": "INM000011344",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.afsl.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "970.0",
+    "pat_in_cr": "964.0",
+    "net_worth_in_cr": "99.38",
+    "pat_margin": "99.38"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "company_about",
+      "detail_page_value": "Unless otherwise indicated, the industry-related information contained in this section is derived a report titled “Report",
+      "drhp_value": "value and our reputation, which could adversely affect our operations. It may lead to litigation and any such litigation",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "f710810642d3bca3ffcb5eee2c00a7b3f6dc3a6f7e74f6979d01556ba604d565",
+  "valid": true,
+  "validation_errors": []
+}

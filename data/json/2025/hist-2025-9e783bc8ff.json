@@ -1,0 +1,444 @@
+{
+  "ipo_id": "hist-2025-9e783bc8ff",
+  "company_name": "INDOGULF CROPSCIENCES LIMITED",
+  "slug": "indogulf-cropsciences-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/indogulf-cropsciences-limited-rhp_95185.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-06-26",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-06-30",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-07-01",
+    "source": "rhp",
+    "source_page": 426,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-07-02",
+    "source": "rhp",
+    "source_page": 426,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 105.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 111.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1600000000.0,
+      "raw": "₹160.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1600000000.0,
+      "raw": "₹160.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 60.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Company to the extent: (1) that they have promoted our Company; (2) of the Equity Shares"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "prospects and financial performance, including cancellation of existing and future orders which may expose us to warranty",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2019,
+    "source": "rhp",
+    "source_page": 264,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Indogulf Cropsciences Limited",
+    "source": "rhp",
+    "source_page": 79,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing of crop protection products",
+    "source": "rhp",
+    "source_page": 21,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 20630400000.0,
+        "raw": "2,063.04"
+      },
+      {
+        "period": "December 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 14598400000.0,
+        "raw": "1,459.84"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Systematix Corporate Services Limited",
+      "INDOGULF CROPSCIENCES LIMITED",
+      "Systematix Corporate Services Limited^The Capital",
+      "A-Wing",
+      "No. 603 - 606",
+      "6th Floor",
+      "Bandra Kurla Complex",
+      "Bandra (East)",
+      "Mumbai -400051",
+      "mb.ipo@systematixgroup.in",
+      "Jinal Sanghvi"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 111.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 111.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -0.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 110.8,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1752148003472.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PriceBandAdvertisement_20250624174222.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE05J901018",
+  "exchange_symbol": "544432",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/indogulf-cropsciences-limited-rhp_95185.html",
+      "source_identifier": "indogulf-cropsciences-limited-rhp-95185-html",
+      "raw_payload_path": "data/raw/sebi/2025/indogulf-cropsciences-limited-rhp-95185-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544432",
+      "raw_payload_path": "data/raw/bse/2025/544432.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "indogulf-cropsciences-limited",
+      "raw_payload_path": "data/raw/bse/2025/indogulf-cropsciences-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7142",
+      "source_identifier": "3996",
+      "raw_payload_path": "data/raw/bse/2025/3996.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Systematix Corporate Services Limited",
+      "normalized_name": "Systematix Corporate Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000004224",
+      "website": "https://www.systematixgroup.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7142",
+      "source_identifier": "3996",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Systematix Corporate Services Limited",
+      "normalized_name": "Systematix Corporate Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000004224",
+      "website": "https://www.systematixgroup.in",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/indogulf-cropsciences-limited-rhp_95185.html",
+      "source_identifier": "indogulf-cropsciences-limited-rhp-95185-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "INDOGULF CROPSCIENCES LIMITED",
+      "normalized_name": "INDOGULF CROPSCIENCES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/indogulf-cropsciences-limited-rhp_95185.html",
+      "source_identifier": "indogulf-cropsciences-limited-rhp-95185-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-07-10",
+    "pe_ratio": "101.81",
+    "roe": "8.17",
+    "roce": "8.07",
+    "merchant_banker_sebi_reg": "INM000004224",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.systematixgroup.in",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Systematix Corporate Services Limited', 'INDOGULF CROPSCIENCES LIMITED', 'Systematix Corporate Services Limited^The Capital', 'A-Wing', 'No. 603 - 606', '6th Floor', 'Bandra Kurla Complex', 'Bandra (East)', 'Mumbai -400051', 'mb.ipo@systematixgroup.in', 'Jinal Sanghvi']",
+      "drhp_value": "['Systematix Corporate Services Limited', 'INDOGULF CROPSCIENCES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='December 31, 2024', metric='Total Borrowings', value=20630400000.0, raw='2,063.04'), FinancialRow(period='December 31, 2023', metric='Total Borrowings', value=14598400000.0, raw='1,459.84')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2024', metric='Net Worth', value=2316510000.0, raw='2,316.51'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=2032480000.0, raw='2,032.48'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=1805130000.0, raw='1,805.13'), FinancialRow(period='Fiscal 2024', metric='Revenue', value=5522340000.0, raw='5,522.34'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=5496560000.0, raw='5,496.56'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=4872100000.0, raw='4,872.10'), FinancialRow(period='Fiscal 2024', metric='PAT', value=282330000.0, raw='282.33'), FinancialRow(period='Fiscal 2023', metric='PAT', value=224230000.0, raw='224.23'), FinancialRow(period='Fiscal 2022', metric='PAT', value=263630000.0, raw='263.63'), FinancialRow(period='Fiscal 2024', metric='Total Borrowings', value=1545620000.0, raw='1,545.62'), FinancialRow(period='Fiscal 2023', metric='Total Borrowings', value=1892180000.0, raw='1,892.18'), FinancialRow(period='Fiscal 2022', metric='Total Borrowings', value=1013780000.0, raw='1,013.78')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "5f796e9f53a68266a3d96da8e7d4601ac73fb5936f16c8fb245348aa1ab032dc",
+  "valid": true,
+  "validation_errors": []
+}

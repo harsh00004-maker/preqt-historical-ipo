@@ -1,0 +1,474 @@
+{
+  "ipo_id": "hist-2024-b3c0c5b584",
+  "company_name": "EUPHORIA INFOTECH (INDIA) LTD",
+  "slug": "euphoria-infotech-india-ltd",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6411",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-01-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-01-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-01-24",
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-01-25",
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-01-25",
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-01-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 96.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 100.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 96000000.0,
+      "raw": "₹9.6 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 36,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 67.89,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in the transactions entered into our Company"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "may suffer. As a result, we may be unable to successfully market our existing services and products, develop and successfully",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2001,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Bengal Eco Intelligent Park, Building, Tower I, EM-3, Unit 16, 13th Floor, Sector V, Salt Lake City, Kolkata 700091 West Bengal.",
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.euphoriainfotech.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "customized web application development for industry",
+    "source": "rhp",
+    "source_page": 83,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2020-21",
+        "metric": "Revenue",
+        "value": 13500000.0,
+        "raw": "1.35"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "PAT",
+        "value": 13500000.0,
+        "raw": "1.35"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "Net Worth",
+        "value": 10000000.0,
+        "raw": "1"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "Revenue",
+        "value": 10200000.0,
+        "raw": "1.02"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "PAT",
+        "value": 10200000.0,
+        "raw": "1.02"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "Net Worth",
+        "value": 20000000.0,
+        "raw": "2"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Revenue",
+        "value": 66800000.0,
+        "raw": "6.68"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "PAT",
+        "value": 66800000.0,
+        "raw": "6.68"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Net Worth",
+        "value": 30000000.0,
+        "raw": "3"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "KHANDWALA SECURITIES LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MAS Services Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 100.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 190.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 81.51,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 181.51,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_180120241917.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Issue CLosure Date Ad_230120241222.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0PYT01018",
+  "exchange_symbol": "544094",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6411",
+      "source_identifier": "3278",
+      "raw_payload_path": "data/raw/bse/2024/3278.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "euphoria-infotech-(india)-limited",
+      "raw_payload_path": "data/raw/bse/2024/euphoria-infotech-_india_-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "KHANDWALA SECURITIES LIMITED",
+      "normalized_name": "Khandwala Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000001899",
+      "website": "https://www.kslindia.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6411",
+      "source_identifier": "3278",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "6.68",
+    "roe": "12.85",
+    "roce": "3.03",
+    "merchant_banker_sebi_reg": "INM000001899",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.kslindia.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "6.68",
+    "pat_in_cr": "6.68",
+    "net_worth_in_cr": "3.0",
+    "pat_margin": "100.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "may suffer. As a result, we may be unable to successfully market our existing services and products, develop and successfully",
+      "drhp_value": "plans and executing our business strategies, please see the section titled “Risk Factors” beginning on page no. 22.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['KHANDWALA SECURITIES LIMITED']",
+      "drhp_value": "['Khandwala Securities Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2024-01-24",
+      "drhp_value": "2024-01-23",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2024-01-30",
+      "drhp_value": "2024-01-29",
+      "note": "source=rhp page=46"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='FY 2020-21', metric='Revenue', value=13500000.0, raw='1.35'), FinancialRow(period='FY 2020-21', metric='PAT', value=13500000.0, raw='1.35'), FinancialRow(period='FY 2020-21', metric='Net Worth', value=10000000.0, raw='1'), FinancialRow(period='FY 2021-22', metric='Revenue', value=10200000.0, raw='1.02'), FinancialRow(period='FY 2021-22', metric='PAT', value=10200000.0, raw='1.02'), FinancialRow(period='FY 2021-22', metric='Net Worth', value=20000000.0, raw='2'), FinancialRow(period='FY 2022-23', metric='Revenue', value=66800000.0, raw='6.68'), FinancialRow(period='FY 2022-23', metric='PAT', value=66800000.0, raw='6.68'), FinancialRow(period='FY 2022-23', metric='Net Worth', value=30000000.0, raw='3')]",
+      "drhp_value": "[FinancialRow(period='September 30, 2023', metric='Net Worth', value=4706400000.0, raw='470.64'), FinancialRow(period='March 31 2023', metric='Net Worth', value=4101500000.0, raw='410.15'), FinancialRow(period='September 30, 2023', metric='PAT', value=604900000.0, raw='60.49'), FinancialRow(period='March 31 2023', metric='PAT', value=1296900000.0, raw='129.69'), FinancialRow(period='September 30, 2023', metric='Total Borrowings', value=286800000.0, raw='28.68'), FinancialRow(period='March 31 2023', metric='Total Borrowings', value=157300000.0, raw='15.73')]",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "96.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=45"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "100.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=45"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "c4b2056bc8c3a5e0bfdfa8d2f0a78d9f58e8fa75a75dc764d5f5d9dc7aac2780",
+  "valid": true,
+  "validation_errors": []
+}

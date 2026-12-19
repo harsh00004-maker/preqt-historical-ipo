@@ -1,0 +1,498 @@
+{
+  "ipo_id": "hist-2025-5392f48906",
+  "company_name": "EPACK PREFAB TECHNOLOGIES LIMITED",
+  "slug": "epack-prefab-technologies-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7319",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-09-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-09-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-09-29",
+    "source": "sebi",
+    "source_page": 5,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-09-30",
+    "source": "sebi",
+    "source_page": 5,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 194.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 204.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 73,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 3000000000.0,
+      "raw": "₹300.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 3000000000.0,
+      "raw": "₹300.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 176,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "SANJAY SINGHANIA",
+      "AJAY DD SINGHANIA",
+      "BAJRANG BOTHRA",
+      "LAXMI PAT BOTHRA AND NIKHIL BOTHRA"
+    ],
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Our Company has not made any material acquisitions or dispositions to its business during Fiscals 2025, 2024 and 2023. For details regarding acquisitions and dispositions made",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2005,
+    "source": "rhp",
+    "source_page": 338,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "IS LOCATED), ATLEAST TWO",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.epackprefab.com",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "consumer durables",
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 113391700000.0,
+        "raw": "11,339.17"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "Monarch Networth Capital Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "sebi",
+    "source_page": 6,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 204.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 186.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -12.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 191.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/EPack Prefab Technologies Limited  RHP& GID_230920252136.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/EPACKPREFABPriceband_20250919173034.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0MLS01022",
+  "exchange_symbol": "4173",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7319",
+      "source_identifier": "4173",
+      "raw_payload_path": "data/raw/bse/2025/4173.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544540",
+      "raw_payload_path": "data/raw/bse/2025/544540.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "epack-prefab-technologies-limited",
+      "raw_payload_path": "data/raw/bse/2025/epack-prefab-technologies-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Monarch Networth Capital Limited",
+      "normalized_name": "Monarch Networth Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011013",
+      "website": "https://www.kfintech.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7319",
+      "source_identifier": "4173",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roce": "22.88",
+    "merchant_banker_sebi_reg": "INM000011013",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.kfintech.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "roe": "29.12",
+    "revenue_in_cr": "11339.17",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "12.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "204.0",
+      "drhp_value": "157.8",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Our Company has not made any material acquisitions or dispositions to its business during Fiscals 2025, 2024 and 2023. For details regarding acquisitions and dispositions made",
+      "drhp_value": "requirements. An indicative list of such plant and machinery that we intend to purchase, along with details of the quotations we have received in this respect is set forth below,",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Monarch Networth Capital Limited']",
+      "drhp_value": "['Monarch Networth Capital Limited', 'Motilal Oswal Investment Advisors Limited', 'KFin Technologies Limited', 'EPACK PREFAB TECHNOLOGIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "allotment_date",
+      "detail_page_value": "2025-09-29",
+      "drhp_value": "2024-12-18",
+      "note": "source=rhp page=100"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "35.0",
+      "note": "source=rhp page=529"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "IS LOCATED), ATLEAST TWO",
+      "drhp_value": "was shifted from the state of Delhi, India to the state of Uttar Pradesh, India pursuant to a",
+      "note": "source=rhp page=103"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "https://www.epackprefab.com",
+      "drhp_value": "https://www.mnclgroup.com",
+      "note": "source=rhp page=105"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "204.0",
+      "drhp_value": "157.8",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Our Company has not made any material acquisitions or dispositions to its business during Fiscals 2025, 2024 and 2023. For details regarding acquisitions and dispositions made",
+      "drhp_value": "requirements. An indicative list of such plant and machinery that we intend to purchase, along with details of the quotations we have received in this respect is set forth below,",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Monarch Networth Capital Limited']",
+      "drhp_value": "['Monarch Networth Capital Limited', 'Motilal Oswal Investment Advisors Limited', 'KFin Technologies Limited', 'EPACK PREFAB TECHNOLOGIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "allotment_date",
+      "detail_page_value": "2025-09-29",
+      "drhp_value": "2024-12-18",
+      "note": "source=rhp page=100"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "35.0",
+      "note": "source=rhp page=529"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "IS LOCATED), ATLEAST TWO",
+      "drhp_value": "was shifted from the state of Delhi, India to the state of Uttar Pradesh, India pursuant to a",
+      "note": "source=rhp page=103"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "https://www.epackprefab.com",
+      "drhp_value": "https://www.mnclgroup.com",
+      "note": "source=rhp page=105"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "c790a48cea1fb8cb2dcaef1affe32a7f41883418ed29d2f4a54d0c1b9a453135",
+  "valid": true,
+  "validation_errors": []
+}

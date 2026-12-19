@@ -1,0 +1,610 @@
+{
+  "ipo_id": "hist-2025-7c5da0311f",
+  "company_name": "Meesho Limited",
+  "slug": "meesho-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/meesho-limited-rhp_98013.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2025-12-03",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-12-05",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-12-08",
+    "source": "rhp",
+    "source_page": 603,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-12-09",
+    "source": "rhp",
+    "source_page": 603,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 105.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 111.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 135,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 42500000000.0,
+      "raw": "₹4250.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 42500000000.0,
+      "raw": "₹4250.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 143,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "VIDIT AATREY AND SANJEEV KUMAR"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "or any other Selling Shareholders or any other person, in this Red Herring Prospectus.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2024,
+    "source": "rhp",
+    "source_page": 121,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 156,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 158,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "delivering the above offering to customers",
+    "source": "rhp",
+    "source_page": 311,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "Kotak Mahindra Capital Company Limited",
+      "J.P. Morgan India Private Limited",
+      "Morgan Stanley India Company Private Limited",
+      "Axis Capital Limited",
+      "Citigroup Global Markets India Private Limited",
+      "KFin Technologies Limited",
+      "Kotak Mahindra Capital Company Limited^1st Floor",
+      "27 BKC Plot No. C-27",
+      "‘G’ Block Bandra Kurla Complex",
+      "Bandra (East) Mumbai - 400 051 Maharashtra",
+      "India",
+      "meesho.ipo@kotak.com",
+      "Ganesh Rane#J.P. Morgan India Private Limited^J.P. Morgan Tower Off C.S.T Road",
+      "Kalina",
+      "Santacruz- East Mumbai - 400 098 Maharashtra",
+      "meesho_ipo@jpmorgan.com",
+      "Vidit Jain / Rishank Chheda#Morgan Stanley India Company Private Limited^Altimus",
+      "Level 39 & 40 Pandurang Budhkar Marg",
+      "Worli Mumbai - 400 018 Maharashtra",
+      "meeshoipo@morganstanley.com",
+      "Naresh Tetarwal#Axis Capital Limited^Axis House",
+      "1st Floor Pandurang Budhakar Marg Worli",
+      "Mumbai – 400 025 Maharashtra",
+      "meesho.ipo@axiscap.in",
+      "Simran Gadh / Pratik Pednekar#Citigroup Global Markets India Private Limited^1202",
+      "12th Floor First International Financial Centre G Block",
+      "Bandra Kurla Complex Bandra East",
+      "Mumbai - 400 098 Maharashtra",
+      "meesho.ipo@citi.com",
+      "Karan Singh Hundal"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 162,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 111.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 161.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 59.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 170.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2025/1764314864285.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/RHP_20251128171319.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PRICEBAND_20251128171320.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0VDM01015",
+  "exchange_symbol": "544632",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/meesho-limited-rhp_98013.html",
+      "source_identifier": "meesho-limited-rhp-98013-html",
+      "raw_payload_path": "data/raw/sebi/2025/meesho-limited-rhp-98013-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544632",
+      "raw_payload_path": "data/raw/bse/2025/544632.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "meesho-limited",
+      "raw_payload_path": "data/raw/bse/2025/meesho-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7477",
+      "source_identifier": "4335",
+      "raw_payload_path": "data/raw/bse/2025/4335.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7477",
+      "source_identifier": "4335",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7477",
+      "source_identifier": "4335",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7477",
+      "source_identifier": "4335",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7477",
+      "source_identifier": "4335",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7477",
+      "source_identifier": "4335",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/meesho-limited-rhp_98013.html",
+      "source_identifier": "meesho-limited-rhp-98013-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/meesho-limited-rhp_98013.html",
+      "source_identifier": "meesho-limited-rhp-98013-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/meesho-limited-rhp_98013.html",
+      "source_identifier": "meesho-limited-rhp-98013-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/meesho-limited-rhp_98013.html",
+      "source_identifier": "meesho-limited-rhp-98013-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/meesho-limited-rhp_98013.html",
+      "source_identifier": "meesho-limited-rhp-98013-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/meesho-limited-rhp_98013.html",
+      "source_identifier": "meesho-limited-rhp-98013-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-11-28",
+    "roce": "19.0",
+    "merchant_banker_sebi_reg": "INM000008704",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jpmipl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "roe": "100.05",
+    "pe_ratio": "3.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'J.P. Morgan India Private Limited', 'Morgan Stanley India Company Private Limited', 'Axis Capital Limited', 'Citigroup Global Markets India Private Limited', 'KFin Technologies Limited', 'Kotak Mahindra Capital Company Limited^1st Floor', '27 BKC Plot No. C-27', '‘G’ Block Bandra Kurla Complex', 'Bandra (East) Mumbai - 400 051 Maharashtra', 'India', 'meesho.ipo@kotak.com', 'Ganesh Rane#J.P. Morgan India Private Limited^J.P. Morgan Tower Off C.S.T Road', 'Kalina', 'Santacruz- East Mumbai - 400 098 Maharashtra', 'meesho_ipo@jpmorgan.com', 'Vidit Jain / Rishank Chheda#Morgan Stanley India Company Private Limited^Altimus', 'Level 39 & 40 Pandurang Budhkar Marg', 'Worli Mumbai - 400 018 Maharashtra', 'meeshoipo@morganstanley.com', 'Naresh Tetarwal#Axis Capital Limited^Axis House', '1st Floor Pandurang Budhakar Marg Worli', 'Mumbai – 400 025 Maharashtra', 'meesho.ipo@axiscap.in', 'Simran Gadh / Pratik Pednekar#Citigroup Global Markets India Private Limited^1202', '12th Floor First International Financial Centre G Block', 'Bandra Kurla Complex Bandra East', 'Mumbai - 400 098 Maharashtra', 'meesho.ipo@citi.com', 'Karan Singh Hundal']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'J.P. Morgan India Private Limited', 'Morgan Stanley India Company Private Limited', 'Axis Capital Limited', 'Citigroup Global Markets India Private Limited', 'KFin Technologies Limited', 'MEESHO LIMITED', 'INM000008704 J.P. Morgan India Private Limited', 'INM000002970 Morgan Stanley India Company Private Limited', 'INM000011203 Axis Capital Limited', 'INM000010718 KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "111.0",
+      "drhp_value": "109.0",
+      "note": "source=rhp page=590"
+    },
+    {
+      "field": "qib_reservation",
+      "detail_page_value": "5.0",
+      "drhp_value": "60.0",
+      "note": "source=rhp page=3"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'J.P. Morgan India Private Limited', 'Morgan Stanley India Company Private Limited', 'Axis Capital Limited', 'Citigroup Global Markets India Private Limited', 'KFin Technologies Limited', 'Kotak Mahindra Capital Company Limited^1st Floor', '27 BKC Plot No. C-27', '‘G’ Block Bandra Kurla Complex', 'Bandra (East) Mumbai - 400 051 Maharashtra', 'India', 'meesho.ipo@kotak.com', 'Ganesh Rane#J.P. Morgan India Private Limited^J.P. Morgan Tower Off C.S.T Road', 'Kalina', 'Santacruz- East Mumbai - 400 098 Maharashtra', 'meesho_ipo@jpmorgan.com', 'Vidit Jain / Rishank Chheda#Morgan Stanley India Company Private Limited^Altimus', 'Level 39 & 40 Pandurang Budhkar Marg', 'Worli Mumbai - 400 018 Maharashtra', 'meeshoipo@morganstanley.com', 'Naresh Tetarwal#Axis Capital Limited^Axis House', '1st Floor Pandurang Budhakar Marg Worli', 'Mumbai – 400 025 Maharashtra', 'meesho.ipo@axiscap.in', 'Simran Gadh / Pratik Pednekar#Citigroup Global Markets India Private Limited^1202', '12th Floor First International Financial Centre G Block', 'Bandra Kurla Complex Bandra East', 'Mumbai - 400 098 Maharashtra', 'meesho.ipo@citi.com', 'Karan Singh Hundal']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'J.P. Morgan India Private Limited', 'Morgan Stanley India Company Private Limited', 'Axis Capital Limited', 'Citigroup Global Markets India Private Limited', 'KFin Technologies Limited', 'MEESHO LIMITED', 'INM000008704 J.P. Morgan India Private Limited', 'INM000002970 Morgan Stanley India Company Private Limited', 'INM000011203 Axis Capital Limited', 'INM000010718 KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "111.0",
+      "drhp_value": "109.0",
+      "note": "source=rhp page=590"
+    },
+    {
+      "field": "qib_reservation",
+      "detail_page_value": "5.0",
+      "drhp_value": "60.0",
+      "note": "source=rhp page=3"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'J.P. Morgan India Private Limited', 'Morgan Stanley India Company Private Limited', 'Axis Capital Limited', 'Citigroup Global Markets India Private Limited', 'KFin Technologies Limited', 'Kotak Mahindra Capital Company Limited^1st Floor', '27 BKC Plot No. C-27', '‘G’ Block Bandra Kurla Complex', 'Bandra (East) Mumbai - 400 051 Maharashtra', 'India', 'meesho.ipo@kotak.com', 'Ganesh Rane#J.P. Morgan India Private Limited^J.P. Morgan Tower Off C.S.T Road', 'Kalina', 'Santacruz- East Mumbai - 400 098 Maharashtra', 'meesho_ipo@jpmorgan.com', 'Vidit Jain / Rishank Chheda#Morgan Stanley India Company Private Limited^Altimus', 'Level 39 & 40 Pandurang Budhkar Marg', 'Worli Mumbai - 400 018 Maharashtra', 'meeshoipo@morganstanley.com', 'Naresh Tetarwal#Axis Capital Limited^Axis House', '1st Floor Pandurang Budhakar Marg Worli', 'Mumbai – 400 025 Maharashtra', 'meesho.ipo@axiscap.in', 'Simran Gadh / Pratik Pednekar#Citigroup Global Markets India Private Limited^1202', '12th Floor First International Financial Centre G Block', 'Bandra Kurla Complex Bandra East', 'Mumbai - 400 098 Maharashtra', 'meesho.ipo@citi.com', 'Karan Singh Hundal']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'J.P. Morgan India Private Limited', 'Morgan Stanley India Company Private Limited', 'Axis Capital Limited', 'Citigroup Global Markets India Private Limited', 'KFin Technologies Limited', 'MEESHO LIMITED', 'INM000008704 J.P. Morgan India Private Limited', 'INM000002970 Morgan Stanley India Company Private Limited', 'INM000011203 Axis Capital Limited', 'INM000010718 KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "111.0",
+      "drhp_value": "109.0",
+      "note": "source=rhp page=590"
+    },
+    {
+      "field": "qib_reservation",
+      "detail_page_value": "5.0",
+      "drhp_value": "60.0",
+      "note": "source=rhp page=3"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'J.P. Morgan India Private Limited', 'Morgan Stanley India Company Private Limited', 'Axis Capital Limited', 'Citigroup Global Markets India Private Limited', 'KFin Technologies Limited', 'Kotak Mahindra Capital Company Limited^1st Floor', '27 BKC Plot No. C-27', '‘G’ Block Bandra Kurla Complex', 'Bandra (East) Mumbai - 400 051 Maharashtra', 'India', 'meesho.ipo@kotak.com', 'Ganesh Rane#J.P. Morgan India Private Limited^J.P. Morgan Tower Off C.S.T Road', 'Kalina', 'Santacruz- East Mumbai - 400 098 Maharashtra', 'meesho_ipo@jpmorgan.com', 'Vidit Jain / Rishank Chheda#Morgan Stanley India Company Private Limited^Altimus', 'Level 39 & 40 Pandurang Budhkar Marg', 'Worli Mumbai - 400 018 Maharashtra', 'meeshoipo@morganstanley.com', 'Naresh Tetarwal#Axis Capital Limited^Axis House', '1st Floor Pandurang Budhakar Marg Worli', 'Mumbai – 400 025 Maharashtra', 'meesho.ipo@axiscap.in', 'Simran Gadh / Pratik Pednekar#Citigroup Global Markets India Private Limited^1202', '12th Floor First International Financial Centre G Block', 'Bandra Kurla Complex Bandra East', 'Mumbai - 400 098 Maharashtra', 'meesho.ipo@citi.com', 'Karan Singh Hundal']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'J.P. Morgan India Private Limited', 'Morgan Stanley India Company Private Limited', 'Axis Capital Limited', 'Citigroup Global Markets India Private Limited', 'KFin Technologies Limited', 'MEESHO LIMITED', 'INM000008704 J.P. Morgan India Private Limited', 'INM000002970 Morgan Stanley India Company Private Limited', 'INM000011203 Axis Capital Limited', 'INM000010718 KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "111.0",
+      "drhp_value": "109.0",
+      "note": "source=rhp page=590"
+    },
+    {
+      "field": "qib_reservation",
+      "detail_page_value": "5.0",
+      "drhp_value": "60.0",
+      "note": "source=rhp page=3"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "ab5d15058f4ddff5f439f828bb8f9e383c82f22ab79dde41cae9831d201bd9b2",
+  "valid": true,
+  "validation_errors": []
+}

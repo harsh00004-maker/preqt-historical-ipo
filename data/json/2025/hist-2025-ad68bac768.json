@@ -1,0 +1,594 @@
+{
+  "ipo_id": "hist-2025-ad68bac768",
+  "company_name": "Pine Labs Ltd",
+  "slug": "pine-labs-ltd",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/pine-labs-ltd-rhp_97584.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-11-07",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-11-11",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-11-12",
+    "source": "rhp",
+    "source_page": 519,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-11-13",
+    "source": "rhp",
+    "source_page": 519,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-11-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 210.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 221.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 20800000000.0,
+      "raw": "₹2080.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 20800000000.0,
+      "raw": "₹2080.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, especially information with respect to our plans and strategies, consists of",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1998,
+    "source": "rhp",
+    "source_page": 134,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company:",
+    "source": "rhp",
+    "source_page": 118,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 118,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing merchant technology solutions including payments",
+    "source": "rhp",
+    "source_page": 424,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2025",
+        "metric": "Revenue",
+        "value": 6530760000.0,
+        "raw": "6,530.76"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Revenue",
+        "value": 5350180000.0,
+        "raw": "5,350.18"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "PAT",
+        "value": 47860000.0,
+        "raw": "47.86"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "PAT",
+        "value": -278890000.0,
+        "raw": "(278.89)"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "Total Borrowings",
+        "value": 8887410000.0,
+        "raw": "8,887.41"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Total Borrowings",
+        "value": 6548730000.0,
+        "raw": "6,548.73"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "Net Worth",
+        "value": 23275480000.0,
+        "raw": "23,275.48"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Net Worth",
+        "value": -20491740000.0,
+        "raw": "(20,491.74)"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Axis Capital Limited",
+      "Morgan Stanley India Company Private Limited",
+      "Citigroup Global Markets India Private Limited",
+      "J.P. Morgan India Private Limited",
+      "Jefferies India Private Limited",
+      "KFin Technologies Limited",
+      "Axis Capital Limited^1st Floor",
+      "Axis House",
+      "P.B. Marg Worli Mumbai – 400 025 Maharashtra",
+      "India",
+      "pinelabs.ipo@axiscap.in",
+      "Sagar Jatakiya#Morgan Stanley India Company Private Limited^Altimus",
+      "Level 39 & 40",
+      "Pandurang Budhkar Marg",
+      "Worli",
+      "Mumbai – 400 018 Maharashtra",
+      "pinelabs_ipo@morganstanley.com",
+      "Keyur Thakar",
+      "Aayushi Doshi#Citigroup Global Markets India Private Limited^First International Financial Centre (FIFC) 12th Floor",
+      "C-54 & 55",
+      "G-Block",
+      "Bandra Kurla Complex",
+      "Bandra East",
+      "Mumbai – 400 098 Maharashtra",
+      "pinelabsipo@citi.com",
+      "Anuvrat Anand#J.P. Morgan India Private Limited^J.P. Morgan Tower",
+      "Off C.S.T Road",
+      "Kalina",
+      "Santacruz (East) Mumbai – 400 098 Maharashtra",
+      "PINELABS_IPO@jpmorgan.com",
+      "Himanshi Arora",
+      "Rishank Chheda#Jefferies India Private Limited^Level 16",
+      "Express Towers",
+      "Nariman Point Mumbai 400 021 Maharashtra",
+      "pinelabs.ipo@jefferies.com",
+      "Suhani Bhareja"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 120,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 221.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 242.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 30.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 251.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2025/1762145921051.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PineLabsLimited_RHP_20251104135617.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBandAd_PineLabs_20251104135617.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE15B701018",
+  "exchange_symbol": "544606",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/pine-labs-ltd-rhp_97584.html",
+      "source_identifier": "pine-labs-ltd-rhp-97584-html",
+      "raw_payload_path": "data/raw/sebi/2025/pine-labs-ltd-rhp-97584-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544606",
+      "raw_payload_path": "data/raw/bse/2025/544606.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "pine-labs-limited",
+      "raw_payload_path": "data/raw/bse/2025/pine-labs-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7429",
+      "source_identifier": "4283",
+      "raw_payload_path": "data/raw/bse/2025/4283.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7429",
+      "source_identifier": "4283",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7429",
+      "source_identifier": "4283",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7429",
+      "source_identifier": "4283",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7429",
+      "source_identifier": "4283",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7429",
+      "source_identifier": "4283",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/pine-labs-ltd-rhp_97584.html",
+      "source_identifier": "pine-labs-ltd-rhp-97584-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/pine-labs-ltd-rhp_97584.html",
+      "source_identifier": "pine-labs-ltd-rhp-97584-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/pine-labs-ltd-rhp_97584.html",
+      "source_identifier": "pine-labs-ltd-rhp-97584-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/pine-labs-ltd-rhp_97584.html",
+      "source_identifier": "pine-labs-ltd-rhp-97584-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/pine-labs-ltd-rhp_97584.html",
+      "source_identifier": "pine-labs-ltd-rhp-97584-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/pine-labs-ltd-rhp_97584.html",
+      "source_identifier": "pine-labs-ltd-rhp-97584-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-11-03",
+    "pe_ratio": "101.2",
+    "roe": "0.21",
+    "roce": "10.0",
+    "merchant_banker_sebi_reg": "INM000012029",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axiscapital.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "653.08",
+    "pat_in_cr": "4.79",
+    "net_worth_in_cr": "2327.55",
+    "pat_margin": "0.73"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "937ca9f08817c679c2a5dcbecc729dc414e7d02774c29e34aecf719abc54b1b3",
+  "valid": true,
+  "validation_errors": []
+}

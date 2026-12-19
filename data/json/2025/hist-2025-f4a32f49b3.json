@@ -1,0 +1,443 @@
+{
+  "ipo_id": "hist-2025-f4a32f49b3",
+  "company_name": "K K Silk Mills Limited",
+  "slug": "k-k-silk-mills-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7463",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-11-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-11-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-12-01",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-12-02",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-12-02",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 36.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 38.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 662822000.0,
+      "raw": "₹66.2822 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "lower than the Issue price"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategies. Failure to implement our business strategies would have a material adverse effect on our business and results",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to chapter titled “History and Corporate Structure” beginning on page no. 144 of this Red",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.kksilkmills.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing of fabrics as well as garments",
+    "source": "rhp",
+    "source_page": 124,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2025",
+        "metric": "Revenue",
+        "value": 1905412000.0,
+        "raw": "19,054.12"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 1888069000.0,
+        "raw": "18,880.69"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Axial Capital Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG INTIME INDIA PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 38.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 32.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -7.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 30.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP_251120251858.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/10. Pre Issue Advertisement_20251121172217 (1)_251120251858.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum_251120251858.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0EOJ01014",
+  "exchange_symbol": "4321",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7463",
+      "source_identifier": "4321",
+      "raw_payload_path": "data/raw/bse/2025/4321.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "k-k-silk-mills-limited",
+      "raw_payload_path": "data/raw/bse/2025/k-k-silk-mills-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Axial Capital Private Limited",
+      "normalized_name": "Axial Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013226",
+      "website": "https://www.axialcapital.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7463",
+      "source_identifier": "4321",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000013226",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axialcapital.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "188.81",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "strategies. Failure to implement our business strategies would have a material adverse effect on our business and results",
+      "drhp_value": "operations or result in a delay in the production and supply of products to our customers in a timely manner. If any of",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axial Capital Private Limited']",
+      "drhp_value": "['AXIAL CAPITAL PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "36.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=56"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "38.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=56"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "strategies. Failure to implement our business strategies would have a material adverse effect on our business and results",
+      "drhp_value": "operations or result in a delay in the production and supply of products to our customers in a timely manner. If any of",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axial Capital Private Limited']",
+      "drhp_value": "['AXIAL CAPITAL PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "36.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=56"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "38.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=56"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "78eaccfe05095305b2b36ebf3e483079b4ddc9ff1f8968572ffbae1fe947da6d",
+  "valid": true,
+  "validation_errors": []
+}

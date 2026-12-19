@@ -1,0 +1,533 @@
+{
+  "ipo_id": "hist-2024-54bbb84924",
+  "company_name": "Vodafone Idea Limited",
+  "slug": "vodafone-idea-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/vodafone-idea-limited-rhp_82897.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-04-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-04-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-04-23",
+    "source": "rhp",
+    "source_page": 673,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-04-24",
+    "source": "rhp",
+    "source_page": 673,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-04-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "price_band_low": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 11.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1298,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 180000000000.0,
+      "raw": "₹18000.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 180000000000.0,
+      "raw": "₹18000.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 679,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "part of the"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "requirements in the future. Therefore, we may be required to maintain multiple banking relationships on an ongoing",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "is located), each with wide circulation,",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing passive infrastructure services mainly in Bihar",
+    "source": "rhp",
+    "source_page": 153,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 9793190000000.0,
+        "raw": "979,319"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Axis Capital Limited",
+      "VODAFONE IDEA LIMITED",
+      "Our Company was incorporated as ‘Birla Communications Limited’, a public limited",
+      "on behalf of the Aditya Birla group",
+      "Tata Industries Limited",
+      "AND USHA MARTIN TELEMATICS LIMITED",
+      "Jefferies India Private Limited",
+      "SBI Capital Markets Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 14.87,
+    "source": "rhp",
+    "source_page": 17,
+    "confidence": 0.75
+  },
+  "listing_price": {
+    "value": 12.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": 13.89,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/apr-2024/1713172183651.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/vodafone idea_160420242027.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/advertisment_160420242027.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE669E01016",
+  "exchange_symbol": "532822",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/vodafone-idea-limited-rhp_82897.html",
+      "source_identifier": "vodafone-idea-limited-rhp-82897-html",
+      "raw_payload_path": "data/raw/sebi/2024/vodafone-idea-limited-rhp-82897-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6530",
+      "source_identifier": "3397",
+      "raw_payload_path": "data/raw/bse/2024/3397.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/vodafone-idea-limited-rhp_82897.html",
+      "source_identifier": "vodafone-idea-limited-rhp-82897-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "VODAFONE IDEA LIMITED",
+      "normalized_name": "VODAFONE IDEA LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/vodafone-idea-limited-rhp_82897.html",
+      "source_identifier": "vodafone-idea-limited-rhp-82897-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Our Company was incorporated as ‘Birla Communications Limited’, a public limited",
+      "normalized_name": "Our Company was incorporated as ‘Birla Communications Limited’, a public limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/vodafone-idea-limited-rhp_82897.html",
+      "source_identifier": "vodafone-idea-limited-rhp-82897-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "on behalf of the Aditya Birla group",
+      "normalized_name": "on behalf of the Aditya Birla group",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/vodafone-idea-limited-rhp_82897.html",
+      "source_identifier": "vodafone-idea-limited-rhp-82897-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Tata Industries Limited",
+      "normalized_name": "Tata Industries Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/vodafone-idea-limited-rhp_82897.html",
+      "source_identifier": "vodafone-idea-limited-rhp-82897-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "AND USHA MARTIN TELEMATICS LIMITED",
+      "normalized_name": "AND USHA MARTIN TELEMATICS LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/vodafone-idea-limited-rhp_82897.html",
+      "source_identifier": "vodafone-idea-limited-rhp-82897-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/vodafone-idea-limited-rhp_82897.html",
+      "source_identifier": "vodafone-idea-limited-rhp-82897-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/vodafone-idea-limited-rhp_82897.html",
+      "source_identifier": "vodafone-idea-limited-rhp-82897-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "AXIS CAPITAL LIMITED",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6530",
+      "source_identifier": "3397",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6530",
+      "source_identifier": "3397",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6530",
+      "source_identifier": "3397",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-04-15",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "84.37",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012029",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axiscapital.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "979319.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['part of the']",
+      "drhp_value": "['subject to any pledge']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "requirements in the future. Therefore, we may be required to maintain multiple banking relationships on an ongoing",
+      "drhp_value": "– Our Service Areas and Subscribers” and “Our Business – Our Licenses and Spectrum” each on page 133 and “Government",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'VODAFONE IDEA LIMITED', 'Our Company was incorporated as ‘Birla Communications Limited’, a public limited', 'on behalf of the Aditya Birla group', 'Tata Industries Limited', 'AND USHA MARTIN TELEMATICS LIMITED', 'Jefferies India Private Limited', 'SBI Capital Markets Limited']",
+      "drhp_value": "['Axis Capital Limited', 'VODAFONE IDEA LIMITED', 'Our Company was incorporated as ‘Birla Communications Limited’, a public limited', 'on behalf of the Aditya Birla group, Tata Industries Limited', 'AND USHA MARTIN TELEMATICS LIMITED', 'Jefferies India Private Limited', 'SBI Capital Markets Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2023', metric='Net Worth', value=9793190000000.0, raw='979,319')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2023', metric='PAT', value=-293011000000.0, raw='(293,011)'), FinancialRow(period='March 31, 2021', metric='PAT', value=-442331000000.0, raw='(442,331)'), FinancialRow(period='March 31, 2023', metric='EBITDA', value=168170000000.0, raw='168,170'), FinancialRow(period='March 31, 2021', metric='EBITDA', value=169457000000.0, raw='1,69,457'), FinancialRow(period='March 31, 2023', metric='Revenue', value=421772000000.0, raw='421,772'), FinancialRow(period='March 31, 2021', metric='Revenue', value=419522000000.0, raw='419,522')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "dd30d5462be3a8d100f2eaff92db0702fb03c52cb538ba88ec0374ea21da8d6b",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,516 @@
+{
+  "ipo_id": "hist-2024-6e44cb51fe",
+  "company_name": "Sai Life Sciences Limited",
+  "slug": "sai-life-sciences-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/sai-life-sciences-limited-rhp_89347.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-12-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-12-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-12-16",
+    "source": "rhp",
+    "source_page": 391,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-12-17",
+    "source": "rhp",
+    "source_page": 391,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-12-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 522.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 549.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 27,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 9500000000.0,
+      "raw": "₹950.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 9500000000.0,
+      "raw": "₹950.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Kanumuri Ranga Raju",
+      "Krishnam Raju Kanumuri",
+      "Kanumuri Mytreyi",
+      "Sai Quest Syn Private Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "– Facilities and Approvals” on page 198.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1999,
+    "source": "rhp",
+    "source_page": 98,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 76,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.iiflcap.com",
+    "source": "rhp",
+    "source_page": 77,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "standard R&D and manufacturing services is pivotal to",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 5715500000.0,
+        "raw": "571.55"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Kotak Mahindra Capital Company Limited",
+      "Jefferies India Private Limited",
+      "Morgan Stanley India Company Private Limited",
+      "KFin Technologies Limited",
+      "IIFL Capital Services Limited (Formerly known as IIFL Securities Limited)"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 77,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 549.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 660.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 216.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 765.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1733459519815.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/RHP_20241206174047.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/SAI LIFE SCIENCES LTD-  RHP & GID_091220242050.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Priceband_20241206174415.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE570L01029",
+  "exchange_symbol": "544306",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/sai-life-sciences-limited-rhp_89347.html",
+      "source_identifier": "sai-life-sciences-limited-rhp-89347-html",
+      "raw_payload_path": "data/raw/sebi/2024/sai-life-sciences-limited-rhp-89347-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6871",
+      "source_identifier": "3731",
+      "raw_payload_path": "data/raw/bse/2024/3731.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544306",
+      "raw_payload_path": "data/raw/bse/2024/544306.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "sai-life-sciences-limited",
+      "raw_payload_path": "data/raw/bse/2024/sai-life-sciences-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/sai-life-sciences-limited-rhp_89347.html",
+      "source_identifier": "sai-life-sciences-limited-rhp-89347-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/sai-life-sciences-limited-rhp_89347.html",
+      "source_identifier": "sai-life-sciences-limited-rhp-89347-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/sai-life-sciences-limited-rhp_89347.html",
+      "source_identifier": "sai-life-sciences-limited-rhp-89347-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/sai-life-sciences-limited-rhp_89347.html",
+      "source_identifier": "sai-life-sciences-limited-rhp-89347-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6871",
+      "source_identifier": "3731",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited (Formerly known as IIFL Securities Limited)",
+      "normalized_name": "IIFL Capital Services Limited (Formerly known as IIFL Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6871",
+      "source_identifier": "3731",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6871",
+      "source_identifier": "3731",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6871",
+      "source_identifier": "3731",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-12-06",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "109.37",
+    "roe": "7.1",
+    "roce": "21.4",
+    "merchant_banker_sebi_reg": "INM000008704",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.iiflcap.com",
+    "merchant_banker_headquarters": "Hyderabad",
+    "revenue_in_cr": "571.55"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'Jefferies India Private Limited', 'Morgan Stanley India Company Private Limited', 'KFin Technologies Limited', 'IIFL Capital Services Limited (Formerly known as IIFL Securities Limited)']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'Jefferies India Private Limited', 'Morgan Stanley India Company Private Limited', 'KFin Technologies Limited', 'SAI LIFE SCIENCES LIMITED', 'IIFL Capital Services Limited', 'INM000010940 Jefferies India Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Kanumuri Ranga Raju', 'Krishnam Raju Kanumuri', 'Kanumuri Mytreyi', 'Sai Quest Syn Private Limited']",
+      "drhp_value": "['KANUMURI RANGA RAJU', 'KRISHNAM RAJU KANUMURI', 'KANUMURI MYTREYI', 'SAI QUEST']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "– Facilities and Approvals” on page 198.",
+      "drhp_value": "26 mitigate disruptions or secure alternative arrangements. These contracts include certain indemnity obligations that we undertake towards such biotechnology companies. For further information on our indemnity obligations to our customers, see risk factor, “If we inadvertently infringe on the patents or intellectual property rights of others, we may be subjected to legal action and our business and reputation may be adversely affected.” on page 36. However, we have a diversified customer base that helps reduce customer concentration. For the year ended March 31, 2024 and six months period ended September 30, 2024, no single customer accounted for more than 10% of our revenue from operations. The table below sets forth the revenue split between our CRO and CDMO services, including as a percentage of our revenue from contract research, development and manufacturing activities, for the periods mentioned. For the six months period ended September 30, For the Financial Year 2024 2023 2024 2023 2022 (₹ in millions) % of revenue from contract research, developmen t and manufactur ing activities (₹ in millions) % of revenue from contract research, developmen t and manufactur ing activitie",
+      "note": "source=rhp page=30"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2023', metric='Revenue', value=5715500000.0, raw='571.55')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2024', metric='Net Worth', value=3168100000.0, raw='316.81'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=4623000000.0, raw='462.30'), FinancialRow(period='March 31, 2024', metric='Revenue', value=9864800000.0, raw='986.48'), FinancialRow(period='March 31, 2023', metric='Revenue', value=10468400000.0, raw='1,046.84'), FinancialRow(period='March 31, 2024', metric='PAT', value=-1506000000.0, raw='(150.60)'), FinancialRow(period='March 31, 2023', metric='PAT', value=-1259700000.0, raw='(125.97)')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "3d3fdb8d1611cee2f7af9e4e6df34dfeb7d96666eea99409d258a762b412c761",
+  "valid": true,
+  "validation_errors": []
+}

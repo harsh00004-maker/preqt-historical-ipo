@@ -1,0 +1,510 @@
+{
+  "ipo_id": "hist-2024-335cb9be06",
+  "company_name": "Krystal Integrated Services Limited",
+  "slug": "krystal-integrated-services-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/mar-2024/krystal-integrated-services-limited-rhp_82069.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-03-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-03-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-03-19",
+    "source": "rhp",
+    "source_page": 394,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-03-20",
+    "source": "rhp",
+    "source_page": 394,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-03-20",
+    "source": "rhp",
+    "source_page": 394,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-03-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 680.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 715.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 20,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1750000000.0,
+      "raw": "₹175.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1750000000.0,
+      "raw": "₹175.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "in dematerialized form as on the date of this Red Herring"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "prospects and our financial performance may be adversely affected. Further, contracts with government",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2016,
+    "source": "rhp",
+    "source_page": 227,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": ", see “History and Certain Corporate Matters” on page 225.",
+    "source": "rhp",
+    "source_page": 88,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 89,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "rendering security services",
+    "source": "rhp",
+    "source_page": 313,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2023",
+        "metric": "Revenue",
+        "value": 45160800000.0,
+        "raw": "4,516.08"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 70763600000.0,
+        "raw": "7,076.36"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 55267600000.0,
+        "raw": "5,526.76"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 47128900000.0,
+        "raw": "4,712.89"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "EBITDA",
+        "value": 3099600000.0,
+        "raw": "309.96"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 5450900000.0,
+        "raw": "545.09"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 4545700000.0,
+        "raw": "454.57"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "EBITDA",
+        "value": 3010500000.0,
+        "raw": "301.05"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "PAT",
+        "value": 2058500000.0,
+        "raw": "205.85"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 3844400000.0,
+        "raw": "384.44"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 2627400000.0,
+        "raw": "262.74"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 1682400000.0,
+        "raw": "168.24"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Inga Ventures Private Limited",
+      "KRYSTAL INTEGRATED SERVICES LIMITED",
+      "LINK INTIME INDIA PRIVATE LIMITED"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 715.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 795.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -2.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 712.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/mar-2024/1709639588672.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Krystal Integrated_140320241059.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Krystal Integrated_Price Band Ad_120320241746.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0QN801017",
+  "exchange_symbol": "544149",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/mar-2024/krystal-integrated-services-limited-rhp_82069.html",
+      "source_identifier": "krystal-integrated-services-limited-rhp-82069-html",
+      "raw_payload_path": "data/raw/sebi/2024/krystal-integrated-services-limited-rhp-82069-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6489",
+      "source_identifier": "3357",
+      "raw_payload_path": "data/raw/bse/2024/3357.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544149",
+      "raw_payload_path": "data/raw/bse/2024/544149.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "krystal-integrated-services-limited",
+      "raw_payload_path": "data/raw/bse/2024/krystal-integrated-services-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Inga Ventures Private Limited",
+      "normalized_name": "Inga Ventures Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/mar-2024/krystal-integrated-services-limited-rhp_82069.html",
+      "source_identifier": "krystal-integrated-services-limited-rhp-82069-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "KRYSTAL INTEGRATED SERVICES LIMITED",
+      "normalized_name": "KRYSTAL INTEGRATED SERVICES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/mar-2024/krystal-integrated-services-limited-rhp_82069.html",
+      "source_identifier": "krystal-integrated-services-limited-rhp-82069-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "LINK INTIME INDIA PRIVATE LIMITED",
+      "normalized_name": "LINK INTIME INDIA PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/mar-2024/krystal-integrated-services-limited-rhp_82069.html",
+      "source_identifier": "krystal-integrated-services-limited-rhp-82069-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "INGA VENTURES PRIVATE LIMITED",
+      "normalized_name": "INGA VENTURES PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6489",
+      "source_identifier": "3357",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-03-05",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "4.0",
+    "roe": "11.71",
+    "roce": "73.66",
+    "merchant_banker_sebi_reg": "INM000012698",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.mca.gov.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "7076.36",
+    "ebitda_in_cr": "545.09",
+    "pat_in_cr": "384.44",
+    "pat_margin": "5.43"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "company_about",
+      "detail_page_value": "prospects and our financial performance may be adversely affected. Further, contracts with government",
+      "drhp_value": "processes, making them more efficient and effective. For further details, see “Our Business – Our Business",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "d159954602e82ee6a13c4779eada81474f097f5c5dfd4b8a45b781f4fcd1a134",
+  "valid": true,
+  "validation_errors": []
+}

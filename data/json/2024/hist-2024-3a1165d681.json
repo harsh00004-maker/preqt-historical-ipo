@@ -1,0 +1,527 @@
+{
+  "ipo_id": "hist-2024-3a1165d681",
+  "company_name": "Mamata Machinery Limited",
+  "slug": "mamata-machinery-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/mamata-machinery-limited-rhp_89832.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-12-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-12-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-12-24",
+    "source": "rhp",
+    "source_page": 384,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-12-26",
+    "source": "rhp",
+    "source_page": 384,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-12-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 230.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 243.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 61,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1258300000.0,
+      "raw": "₹125.83 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 394,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "MAHENDRA PATEL",
+      "CHANDRAKANT PATEL",
+      "NAYANA PATEL"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and financial performance. These Non-GAAP Measures and other information relating to financial performance",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2003,
+    "source": "rhp",
+    "source_page": 219,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and Corporate Office",
+    "source": "rhp",
+    "source_page": 81,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mamata.com",
+    "source": "rhp",
+    "source_page": 81,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "the production of various machinery",
+    "source": "rhp",
+    "source_page": 179,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2024",
+        "metric": "Net Worth",
+        "value": 13332200000.0,
+        "raw": "1,333.22"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 13238200000.0,
+        "raw": "1,323.82"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 12787600000.0,
+        "raw": "1,278.76"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 10405600000.0,
+        "raw": "1,040.56"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Total Borrowings",
+        "value": 434400000.0,
+        "raw": "43.44"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 1159600000.0,
+        "raw": "115.96"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 1863400000.0,
+        "raw": "186.34"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 2086100000.0,
+        "raw": "208.61"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Revenue",
+        "value": 2919300000.0,
+        "raw": "291.93"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 24130800000.0,
+        "raw": "2,413.08"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 21012900000.0,
+        "raw": "2,101.29"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 19656800000.0,
+        "raw": "1,965.68"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "PAT",
+        "value": 21800000.0,
+        "raw": "2.18"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 3612500000.0,
+        "raw": "361.25"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 2250500000.0,
+        "raw": "225.05"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 2169700000.0,
+        "raw": "216.97"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Beeline Capital Advisors Private Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 243.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 600.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 386.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 629.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1734070649861.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Mamata_Machinery_Limited_ RHP & GID_181220241720.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Price_Band_Ad_20241216162845.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Syndicate_Agreement_20241216162844.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Sponsor_Bank_Agreement_20241216162844.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0TO701015",
+  "exchange_symbol": "544318",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/mamata-machinery-limited-rhp_89832.html",
+      "source_identifier": "mamata-machinery-limited-rhp-89832-html",
+      "raw_payload_path": "data/raw/sebi/2024/mamata-machinery-limited-rhp-89832-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6890",
+      "source_identifier": "3746",
+      "raw_payload_path": "data/raw/bse/2024/3746.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544318",
+      "raw_payload_path": "data/raw/bse/2024/544318.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "mamata-machinery-limited",
+      "raw_payload_path": "data/raw/bse/2024/mamata-machinery-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Beeline Capital Advisors Private Limited",
+      "normalized_name": "Beeline Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012917",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/mamata-machinery-limited-rhp_89832.html",
+      "source_identifier": "mamata-machinery-limited-rhp-89832-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Beeline Capital Advisors Private Limited",
+      "normalized_name": "Beeline Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012917",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6890",
+      "source_identifier": "3746",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-12-13",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "3.0",
+    "roe": "0.16",
+    "roce": "45.0",
+    "merchant_banker_sebi_reg": "INM000012917",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.beelinemb.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "net_worth_in_cr": "1323.82",
+    "revenue_in_cr": "2413.08",
+    "pat_in_cr": "361.25",
+    "pat_margin": "14.97"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Beeline Capital Advisors Private Limited']",
+      "drhp_value": "['Beeline Capital Advisors Private Limited', 'MAMATA MACHINERY LIMITED', 'AND MAMATA MANAGEMENT SERVICES LLP']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=1258300000.0 raw='₹125.83 Cr'",
+      "drhp_value": "amount=10000000.0 raw='₹1.0 Cr'",
+      "note": "source=rhp page=29"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and financial performance. These Non-GAAP Measures and other information relating to financial performance",
+      "drhp_value": "39 7. We derive a significant portion of our revenue from operations from our top ten customers which represented an average of 30.76% for the previous three Fiscals. Loss of any of these customers or a reduction in purchases by any of them could adversely affect our business, results of operations and financial condition. Our business is concentrated with our top 10 customers. Revenues from any particular customer may vary between financial reporting periods depending on the nature and term of ongoing contracts with such customer. The table below sets forth our revenue from our top 10 customers and top five customers, as a percentage of our revenue from operations for the year/period indicated: Particulars Three month period ended June 30, 2024^ Fiscal 2024 Fiscal 2023 Fiscal 2022 Amount (in ₹ million) % of total revenue from operations* Amount (in ₹ million) % of total revenue from operations* Amount (in ₹ million) % of total revenue from operations* Amount (in ₹ million) % of total revenue from operations* Top five customers 161.86 59.62 501.07 21.39 390.07 19.67 382.28 20.19 Top ten customers 202.61 74.64 742.70 31.69 594.82 30.00 579.06 30.59 * For the purpose of calculation o",
+      "note": "source=rhp page=45"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "e17df73a79aeab817640a997614733a83b13c216f1d652b6f28e01feb0e1ee9e",
+  "valid": true,
+  "validation_errors": []
+}

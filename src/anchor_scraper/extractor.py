@@ -675,10 +675,20 @@ def _extract_from_tsv_tables(
                         stop_all = True
                         break
                 band_words = list(line_words)
+                for b in range(1, 4):
+                    if idx - b >= 0:
+                        prev_txt = " ".join(w["text"] for w in vis_lines[idx - b]).lower()
+                        if any(
+                            k in prev_txt
+                            for k in ("percentage", "bid", "price", "amount", "no.of", "no. of", "sr.", "equity", "shares")
+                        ):
+                            band_words.extend(vis_lines[idx - b])
+                        else:
+                            break
                 for j in range(1, 4):
                     if idx + j < len(vis_lines):
                         nxt_txt = " ".join(w["text"] for w in vis_lines[idx + j]).lower()
-                        if any(k in nxt_txt for k in ("allocated", "portion", "price", "share", "each)")):
+                        if any(k in nxt_txt for k in ("allocated", "portion", "price", "share", "each)", "amount")):
                             band_words.extend(vis_lines[idx + j])
                             idx += 1
                         else:
@@ -706,6 +716,16 @@ def _extract_from_tsv_tables(
             if not in_table or not col_centers:
                 idx += 1
                 continue
+
+            # If the page has horizontal grid lines, a grid boundary between the previous
+            # visual line and this line separates table rows (handles multi-line centered Sr. No.).
+            if pdf_path and page_idx < len(doc_grids) and idx > 0:
+                _, yb = doc_grids[page_idx]
+                if len(yb) >= 5:
+                    prev_y = min(w["top"] + w["height"] // 2 for w in vis_lines[idx - 1])
+                    cur_y_mid = min(w["top"] + w["height"] // 2 for w in line_words)
+                    if any(prev_y < gy < cur_y_mid for gy in yb):
+                        _flush_row()
 
             if _TOTAL_ROW_RE.match(low) or "total" == line_words[0]["text"].lower():
                 _flush_row()
@@ -796,7 +816,11 @@ def _extract_from_tsv_tables(
             idx += 1
 
     _flush_row()
-    # If allocation_price was missing from header/column, infer from median(amount / shares)
+    return _fill_missing_price_and_amount(res)
+
+
+def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractionResult:
+    """Infer missing allocation_price from median(amount/shares) and missing allocation_amount from shares*price."""
     ratios = [
         round(inv.allocation_amount / inv.shares_allocated, 2)
         for inv in res.investors
@@ -834,12 +858,12 @@ def extract_anchor_table(
     if not analysis.is_scanned:
         res = _extract_with_pymupdf_tables(pdf_path, cand, analysis, max_pages=max_pages)
         if res.investors:
-            return res
+            return _fill_missing_price_and_amount(res)
 
     if any(analysis.pages_tsv):
         tsv_res = _extract_from_tsv_tables(cand, analysis, pdf_path=pdf_path)
         if tsv_res.investors:
-            return tsv_res
+            return _fill_missing_price_and_amount(tsv_res)
 
     # Fallback to line-based extraction
     return _extract_from_text_lines(cand, analysis)

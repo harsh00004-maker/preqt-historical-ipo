@@ -1,0 +1,538 @@
+{
+  "ipo_id": "hist-2025-56a6dc5caa",
+  "company_name": "CORONA Remedies Limited",
+  "slug": "corona-remedies-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/corona-remedies-limited-rhp_98132.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-12-08",
+    "source": "rhp",
+    "source_page": 409,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-12-10",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-12-11",
+    "source": "rhp",
+    "source_page": 409,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-12-12",
+    "source": "rhp",
+    "source_page": 409,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-15",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 1008.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 1062.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 6553710000.0,
+      "raw": "₹655.371 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 6553710000.0,
+      "raw": "₹655.371 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 421,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Company to the extent that they have promoted our Company",
+      "to the extent"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "during the three months ended June 30, 2025 and the past three Financial Years, we may be susceptible to these",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2004,
+    "source": "rhp",
+    "source_page": 113,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "The address of our Registered and Corporate Office is as follows:",
+    "source": "rhp",
+    "source_page": 99,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.coronaremedies.com",
+    "source": "rhp",
+    "source_page": 99,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "industry",
+    "source": "rhp",
+    "source_page": 181,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2025",
+        "metric": "Net Worth",
+        "value": 6070240000.0,
+        "raw": "6,070.24"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 6063440000.0,
+        "raw": "6,063.44"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 4804070000.0,
+        "raw": "4,804.07"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 4085200000.0,
+        "raw": "4,085.20"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "PAT",
+        "value": 461960000.0,
+        "raw": "461.96"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 1494340000.0,
+        "raw": "1,494.34"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 905030000.0,
+        "raw": "905.03"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 849290000.0,
+        "raw": "849.29"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "IIFL Capital Services Limited",
+      "Kotak Mahindra Capital Company Limited",
+      "JM Financial Limited^7th Floor",
+      "Cnergy",
+      "Appasaheb Marathe Marg",
+      "Prabhadevi",
+      "Mumbai 400 025",
+      "Maharashtra",
+      "India",
+      "corona.ipo@jmfl.com",
+      "Prachee Dhuri#IIFL Capital Services Limited (formerly known as IIFL Securities Limited)^24th Floor",
+      "One Lodha Place Senapati Bapat Marg",
+      "Lower Parel (West) Mumbai – 400 013 Maharashtra",
+      "corona.ipo@iiflcap.com",
+      "Mansi Sampat/ Pawan Kumar Jain#Kotak Mahindra Capital Company Limited^27 BKC",
+      "1st Floor",
+      "Plot No. C – 27 “G” Block Bandra Kurla Complex Bandra (East) Mumbai 400 051 Maharashtra",
+      "coronaremedies.ipo@kotak.com",
+      "Ganesh Rane"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 1062.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 1452.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 375.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 1437.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2025/1764758345331.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/CORONARemediesLimitedRHP_20251203170106.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/CORONARemediesLimitedpricebandad_20251203170106.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE02ZQ01018",
+  "exchange_symbol": "544644",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/corona-remedies-limited-rhp_98132.html",
+      "source_identifier": "corona-remedies-limited-rhp-98132-html",
+      "raw_payload_path": "data/raw/sebi/2025/corona-remedies-limited-rhp-98132-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544644",
+      "raw_payload_path": "data/raw/bse/2025/544644.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "corona-remedies-limited",
+      "raw_payload_path": "data/raw/bse/2025/corona-remedies-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7484",
+      "source_identifier": "4342",
+      "raw_payload_path": "data/raw/bse/2025/4342.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7484",
+      "source_identifier": "4342",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "normalized_name": "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7484",
+      "source_identifier": "4342",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7484",
+      "source_identifier": "4342",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/corona-remedies-limited-rhp_98132.html",
+      "source_identifier": "corona-remedies-limited-rhp-98132-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/corona-remedies-limited-rhp_98132.html",
+      "source_identifier": "corona-remedies-limited-rhp-98132-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/corona-remedies-limited-rhp_98132.html",
+      "source_identifier": "corona-remedies-limited-rhp-98132-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-12-03",
+    "pe_ratio": "65.91",
+    "roe": "7.61",
+    "roce": "11.28",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "sale_type": "ofs_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "net_worth_in_cr": "606.34",
+    "pat_in_cr": "149.43"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Kotak Mahindra Capital Company Limited', 'JM Financial Limited^7th Floor', 'Cnergy', 'Appasaheb Marathe Marg', 'Prabhadevi', 'Mumbai 400 025', 'Maharashtra', 'India', 'corona.ipo@jmfl.com', 'Prachee Dhuri#IIFL Capital Services Limited (formerly known as IIFL Securities Limited)^24th Floor', 'One Lodha Place Senapati Bapat Marg', 'Lower Parel (West) Mumbai – 400 013 Maharashtra', 'corona.ipo@iiflcap.com', 'Mansi Sampat/ Pawan Kumar Jain#Kotak Mahindra Capital Company Limited^27 BKC', '1st Floor', 'Plot No. C – 27 “G” Block Bandra Kurla Complex Bandra (East) Mumbai 400 051 Maharashtra', 'coronaremedies.ipo@kotak.com', 'Ganesh Rane']",
+      "drhp_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Kotak Mahindra Capital Company Limited', 'CORONA REMEDIES LIMITED', 'Our Company was originally incorporated as ‘CORONA Remedies Private Limited’, a private limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1062.0",
+      "drhp_value": "80.0",
+      "note": "source=rhp page=524"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "during the three months ended June 30, 2025 and the past three Financial Years, we may be susceptible to these",
+      "drhp_value": "20 our business, results of operations, financial condition and cash flows. For a further discussion on factors that could cause our actual results to differ from our expectations, see “Risk Factors”, “Our Business” and “Management’s Discussion and Analysis of Financial Condition and Results of Operations” on pages 30, 210 and 344, respectively. By their nature, certain market risk disclosures are only estimates and could be materially different from what actually occurs in the future. As a result, actual gains or losses could materially differ from those that have been estimated. Forward-looking statements reflect our views as of the date of this Red Herring Prospectus and are not a guarantee of future performance. These statements are based on our management’s beliefs and assumptions, which in turn are based on the currently available information. Although we believe the assumptions upon which these forward- looking statements are based are reasonable, any of these assumptions could prove to be inaccurate, and the forward-looking statements based on these assumptions could be incorrect. None of our Company, Directors, the Selling Shareholders, and the BRLMs or their respective af",
+      "note": "source=rhp page=25"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "711be2ba1331b46d039550bdbef02a96f05613278931d899f81c92251bf38843",
+  "valid": true,
+  "validation_errors": []
+}

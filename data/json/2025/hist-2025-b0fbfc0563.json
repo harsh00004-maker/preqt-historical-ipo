@@ -1,0 +1,482 @@
+{
+  "ipo_id": "hist-2025-b0fbfc0563",
+  "company_name": "Aditya Infotech Limited",
+  "slug": "aditya-infotech-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/aditya-infotech-limited-rhp_95674.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-07-29",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-07-31",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-08-01",
+    "source": "rhp",
+    "source_page": 469,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-08-04",
+    "source": "rhp",
+    "source_page": 469,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-08-05",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 640.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 675.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 5000000000.0,
+      "raw": "₹500.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 5000000000.0,
+      "raw": "₹500.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 8000000000.0,
+      "raw": "₹800.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Hari Shanker Khemka",
+      "Aditya Khemka"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1995,
+    "source": "rhp",
+    "source_page": 346,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and Corporate Office of our Company",
+    "source": "rhp",
+    "source_page": 124,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.adityagroup.com",
+    "source": "rhp",
+    "source_page": 124,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing hardware",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 311187200000.0,
+        "raw": "31,118.72"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI Securities Limited",
+      "ICICI Securities Limited^ICICI Securities Limited ICICI Venture House",
+      "Appasaheb Marathe Marg",
+      "Prabhadevi Mumbai – 400 025 Maharashtra",
+      "India",
+      "ailipo@icicisecurities.com",
+      "Ashik Joisar / Sumit Singh",
+      "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)^24th Floor",
+      "One Lodha Place Senapati Bapat Marg",
+      "Lower Parel (W) Mumbai – 400 013",
+      "adityainfotech.ipo@iiflcap.com"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 125,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 1443.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 1018.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 409.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 1084.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1753782855015.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/AdityaPriceband_20250724194016.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Notice to investors_300720252205.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE819V01029",
+  "exchange_symbol": "544466",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/aditya-infotech-limited-rhp_95674.html",
+      "source_identifier": "aditya-infotech-limited-rhp-95674-html",
+      "raw_payload_path": "data/raw/sebi/2025/aditya-infotech-limited-rhp-95674-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544466",
+      "raw_payload_path": "data/raw/bse/2025/544466.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "aditya-infotech-limited",
+      "raw_payload_path": "data/raw/bse/2025/aditya-infotech-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7199",
+      "source_identifier": "4054",
+      "raw_payload_path": "data/raw/bse/2025/4054.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7199",
+      "source_identifier": "4054",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/aditya-infotech-limited-rhp_95674.html",
+      "source_identifier": "aditya-infotech-limited-rhp-95674-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-07-23",
+    "roe": "72.79",
+    "roce": "53.14",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.in.mpms.mufg",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "31118.72"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1443.0",
+      "drhp_value": "[bse] 675.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1443.0",
+      "drhp_value": "[bse] 675.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "fresh_issue_size",
+      "detail_page_value": "amount=5000000000.0 raw='₹500.0 Cr'",
+      "drhp_value": "amount=8000000000.0 raw='₹800.0 Cr'",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Hari Shanker Khemka', 'Aditya Khemka']",
+      "drhp_value": "['in dematerialized form as on the date of this Red Herring']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'ICICI Securities Limited^ICICI Securities Limited ICICI Venture House', 'Appasaheb Marathe Marg', 'Prabhadevi Mumbai – 400 025 Maharashtra', 'India', 'ailipo@icicisecurities.com', 'Ashik Joisar / Sumit Singh', 'IIFL Capital Services Limited (formerly known as IIFL Securities Limited)^24th Floor', 'One Lodha Place Senapati Bapat Marg', 'Lower Parel (W) Mumbai – 400 013', 'adityainfotech.ipo@iiflcap.com']",
+      "drhp_value": "['ICICI Securities Limited', 'ADITYA INFOTECH LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1443.0",
+      "drhp_value": "340.32",
+      "note": "source=rhp page=296"
+    },
+    {
+      "field": "fresh_issue_size",
+      "detail_page_value": "amount=5000000000.0 raw='₹500.0 Cr'",
+      "drhp_value": "amount=8000000000.0 raw='₹800.0 Cr'",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Hari Shanker Khemka', 'Aditya Khemka']",
+      "drhp_value": "['in dematerialized form as on the date of this Red Herring']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'ICICI Securities Limited^ICICI Securities Limited ICICI Venture House', 'Appasaheb Marathe Marg', 'Prabhadevi Mumbai – 400 025 Maharashtra', 'India', 'ailipo@icicisecurities.com', 'Ashik Joisar / Sumit Singh', 'IIFL Capital Services Limited (formerly known as IIFL Securities Limited)^24th Floor', 'One Lodha Place Senapati Bapat Marg', 'Lower Parel (W) Mumbai – 400 013', 'adityainfotech.ipo@iiflcap.com']",
+      "drhp_value": "['ICICI Securities Limited', 'ADITYA INFOTECH LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1443.0",
+      "drhp_value": "340.32",
+      "note": "source=rhp page=296"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "b00175f0b3e781369cbde1a1a33372beaaeede907011f3bb87b732c245e43530",
+  "valid": true,
+  "validation_errors": []
+}

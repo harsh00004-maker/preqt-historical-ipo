@@ -1,0 +1,576 @@
+{
+  "ipo_id": "hist-2024-7721c23df6",
+  "company_name": "Aadhar Housing Finance Limited",
+  "slug": "aadhar-housing-finance-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/aadhar-housing-finance-limited-rhp_83134.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-05-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-05-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-05-13",
+    "source": "rhp",
+    "source_page": 403,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-05-14",
+    "source": "rhp",
+    "source_page": 403,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-05-15",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 300.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 315.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 47,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000000.0,
+      "raw": "₹1000.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 20000000000.0,
+      "raw": "₹2000.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 20000000000.0,
+      "raw": "₹2000.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "BCP TOPCO VII PTE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "55 that such dividends not be exempt in the hands of the shareholders, and that such dividends are likely to be subject to tax deduction at source. Investors should consult their own tax advisors about the consequences of investing or trading in the Equity Shares. The Government of India announced the interim union budget for Fiscal 2025 and the Finance Bill in the Lok Sabha on February 1, 2024. The Finance Bill, 2024 has received assent from the President of India on February 15, 2024 and has been enacted as the Finance Act 2024. We cannot predict whether any amendments made pursuant to the Finance Act 2024 would have an adverse effect on our business, financial condition, future cash flows and results of operations. Unfavourable changes in or interpretations of existing, or the promulgation of new laws, rules and regulations, governing our business and operations could result in us being deemed to be in contravention of such laws requiring us to apply for additional approvals. 2. The Equity Shares have never been publicly traded and the Offer may not result in an active or liquid market for the Equity Shares. Prior to the Offer, there has been no public market for the Equity Shar",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2017,
+    "source": "rhp",
+    "source_page": 201,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located), at least two Working Days prior to the Bid/Offer",
+    "source": "rhp",
+    "source_page": 79,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.icicisecurities.com",
+    "source": "rhp",
+    "source_page": 73,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information contained in this section is derived from the CRISIL Report",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 26927600000.0,
+        "raw": "26,927.6"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 36976000000.0,
+        "raw": "36,976.0"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 15755500000.0,
+        "raw": "15,755.5"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 20435200000.0,
+        "raw": "20,435.2"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 3401300000.0,
+        "raw": "3,401.3"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 5447600000.0,
+        "raw": "5,447.6"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 103744700000.0,
+        "raw": "103,744.7"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 121534500000.0,
+        "raw": "121,534.5"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Citigroup Global Markets India Private Limited",
+      "Kotak Mahindra Capital Company Limited",
+      "Nomura Financial Advisory and Securities (India) Private Limited",
+      "SBI Capital Markets Limited",
+      "KFin Technologies Limited",
+      "ICICI Securities Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 73,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 315.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 314.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 14.55,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 329.55,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/may-2024/1714644459754.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Aadhar_Housing_Finance_RHP_20240506161709.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Aadhar_Housing_Finance_Price_Band_Ad_20240506161709.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE883F01010",
+  "exchange_symbol": "544176",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/aadhar-housing-finance-limited-rhp_83134.html",
+      "source_identifier": "aadhar-housing-finance-limited-rhp-83134-html",
+      "raw_payload_path": "data/raw/sebi/2024/aadhar-housing-finance-limited-rhp-83134-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6565",
+      "source_identifier": "3430",
+      "raw_payload_path": "data/raw/bse/2024/3430.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544176",
+      "raw_payload_path": "data/raw/bse/2024/544176.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "aadhar-housing-finance-limited",
+      "raw_payload_path": "data/raw/bse/2024/aadhar-housing-finance-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/aadhar-housing-finance-limited-rhp_83134.html",
+      "source_identifier": "aadhar-housing-finance-limited-rhp-83134-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/aadhar-housing-finance-limited-rhp_83134.html",
+      "source_identifier": "aadhar-housing-finance-limited-rhp-83134-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/aadhar-housing-finance-limited-rhp_83134.html",
+      "source_identifier": "aadhar-housing-finance-limited-rhp-83134-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/aadhar-housing-finance-limited-rhp_83134.html",
+      "source_identifier": "aadhar-housing-finance-limited-rhp-83134-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2024/aadhar-housing-finance-limited-rhp_83134.html",
+      "source_identifier": "aadhar-housing-finance-limited-rhp-83134-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6565",
+      "source_identifier": "3430",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6565",
+      "source_identifier": "3430",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6565",
+      "source_identifier": "3430",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6565",
+      "source_identifier": "3430",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6565",
+      "source_identifier": "3430",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-04-30",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "34.9",
+    "roe": "14.2",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "3697.6",
+    "revenue_in_cr": "2043.52",
+    "pat_in_cr": "544.76",
+    "pat_margin": "26.66"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Citigroup Global Markets India Private Limited', 'Kotak Mahindra Capital Company Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'SBI Capital Markets Limited', 'KFin Technologies Limited', 'ICICI Securities Limited']",
+      "drhp_value": "['Citigroup Global Markets India Private Limited', 'Kotak Mahindra Capital Company Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'SBI Capital Markets Limited', 'KFin Technologies Limited', 'Aadhar Housing Finance Limited', 'U66010KA1990PLC011409 PROMOTER OF OUR COMPANY: BCP TOPCO VII PTE. LTD.']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "315.0",
+      "drhp_value": "331.0",
+      "note": "source=rhp page=393"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information contained in this section is derived from the CRISIL Report",
+      "drhp_value": "providing loans",
+      "note": "source=rhp page=186"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "b8ecad5edc39068a6d0a2aa09749c47b12a46051841550d8f73354c4c70a9c7b",
+  "valid": true,
+  "validation_errors": []
+}

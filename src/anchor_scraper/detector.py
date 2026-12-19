@@ -121,7 +121,8 @@ def analyze_anchor_document(
 ) -> AnchorDocumentAnalysis:
     """Classify PDF and extract header-level Anchor Investor metadata."""
     pages_text, pages_tsv, is_scanned = read_pdf_pages(pdf_path, max_pages=max_pages)
-    full_low = "\n".join(pages_text).lower()
+    pages_text = [t.replace("\xa0", " ") for t in pages_text]
+    full_low = " ".join("\n".join(pages_text).lower().split())
 
     if "anchor" not in full_low:
         return AnchorDocumentAnalysis(

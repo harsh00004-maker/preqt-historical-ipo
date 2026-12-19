@@ -1,0 +1,506 @@
+{
+  "ipo_id": "hist-2025-2b8531c854",
+  "company_name": "Standard Glass Lining Technology Limited",
+  "slug": "standard-glass-lining-technology-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6919",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-01-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-01-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-01-09",
+    "source": "rhp",
+    "source_page": 503,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-01-10",
+    "source": "rhp",
+    "source_page": 503,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-01-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 133.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 140.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 107,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 2100000000.0,
+      "raw": "₹210.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 2100000000.0,
+      "raw": "₹210.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "NAGESWARA RAO KANDULA",
+      "KANDULA KRISHNA VENI",
+      "KANDULA RAMAKRISHNA",
+      "VENKATA MOHANA RAO KATRAGADDA",
+      "KUDARAVALLI PUNNA RAO AND M/S S2 ENGINEERING SERVICES"
+    ],
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "73 Our business has grown rapidly in recent years for various reasons, inter alia, organic growth and strategic acquisitions made by the Company. Set forth below are details of our revenue from operations and year on year growth in the corresponding periods: (₹ million, except percentages) Particulars Six months period ended September 30, 2024 Fiscal 2024 Fiscal 2023 Fiscal 2022 Revenue from operations 3,071.95 5,436.69 4,975.88 2,401.87 YoY Growth Rate (%) NA 9.26% 107.17% - Our revenue from operations has observed a consistent increase from ₹ 2,401.87 million in Fiscal 2022 to ₹ 4,975.88 million in Fiscal 2023 and ₹ 5,436.69 million in Fiscal 2024. While the 9.26% increase from Fiscal 2023 to Fiscal 2024 was primarily attributable to increase in overall quantity of products sold during the year in line with increased production, increase in sale of services and operating revenues, the 107.17% significant increase from Fiscal 2022 to Fiscal 2023 was due to increase in overall production capacities and sale of our products. The increase in production capacities and output was on account of the completion of the acquisition of the business of M/s S2 Engineering Services and M/s Stan",
+    "source": "rhp",
+    "source_page": 77,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2012,
+    "source": "rhp",
+    "source_page": 139,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "D.12, Phase-1, IDA Jeedimetla, Hyderabad, Telangana-500055, India; Corporate Office: 10th Floor, PNR High Nest, Hydernagar, KPHB Colony, Hyderabad, Telangana - 500085, India",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.standardglr.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "same industry as us",
+    "source": "rhp",
+    "source_page": 91,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 40992400000.0,
+        "raw": "4,099.24"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 15666700000.0,
+        "raw": "1,566.67"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 6990600000.0,
+        "raw": "699.06"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 54366900000.0,
+        "raw": "5,436.69"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 49758800000.0,
+        "raw": "4,975.88"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 24018700000.0,
+        "raw": "2,401.87"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 6001100000.0,
+        "raw": "600.11"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 5342400000.0,
+        "raw": "534.24"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 2514500000.0,
+        "raw": "251.45"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Total Borrowings",
+        "value": 12932400000.0,
+        "raw": "1,293.24"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Total Borrowings",
+        "value": 8196200000.0,
+        "raw": "819.62"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Total Borrowings",
+        "value": 6980800000.0,
+        "raw": "698.08"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "IIFL Capital Services Limited (Formerly known as IIFL Securities Limited)",
+      "Motilal Oswal Investment Advisors Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 122,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 140.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 176.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 23.35,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 163.35,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_030120251843.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Pricebanadvertisement_20250101154926.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0M4D01010",
+  "exchange_symbol": "3776",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6919",
+      "source_identifier": "3776",
+      "raw_payload_path": "data/raw/bse/2025/3776.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544333",
+      "raw_payload_path": "data/raw/bse/2025/544333.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "standard-glass-lining-technology-limited",
+      "raw_payload_path": "data/raw/bse/2025/standard-glass-lining-technology-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "IIFL Capital Services Limited (Formerly known as IIFL Securities Limited)",
+      "normalized_name": "IIFL Capital Services Limited (Formerly known as IIFL Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6919",
+      "source_identifier": "3776",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6919",
+      "source_identifier": "3776",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "merchant_banker_sebi_reg": "INM000010940",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.motilaloswalgroup.com",
+    "pe_ratio": "81.24",
+    "roe": "8.06",
+    "roce": "10.81",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "4099.24",
+    "revenue_in_cr": "5436.69",
+    "pat_in_cr": "600.11",
+    "pat_margin": "11.04",
+    "sale_type": "fresh_only"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['NAGESWARA RAO KANDULA', 'KANDULA KRISHNA VENI', 'KANDULA RAMAKRISHNA', 'VENKATA MOHANA RAO KATRAGADDA', 'KUDARAVALLI PUNNA RAO AND M/S S2 ENGINEERING SERVICES']",
+      "drhp_value": "['NAGESWARA RAO KANDULA', 'KANDULA KRISHNA VENI', 'KANDULA']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['IIFL Capital Services Limited (Formerly known as IIFL Securities Limited)', 'Motilal Oswal Investment Advisors Limited']",
+      "drhp_value": "['IIFL Capital Services Limited', 'Motilal Oswal Investment Advisors Limited', 'KFin Technologies Limited', 'STANDARD GLASS LINING TECHNOLOGY LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "35.0",
+      "note": "source=rhp page=3"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "D.12, Phase-1, IDA Jeedimetla, Hyderabad, Telangana-500055, India; Corporate Office: 10th Floor, PNR High Nest, Hydernagar, KPHB Colony, Hyderabad, Telangana - 500085, India",
+      "drhp_value": "The address of our Registered Office is as follows:",
+      "note": "source=rhp page=119"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.standardglr.com",
+      "drhp_value": "https://www.mca.gov.in",
+      "note": "source=rhp page=120"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "ad54b322d637d3eca6b09c42ea166e568db0b501bff634770c8b6e6a73abcff2",
+  "valid": true,
+  "validation_errors": []
+}

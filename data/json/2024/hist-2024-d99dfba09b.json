@@ -1,0 +1,478 @@
+{
+  "ipo_id": "hist-2024-d99dfba09b",
+  "company_name": "Shree Tirupati Balajee Agro Trading Company Limited",
+  "slug": "shree-tirupati-balajee-agro-trading-company-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/shree-tirupati-balajee-agro-trading-company-limited-rhp_86384.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-09-05",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-10",
+    "source": "rhp",
+    "source_page": 403,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-09-11",
+    "source": "rhp",
+    "source_page": 403,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-11",
+    "source": "rhp",
+    "source_page": 404,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 78.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 83.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 180,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1187600000.0,
+      "raw": "₹118.76 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 92,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Binod Kumar Agarwal"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "thus far. Recycling generally reduces overall emissions compared to producing new plastic from raw materials.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2001,
+    "source": "rhp",
+    "source_page": 269,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see the section titled “History and",
+    "source": "rhp",
+    "source_page": 86,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.tirupatibalajee.net",
+    "source": "rhp",
+    "source_page": 86,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Global Flexible Intermediate Bulk Packaging Industry",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 310000000.0,
+        "raw": "31,"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "PNB INVESTMENT SERVICES LIMITED",
+      "UNISTONE CAPITAL PRIVATE LIMITED",
+      "Unistone Capital Pvt. Ltd."
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "LINK INTIME INDIA PRIVATE LIMITED",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 83.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 92.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 14.54,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 97.54,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2024/1725266862342.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_040920241532.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/FINANCIALEXPRESS_20240903180843.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/SyndicateAgreement_20240903180843.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/AXISSponsorBankUndertaking_20240903180843.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0S2G01011",
+  "exchange_symbol": "544249",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/shree-tirupati-balajee-agro-trading-company-limited-rhp_86384.html",
+      "source_identifier": "shree-tirupati-balajee-agro-trading-company-limited-rhp-8638",
+      "raw_payload_path": "data/raw/sebi/2024/shree-tirupati-balajee-agro-trading-company-limited-rhp-8638.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6735",
+      "source_identifier": "3595",
+      "raw_payload_path": "data/raw/bse/2024/3595.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544249",
+      "raw_payload_path": "data/raw/bse/2024/544249.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "shree-tirupati-balajee-agro-trading-company-limited",
+      "raw_payload_path": "data/raw/bse/2024/shree-tirupati-balajee-agro-trading-company-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "PNB INVESTMENT SERVICES LIMITED",
+      "normalized_name": "PNB INVESTMENT SERVICES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/shree-tirupati-balajee-agro-trading-company-limited-rhp_86384.html",
+      "source_identifier": "shree-tirupati-balajee-agro-trading-company-limited-rhp-8638",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "UNISTONE CAPITAL PRIVATE LIMITED",
+      "normalized_name": "Unistone Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012449",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/shree-tirupati-balajee-agro-trading-company-limited-rhp_86384.html",
+      "source_identifier": "shree-tirupati-balajee-agro-trading-company-limited-rhp-8638",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "PNB Investment Services Limited",
+      "normalized_name": "PNB Investment Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6735",
+      "source_identifier": "3595",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Unistone Capital Pvt. Ltd.",
+      "normalized_name": "Unistone Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012449",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6735",
+      "source_identifier": "3595",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-08-31",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "37.13",
+    "roce": "15.0",
+    "merchant_banker_sebi_reg": "INM000011617",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.pnbisl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "31.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "83.0",
+      "drhp_value": "164.75",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "thus far. Recycling generally reduces overall emissions compared to producing new plastic from raw materials.",
+      "drhp_value": "and our future prospects. Our future performance will depend upon the continued services of these persons.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['PNB INVESTMENT SERVICES LIMITED', 'UNISTONE CAPITAL PRIVATE LIMITED', 'Unistone Capital Pvt. Ltd.']",
+      "drhp_value": "['PNB INVESTMENT SERVICES LIMITED', 'UNISTONE CAPITAL PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=1187600000.0 raw='₹118.76 Cr'",
+      "drhp_value": "amount=10000000.0 raw='₹1.0 Cr'",
+      "note": "source=rhp page=28"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "Global Flexible Intermediate Bulk Packaging Industry",
+      "drhp_value": "manufacturing",
+      "note": "source=rhp page=27"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2024', metric='Revenue', value=310000000.0, raw='31,'), FinancialRow(period='March 31, 2023', metric='Revenue', value=20240000000.0, raw='2024')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2024', metric='Revenue', value=5396608000.0, raw='53,966.08'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=4754333000.0, raw='47,543.33'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=4441805000.0, raw='44,418.05'), FinancialRow(period='Fiscal 2024', metric='EBITDA', value=750704000.0, raw='7,507.04'), FinancialRow(period='Fiscal 2023', metric='EBITDA', value=507443000.0, raw='5,074.43'), FinancialRow(period='Fiscal 2022', metric='EBITDA', value=405135000.0, raw='4,051.35'), FinancialRow(period='Fiscal 2024', metric='PAT', value=653000.0, raw='6.53'), FinancialRow(period='Fiscal 2023', metric='PAT', value=433000.0, raw='4.33'), FinancialRow(period='Fiscal 2022', metric='PAT', value=301000.0, raw='3.01'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=1730650000.0, raw='17,306.50'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=1102119000.0, raw='11,021.19'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=922297000.0, raw='9,222.97')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "297cde10497032293231d2482f50d7590512a025ea500a1a50c2ea0e5ec7c91d",
+  "valid": true,
+  "validation_errors": []
+}

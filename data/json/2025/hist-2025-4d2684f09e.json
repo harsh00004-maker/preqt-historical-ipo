@@ -1,0 +1,455 @@
+{
+  "ipo_id": "hist-2025-4d2684f09e",
+  "company_name": "Arisinfra Solutions Limited",
+  "slug": "arisinfra-solutions-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7122",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-06-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-06-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2021-02-10",
+    "source": "rhp",
+    "source_page": 164,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2025-06-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 210.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 222.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4995960000.0,
+      "raw": "₹499.596 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 4995960000.0,
+      "raw": "₹499.596 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 530,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Ronak Kishor Morbia",
+      "Bhavik Jayesh Khara",
+      "Siddharth Bhaskar Shah",
+      "Jasmine Bhaskar Shah"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategy, plans, expected revenue and profitability (including, without limitation, any financial or operating",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Arisinfra Solutions Limited",
+    "source": "rhp",
+    "source_page": 105,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.jmfl.com",
+    "source": "rhp",
+    "source_page": 107,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "report",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2024",
+        "metric": "Revenue",
+        "value": 5465230000.0,
+        "raw": "5,465.23"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 6968420000.0,
+        "raw": "6,968.42"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Nuvama Wealth Management Limited",
+      "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "JM Financial Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 108,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 222.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 209.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -47.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 174.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/ArisInfraSolutionsLimitedRHP_20250616131342.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/ArisinfraSolutionsLimitedPriceBandandStatutoryAd_20250616131342.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0H9P01028",
+  "exchange_symbol": "3974",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7122",
+      "source_identifier": "3974",
+      "raw_payload_path": "data/raw/bse/2025/3974.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544419",
+      "raw_payload_path": "data/raw/bse/2025/544419.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "arisinfra-solutions-limited",
+      "raw_payload_path": "data/raw/bse/2025/arisinfra-solutions-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7122",
+      "source_identifier": "3974",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "normalized_name": "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7122",
+      "source_identifier": "3974",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7122",
+      "source_identifier": "3974",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "pe_ratio": "2.0",
+    "roe": "2.26",
+    "roce": "0.5",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "sale_type": "fresh_only",
+    "revenue_in_cr": "696.84"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "strategy, plans, expected revenue and profitability (including, without limitation, any financial or operating",
+      "drhp_value": "may not lead to an increase in the value of your investment. Various risks and uncertainties, including those set forth",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "fresh_issue_size",
+      "detail_page_value": "amount=4995960000.0 raw='₹499.596 Cr'",
+      "drhp_value": "amount=4996000000.0 raw='₹499.6 Cr'",
+      "note": "source=rhp page=184"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Ronak Kishor Morbia', 'Bhavik Jayesh Khara', 'Siddharth Bhaskar Shah', 'Jasmine Bhaskar Shah']",
+      "drhp_value": "['RONAK KISHOR MORBIA', 'BHAVIK JAYESH KHARA', 'SIDDHARTH BHASKAR SHAH']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "report",
+      "drhp_value": "buying",
+      "note": "source=rhp page=186"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='December 31, 2024', metric='Revenue', value=5465230000.0, raw='5,465.23'), FinancialRow(period='March 31, 2024', metric='Revenue', value=6968420000.0, raw='6,968.42')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2024', metric='Net Worth', value=1416040000.0, raw='1,416.04'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=1049420000.0, raw='1,049.42'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=1402960000.0, raw='1,402.96'), FinancialRow(period='Fiscal 2024', metric='Revenue', value=7023560000.0, raw='7,023.56'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=7544390000.0, raw='7,544.39'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=4537660000.0, raw='4,537.66'), FinancialRow(period='Fiscal 2024', metric='Total Borrowings', value=2739810000.0, raw='2,739.81'), FinancialRow(period='Fiscal 2023', metric='Total Borrowings', value=2203520000.0, raw='2,203.52'), FinancialRow(period='Fiscal 2022', metric='Total Borrowings', value=1542490000.0, raw='1,542.49')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "b1bc5557231215e7ef8c438991784d4d0118dedf14f9f03b2e18bedf8d24618b",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,374 @@
+{
+  "ipo_id": "hist-INE0VG601013",
+  "company_name": "Pelatro",
+  "slug": "pelatro",
+  "detail_url": "https://www.chittorgarh.com/ipo/pelatro-ipo/1856/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-09-16",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-19",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-06-22",
+    "source": "rhp",
+    "source_page": 10,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-09-20",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-23",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-24",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 600,
+    "source": "rhp",
+    "source_page": 8,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 559800000.0,
+      "raw": "₹55.98 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 559800000.0,
+      "raw": "₹55.98 Cr"
+    },
+    "source": "rhp",
+    "source_page": 10,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": 1.78,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "SUBASH MENON",
+      "SUDEESH YEZHUVATH",
+      "KIRAN MENON AND VARUN MENON"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "37 our business, results of operations and financial condition. For further details, please refer to the chapter titled “Outstanding Litigations and Material Developments” beginning on page 267 of this Prospectus. 16. We depend on a few customers of our services in some of our business lines, for a significant portion of our revenue, and any decrease in revenues or sales from any one of our key customers may adversely affect our business and results of operations. We offer customer engagement solutions through a Customer Engagement Platform, i.e., mViva to customers which are mainly engaged in the telecom industry. Our business operations are highly dependent on our customers in the telecom industry, and the loss of any of our customers which we cater to may adversely affect our sales and consequently on our business and results of operations. Further, we offer our services to large conglomerates which also include their subsidiaries and companies forming part of their group, therefore in the event we lose any of our customers, the entire group of companies that are associated with our main customer would also be lost, thereby significantly impacting our business, results of operat",
+    "source": "rhp",
+    "source_page": 37,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2013,
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located) at least two working days prior to the Bid/Issue Opening",
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.pelatro.com",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "software product development",
+    "source": "rhp",
+    "source_page": 168,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 58808200000.0,
+        "raw": "5,880.82"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 5414600000.0,
+        "raw": "541.46"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Cumulative Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 200.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/PelatroLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0VG601013",
+  "exchange_symbol": "PELATRO",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/pelatro-ipo/1856/",
+      "source_identifier": "ch-INE0VG601013",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0VG601013.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Cumulative Capital",
+      "normalized_name": "Cumulative Capital",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/pelatro-ipo/1856/",
+      "source_identifier": "ch-INE0VG601013",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "190.0",
+    "roce": "3.85",
+    "merchant_banker_sebi_reg": "INM000013129",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.cumulativecapital.group",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "5880.82",
+    "pat_in_cr": "541.46",
+    "pat_margin": "9.21"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "a2f5d37e41b1dabbb584932bafd8293e52c78293e841bb789c197893dddee0b6",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,519 @@
+{
+  "ipo_id": "hist-2024-b430867eca",
+  "company_name": "HAMPS BIO LIMITED",
+  "slug": "hamps-bio-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6883",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-12-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-12-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-12-18",
+    "source": "rhp",
+    "source_page": 251,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-12-19",
+    "source": "rhp",
+    "source_page": 251,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-12-19",
+    "source": "rhp",
+    "source_page": 251,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-12-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 51.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 62200000.0,
+      "raw": "₹6.22 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 62220000.00000001,
+      "raw": "₹6.222 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "HERRIK SHAH",
+      "SHRENIK SHAH",
+      "PALLAVI SHAH",
+      "MITALI SHAH",
+      "HERRIK SHAH HUF"
+    ],
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 93.07,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": [
+      {
+        "purpose": "Purchase of Plant and Machinery for FMCG Division",
+        "amount": null
+      },
+      {
+        "purpose": "Enhancing the visibility and awareness of our brand",
+        "amount": null
+      },
+      {
+        "purpose": "General corporate purposes#",
+        "amount": null
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "company_about": {
+    "value": "activities or investments, the monetary and fiscal policies of India and other jurisdictions in which we operate,",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2014,
+    "source": "rhp",
+    "source_page": 163,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see the chapter titled “History",
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.hampsbio.com",
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing Services of Hospital",
+    "source": "rhp",
+    "source_page": 163,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 42667000.0,
+        "raw": "426.67"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 64753000.0,
+        "raw": "647.53"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 55781000.0,
+        "raw": "557.81"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 6536000.0,
+        "raw": "65.36"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 11773000.0,
+        "raw": "117.73"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 8663000.0,
+        "raw": "86.63"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 3408000.0,
+        "raw": "34.08"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 5007000.0,
+        "raw": "50.07"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 3590000.0,
+        "raw": "35.90"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 37078000.0,
+        "raw": "370.78"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 33742000.0,
+        "raw": "337.42"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 13630000.0,
+        "raw": "136.30"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Marwadi Chandarana Intermediaries Brokers Private Ltd",
+      "Marwadi Chandarana Intermediaries"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PVT LTD",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 51.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 96.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 50.74,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 101.74,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID-Hamps Bio Limited_121220241616.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/341287/SME_IPO%20Open/1.%20Hamps%20Bio%20Limited%20Prospectus%2009122024_20241210180044.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/corporates/download/341287/Hamps%20Bio%20Limited_DP_29072024_F_20240730114101.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0QBD01018",
+  "exchange_symbol": "544312",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6883",
+      "source_identifier": "3739",
+      "raw_payload_path": "data/raw/bse/2024/3739.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "hamps-bio-limited",
+      "raw_payload_path": "data/raw/bse/2024/hamps-bio-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/hamps-bio-ipo/1931/",
+      "source_identifier": "ch-INE0QBD01018",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0QBD01018.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Marwadi Chandarana Intermediaries Brokers Private Ltd",
+      "normalized_name": "Marwadi Chandarana Intermediaries Brokers Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013165",
+      "website": "https://www.ib.marwadichandaranagroup.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6883",
+      "source_identifier": "3739",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Marwadi Chandarana Intermediaries",
+      "normalized_name": "Marwadi Chandarana Intermediaries",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/hamps-bio-ipo/1931/",
+      "source_identifier": "ch-INE0QBD01018",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "51.0",
+    "roe": "9.19",
+    "roce": "18.53",
+    "merchant_banker_sebi_reg": "INM000013165",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.ib.marwadichandaranagroup.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "4.27",
+    "ebitda_in_cr": "0.65",
+    "pat_in_cr": "0.34",
+    "net_worth_in_cr": "3.71",
+    "pat_margin": "7.99"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=62200000.0 raw='₹6.22 Cr'",
+      "drhp_value": "amount=62220000.0 raw='₹6.222 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "fresh_issue_size",
+      "detail_page_value": "amount=62220000.00000001 raw='₹6.222 Cr'",
+      "drhp_value": "amount=62220000.0 raw='₹6.222 Cr'",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Marwadi Chandarana Intermediaries Brokers Private Ltd']",
+      "drhp_value": "['MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India and other jurisdictions in which we operate,",
+      "drhp_value": "34 personnel with technical expertise that our business requires. The loss of the services of such persons could have an adverse effect on our business, results of operations, cash flows and financial condition. There is significant competition for management and other skilled personnel in our industry in which we operate, and it may be difficult to attract and retain the personnel we require in the future. There can be no assurance that our competitors will not offer better compensation packages, incentives and other perquisites to such skilled personnel. If we are not able to attract and retain talented employees as required for conducting our business, or if we experience high attrition levels which are largely out of our control, or if we are unable to motivate and retain existing employees, our business, financial condition and results of operations may be adversely affected. For further information, see “Our Management” on page 139 of this Prospectus. 26. We depend on skilled personnel and if we are unable to recruit and retain skilled personnel, our ability to operate or grow our business could be affected. Our business operation required skilled and unkilled manpower. We en",
+      "note": "source=rhp page=38"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T10:32:27.613541+00:00",
+  "content_hash": "4ae8fdf2fcbfa82b6e22a4a66ed6afa887fe95aea7806838837e30b135670052",
+  "valid": true,
+  "validation_errors": []
+}

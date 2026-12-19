@@ -1,0 +1,510 @@
+{
+  "ipo_id": "hist-2025-470fc388d9",
+  "company_name": "Vidya Wires Limited",
+  "slug": "vidya-wires-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/vidya-wires-limited-rhp_98101.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-12-03",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-12-05",
+    "source": "rhp",
+    "source_page": 418,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-12-08",
+    "source": "rhp",
+    "source_page": 418,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-12-09",
+    "source": "rhp",
+    "source_page": 418,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 48.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 52.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 2740000000.0,
+      "raw": "₹274.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 2740000000.0,
+      "raw": "₹274.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 131,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "involved in certain income tax proceedings"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "To obtain a complete understanding of our Company, prospective investors should read this section in conjunction",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1981,
+    "source": "rhp",
+    "source_page": 93,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Vidya Wires Limited",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.vidyawire.com",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing copper winding wires",
+    "source": "rhp",
+    "source_page": 361,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2025",
+        "metric": "EBITDA",
+        "value": 186660000.0,
+        "raw": "186.66"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "EBITDA",
+        "value": 642180000.0,
+        "raw": "642.18"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "EBITDA",
+        "value": 455150000.0,
+        "raw": "455.15"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "EBITDA",
+        "value": 358370000.0,
+        "raw": "358.37"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "PAT",
+        "value": 120550000.0,
+        "raw": "120.55"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 408720000.0,
+        "raw": "408.72"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 256930000.0,
+        "raw": "256.93"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 215040000.0,
+        "raw": "215.04"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Pantomath Capital Advisors Private Limited",
+      "IDBI Capital Markets & Securities Limited",
+      "Pantomath Capital Advisors Private Limited^Pantomath Nucleus House",
+      "Saki Vihar Road Andheri East",
+      "Mumbai 400072",
+      "Maharashtra",
+      "India",
+      "vidyawires.ipo@pantomathgroup.com",
+      "Amit Maheshwari",
+      "IDBI Capital Markets & Securities Ltd^6th Floor",
+      "IDBI Tower WTC Complex Cuffe Parade",
+      "Mumbai",
+      "400005",
+      "vidyawires.ipo@idbicapital.com"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 52.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 52.13,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 1.14,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 53.14,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2025/1764671022304.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/VidyaWiresLimitedRHP_20251201155653.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PriceBandAd_20251201155653.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE14UN01029",
+  "exchange_symbol": "544633",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/vidya-wires-limited-rhp_98101.html",
+      "source_identifier": "vidya-wires-limited-rhp-98101-html",
+      "raw_payload_path": "data/raw/sebi/2025/vidya-wires-limited-rhp-98101-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544633",
+      "raw_payload_path": "data/raw/bse/2025/544633.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "vidya-wires-limited",
+      "raw_payload_path": "data/raw/bse/2025/vidya-wires-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7479",
+      "source_identifier": "4337",
+      "raw_payload_path": "data/raw/bse/2025/4337.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Pantomath Capital Advisors Private Limited",
+      "normalized_name": "Pantomath Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012110",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7479",
+      "source_identifier": "4337",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Pantomath Capital Advisors Private Limited",
+      "normalized_name": "Pantomath Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012110",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/vidya-wires-limited-rhp_98101.html",
+      "source_identifier": "vidya-wires-limited-rhp-98101-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IDBI Capital Markets & Securities Limited",
+      "normalized_name": "IDBI Capital Markets & Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/vidya-wires-limited-rhp_98101.html",
+      "source_identifier": "vidya-wires-limited-rhp-98101-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-11-28",
+    "roe": "24.57",
+    "roce": "21.35",
+    "merchant_banker_sebi_reg": "INM000012110",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.pantomathgroup.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "ebitda_in_cr": "64.22",
+    "pat_in_cr": "40.87",
+    "pe_ratio": "53.45"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['involved in certain income tax proceedings']",
+      "drhp_value": "['also on the board of directors of our Subsidiary which is engaged in businesses similar to or']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "To obtain a complete understanding of our Company, prospective investors should read this section in conjunction",
+      "drhp_value": "and the market price of the Equity Shares.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Pantomath Capital Advisors Private Limited', 'IDBI Capital Markets & Securities Limited', 'Pantomath Capital Advisors Private Limited^Pantomath Nucleus House', 'Saki Vihar Road Andheri East', 'Mumbai 400072', 'Maharashtra', 'India', 'vidyawires.ipo@pantomathgroup.com', 'Amit Maheshwari', 'IDBI Capital Markets & Securities Ltd^6th Floor', 'IDBI Tower WTC Complex Cuffe Parade', 'Mumbai', '400005', 'vidyawires.ipo@idbicapital.com']",
+      "drhp_value": "['Pantomath Capital Advisors Private Limited', 'IDBI Capital Markets & Securities Limited', 'VIDYA WIRES LIMITED', 'Our Company was originally incorporated as ‘Vidya Wires Private Limited’ as a private limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "52.0",
+      "drhp_value": "108.0",
+      "note": "source=rhp page=411"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='June 30, 2025', metric='EBITDA', value=186660000.0, raw='186.66'), FinancialRow(period='Fiscal 2025', metric='EBITDA', value=642180000.0, raw='642.18'), FinancialRow(period='Fiscal 2024', metric='EBITDA', value=455150000.0, raw='455.15'), FinancialRow(period='Fiscal 2023', metric='EBITDA', value=358370000.0, raw='358.37'), FinancialRow(period='June 30, 2025', metric='PAT', value=120550000.0, raw='120.55'), FinancialRow(period='Fiscal 2025', metric='PAT', value=408720000.0, raw='408.72'), FinancialRow(period='Fiscal 2024', metric='PAT', value=256930000.0, raw='256.93'), FinancialRow(period='Fiscal 2023', metric='PAT', value=215040000.0, raw='215.04')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2025', metric='Revenue', value=148639100000.0, raw='14,863.91'), FinancialRow(period='Fiscal 2024', metric='Revenue', value=118607300000.0, raw='11,860.73'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=101143500000.0, raw='10,114.35'), FinancialRow(period='Fiscal 2025', metric='EBITDA', value=6421800000.0, raw='642.18'), FinancialRow(period='Fiscal 2024', metric='EBITDA', value=4551500000.0, raw='455.15'), FinancialRow(period='Fiscal 2023', metric='EBITDA', value=3583700000.0, raw='358.37'), FinancialRow(period='Fiscal 2025', metric='PAT', value=4087200000.0, raw='408.72'), FinancialRow(period='Fiscal 2024', metric='PAT', value=2569300000.0, raw='256.93'), FinancialRow(period='Fiscal 2023', metric='PAT', value=2150400000.0, raw='215.04')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:41:04.580878+00:00",
+  "content_hash": "61753a87243382a301e0b430ec8a3d415e6b2cd0d96b5e8c42bcd34262d5e2fa",
+  "valid": true,
+  "validation_errors": []
+}

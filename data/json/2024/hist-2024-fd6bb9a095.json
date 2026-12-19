@@ -1,0 +1,563 @@
+{
+  "ipo_id": "hist-2024-fd6bb9a095",
+  "company_name": "TBO Tek Limited",
+  "slug": "tbo-tek-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/may-2024/tbo-tek-limited-rhp_83137.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-05-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-05-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-05-13",
+    "source": "rhp",
+    "source_page": 426,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-05-14",
+    "source": "rhp",
+    "source_page": 426,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-05-15",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 875.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 920.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 16,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4000000000.0,
+      "raw": "₹400.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 4000000000.0,
+      "raw": "₹400.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "ANKUSH NIJHAWAN",
+      "GAURAV BHATNAGAR",
+      "MANISH DHINGRA",
+      "ARJUN"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our plans and strategies, contain forward-looking",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2002,
+    "source": "rhp",
+    "source_page": 239,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "address, see “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 93,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.axiscapital.co.in",
+    "source": "rhp",
+    "source_page": 94,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing customers with accommodation services",
+    "source": "rhp",
+    "source_page": 160,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 33719200000.0,
+        "raw": "3,371.92"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 23190400000.0,
+        "raw": "2,319.04"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 106458700000.0,
+        "raw": "10,645.87"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 48326800000.0,
+        "raw": "4,832.68"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 14849100000.0,
+        "raw": "1,484.91"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 3371700000.0,
+        "raw": "337.17"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 636000000.0,
+        "raw": "63.60"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 269400000.0,
+        "raw": "26.94"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Axis Capital Limited",
+      "Goldman Sachs (India) Securities Private Limited",
+      "Jefferies India Private Limited",
+      "JM Financial Limited",
+      "KFin Technologies Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 94,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 920.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 1380.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 484.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 1404.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/may-2024/1714644931824.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/TBOTek_RHP_20240506122600.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/TBO_PB_ad_20240506122600.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE673O01025",
+  "exchange_symbol": "544174",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2024/tbo-tek-limited-rhp_83137.html",
+      "source_identifier": "tbo-tek-limited-rhp-83137-html",
+      "raw_payload_path": "data/raw/sebi/2024/tbo-tek-limited-rhp-83137-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6566",
+      "source_identifier": "3431",
+      "raw_payload_path": "data/raw/bse/2024/3431.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544174",
+      "raw_payload_path": "data/raw/bse/2024/544174.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "tbo-tek-limited",
+      "raw_payload_path": "data/raw/bse/2024/tbo-tek-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2024/tbo-tek-limited-rhp_83137.html",
+      "source_identifier": "tbo-tek-limited-rhp-83137-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Goldman Sachs (India) Securities Private Limited",
+      "normalized_name": "Goldman Sachs (India) Securities Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011054",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2024/tbo-tek-limited-rhp_83137.html",
+      "source_identifier": "tbo-tek-limited-rhp-83137-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2024/tbo-tek-limited-rhp_83137.html",
+      "source_identifier": "tbo-tek-limited-rhp-83137-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2024/tbo-tek-limited-rhp_83137.html",
+      "source_identifier": "tbo-tek-limited-rhp-83137-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2024/tbo-tek-limited-rhp_83137.html",
+      "source_identifier": "tbo-tek-limited-rhp-83137-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6566",
+      "source_identifier": "3431",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Goldman Sachs (India) Securities Private Limited",
+      "normalized_name": "Goldman Sachs (India) Securities Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011054",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6566",
+      "source_identifier": "3431",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6566",
+      "source_identifier": "3431",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6566",
+      "source_identifier": "3431",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-05-02",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "213.2",
+    "roe": "30.76",
+    "roce": "75.0",
+    "merchant_banker_sebi_reg": "INM000012029",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axiscapital.co.in",
+    "merchant_banker_headquarters": "Gurugram",
+    "net_worth_in_cr": "3371.92",
+    "revenue_in_cr": "10645.87",
+    "pat_in_cr": "1484.91",
+    "pat_margin": "13.95"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'Goldman Sachs (India) Securities Private Limited', 'Jefferies India Private Limited', 'JM Financial Limited', 'KFin Technologies Limited']",
+      "drhp_value": "['Axis Capital Limited', 'Goldman Sachs (India) Securities Private Limited', 'Jefferies India Private Limited', 'JM Financial Limited', 'KFin Technologies Limited', 'TBO TEK LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "920.0",
+      "drhp_value": "949.0",
+      "note": "source=rhp page=417"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our plans and strategies, contain forward-looking",
+      "drhp_value": "32 We do not enter into any long-term or exclusive arrangements with majority of our Suppliers and our current arrangements may not remain in effect, or on similar terms, or at all. For example, the performance-linked incentives that are offered by Suppliers to us may not be offered in the future, which may adversely affect our revenue and margins. 3. Our business is exposed to pricing pressure from our Suppliers who may withhold inventory or modify the terms of our arrangements, including for a reduction or elimination of commission, incentive or other compensation payable to us, which could adversely affect our business and results of operations. Our Suppliers continue to look for ways to decrease their costs and to increase their control over distribution. Our Suppliers may reduce or eliminate commissions, incentive payments, including performance-linked bonus, or other compensation payable to us, or default on or dispute their payment obligations towards us. They may also impose restrictions on us from charging convenience or other charges to customers. As part of our routine business operations, commission and incentive payment structures are modified periodically. While such ",
+      "note": "source=rhp page=37"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "1132ade697c9ebe580e4f782e0f69364baddfdf09520d169add80a33d5cf3cbb",
+  "valid": true,
+  "validation_errors": []
+}

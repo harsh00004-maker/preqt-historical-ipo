@@ -1,0 +1,413 @@
+{
+  "ipo_id": "hist-INE0TVT01024",
+  "company_name": "Ganesh Infraworld",
+  "slug": "ganesh-infraworld",
+  "detail_url": "https://www.chittorgarh.com/ipo/ganesh-infraworld-ipo/1915/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-11-29",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-12-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-12-04",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-12-05",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-12-05",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-12-06",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 985800000.0,
+      "raw": "₹98.58 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "VIBHOAR AGRAWAL AND RACHITA AGRAWAL"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Following is the contribution of our top five (5) and top ten (10) clients in our total revenue from",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2024,
+    "source": "rhp",
+    "source_page": 176,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and other details",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.ganeshinfra.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "handling",
+    "source": "rhp",
+    "source_page": 34,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 661724000.0,
+        "raw": "6,617.24"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 372004000.0,
+        "raw": "3,720.04"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 332179000.0,
+        "raw": "3,321.79"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 2123286000.0,
+        "raw": "21,232.86"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 512699000.0,
+        "raw": "5,126.99"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 2405413000.0,
+        "raw": "24,054.13"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 153720000.0,
+        "raw": "1,537.20"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 39824000.0,
+        "raw": "398.24"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 115623000.0,
+        "raw": "1,156.23"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Vivro Financial"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 83.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/GaneshInfraworldLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0TVT01024",
+  "exchange_symbol": "GANESHIN",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/ganesh-infraworld-ipo/1915/",
+      "source_identifier": "ch-INE0TVT01024",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0TVT01024.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Vivro Financial",
+      "normalized_name": "Vivro Financial",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/ganesh-infraworld-ipo/1915/",
+      "source_identifier": "ch-INE0TVT01024",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "78.0",
+    "roe": "29.74",
+    "roce": "35.17",
+    "merchant_banker_sebi_reg": "INM000010122",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.vivro.net",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "66.17",
+    "revenue_in_cr": "212.33",
+    "pat_in_cr": "15.37",
+    "pat_margin": "7.24"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "156662324f43899358e605bc8369ff6efad4bb0b41f7d717834fc07febd904f0",
+  "valid": true,
+  "validation_errors": []
+}

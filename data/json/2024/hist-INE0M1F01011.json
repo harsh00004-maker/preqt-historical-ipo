@@ -1,0 +1,430 @@
+{
+  "ipo_id": "hist-INE0M1F01011",
+  "company_name": "Premium Plast",
+  "slug": "premium-plast",
+  "detail_url": "https://www.chittorgarh.com/ipo/premium-plast-ipo/1891/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-10-21",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-10-23",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-10-24",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-10-25",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-10-25",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-10-28",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 3000,
+    "source": "rhp",
+    "source_page": 7,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 262000000.0,
+      "raw": "₹26.2 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 262000000.0,
+      "raw": "₹26.2 Cr"
+    },
+    "source": "rhp",
+    "source_page": 9,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 10.04,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 44.98,
+    "source": "rhp",
+    "source_page": 259,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 44.98,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "CHETAN NAGENDRA DAVE AND DR"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "28 Our business is heavily dependent on the performance of the passenger vehicle market in India. We are therefore exposed to fluctuations in the performance of the market. In the event of a decrease in demand in the market or any developments that make the sale of components in the market less economically beneficial, we may experience more pronounced effects on our business, results of operations and financial condition than if we had further diversified our portfolio across different segments of the automotive components market. The automotive market is affected by, amongst other things, changes in government policies, economic conditions, demographic trends, employment and income levels and interest rates, which may negatively affect the demand for and the valuation of our products. These and other factors may negatively contribute to changes in the prices of and demand for our products and may materially adversely affect our business, results of operations and financial condition. 5. As on date we have not obtained any of the approvals, clearances and permissions as may be required from the relevant authorities for the proposed expansion at our manufacturing units. In the even",
+    "source": "rhp",
+    "source_page": 28,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1995,
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_website": {
+    "value": "https://www.premiumplast.in",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Manufacturing of plastic injection",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2024",
+        "metric": "Net Worth",
+        "value": 221667000.0,
+        "raw": "2,216.67"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 165251000.0,
+        "raw": "1,652.51"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 117496000.0,
+        "raw": "1174.96"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 101564000.0,
+        "raw": "1015.64"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Revenue",
+        "value": 121281000.0,
+        "raw": "1,212.81"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 467059000.0,
+        "raw": "4,670.59"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 440412000.0,
+        "raw": "4404.12"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 309915000.0,
+        "raw": "3099.15"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "PAT",
+        "value": 14116000.0,
+        "raw": "141.16"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 47755000.0,
+        "raw": "477.55"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 15932000.0,
+        "raw": "159.32"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 7770000.0,
+        "raw": "77.70"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Khandwala Securities"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 49.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/PremiumPlastLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0M1F01011",
+  "exchange_symbol": "PREMIUM",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/premium-plast-ipo/1891/",
+      "source_identifier": "ch-INE0M1F01011",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0M1F01011.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Khandwala Securities",
+      "normalized_name": "Khandwala Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/premium-plast-ipo/1891/",
+      "source_identifier": "ch-INE0M1F01011",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "46.0",
+    "roe": "28.9",
+    "roce": "28.01",
+    "net_worth_in_cr": "16.53",
+    "revenue_in_cr": "46.71",
+    "pat_in_cr": "4.78",
+    "pat_margin": "10.22"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "e6ff9cdf2cff2a4373dc2e38db20cd1d9e6d7327b9e9a71605063658e7950037",
+  "valid": true,
+  "validation_errors": []
+}

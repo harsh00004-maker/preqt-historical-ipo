@@ -1,0 +1,433 @@
+{
+  "ipo_id": "hist-INE0SQH01013",
+  "company_name": "Bikewo Green Tech",
+  "slug": "bikewo-green-tech",
+  "detail_url": "https://www.chittorgarh.com/ipo/bikewo-greentech-ipo/1857/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-09-20",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-24",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-25",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-09-26",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-26",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 49,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "rhp",
+    "source_page": 8,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 240900000.0,
+      "raw": "₹24.09 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.04,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 47.48,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 47.48,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "KATEPALLI MANIDEEP",
+      "SATYAPOORNA CHANDER YALAMANCHILI",
+      "N VIDHYA"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and financial performance could be adversely affected by any unexpected or onerous requirements or regulations",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2016,
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.bikewo.in",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "buying",
+    "source": "rhp",
+    "source_page": 18,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 167670000.0,
+        "raw": "1,676.70"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 72314000.0,
+        "raw": "723.14"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 71334000.0,
+        "raw": "713.34"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 249878000.0,
+        "raw": "2498.78"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 205685000.0,
+        "raw": "2,056.85"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 138060000.0,
+        "raw": "1,380.60"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 16721000.0,
+        "raw": "167.21"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 980000.0,
+        "raw": "9.80"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 1519000.0,
+        "raw": "15.19"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 141935000.0,
+        "raw": "1,419.35"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 123926000.0,
+        "raw": "1,239.26"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 78407000.0,
+        "raw": "784.07"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Khandwala Securities"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 62.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/BikewoGreenTechLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0SQH01013",
+  "exchange_symbol": "BIKEWO",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/bikewo-greentech-ipo/1857/",
+      "source_identifier": "ch-INE0SQH01013",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0SQH01013.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Khandwala Securities",
+      "normalized_name": "Khandwala Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/bikewo-greentech-ipo/1857/",
+      "source_identifier": "ch-INE0SQH01013",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "62.0",
+    "roce": "5.04",
+    "merchant_banker_sebi_reg": "INM000001899",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.kslindia.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "16.77",
+    "revenue_in_cr": "24.99",
+    "pat_in_cr": "1.67",
+    "pat_margin": "6.69",
+    "roe": "9.97"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "44fa5a602ef57982327c35a755e464dcd3a9551ef88a1cfc54ed73382409b39d",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,515 @@
+{
+  "ipo_id": "hist-2025-f7d126a2d7",
+  "company_name": "Jinkushal Industries Limited",
+  "slug": "jinkushal-industries-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jinkushal-industries-limited-rhp_96623.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-25",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-29",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-09-30",
+    "source": "rhp",
+    "source_page": 400,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2025-10-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 115.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 121.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 24500000.0,
+      "raw": "₹2.45 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "pledged"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "Jinkushal Industries Limited",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.jkipl.in",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "export trading services of used and new construction equipment",
+    "source": "rhp",
+    "source_page": 187,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 385806600000.00006,
+        "raw": "38,580.66"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 5867900000.0,
+        "raw": "586.79"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 15200000.0,
+        "raw": "1.52"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 242798400000.0,
+        "raw": "24,279.84"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 7403500000.0,
+        "raw": "740.35"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 30500000.0,
+        "raw": "3.05"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 233894500000.0,
+        "raw": "23,389.45"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 17839000000.0,
+        "raw": "1,783.90"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 76300000.0,
+        "raw": "7.63"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "GYR Capital Advisors Private Limited",
+      "JINKUSHAL INDUSTRIES LIMITED",
+      "Bigshare Services Private Limited",
+      "GYR Capital Advisors Pvt Ltd^428",
+      "Gala Empire",
+      "Near JB Tower",
+      "Drive IN Road Thaltej",
+      "Ahmedabad - 380054",
+      "India",
+      "info@gyrcapitaladvisors.com",
+      "Mohit Baid"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "REGISTRAR TO THE OFFER Bigshare Services Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 121.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 125.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 0.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 121.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1757995566919.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PricebandAdvt_20250923135214.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Corrigendum_20250923135214.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1FF001016",
+  "exchange_symbol": "544547",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jinkushal-industries-limited-rhp_96623.html",
+      "source_identifier": "jinkushal-industries-limited-rhp-96623-html",
+      "raw_payload_path": "data/raw/sebi/2025/jinkushal-industries-limited-rhp-96623-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544547",
+      "raw_payload_path": "data/raw/bse/2025/544547.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "jinkushal-industries-limited",
+      "raw_payload_path": "data/raw/bse/2025/jinkushal-industries-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7330",
+      "source_identifier": "4185",
+      "raw_payload_path": "data/raw/bse/2025/4185.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "GYR Capital Advisors Pvt Ltd",
+      "normalized_name": "GYR Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012810",
+      "website": "https://www.gyrcapitaladvisors.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7330",
+      "source_identifier": "4185",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "GYR Capital Advisors Private Limited",
+      "normalized_name": "GYR Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012810",
+      "website": "https://www.gyrcapitaladvisors.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jinkushal-industries-limited-rhp_96623.html",
+      "source_identifier": "jinkushal-industries-limited-rhp-96623-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JINKUSHAL INDUSTRIES LIMITED",
+      "normalized_name": "JINKUSHAL INDUSTRIES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jinkushal-industries-limited-rhp_96623.html",
+      "source_identifier": "jinkushal-industries-limited-rhp-96623-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Bigshare Services Private Limited",
+      "normalized_name": "Bigshare Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jinkushal-industries-limited-rhp_96623.html",
+      "source_identifier": "jinkushal-industries-limited-rhp-96623-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-16",
+    "roe": "25.34",
+    "roce": "35.29",
+    "merchant_banker_sebi_reg": "INM000012810",
+    "revenue_in_cr": "38580.66",
+    "pat_in_cr": "586.79",
+    "net_worth_in_cr": "1.52",
+    "pat_margin": "1.52",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.gyrcapitaladvisors.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "10.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['pledged']",
+      "drhp_value": "['at present involved in', 'may enter into ventures that may lead to real or potential']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+      "drhp_value": "strategy. During the past three Fiscals, we have not faced any significant attrition of our KMPs and SMPs.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['GYR Capital Advisors Private Limited', 'JINKUSHAL INDUSTRIES LIMITED', 'Bigshare Services Private Limited', 'GYR Capital Advisors Pvt Ltd^428', 'Gala Empire', 'Near JB Tower', 'Drive IN Road Thaltej', 'Ahmedabad - 380054', 'India', 'info@gyrcapitaladvisors.com', 'Mohit Baid']",
+      "drhp_value": "['GYR Capital Advisors Private Limited', 'JINKUSHAL INDUSTRIES LIMITED', 'Bigshare Services Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "export trading services of used and new construction equipment",
+      "drhp_value": "enhancing machines based on customer requirements",
+      "note": "source=rhp page=162"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "ee76edddc721e2fd93e8aa5c874d4cf7a0044573c6d7848c463b04d03bdecf03",
+  "valid": true,
+  "validation_errors": []
+}

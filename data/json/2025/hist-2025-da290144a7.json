@@ -1,0 +1,564 @@
+{
+  "ipo_id": "hist-2025-da290144a7",
+  "company_name": "Ivalue Infosolutions Limited",
+  "slug": "ivalue-infosolutions-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/ivalue-infosolutions-limited-rhp_96625.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-18",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-22",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-09-23",
+    "source": "rhp",
+    "source_page": 443,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2025-09-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 284.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 299.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 699700000.0,
+      "raw": "₹69.97 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "SUNIL KUMAR PILLAI",
+      "KRISHNA RAJ SHARMA AND SRINIVASAN SRIRAM"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and financial performance. These Non-GAAP financial measures and other statistical and other information",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2008,
+    "source": "rhp",
+    "source_page": 48,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "address of our Company, see ‘History and Certain",
+    "source": "rhp",
+    "source_page": 93,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.iiflcap.com",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "report/ till the Bid/ Offer",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 4147920000.0,
+        "raw": "4,147.92"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 3226050000.0,
+        "raw": "3,226.05"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 2516090000.0,
+        "raw": "2,516.09"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 9226800000.0,
+        "raw": "9,226.80"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 7802300000.0,
+        "raw": "7,802.30"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 7968250000.0,
+        "raw": "7,968.25"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 853000000.0,
+        "raw": "853.00"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 705700000.0,
+        "raw": "705.70"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 599170000.0,
+        "raw": "599.17"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "EBITDA",
+        "value": 1291280000.0,
+        "raw": "1,291.28"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 1110610000.0,
+        "raw": "1,110.61"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 888210000.0,
+        "raw": "888.21"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Total Borrowings",
+        "value": 424510000.0,
+        "raw": "424.51"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 451910000.0,
+        "raw": "451.91"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 504760000.0,
+        "raw": "504.76"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "MOTILAL OSWAL INVESTMENT ADVISORS LIMITED",
+      "KFIN TECHNOLOGIES LIMITED",
+      "IIFL Capital Services Limited (formally known as IIFL Securities Limited)^24th Floor",
+      "One Lodha Palace",
+      "Senapati Bapat Marg",
+      "Lower Parel (West) Mumbai 400 013",
+      "Maharashtra",
+      "India",
+      "Ivalue.ipo@iiflcap.com",
+      "Mukesh Garg/Pawan Jain#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower",
+      "Rahimtullah Sayani Road",
+      "Opposite Parel ST Depot",
+      "Prabhadevi",
+      "Mumbai 400 025",
+      "Ivalueipo@motilaloswal.com",
+      "Ritu Sharma"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 700.87,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 285.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -17.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 281.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1758005828714.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/IvalueInfoslolutionsLimitedRHP_20250915190421.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/IvalueInfosolutionsLimitedPriceBand_20250915190421.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE056801025",
+  "exchange_symbol": "544523",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/ivalue-infosolutions-limited-rhp_96625.html",
+      "source_identifier": "ivalue-infosolutions-limited-rhp-96625-html",
+      "raw_payload_path": "data/raw/sebi/2025/ivalue-infosolutions-limited-rhp-96625-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544523",
+      "raw_payload_path": "data/raw/bse/2025/544523.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "ivalue-infosolutions-limited",
+      "raw_payload_path": "data/raw/bse/2025/ivalue-infosolutions-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7301",
+      "source_identifier": "4156",
+      "raw_payload_path": "data/raw/bse/2025/4156.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "IIFL Capital Services Limited (formally known as IIFL Securities Limited)",
+      "normalized_name": "IIFL Capital Services Limited (formally known as IIFL Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7301",
+      "source_identifier": "4156",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7301",
+      "source_identifier": "4156",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "MOTILAL OSWAL INVESTMENT ADVISORS LIMITED",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/ivalue-infosolutions-limited-rhp_96625.html",
+      "source_identifier": "ivalue-infosolutions-limited-rhp-96625-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFIN TECHNOLOGIES LIMITED",
+      "normalized_name": "KFIN TECHNOLOGIES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/ivalue-infosolutions-limited-rhp_96625.html",
+      "source_identifier": "ivalue-infosolutions-limited-rhp-96625-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-15",
+    "roe": "6.8",
+    "roce": "27.98",
+    "merchant_banker_sebi_reg": "INM000010940",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.iiflcap.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "414.79",
+    "revenue_in_cr": "922.68",
+    "pat_in_cr": "85.3",
+    "ebitda_in_cr": "129.13",
+    "pat_margin": "9.24",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "10.15"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "700.87",
+      "drhp_value": "[bse] 299.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "700.87",
+      "drhp_value": "[bse] 299.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "report/ till the Bid/ Offer",
+      "drhp_value": "report/",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['MOTILAL OSWAL INVESTMENT ADVISORS LIMITED', 'KFIN TECHNOLOGIES LIMITED', 'IIFL Capital Services Limited (formally known as IIFL Securities Limited)^24th Floor', 'One Lodha Palace', 'Senapati Bapat Marg', 'Lower Parel (West) Mumbai 400 013', 'Maharashtra', 'India', 'Ivalue.ipo@iiflcap.com', 'Mukesh Garg/Pawan Jain#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower', 'Rahimtullah Sayani Road', 'Opposite Parel ST Depot', 'Prabhadevi', 'Mumbai 400 025', 'Ivalueipo@motilaloswal.com', 'Ritu Sharma']",
+      "drhp_value": "['MOTILAL OSWAL INVESTMENT ADVISORS LIMITED', 'KFIN TECHNOLOGIES LIMITED', 'IVALUE INFOSOLUTIONS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2025', metric='Net Worth', value=4147920000.0, raw='4,147.92'), FinancialRow(period='March 31, 2024', metric='Net Worth', value=3226050000.0, raw='3,226.05'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=2516090000.0, raw='2,516.09'), FinancialRow(period='March 31, 2025', metric='Revenue', value=9226800000.0, raw='9,226.80'), FinancialRow(period='March 31, 2024', metric='Revenue', value=7802300000.0, raw='7,802.30'), FinancialRow(period='March 31, 2023', metric='Revenue', value=7968250000.0, raw='7,968.25'), FinancialRow(period='March 31, 2025', metric='PAT', value=853000000.0, raw='853.00'), FinancialRow(period='March 31, 2024', metric='PAT', value=705700000.0, raw='705.70'), FinancialRow(period='March 31, 2023', metric='PAT', value=599170000.0, raw='599.17'), FinancialRow(period='March 31, 2025', metric='EBITDA', value=1291280000.0, raw='1,291.28'), FinancialRow(period='March 31, 2024', metric='EBITDA', value=1110610000.0, raw='1,110.61'), FinancialRow(period='March 31, 2023', metric='EBITDA', value=888210000.0, raw='888.21'), FinancialRow(period='March 31, 2025', metric='Total Borrowings', value=424510000.0, raw='424.51'), FinancialRow(period='March 31, 2024', metric='Total Borrowings', value=451910000.0, raw='451.91'), FinancialRow(period='March 31, 2023', metric='Total Borrowings', value=504760000.0, raw='504.76')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2024', metric='Net Worth', value=3226050000.0, raw='3,226.05'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=2516090000.0, raw='2,516.09'), FinancialRow(period='March 31, 2024', metric='Revenue', value=7802300000.0, raw='7,802.30'), FinancialRow(period='March 31, 2023', metric='Revenue', value=7968250000.0, raw='7,968.25'), FinancialRow(period='March 31, 2024', metric='PAT', value=705700000.0, raw='705.70'), FinancialRow(period='March 31, 2023', metric='PAT', value=599170000.0, raw='599.17'), FinancialRow(period='March 31, 2024', metric='EBITDA', value=1110610000.0, raw='1,110.61'), FinancialRow(period='March 31, 2023', metric='EBITDA', value=888210000.0, raw='888.21'), FinancialRow(period='March 31, 2024', metric='Total Borrowings', value=451910000.0, raw='451.91'), FinancialRow(period='March 31, 2023', metric='Total Borrowings', value=504760000.0, raw='504.76')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "0e9ce9e59a2c22eddf94da4d7e1173b9dfe6bc81ed3b647e564ca4380a8e961e",
+  "valid": true,
+  "validation_errors": []
+}

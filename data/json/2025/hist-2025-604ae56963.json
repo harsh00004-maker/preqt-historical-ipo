@@ -1,0 +1,611 @@
+{
+  "ipo_id": "hist-2025-604ae56963",
+  "company_name": "FABTECH TECHNOLOGIES CLEANROOMS LIMITED",
+  "slug": "fabtech-technologies-cleanrooms-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6916",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-01-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-01-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-01-10",
+    "source": "sebi",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-01-09",
+    "source": "sebi",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-01-09",
+    "source": "sebi",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-01-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 80.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 85.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 33300000.0,
+      "raw": "₹3.33 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "AASIF AHSAN KHAN",
+      "AARIF AHSAN KHAN",
+      "HEMANT MOHAN ANAVKAR AND MANISHA HEMANT ANAVKAR"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Our Company has not made any additions or dispositions to its business during the six months period ended September 30, 2024, Fiscals 2024, 2023 and 2022. For further details",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2015,
+    "source": "rhp",
+    "source_page": 255,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "615, Janki Center, Off. Veera Desai Road, Andheri West, Mumbai 400 053, Maharashtra, India. Website: www.fabtechcleanroom.com; E-Mail: secretarial@fabtechnologies.com; Telephone No: +91-22 45145321; Company Secretary and Compliance Officer: Kinjal Nitinkumar Shah",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.fabtechcleanroom.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "pharmaceuticals",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2024",
+        "metric": "Net Worth",
+        "value": 618778000.0,
+        "raw": "6,187.78"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 514517000.0,
+        "raw": "5,145.17"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 453025000.0,
+        "raw": "4,530.25"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 373476000.0,
+        "raw": "3,734.76"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "Revenue",
+        "value": 622289000.0,
+        "raw": "6,222.89"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 979926000.0,
+        "raw": "9,799.26"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 1251015000.0,
+        "raw": "12,510.15"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 1139485000.0,
+        "raw": "11,394.85"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "Total Borrowings",
+        "value": 32003000.0,
+        "raw": "320.03"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 57463000.0,
+        "raw": "574.63"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 56646000.0,
+        "raw": "566.46"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 85018000.0,
+        "raw": "850.18"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "VIVRO FINANCIAL SERVICES PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Maashitla Securities Private Limited",
+    "source": "sebi",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 85.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 161.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 84.57,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 169.57,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Fabtech Technologies Cleanrooms Limited - RHP & GID_010120251322.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisement_010120251322.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0HSD01011",
+  "exchange_symbol": "3772",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6916",
+      "source_identifier": "3772",
+      "raw_payload_path": "data/raw/bse/2025/3772.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "fabtech-technologies-cleanrooms-limited",
+      "raw_payload_path": "data/raw/bse/2025/fabtech-technologies-cleanrooms-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "VIVRO FINANCIAL SERVICES PRIVATE LIMITED",
+      "normalized_name": "VIVRO FINANCIAL SERVICES PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010122",
+      "website": "https://www.vivro.net",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6916",
+      "source_identifier": "3772",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roce": "11.85",
+    "merchant_banker_sebi_reg": "INM000010122",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.vivro.net",
+    "merchant_banker_headquarters": "Mumbai",
+    "roe": "9.53",
+    "net_worth_in_cr": "51.45",
+    "revenue_in_cr": "97.99",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['VIVRO FINANCIAL SERVICES PRIVATE LIMITED']",
+      "drhp_value": "['Vivro Financial Services Private Limited']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['VIVRO FINANCIAL SERVICES PRIVATE LIMITED']",
+      "drhp_value": "['Vivro Financial Services Private Limited']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "80.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "85.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "85.0",
+      "drhp_value": "6660.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "retail_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "35.0",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Our Company has not made any additions or dispositions to its business during the six months period ended September 30, 2024, Fiscals 2024, 2023 and 2022. For further details",
+      "drhp_value": "may be impacted. Our Company’s profitability, financial condition and results of operations may also be",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "pharmaceuticals",
+      "drhp_value": "related statistical information of similar",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['VIVRO FINANCIAL SERVICES PRIVATE LIMITED']",
+      "drhp_value": "['Vivro Financial Services Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "allotment_date",
+      "detail_page_value": "2025-01-10",
+      "drhp_value": "2025-01-08",
+      "note": "source=rhp page=75"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "15.0",
+      "drhp_value": "35.0",
+      "note": "source=rhp page=281"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "615, Janki Center, Off. Veera Desai Road, Andheri West, Mumbai 400 053, Maharashtra, India. Website: www.fabtechcleanroom.com; E-Mail: secretarial@fabtechnologies.com; Telephone No: +91-22 45145321; Company Secretary and Compliance Officer: Kinjal Nitinkumar Shah",
+      "drhp_value": "and other details please, see “History and Certain Corporate Matters” on page 158 of this Red Herring Prospectus.",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.fabtechcleanroom.com",
+      "drhp_value": "https://www.fabtechcleanroom.com",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "80.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "85.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "85.0",
+      "drhp_value": "6660.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "retail_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "35.0",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Our Company has not made any additions or dispositions to its business during the six months period ended September 30, 2024, Fiscals 2024, 2023 and 2022. For further details",
+      "drhp_value": "may be impacted. Our Company’s profitability, financial condition and results of operations may also be",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "pharmaceuticals",
+      "drhp_value": "related statistical information of similar",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['VIVRO FINANCIAL SERVICES PRIVATE LIMITED']",
+      "drhp_value": "['Vivro Financial Services Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "allotment_date",
+      "detail_page_value": "2025-01-10",
+      "drhp_value": "2025-01-08",
+      "note": "source=rhp page=75"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "15.0",
+      "drhp_value": "35.0",
+      "note": "source=rhp page=281"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "615, Janki Center, Off. Veera Desai Road, Andheri West, Mumbai 400 053, Maharashtra, India. Website: www.fabtechcleanroom.com; E-Mail: secretarial@fabtechnologies.com; Telephone No: +91-22 45145321; Company Secretary and Compliance Officer: Kinjal Nitinkumar Shah",
+      "drhp_value": "and other details please, see “History and Certain Corporate Matters” on page 158 of this Red Herring Prospectus.",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.fabtechcleanroom.com",
+      "drhp_value": "https://www.fabtechcleanroom.com",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "809a72cedc7c21f881fc11954858d2be513419971184468ae5f7f40c9305b4a6",
+  "valid": true,
+  "validation_errors": []
+}

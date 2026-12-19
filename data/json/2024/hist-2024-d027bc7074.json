@@ -1,0 +1,479 @@
+{
+  "ipo_id": "hist-2024-d027bc7074",
+  "company_name": "Juniper Hotels Limited",
+  "slug": "juniper-hotels-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/juniper-hotels-limited-rhp_81407.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-02-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-02-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-02-26",
+    "source": "rhp",
+    "source_page": 703,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-02-27",
+    "source": "rhp",
+    "source_page": 703,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-02-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 342.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 360.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 40,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 18000000000.0,
+      "raw": "₹1800.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 688,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Arun Kumar Saraf",
+      "Saraf Hotels",
+      "Two Seas Holdings",
+      "Juniper Investments"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and methodologies and assumptions may vary widely among different market and industry sources.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1985,
+    "source": "rhp",
+    "source_page": 118,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Juniper Hotels Limited",
+    "source": "rhp",
+    "source_page": 107,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.jmfl.com",
+    "source": "rhp",
+    "source_page": 108,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Report-",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": null,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "CLSA India Private Limited",
+      "ICICI Securities Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 360.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 361.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 37.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 397.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2024/1707912870613.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Juniper Hotels Limited_190220241502.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/8. Price Band Advertisement_190220241502.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE696F01016",
+  "exchange_symbol": "544129",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/juniper-hotels-limited-rhp_81407.html",
+      "source_identifier": "juniper-hotels-limited-rhp-81407-html",
+      "raw_payload_path": "data/raw/sebi/2024/juniper-hotels-limited-rhp-81407-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6459",
+      "source_identifier": "3325",
+      "raw_payload_path": "data/raw/bse/2024/3325.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544129",
+      "raw_payload_path": "data/raw/bse/2024/544129.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "juniper-hotels-limited",
+      "raw_payload_path": "data/raw/bse/2024/juniper-hotels-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/juniper-hotels-limited-rhp_81407.html",
+      "source_identifier": "juniper-hotels-limited-rhp-81407-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "CLSA India Private Limited",
+      "normalized_name": "CLSA India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/juniper-hotels-limited-rhp_81407.html",
+      "source_identifier": "juniper-hotels-limited-rhp-81407-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/juniper-hotels-limited-rhp_81407.html",
+      "source_identifier": "juniper-hotels-limited-rhp-81407-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6459",
+      "source_identifier": "3325",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "CLSA India Private Limited",
+      "normalized_name": "CLSA India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6459",
+      "source_identifier": "3325",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6459",
+      "source_identifier": "3325",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-02-14",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "3.0",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['Arun Kumar Saraf', 'Saraf Hotels', 'Two Seas Holdings', 'Juniper Investments']",
+      "drhp_value": "['held in dematerialised form']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "360.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=242"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and methodologies and assumptions may vary widely among different market and industry sources.",
+      "drhp_value": "58 arrangements or our inability to meet our obligations, including financial and other covenants under our financing arrangements could adversely affect our business and financial condition.” on page 39. 22. Our inability to collect receivables in time or at all and default in payment from our customers could result in the reduction of our profits and affect our cash flows. Our business depends on our ability to successfully obtain payments from our customers for services provided. We provide credit periods to certain of our customers, including to customers to whom we lease our commercial and retail spaces and to certain corporate customers. In the hospitality sector, we extend credit to our customers based on agreements entered into with them, which may lead to high receivables. Our credit customers majorly involve airlines, public sector companies and big corporates with good creditworthiness. Prior to extending credit to any corporate or private sector customer, we check their credit worthiness from an external agency or verify the credit history from other hotels. The credit to public sector enterprises and government bodies may take longer to realize due to their internal ap",
+      "note": "source=rhp page=62"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "Report-",
+      "drhp_value": "luxury",
+      "note": "source=rhp page=201"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2023', metric='Revenue', value=20220000000.0, raw='2022'), FinancialRow(period='Fiscal 2023', metric='PAT', value=20230000000.0, raw='2023'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=20220000000.0, raw='2022')]",
+      "drhp_value": "[FinancialRow(period='September 30, 2023', metric='Net Worth', value=38378330000.0, raw='38,378.33'), FinancialRow(period='September 30, 2022', metric='Net Worth', value=31017890000.0, raw='31,017.89'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=30202680000.0, raw='30,202.68'), FinancialRow(period='March 31, 2022', metric='Net Worth', value=30698610000.0, raw='30,698.61')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "37614d4c19bcec443acb9bd2c94371d2c669533a5cc8375c8f578052fb880636",
+  "valid": true,
+  "validation_errors": []
+}

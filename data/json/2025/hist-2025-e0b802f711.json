@@ -1,0 +1,512 @@
+{
+  "ipo_id": "hist-2025-e0b802f711",
+  "company_name": "GB LOGISTICS COMMERCE LIMITED",
+  "slug": "gb-logistics-commerce-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6949",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-01-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-01-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-01-29",
+    "source": "rhp",
+    "source_page": 55,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-01-30",
+    "source": "rhp",
+    "source_page": 55,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-01-30",
+    "source": "rhp",
+    "source_page": 55,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-01-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 95.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 102.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "under pledged"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "} (iil) Average 78.50 | PAT Profit after tax provides information regarding the overall profitability of the business",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2019,
+    "source": "rhp",
+    "source_page": 184,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "B-3, Saptak Plaza, Shivaji Nagar, Nagpur-440010 India",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.gbiogisticsindia.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "full truckload freight services for large",
+    "source": "rhp",
+    "source_page": 18,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2024",
+        "metric": "Revenue",
+        "value": 262243000.0,
+        "raw": "2,622.43"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 644573000.0,
+        "raw": "6,445.73"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 404447000.0,
+        "raw": "4,044.47"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 173213000.0,
+        "raw": "1,732.13"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "PAT",
+        "value": 17144000.0,
+        "raw": "171.44"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 36037000.0,
+        "raw": "360.37"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 7686000.0,
+        "raw": "76.86"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 9605000.0,
+        "raw": "96.05"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "SKI Capital Services Ltd"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MAASHITLA SECURITIES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 102.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 81.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -20.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 81.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_220120251412.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_220120251412.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0RWU01016",
+  "exchange_symbol": "3805",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6949",
+      "source_identifier": "3805",
+      "raw_payload_path": "data/raw/bse/2025/3805.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "gb-logistics-commerce-limited",
+      "raw_payload_path": "data/raw/bse/2025/gb-logistics-commerce-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SKI Capital Services Ltd",
+      "normalized_name": "SKI Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012768",
+      "website": "https://www.skicapital.net",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6949",
+      "source_identifier": "3805",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "921.28",
+    "roe": "43.39",
+    "roce": "6.22",
+    "merchant_banker_sebi_reg": "INM000012768",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.skicapital.net",
+    "merchant_banker_headquarters": "New Delhi",
+    "revenue_in_cr": "64.46",
+    "pat_in_cr": "3.6",
+    "pat_margin": "5.59",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "95.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "102.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SKI Capital Services Ltd']",
+      "drhp_value": "['SKI CAPITAL SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "102.0",
+      "drhp_value": "1820.0",
+      "note": "source=rhp page=161"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "B-3, Saptak Plaza, Shivaji Nagar, Nagpur-440010 India",
+      "drhp_value": "B-3, Saptak Plaza, Shivaji Nagar, Nagpur-440010.",
+      "note": "source=rhp page=50"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.gbiogisticsindia.com",
+      "drhp_value": "https://www.mca.gov.in",
+      "note": "source=rhp page=50"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "} (iil) Average 78.50 | PAT Profit after tax provides information regarding the overall profitability of the business",
+      "drhp_value": "36 Our business and industry is regulated by different laws, rules and regulations framed by the Central and State Government. These regulations can be amended/ changed on a short notice at the discretion of the Government. If we fail to comply with all applicable regulations or if the regulations governing our business or their implementation change adversely, we may incur increased costs or be subject to penalties, which could disrupt our operations and adversely affect our business and results of operations. 67. Any adverse change or downgrade in the Sovereign Ratings of India may adversely affect our business, results of operations and cash flows. Any adverse revisions to India’s credit ratings international debt by international rating agencies may adversely affect our ability to raise additional overseas financing and the interest rates and other commercial terms at which such additional financing is available. This could have an adverse effect on our ability to fund our growth on favourable terms or at all, and consequently adversely affect our business and financial performance and the price of our Equity Shares. 68. Political instability or a change in economic liberalizat",
+      "note": "source=rhp page=39"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "95.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "102.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SKI Capital Services Ltd']",
+      "drhp_value": "['SKI CAPITAL SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "102.0",
+      "drhp_value": "1820.0",
+      "note": "source=rhp page=161"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "B-3, Saptak Plaza, Shivaji Nagar, Nagpur-440010 India",
+      "drhp_value": "B-3, Saptak Plaza, Shivaji Nagar, Nagpur-440010.",
+      "note": "source=rhp page=50"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.gbiogisticsindia.com",
+      "drhp_value": "https://www.mca.gov.in",
+      "note": "source=rhp page=50"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "} (iil) Average 78.50 | PAT Profit after tax provides information regarding the overall profitability of the business",
+      "drhp_value": "36 Our business and industry is regulated by different laws, rules and regulations framed by the Central and State Government. These regulations can be amended/ changed on a short notice at the discretion of the Government. If we fail to comply with all applicable regulations or if the regulations governing our business or their implementation change adversely, we may incur increased costs or be subject to penalties, which could disrupt our operations and adversely affect our business and results of operations. 67. Any adverse change or downgrade in the Sovereign Ratings of India may adversely affect our business, results of operations and cash flows. Any adverse revisions to India’s credit ratings international debt by international rating agencies may adversely affect our ability to raise additional overseas financing and the interest rates and other commercial terms at which such additional financing is available. This could have an adverse effect on our ability to fund our growth on favourable terms or at all, and consequently adversely affect our business and financial performance and the price of our Equity Shares. 68. Political instability or a change in economic liberalizat",
+      "note": "source=rhp page=39"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "86f24495556c1533da614c46b3e74ed3d70f940eeb565eb20a3962f1c674e6ea",
+  "valid": true,
+  "validation_errors": []
+}

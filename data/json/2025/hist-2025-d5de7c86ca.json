@@ -1,0 +1,496 @@
+{
+  "ipo_id": "hist-2025-d5de7c86ca",
+  "company_name": "OVAL PROJECTS ENGINEERING LIMITED",
+  "slug": "oval-projects-engineering-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7259",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-08-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-09-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-09-02",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-09-03",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-09-03",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 80.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 85.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 255181000.0,
+      "raw": "₹25.5181 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "sebi",
+    "source_page": 3,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": 4,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "GOUTAM DEBNATH"
+    ],
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and operations could result in us, our business, operations, or group structure being deemed to be in contravention of such",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2020,
+    "source": "rhp",
+    "source_page": 196,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "House No. 451568, Milan Chakra, (Near Prajapita Brahmakumari Center), Badharghat, P.O. A.D. Nagar, Agartala, West Tripura, Tripura- 799003, India; Tel: +917085049473",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "https://www.ovalprojecis.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "providing engineering",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 10000000.0,
+        "raw": "1"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 0.0,
+        "raw": "0"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 0.0,
+        "raw": "0"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "SMC Capitals Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MAS Services Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 85.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 85.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 0.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 85.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_260820251556.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_260820251556.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0RTI01017",
+  "exchange_symbol": "4114",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7259",
+      "source_identifier": "4114",
+      "raw_payload_path": "data/raw/bse/2025/4114.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "oval-projects-engineering-limited",
+      "raw_payload_path": "data/raw/bse/2025/oval-projects-engineering-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SMC Capitals Limited",
+      "normalized_name": "SMC Capitals Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011427",
+      "website": "https://www.smccapitals.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7259",
+      "source_identifier": "4114",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "19.39",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000011427",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.smccapitals.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "1.0",
+    "pat_in_cr": "0.0",
+    "net_worth_in_cr": "0.0",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "qib_reservation",
+      "detail_page_value": "5.0",
+      "drhp_value": "50.0",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['GOUTAM DEBNATH']",
+      "drhp_value": "['in dematerialized form as on the date of this Red Herring Prospectus']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-09-04",
+      "drhp_value": "2025-08-08",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "15.0",
+      "drhp_value": "35.0",
+      "note": "source=rhp page=273"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "House No. 451568, Milan Chakra, (Near Prajapita Brahmakumari Center), Badharghat, P.O. A.D. Nagar, Agartala, West Tripura, Tripura- 799003, India; Tel: +917085049473",
+      "drhp_value": ", see “History and Certain Corporate Matters - Changes in",
+      "note": "source=rhp page=73"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "https://www.ovalprojecis.com",
+      "drhp_value": "https://www.ovalprojects.com",
+      "note": "source=rhp page=73"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "80.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=294"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "85.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=294"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "qib_reservation",
+      "detail_page_value": "5.0",
+      "drhp_value": "50.0",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['GOUTAM DEBNATH']",
+      "drhp_value": "['in dematerialized form as on the date of this Red Herring Prospectus']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-09-04",
+      "drhp_value": "2025-08-08",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "15.0",
+      "drhp_value": "35.0",
+      "note": "source=rhp page=273"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "House No. 451568, Milan Chakra, (Near Prajapita Brahmakumari Center), Badharghat, P.O. A.D. Nagar, Agartala, West Tripura, Tripura- 799003, India; Tel: +917085049473",
+      "drhp_value": ", see “History and Certain Corporate Matters - Changes in",
+      "note": "source=rhp page=73"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "https://www.ovalprojecis.com",
+      "drhp_value": "https://www.ovalprojects.com",
+      "note": "source=rhp page=73"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "80.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=294"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "85.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=294"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "44c990b1d7e20aadd27d3d91b2e2e10d77c1582cf85fe3ebabac2b6b9be7f23b",
+  "valid": true,
+  "validation_errors": []
+}

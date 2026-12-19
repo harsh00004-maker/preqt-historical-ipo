@@ -1,0 +1,568 @@
+{
+  "ipo_id": "hist-2025-bdd21a09e4",
+  "company_name": "Dr. Agarwal's Healthcare Limited",
+  "slug": "dr-agarwal-s-healthcare-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/dr-agarwal-s-healthcare-limited-rhp_91170.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-01-29",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-01-31",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-02-03",
+    "source": "rhp",
+    "source_page": 471,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-02-04",
+    "source": "rhp",
+    "source_page": 471,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-02-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 382.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 402.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 3000000000.0,
+      "raw": "₹300.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 3000000000.0,
+      "raw": "₹300.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "held in dematerialised"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, especially information with respect to our plans and strategies, contains",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2010,
+    "source": "rhp",
+    "source_page": 322,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Dr. Agarwal’s Health Care Limited",
+    "source": "rhp",
+    "source_page": 91,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.morganstanley.com",
+    "source": "rhp",
+    "source_page": 92,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "report and has also been included in",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2024",
+        "metric": "Net Worth",
+        "value": 15026670000.0,
+        "raw": "15,026.67"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Net Worth",
+        "value": 12869330000.0,
+        "raw": "12,869.33"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "Revenue",
+        "value": 8379400000.0,
+        "raw": "8,379.40"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Revenue",
+        "value": 6626900000.0,
+        "raw": "6,626.90"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "PAT",
+        "value": 395640000.0,
+        "raw": "395.64"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "PAT",
+        "value": 311330000.0,
+        "raw": "311.33"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "Total Borrowings",
+        "value": 3736820000.0,
+        "raw": "3,736.82"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Total Borrowings",
+        "value": 3946900000.0,
+        "raw": "3,946.90"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Kotak Mahindra Capital Company Limited",
+      "Company Private Limited",
+      "Jefferies India Private Limited",
+      "Motilal Oswal Investment Advisors Limited",
+      "KFin Technologies Limited",
+      "Kotak Mahindra Capital Company Limited^27BKC",
+      "1st Floor",
+      "Plot No. C – 27 ”G” Block",
+      "Bandra Kurla Complex Bandra (East)",
+      "Mumbai – 400 051 Maharashtra",
+      "India",
+      "dragarwal.ipo@kotak.com",
+      "Ganesh Rane#Morgan Stanley India Company Private Limited^Altimus",
+      "Level 39 & 40",
+      "Pandurang Budhkar Marg",
+      "Worli Mumbai 400013 Maharashtra",
+      "dragarwalipo@morganstanley.com",
+      "Param Purohit#Jefferies India Private Limited^Level 16",
+      "Express Towers",
+      "Nariman Point Mumbai 400 021 Maharashtra",
+      "drAgarwals.IPO@jefferies.com",
+      "Suhani Bhareja#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower",
+      "Rahimtullah Sayani Road",
+      "Opposite Parel ST Depot",
+      "Prabhadevi",
+      "Mumbai 400 025 Maharashtra",
+      "dragarwal.ipo@motilaloswal.com",
+      "Ritu Sharma/ Sankita Ajinkya"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 93,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 402.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 396.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -0.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 401.55,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2025/1737950366510.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/DrAgarwalsHealthCareLimitedRHP_20250127143827.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PricebandAdvt_20250127143827.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Syndicatemember_20250127143131.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE943P01029",
+  "exchange_symbol": "544350",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/dr-agarwal-s-healthcare-limited-rhp_91170.html",
+      "source_identifier": "dr-agarwal-s-healthcare-limited-rhp-91170-html",
+      "raw_payload_path": "data/raw/sebi/2025/dr-agarwal-s-healthcare-limited-rhp-91170-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544350",
+      "raw_payload_path": "data/raw/bse/2025/544350.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "dr.-agarwal's-health-care-limited",
+      "raw_payload_path": "data/raw/bse/2025/dr.-agarwal_s-health-care-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6959",
+      "source_identifier": "3815",
+      "raw_payload_path": "data/raw/bse/2025/3815.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6959",
+      "source_identifier": "3815",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6959",
+      "source_identifier": "3815",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6959",
+      "source_identifier": "3815",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6959",
+      "source_identifier": "3815",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/dr-agarwal-s-healthcare-limited-rhp_91170.html",
+      "source_identifier": "dr-agarwal-s-healthcare-limited-rhp-91170-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Company Private Limited",
+      "normalized_name": "Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/dr-agarwal-s-healthcare-limited-rhp_91170.html",
+      "source_identifier": "dr-agarwal-s-healthcare-limited-rhp-91170-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/dr-agarwal-s-healthcare-limited-rhp_91170.html",
+      "source_identifier": "dr-agarwal-s-healthcare-limited-rhp-91170-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/dr-agarwal-s-healthcare-limited-rhp_91170.html",
+      "source_identifier": "dr-agarwal-s-healthcare-limited-rhp-91170-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/dr-agarwal-s-healthcare-limited-rhp_91170.html",
+      "source_identifier": "dr-agarwal-s-healthcare-limited-rhp-91170-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-01-23",
+    "pe_ratio": "136.07",
+    "roe": "5.9",
+    "roce": "3.3",
+    "merchant_banker_sebi_reg": "INM000008704",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.morganstanley.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "1502.67",
+    "revenue_in_cr": "837.94",
+    "pat_in_cr": "39.56",
+    "pat_margin": "4.72"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "9c1d42b50dacd4e4fdc8c7271ac2c6a62efdb3e5f4c09ceb5e7c32f6838b749c",
+  "valid": true,
+  "validation_errors": []
+}

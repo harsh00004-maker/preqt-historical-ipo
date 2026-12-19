@@ -1,0 +1,433 @@
+{
+  "ipo_id": "hist-INE0TR001017",
+  "company_name": "Vision Infra Equipment Solutions",
+  "slug": "vision-infra-equipment-solutions",
+  "detail_url": "https://www.chittorgarh.com/ipo/vision-infra-equipment-solutions-ipo/1836/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-09-06",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-10",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-11",
+    "source": "rhp",
+    "source_page": 348,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-09-12",
+    "source": "rhp",
+    "source_page": 348,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-12",
+    "source": "rhp",
+    "source_page": 348,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-13",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 155.0,
+    "source": "rhp",
+    "source_page": 88,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 163.0,
+    "source": "rhp",
+    "source_page": 88,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 800,
+    "source": "rhp",
+    "source_page": 7,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1062099999.9999999,
+      "raw": "₹106.21 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Sachin Vinod Gandhi",
+      "Chetan Vinod Gandhi",
+      "Sameer Sanjay Gandhi"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Our business operations are subject to operating equipment that entails risks, including fatal accidents, mishaps failure of",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2024,
+    "source": "rhp",
+    "source_page": 73,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Vision Infra Equipment Solutions Limited",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "www.visioninfraindia.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "same line of business as us",
+    "source": "rhp",
+    "source_page": 47,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 234631000.0,
+        "raw": "2,346.31"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 300037000.0,
+        "raw": "3,000.37"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 251412000.0,
+        "raw": "2,514.12"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 3496558000.0,
+        "raw": "34,965.58"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 3688954000.0,
+        "raw": "36,889.54"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 3051016000.0,
+        "raw": "30,510.16"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 266889000.0,
+        "raw": "2,668.89"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 91885000.0,
+        "raw": "918.85"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 92788000.0,
+        "raw": "927.88"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 2642766000.0,
+        "raw": "26,427.66"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 1514570000.0,
+        "raw": "15,145.70"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 1308208000.0,
+        "raw": "13,082.08"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Hem Securities"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "LINK INTIME INDIA PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 163.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/VisionInfraEquipmentSolutionsLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0TR001017",
+  "exchange_symbol": "VIESL",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/vision-infra-equipment-solutions-ipo/1836/",
+      "source_identifier": "ch-INE0TR001017",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0TR001017.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Hem Securities",
+      "normalized_name": "Hem Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010981",
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/vision-infra-equipment-solutions-ipo/1836/",
+      "source_identifier": "ch-INE0TR001017",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "155.0",
+    "roe": "113.75",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000010981",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.hemsecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "23.46",
+    "revenue_in_cr": "349.66",
+    "pat_in_cr": "26.69",
+    "pat_margin": "7.63"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "cf2366e6c996fbdaccb4a1afca359466bcdc3a4bb712e015829455b258d13b6d",
+  "valid": true,
+  "validation_errors": []
+}

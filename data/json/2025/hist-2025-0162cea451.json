@@ -1,0 +1,444 @@
+{
+  "ipo_id": "hist-2025-0162cea451",
+  "company_name": "SODHANI CAPITAL LIMITED",
+  "slug": "sodhani-capital-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7350",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-09-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-10-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-10-03",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-10-06",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-10-06",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 51.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 86190000.0,
+      "raw": "₹8.619 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 86190000.0,
+      "raw": "₹8.619 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 20900000.0,
+      "raw": "₹2.09 Cr"
+    },
+    "source": "rhp",
+    "source_page": 10,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "RAJESH KUMAR SODHANI",
+      "PRIYA SODHANI",
+      "RITIKA SODHANI AND AASTHA SODHANI"
+    ],
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 100.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Prospectus 27 16. Our business depends on the continued success and reputation of Mutual Fund AMCs, and any negative impact on them may adversely affect our business, results of operations and financial condition. We have registered our company with AMFI for the mutual fund distribution business. Our business is dependent wholly on these relationship with Mutual Fund AMCs, our success is to a large extent directly related to the success of these Mutual Fund AMCs, including the financial condition, advertising programs, new product development, overall quality of operations and the successful and consistent operation of these Mutual Fund AMCs. We have no direct control over the management or operations of these Mutual Fund AMCs businesses or operations. There are many factors which may affect the brand that are beyond our control which could have a material adverse effect on our business. Any damage to these Mutual Fund AMCs could adversely impact the trust placed in it and our reputation and cause existing customers or intermediaries to withdraw their business and reconsider doing business with us. 17. Our Company is in the process of registering its logo/trade mark “ ” with the Re",
+    "source": "rhp",
+    "source_page": 31,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2019,
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "1st floor C-373 C Block Vaishali Nagar, Jaipur - 302021, Rajasthan, India.",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.bonanzaonline.com",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing training",
+    "source": "rhp",
+    "source_page": 150,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 6540100000.0,
+        "raw": "654.01"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 3846400000.0,
+        "raw": "384.64"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "BONANZA PORTFOLIO LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "COMPANY SECRETARY AND COMPLIANCE OFFICER BONANZA PORTFOLIO LIMITED",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 51.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 80.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 33.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 84.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/PROSPECTUS & GID_260920252237.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/SODHANI CAPITAL - IPO Corrigendum Ad_(16x30 cms)-(25-09-2025) Art work_260920251432.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0QU501030",
+  "exchange_symbol": "4204",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7350",
+      "source_identifier": "4204",
+      "raw_payload_path": "data/raw/bse/2025/4204.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "sodhani-capital-limited",
+      "raw_payload_path": "data/raw/bse/2025/sodhani-capital-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "BONANZA PORTFOLIO LIMITED",
+      "normalized_name": "BONANZA PORTFOLIO LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012306",
+      "website": "https://www.bonanzaonline.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7350",
+      "source_identifier": "4204",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "merchant_banker_sebi_reg": "INM000012306",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.bonanzaonline.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "pe_ratio": "57.6",
+    "roce": "80.0",
+    "revenue_in_cr": "654.01",
+    "pat_in_cr": "384.64",
+    "pat_margin": "58.81",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['BONANZA PORTFOLIO LIMITED']",
+      "drhp_value": "['COMPANY SECRETARY AND COMPLIANCE OFFICER BONANZA PORTFOLIO LIMITED', 'NSDL DATABASE MANAGEMENT LIMITED', 'SODHANI CAPITAL LIMITED']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['BONANZA PORTFOLIO LIMITED']",
+      "drhp_value": "['COMPANY SECRETARY AND COMPLIANCE OFFICER BONANZA PORTFOLIO LIMITED', 'NSDL DATABASE MANAGEMENT LIMITED', 'SODHANI CAPITAL LIMITED']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['BONANZA PORTFOLIO LIMITED']",
+      "drhp_value": "['BONANZA PORTFOLIO LIMITED', 'NSDL DATABASE MANAGEMENT LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "1st floor C-373 C Block Vaishali Nagar, Jaipur - 302021, Rajasthan, India.",
+      "drhp_value": "of our company, please refer to the chapter titled “History and",
+      "note": "source=rhp page=52"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "https://www.bonanzaonline.com",
+      "drhp_value": "https://www.sodhanicapital.com",
+      "note": "source=rhp page=52"
+    },
+    {
+      "field": "registrar",
+      "detail_page_value": "COMPANY SECRETARY AND COMPLIANCE OFFICER BONANZA PORTFOLIO LIMITED",
+      "drhp_value": "NSDL DATABASE MANAGEMENT LIMITED",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "9c01abad10fa3f841ebfa806ecf63e0368471890ad63a8680a802493b35c3055",
+  "valid": true,
+  "validation_errors": []
+}

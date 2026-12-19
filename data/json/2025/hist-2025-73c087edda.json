@@ -1,0 +1,507 @@
+{
+  "ipo_id": "hist-2025-73c087edda",
+  "company_name": "Aegis Vopak Terminals Limited",
+  "slug": "aegis-vopak-terminals-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7084",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-05-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-05-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-05-29",
+    "source": "rhp",
+    "source_page": 452,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-05-30",
+    "source": "sebi",
+    "source_page": 4,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-05-30",
+    "source": "sebi",
+    "source_page": 4,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-06-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 223.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 235.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 63,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 28000000000.0,
+      "raw": "₹2800.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 28000000000.0,
+      "raw": "₹2800.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 75.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "in dematerialized form as on the date of this Red Herring"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations. Any future acquisitions may expose us to new operational, regulatory, market and geographic risks as well as",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1956,
+    "source": "rhp",
+    "source_page": 108,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "502, Skylon, G.I.D.C, Char Rasta, Vapi, Valsad — 396 195, Gujarat, India; Corporate Office: 1202, Tower B, Peninsula Business Park, G K Marg, Lower Pare! West, Mumbai - 400 013, Maharashtra, India",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.aegisvopak.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "storage and terminalling petroleum oil",
+    "source": "rhp",
+    "source_page": 108,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2024",
+        "metric": "Revenue",
+        "value": 139510000.0,
+        "raw": "139.51"
+      },
+      {
+        "period": "December 31, 2023",
+        "metric": "Revenue",
+        "value": 77250000.0,
+        "raw": "77.25"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 561610000.0,
+        "raw": "561.61"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 103050000.0,
+        "raw": "103.05"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI Securities Limited",
+      "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "Jefferies India Private Limited",
+      "HDFC Bank Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 87,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 235.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 220.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 6.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 241.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Aegis - RHP & GID_220520251022.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Priceband_20250521145407.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0INX01018",
+  "exchange_symbol": "3940",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7084",
+      "source_identifier": "3940",
+      "raw_payload_path": "data/raw/bse/2025/3940.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544407",
+      "raw_payload_path": "data/raw/bse/2025/544407.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "aegis-vopak-terminals-limited",
+      "raw_payload_path": "data/raw/bse/2025/aegis-vopak-terminals-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7084",
+      "source_identifier": "3940",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "normalized_name": "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7084",
+      "source_identifier": "3940",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7084",
+      "source_identifier": "3940",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HDFC Bank Limited",
+      "normalized_name": "HDFC Bank Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7084",
+      "source_identifier": "3940",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "43.25",
+    "merchant_banker_sebi_reg": "INM000011534",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.hdfebank.com",
+    "roe": "6.08",
+    "roce": "9.58",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "56.16",
+    "sale_type": "fresh_only"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "75.0",
+      "drhp_value": "15.0",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "235.0",
+      "drhp_value": "30.0",
+      "note": "source=rhp page=436"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "502, Skylon, G.I.D.C, Char Rasta, Vapi, Valsad — 396 195, Gujarat, India; Corporate Office: 1202, Tower B, Peninsula Business Park, G K Marg, Lower Pare! West, Mumbai - 400 013, Maharashtra, India",
+      "drhp_value": "Aegis Vopak Terminals Limited",
+      "note": "source=rhp page=85"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.aegisvopak.com",
+      "drhp_value": "https://www.icicisecurities.com",
+      "note": "source=rhp page=86"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "75.0",
+      "drhp_value": "15.0",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "235.0",
+      "drhp_value": "30.0",
+      "note": "source=rhp page=436"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "502, Skylon, G.I.D.C, Char Rasta, Vapi, Valsad — 396 195, Gujarat, India; Corporate Office: 1202, Tower B, Peninsula Business Park, G K Marg, Lower Pare! West, Mumbai - 400 013, Maharashtra, India",
+      "drhp_value": "Aegis Vopak Terminals Limited",
+      "note": "source=rhp page=85"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.aegisvopak.com",
+      "drhp_value": "https://www.icicisecurities.com",
+      "note": "source=rhp page=86"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "storage and terminalling petroleum oil",
+      "drhp_value": "storage",
+      "note": "source=rhp page=108"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "73b3ccfc2caf290ecfd33d947b6e735cabfa1f1b0d1fb70a61ab2680f0f1ac23",
+  "valid": true,
+  "validation_errors": []
+}

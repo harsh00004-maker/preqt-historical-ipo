@@ -1,0 +1,518 @@
+{
+  "ipo_id": "hist-2025-cb651371ea",
+  "company_name": "Shreeji Shipping Global Limited Limited",
+  "slug": "shreeji-shipping-global-limited-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/shreeji-shipping-global-limited-limited-rhp_96205.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-08-19",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-08-21",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-08-25",
+    "source": "rhp",
+    "source_page": 398,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-08-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 240.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 252.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 230000000.0,
+      "raw": "₹23.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "ASHOKKUMAR HARIDAS LAL AND JITENDRA HARIDAS LAL"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": [
+      {
+        "purpose": "Uploading charges/ Processing fees for applications made by RIBs (up to ` 200,000) and Non-Institutional Bidders (for an amount more than `",
+        "amount": null
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_about": {
+    "value": "1. We had derived 20.86 %, 15.20%, and 16.83% of our revenue from operations from our largest customer in",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2024,
+    "source": "rhp",
+    "source_page": 33,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company since incorporation.",
+    "source": "rhp",
+    "source_page": 100,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.shreejishipping.in",
+    "source": "rhp",
+    "source_page": 101,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information contained in this section is derived from a report titled",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 98300000.0,
+        "raw": "9.83"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 98300000.0,
+        "raw": "9.83"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 30000000.0,
+        "raw": "3"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 88900000.0,
+        "raw": "8.89"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 88900000.0,
+        "raw": "8.89"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 20000000.0,
+        "raw": "2"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 84900000.0,
+        "raw": "8.49"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 84900000.0,
+        "raw": "8.49"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 10000000.0,
+        "raw": "1"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Beeline Capital Advisors Private Limited",
+      "Elara Capital (India) Private Limited",
+      "Beeline Capital Advisors Private Limited^B 1311-1314 Thirteenth Floor Shilp Corporate Park Rajpath Rangoli Road Thaltej Ahmedabad Gujarat 380054 India",
+      "mb@beelinemb.com",
+      "Nikhil Shah#Elara Capital (India) Private Limited^One International Center",
+      "Tower 3",
+      "21st Floor",
+      "Senapati Bapat Marg",
+      "Elphinstone Road (West)",
+      "Mumbai – 400013",
+      "Maharashtra",
+      "India",
+      "astha.daga@elaracapital.com",
+      "Astha Daga"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 252.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 271.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 2.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 254.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2025/1755853835516.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Price_Band_20250812182245.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1B6101010",
+  "exchange_symbol": "544490",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/shreeji-shipping-global-limited-limited-rhp_96205.html",
+      "source_identifier": "shreeji-shipping-global-limited-limited-rhp-96205-html",
+      "raw_payload_path": "data/raw/sebi/2025/shreeji-shipping-global-limited-limited-rhp-96205-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544490",
+      "raw_payload_path": "data/raw/bse/2025/544490.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "shreeji-shipping-global-limited",
+      "raw_payload_path": "data/raw/bse/2025/shreeji-shipping-global-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7239",
+      "source_identifier": "4094",
+      "raw_payload_path": "data/raw/bse/2025/4094.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Beeline Capital Advisors Private Limited",
+      "normalized_name": "Beeline Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012917",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7239",
+      "source_identifier": "4094",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Elara Capital (India) Private Limited",
+      "normalized_name": "Elara Capital (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7239",
+      "source_identifier": "4094",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Beeline Capital Advisors Private Limited",
+      "normalized_name": "Beeline Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012917",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/shreeji-shipping-global-limited-limited-rhp_96205.html",
+      "source_identifier": "shreeji-shipping-global-limited-limited-rhp-96205-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Elara Capital (India) Private Limited",
+      "normalized_name": "Elara Capital (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/shreeji-shipping-global-limited-limited-rhp_96205.html",
+      "source_identifier": "shreeji-shipping-global-limited-limited-rhp-96205-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-08-06",
+    "roe": "42.91",
+    "roce": "28.09",
+    "merchant_banker_sebi_reg": "INM000012917",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.beelinemb.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "revenue_in_cr": "9.83",
+    "pat_in_cr": "9.83",
+    "net_worth_in_cr": "3.0",
+    "pat_margin": "100.0",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Beeline Capital Advisors Private Limited', 'Elara Capital (India) Private Limited', 'Beeline Capital Advisors Private Limited^B 1311-1314 Thirteenth Floor Shilp Corporate Park Rajpath Rangoli Road Thaltej Ahmedabad Gujarat 380054 India', 'mb@beelinemb.com', 'Nikhil Shah#Elara Capital (India) Private Limited^One International Center', 'Tower 3', '21st Floor', 'Senapati Bapat Marg', 'Elphinstone Road (West)', 'Mumbai – 400013', 'Maharashtra', 'India', 'astha.daga@elaracapital.com', 'Astha Daga']",
+      "drhp_value": "['Beeline Capital Advisors Private Limited', 'Elara Capital (India) Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "1. We had derived 20.86 %, 15.20%, and 16.83% of our revenue from operations from our largest customer in",
+      "drhp_value": "42 can have a significant effect on our business, results of operations and financial condition. As a result, the success of our business depends on our ability to optimize freight volumes and revenues. If we are unable to optimize freight volume and revenues sufficiently, we may not be able to achieve desired operating or net profit margins, and our business, results of operations and financial condition could be adversely affected. 5. We face significant competition from domestic and international shipping and logistic players which may lead to a reduction in our market share, which in turn may adversely affect our business, results of operations, financial condition and cash flows. The global shipping and logistics Industry is characterized by a complex interplay of consolidation and fragmentation. While the top tier is dominated by a handful of large carriers, controlling a significant portion of the market, the industry also comprises a multitude of smaller players catering to niche segments. Entry barriers into the Indian shipping and logistics industry are substantial, primarily due to the large capital investments required for vessel acquisition, port infrastructure, and op",
+      "note": "source=rhp page=47"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information contained in this section is derived from a report titled",
+      "drhp_value": "service sector",
+      "note": "source=rhp page=324"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2025', metric='Revenue', value=98300000.0, raw='9.83'), FinancialRow(period='Fiscal 2025', metric='PAT', value=98300000.0, raw='9.83'), FinancialRow(period='Fiscal 2025', metric='Net Worth', value=30000000.0, raw='3'), FinancialRow(period='Fiscal 2024', metric='Revenue', value=88900000.0, raw='8.89'), FinancialRow(period='Fiscal 2024', metric='PAT', value=88900000.0, raw='8.89'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=20000000.0, raw='2'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=84900000.0, raw='8.49'), FinancialRow(period='Fiscal 2023', metric='PAT', value=84900000.0, raw='8.49'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=10000000.0, raw='1')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2025', metric='Net Worth', value=34317200000.0, raw='3,431.72'), FinancialRow(period='March 31, 2024', metric='Net Worth', value=31518300000.0, raw='3,151.83'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=25580700000.0, raw='2,558.07'), FinancialRow(period='March 31, 2025', metric='Total Borrowings', value=25647300000.0, raw='2,564.73'), FinancialRow(period='March 31, 2024', metric='Total Borrowings', value=15888400000.0, raw='1,588.84'), FinancialRow(period='March 31, 2023', metric='Total Borrowings', value=17545100000.0, raw='1,754.51'), FinancialRow(period='March 31, 2025', metric='Revenue', value=61045000000.0, raw='6,104.50'), FinancialRow(period='March 31, 2024', metric='Revenue', value=73617400000.0, raw='7,361.74'), FinancialRow(period='March 31, 2023', metric='Revenue', value=82732900000.0, raw='8,273.29'), FinancialRow(period='March 31, 2025', metric='PAT', value=14123700000.0, raw='1,412.37'), FinancialRow(period='March 31, 2024', metric='PAT', value=12451200000.0, raw='1,245.12'), FinancialRow(period='March 31, 2023', metric='PAT', value=11888500000.0, raw='1,188.85')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "faaed0c5f2c01924d4d325c8a980987792321bf64b71160a89005105457c286d",
+  "valid": true,
+  "validation_errors": []
+}

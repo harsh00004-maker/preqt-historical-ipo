@@ -1,0 +1,538 @@
+{
+  "ipo_id": "hist-2025-fa91173a4d",
+  "company_name": "Ather Energy Limited",
+  "slug": "ather-energy-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/apr-2025/ather-energy-limited-rhp_93554.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-04-28",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-04-30",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-05-02",
+    "source": "rhp",
+    "source_page": 515,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-05-05",
+    "source": "rhp",
+    "source_page": 515,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-05-05",
+    "source": "rhp",
+    "source_page": 515,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-05-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 304.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 321.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 26260000000.0,
+      "raw": "₹2626.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 26260000000.0,
+      "raw": "₹2626.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "TARUN SANJAY MEHTA",
+      "SWAPNIL BABANLAL JAIN AND HERO MOTOCORP LIMITED"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, especially information with respect to our plans and strategies,",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "of our Company, a certificate of registration dated May 31, 2016, was issued by the",
+    "source": "rhp",
+    "source_page": 119,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 120,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "first connected features such as Over-The-Air (",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2024",
+        "metric": "Net Worth",
+        "value": 10800000000.0,
+        "raw": "1,080"
+      },
+      {
+        "period": "December 31, 2023",
+        "metric": "Net Worth",
+        "value": 84350000000.0,
+        "raw": "8,435"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Axis Capital Limited",
+      "HSBC Securities and Capital Markets (India) Private Limited",
+      "JM Financial Limited",
+      "Nomura Financial Advisory and Securities (India) Private Limited",
+      "Axis Capital Limited^Axis House",
+      "1st Floor P.B. Marg",
+      "Worli Mumbai 400 025",
+      "Maharashtra",
+      "India",
+      "atherenergy.ipo@axiscap.in",
+      "Sagar Jatakiya#HSBC Securities and Capital Markets (India) Private Limited^52/60",
+      "Mahatma Gandhi Road",
+      "Fort Mumbai 400 001 Maharashtra",
+      "atheripo@hsbc.co.in",
+      "Harsh Thakkar / Harshit Tayal#JM Financial Limited^7th Floor",
+      "Cnergy Appasaheb Marathe Marg",
+      "Prabhadevi Mumbai 400 025",
+      "atherenergy.ipo@jmfl.com",
+      "Prachee Dhuri#Nomura Financial Advisory and Securities (India) Private Limited^Ceejay House",
+      "Level 11 Plot F",
+      "Shivsagar Estate",
+      "Dr. Annie Besant Road",
+      "Worli",
+      "Mumbai 400 018",
+      "atheripo@nomura.com",
+      "Vishal Kanjani / Arun Narayana"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 123,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 321.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 326.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -18.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 302.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/apr-2025/1745402636567.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/AtherEnergyPriceBandad_20250424122206.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0LEZ01016",
+  "exchange_symbol": "544397",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2025/ather-energy-limited-rhp_93554.html",
+      "source_identifier": "ather-energy-limited-rhp-93554-html",
+      "raw_payload_path": "data/raw/sebi/2025/ather-energy-limited-rhp-93554-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544397",
+      "raw_payload_path": "data/raw/bse/2025/544397.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "ather-energy-limited",
+      "raw_payload_path": "data/raw/bse/2025/ather-energy-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7053",
+      "source_identifier": "3908",
+      "raw_payload_path": "data/raw/bse/2025/3908.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7053",
+      "source_identifier": "3908",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "normalized_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010353",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7053",
+      "source_identifier": "3908",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7053",
+      "source_identifier": "3908",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7053",
+      "source_identifier": "3908",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2025/ather-energy-limited-rhp_93554.html",
+      "source_identifier": "ather-energy-limited-rhp-93554-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "normalized_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010353",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2025/ather-energy-limited-rhp_93554.html",
+      "source_identifier": "ather-energy-limited-rhp-93554-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2025/ather-energy-limited-rhp_93554.html",
+      "source_identifier": "ather-energy-limited-rhp-93554-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/apr-2025/ather-energy-limited-rhp_93554.html",
+      "source_identifier": "ather-energy-limited-rhp-93554-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-04-23",
+    "pe_ratio": "38.5",
+    "roce": "93.0",
+    "merchant_banker_sebi_reg": "INM000012029",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axiscapital.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "1080.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "industry",
+      "detail_page_value": "first connected features such as Over-The-Air (",
+      "drhp_value": "wide cost pressures could also affect consumer behaviour and lead",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'JM Financial Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'Axis Capital Limited^Axis House', '1st Floor P.B. Marg', 'Worli Mumbai 400 025', 'Maharashtra', 'India', 'atherenergy.ipo@axiscap.in', 'Sagar Jatakiya#HSBC Securities and Capital Markets (India) Private Limited^52/60', 'Mahatma Gandhi Road', 'Fort Mumbai 400 001 Maharashtra', 'atheripo@hsbc.co.in', 'Harsh Thakkar / Harshit Tayal#JM Financial Limited^7th Floor', 'Cnergy Appasaheb Marathe Marg', 'Prabhadevi Mumbai 400 025', 'atherenergy.ipo@jmfl.com', 'Prachee Dhuri#Nomura Financial Advisory and Securities (India) Private Limited^Ceejay House', 'Level 11 Plot F', 'Shivsagar Estate', 'Dr. Annie Besant Road', 'Worli', 'Mumbai 400 018', 'atheripo@nomura.com', 'Vishal Kanjani / Arun Narayana']",
+      "drhp_value": "['Axis Capital Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'JM Financial Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'ATHER ENERGY LIMITED', 'Our Company was originally incorporated as “Ather Energy Private Limited” as a private limited', 'PROMOTERS OF OUR COMPANY: TARUN SANJAY MEHTA, SWAPNIL BABANLAL JAIN AND HERO MOTOCORP LIMITED', 'INM000010353 JM Financial Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "321.0",
+      "drhp_value": "363.0",
+      "note": "source=rhp page=401"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, especially information with respect to our plans and strategies,",
+      "drhp_value": "55 significant goodwill impairment charges, amortisation expenses for other intangible assets and exposure to potential unknown liabilities of the acquired business. Moreover, the costs of identifying and consummating acquisitions may be significant. 17. We may not be able to sustain historical revenue growth rates and our historical performance may not be indicative of our future growth or financial results. Our business has grown substantially since inception except in Fiscal Year 2024 when we experienced a revenue decline due to the FAME subsidy reduction. We cannot assure you that our historical growth rate will be sustainable or achieved at all in the future or that we will be able to successfully execute our business strategies. If we are not able to manage our growth or execute our strategies effectively, our business and prospects may be materially and adversely affected. The table below sets out our revenue from operations in the periods indicated. Nine months ended December 31, Fiscal Year 2024 2023 2024 2023 2022 (₹ million) Revenue from operations 15,789 12,304 17,538 17,809 4,089 See “Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+      "note": "source=rhp page=60"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='December 31, 2024', metric='Net Worth', value=10800000000.0, raw='1,080'), FinancialRow(period='December 31, 2023', metric='Net Worth', value=84350000000.0, raw='8,435')]",
+      "drhp_value": "[FinancialRow(period='December 31, 2024', metric='Net Worth', value=10800000000.0, raw='1,080'), FinancialRow(period='December 31, 2023', metric='Net Worth', value=84350000000.0, raw='8,435'), FinancialRow(period='March 31, 2024', metric='Net Worth', value=54590000000.0, raw='5,459'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=61370000000.0, raw='6,137')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "c832580422bcb4532fe623c858245f8281c3c19021cd96564d077374d38263e5",
+  "valid": true,
+  "validation_errors": []
+}

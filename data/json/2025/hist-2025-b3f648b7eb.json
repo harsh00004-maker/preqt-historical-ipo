@@ -1,0 +1,417 @@
+{
+  "ipo_id": "hist-2025-b3f648b7eb",
+  "company_name": "SHREE REFRIGERATIONS LIMITED",
+  "slug": "shree-refrigerations-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7195",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-07-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-07-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-07-30",
+    "source": "rhp",
+    "source_page": 419,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-07-31",
+    "source": "rhp",
+    "source_page": 419,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-07-31",
+    "source": "rhp",
+    "source_page": 419,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-08-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 119.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 125.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 382312000.0,
+      "raw": "₹38.2312 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 461,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "a part of our Board of Directors as Managing Directors and/or Directors"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Our company is engaged in the business of manufacturing Chillers, refrigeration and air conditioning appliances",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2006,
+    "source": "rhp",
+    "source_page": 401,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Plot. No. 131/1+2, Opp. MSEB Stores, Virwade Road, Ogalewadi, Karad,",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.shreeref.com",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "The global HVAC systems market was estimated at USD 241",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "MARCH 31, 2024",
+        "metric": "Revenue",
+        "value": 310000000.0,
+        "raw": "31,"
+      },
+      {
+        "period": "MARCH 31, 2023",
+        "metric": "Revenue",
+        "value": 20230000000.0,
+        "raw": "2023,"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Narnolia Financial Services Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "NARNOLIA FINANCIAL SERVICES LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": "SME Platform of BSE Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_price_final": {
+    "value": 125.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 169.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 50.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 175.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & Corrigendum to RHP_250720251212.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_240720251207.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0FMZ01045",
+  "exchange_symbol": "4051",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7195",
+      "source_identifier": "4051",
+      "raw_payload_path": "data/raw/bse/2025/4051.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "shree-refrigerations-limited",
+      "raw_payload_path": "data/raw/bse/2025/shree-refrigerations-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Narnolia Financial Services Limited",
+      "normalized_name": "Narnolia Financial Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010791",
+      "website": "https://www.narnolia.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7195",
+      "source_identifier": "4051",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "19.69",
+    "roce": "22.47",
+    "merchant_banker_sebi_reg": "INM000010791",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.narnolia.com",
+    "merchant_banker_headquarters": "Kolkata",
+    "revenue_in_cr": "31.0",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "81.33"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Narnolia Financial Services Limited']",
+      "drhp_value": "['NARNOLIA FINANCIAL SERVICES LIMITED', 'Please read Section 26 and 32 of Companies Act, 2013 SHREE REFRIGERATIONS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='MARCH 31, 2024', metric='Revenue', value=310000000.0, raw='31,'), FinancialRow(period='MARCH 31, 2023', metric='Revenue', value=20230000000.0, raw='2023,')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2024', metric='Revenue', value=3650000000.0, raw='365'), FinancialRow(period='Fiscal 2025', metric='Revenue', value=2280000000.0, raw='228')]",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "125.0",
+      "drhp_value": "100.0",
+      "note": "source=rhp page=87"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Our company is engaged in the business of manufacturing Chillers, refrigeration and air conditioning appliances",
+      "drhp_value": "112 S. No. A Current Assets 1 Inventory Our business of manufacturing Chillers, refrigeration and air conditioning appliances and other parts of Heating, Ventilation, Air Conditioning (HVAC) Industry requires procuring inventories in large quantities to fulfil project needs. Given the increase in our order books and our products are specifically designed as per requirement of customer managing multiple logistics poses a consistent challenge. Inventories include raw materials i.e. Sheet CRCA, Sheet Aluminium, Compressors, Soft Starter, Pumps, Bush Set and Work in Progress. The historical holding days of inventories (calculated as closing inventory on balance sheet date divided by Cost of Material Consumed and change in inventory over 365 days) has been in range 452 days to 345 days during the last three financial years.. For Fiscal 2026 we expect inventory holding days to be at 294 days considering the scale of operations. Further in order to avoid any supply chain disruption the company expects to maintain such inventory levels. The inventories have increased from ₹ 2,990.29 lakhs for Fiscal 2023 to ₹ 3,220.36 lakhs for Fiscal 2024. They further increased to ₹ 4,740.32 Lakhs in Fis",
+      "note": "source=rhp page=115"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "The global HVAC systems market was estimated at USD 241",
+      "drhp_value": "manufacturing Chillers",
+      "note": "source=rhp page=24"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "5cef3aa311e2cc79413e683d011398e49148341037bdf44e90a87cd7bcecd6d0",
+  "valid": true,
+  "validation_errors": []
+}

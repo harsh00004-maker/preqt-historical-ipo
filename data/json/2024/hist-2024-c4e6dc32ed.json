@@ -1,0 +1,481 @@
+{
+  "ipo_id": "hist-2024-c4e6dc32ed",
+  "company_name": "Enviro Infra Engineers Limited",
+  "slug": "enviro-infra-engineers-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/enviro-infra-engineers-limited-rhp_89341.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-11-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-11-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-11-27",
+    "source": "rhp",
+    "source_page": 455,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-11-28",
+    "source": "rhp",
+    "source_page": 455,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-11-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 140.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 148.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 101,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4557500000.0,
+      "raw": "₹455.75 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 137,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Sanjay Jain",
+      "Manish Jain",
+      "Ritu Jain",
+      "Shachi"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "To obtain a complete understanding of our Company and its business, prospective investors should read this section",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2006,
+    "source": "rhp",
+    "source_page": 296,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate Matters”",
+    "source": "rhp",
+    "source_page": 99,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.eiel.in",
+    "source": "rhp",
+    "source_page": 99,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "designing",
+    "source": "rhp",
+    "source_page": 312,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 140",
+        "metric": "Revenue",
+        "value": 1050000000.0,
+        "raw": "105"
+      },
+      {
+        "period": "Fiscal 140",
+        "metric": "PAT",
+        "value": 920000000.0,
+        "raw": "92"
+      },
+      {
+        "period": "Fiscal 140",
+        "metric": "Net Worth",
+        "value": 560000000.0,
+        "raw": "56"
+      },
+      {
+        "period": "Fiscal 150",
+        "metric": "Revenue",
+        "value": 1400000000.0,
+        "raw": "140"
+      },
+      {
+        "period": "Fiscal 150",
+        "metric": "PAT",
+        "value": 1050000000.0,
+        "raw": "105"
+      },
+      {
+        "period": "Fiscal 150",
+        "metric": "Net Worth",
+        "value": 920000000.0,
+        "raw": "92"
+      },
+      {
+        "period": "Fiscal 781",
+        "metric": "Revenue",
+        "value": 5230000000.0,
+        "raw": "523"
+      },
+      {
+        "period": "Fiscal 781",
+        "metric": "PAT",
+        "value": 3570000000.0,
+        "raw": "357"
+      },
+      {
+        "period": "Fiscal 781",
+        "metric": "Net Worth",
+        "value": 2730000000.0,
+        "raw": "273"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Hem Securities Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 148.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 218.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 59.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 207.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1733402104066.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/EnviroInfraEngineersLimitedRHP_211120241010.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PBAD_20241119130835.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0LLY01014",
+  "exchange_symbol": "544290",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/enviro-infra-engineers-limited-rhp_89341.html",
+      "source_identifier": "enviro-infra-engineers-limited-rhp-89341-html",
+      "raw_payload_path": "data/raw/sebi/2024/enviro-infra-engineers-limited-rhp-89341-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6850",
+      "source_identifier": "3706",
+      "raw_payload_path": "data/raw/bse/2024/3706.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544290",
+      "raw_payload_path": "data/raw/bse/2024/544290.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "enviro-infra-engineers-limited",
+      "raw_payload_path": "data/raw/bse/2024/enviro-infra-engineers-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Hem Securities Limited",
+      "normalized_name": "Hem Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010981",
+      "website": "https://www.hemsecurities.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6850",
+      "source_identifier": "3706",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-11-17",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "1.0",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000010981",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.hemsecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "523.0",
+    "pat_in_cr": "357.0",
+    "net_worth_in_cr": "273.0",
+    "pat_margin": "68.26",
+    "roe": "130.77"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['Sanjay Jain', 'Manish Jain', 'Ritu Jain', 'Shachi']",
+      "drhp_value": "['as follows:']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Hem Securities Limited']",
+      "drhp_value": "['REGISTRAR TO THE OFFER Hem Securities Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=4557500000.0 raw='₹455.75 Cr'",
+      "drhp_value": "amount=7000000.0 raw='₹0.7 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "To obtain a complete understanding of our Company and its business, prospective investors should read this section",
+      "drhp_value": "58 19. Our business transactions are with government or government funded entities in India, which may expose us to risk, including additional regulatory scrutiny. Our business is primarily dependent on projects in the WWTPs and WSSPs which are usually undertaken by government undertakings. We provide EPC services both, on a fixed-sum turnkey basis and on an item rate basis. Lumpsum turnkey projects are implemented for a fixed fee, irrespective of the changes in the bills of quantity (“BOQ”), however in some contracts carry price adjustment formula for escalation if the prices of raw materials, equipment, labour and other inputs increase/decrease. Item Rate projects are implemented on price per unit of each of the BOQ items, therefore, whenever there are changes in BOQ, the contractor is paid based on the unit rate quoted. We also execute certain projects on HAM basis, operate them during the concession period and subsequently transfer the projects to the concessioning authority. In relation to such contracts, we may be subject to additional regulatory scrutiny associated with commercial transactions with government owned or controlled entities. Further, in certain instances, we ma",
+      "note": "source=rhp page=58"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 140', metric='Revenue', value=1050000000.0, raw='105'), FinancialRow(period='Fiscal 140', metric='PAT', value=920000000.0, raw='92'), FinancialRow(period='Fiscal 140', metric='Net Worth', value=560000000.0, raw='56'), FinancialRow(period='Fiscal 150', metric='Revenue', value=1400000000.0, raw='140'), FinancialRow(period='Fiscal 150', metric='PAT', value=1050000000.0, raw='105'), FinancialRow(period='Fiscal 150', metric='Net Worth', value=920000000.0, raw='92'), FinancialRow(period='Fiscal 781', metric='Revenue', value=5230000000.0, raw='523'), FinancialRow(period='Fiscal 781', metric='PAT', value=3570000000.0, raw='357'), FinancialRow(period='Fiscal 781', metric='Net Worth', value=2730000000.0, raw='273')]",
+      "drhp_value": "[FinancialRow(period='June 30, 2024', metric='Revenue', value=626500000000.0, raw='62,650.00'), FinancialRow(period='2023-24', metric='Revenue', value=2856400000000.0, raw='2,85,640.00'), FinancialRow(period='2022-23', metric='Revenue', value=2960480000000.0, raw='2,96,048.00'), FinancialRow(period='2021-22', metric='Revenue', value=2979300000000.0, raw='2,97,930.00'), FinancialRow(period='June 30, 2024', metric='EBITDA', value=81300000000.0, raw='8,130.00'), FinancialRow(period='2023-24', metric='EBITDA', value=376800000000.0, raw='37,680.00'), FinancialRow(period='2022-23', metric='EBITDA', value=354000000000.0, raw='35,400.00'), FinancialRow(period='2021-22', metric='EBITDA', value=237000000000.0, raw='23,700.00'), FinancialRow(period='June 30, 2024', metric='PAT', value=55500000000.0, raw='5,550.00'), FinancialRow(period='2023-24', metric='PAT', value=245600000000.0, raw='24,560.00'), FinancialRow(period='2022-23', metric='PAT', value=35850000000.0, raw='3,585.00'), FinancialRow(period='2021-22', metric='PAT', value=129350000000.0, raw='12,935.00'), FinancialRow(period='2023-24', metric='Net Worth', value=1818650000000.0, raw='1,81,865.00'), FinancialRow(period='2022-23', metric='Net Worth', value=1574890000000.0, raw='1,57,489.00'), FinancialRow(period='2021-22', metric='Net Worth', value=1539120000000.0, raw='1,53,912.00')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "eae70c6875bb8416a9643db04b1c372ead8188515546fede7e3be07f469e60c3",
+  "valid": true,
+  "validation_errors": []
+}

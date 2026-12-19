@@ -1,0 +1,432 @@
+{
+  "ipo_id": "hist-2024-04c5b5294b",
+  "company_name": "JUNGLE CAMPS INDIA LIMITED",
+  "slug": "jungle-camps-india-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6867",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-12-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-12-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-12-13",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-12-16",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-12-16",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-12-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 68.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 72.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 210500000.0,
+      "raw": "₹21.05 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 294200000.0,
+      "raw": "₹29.42 Cr"
+    },
+    "source": "rhp",
+    "source_page": 11,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 377,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 377,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table below:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "The Jungle Camps is founded in 2002 with its first lodge Pench Jungle Camp situated in natural forested estate,",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1996,
+    "source": "rhp",
+    "source_page": 250,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to chapter titled “Our History and Certain",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.junglecampsindia.com",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "setting up",
+    "source": "rhp",
+    "source_page": 185,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 5722500000.0,
+        "raw": "572.25"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Khambatta Securities Ltd",
+      "Khambatta Securities"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SKYLINE FINANCIAL SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": "SME Platform of BSE Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_price_final": {
+    "value": 72.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 136.8,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 57.96,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 129.96,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Jungle Camps India Limited_091220241127.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Jungle Camps India Ltd- Price band Advertisment_091220241127.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/326597/SME_IPO%20BasisOfAllotment/Prospectus_20241213174110.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0WCH01015",
+  "exchange_symbol": "544304",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6867",
+      "source_identifier": "3724",
+      "raw_payload_path": "data/raw/bse/2024/3724.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "jungle-camps-india-limited",
+      "raw_payload_path": "data/raw/bse/2024/jungle-camps-india-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/jungle-camps-india-ipo/1921/",
+      "source_identifier": "ch-INE0WCH01015",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0WCH01015.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Khambatta Securities Ltd",
+      "normalized_name": "Khambatta Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011914",
+      "website": "https://www.khambattasecurities.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6867",
+      "source_identifier": "3724",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Khambatta Securities",
+      "normalized_name": "Khambatta Securities",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/jungle-camps-india-ipo/1921/",
+      "source_identifier": "ch-INE0WCH01015",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "211.88",
+    "roe": "5.9",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000011914",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.khambattasecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "572.25"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "68.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "72.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Khambatta Securities Ltd']",
+      "drhp_value": "['KHAMBATTA SECURITIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "The Jungle Camps is founded in 2002 with its first lodge Pench Jungle Camp situated in natural forested estate,",
+      "drhp_value": "128 | P a g e EBITDA Margin (%) EBITDA Margin (%) is an indicator of the operational profitability and financial performance of our business. PAT Profit after tax provides information regarding the overall profitability of the business. PAT Margin (%) PAT Margin (%) is an indicator of the overall profitability and financial performance of our business. Operating Cash Flows Operating cash flows activities provides how efficiently our company generates cash through its core business activities. Net Worth Net worth is used by the management to ascertain the total value created by the entity and provides a snapshot of current financial position of the entity. Net Debt Net debt helps the management to determine whether a company is overleveraged or has too much debt given its liquid assets Debt-equity ratio (times) The debt to equity ratio compares an organization's liabilities to its shareholder’s equity and is used to gauge how much debt or leverage the organization is using. ROE (%) ROE provides how efficiently our Company generates profits from shareholders’ funds. ROCE (%) ROCE provides how efficiently our Company generates earnings from the capital employed in the business. Compar",
+      "note": "source=rhp page=130"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "fe882069f70bfe6b79717948352aab761fcf42e8028a215fff59096fe3f006f4",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,395 @@
+{
+  "ipo_id": "hist-2024-c0c943b8f0",
+  "company_name": "SAI SWAMI METALS AND ALLOYS LIMITED",
+  "slug": "sai-swami-metals-and-alloys-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6554",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-04-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-05-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-05-06",
+    "source": "rhp",
+    "source_page": 243,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-05-07",
+    "source": "rhp",
+    "source_page": 243,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-05-07",
+    "source": "rhp",
+    "source_page": 243,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-05-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 60.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 150000000.0,
+      "raw": "₹15.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "lower than the Issue price"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "model is heavily reliant on our ability to effectively grow our turnover and manage our key processes including",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2022,
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "05, Harekrishana Industrial Estate Bakrol, Ahmedabad, Daskroi, Gujarat -",
+    "source": "rhp",
+    "source_page": 40,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.saiswamimetals.com",
+    "source": "rhp",
+    "source_page": 40,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Trends-Growth-Revenue-Analysis-Forecasts-Outlook-2017-2027F---",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2023",
+        "metric": "Revenue",
+        "value": 33338500000.0,
+        "raw": "3,333.85"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 6267600000.0,
+        "raw": "626.76"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Swastika Investmart Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 60.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 114.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 59.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 119.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Sai Swami Metals and Alloys Limited_290420241110.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0QXT01018",
+  "exchange_symbol": "544170",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6554",
+      "source_identifier": "3418",
+      "raw_payload_path": "data/raw/bse/2024/3418.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "sai-swami-metals-and-alloys-limited",
+      "raw_payload_path": "data/raw/bse/2024/sai-swami-metals-and-alloys-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Swastika Investmart Limited",
+      "normalized_name": "Swastika Investmart Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012102",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6554",
+      "source_identifier": "3418",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "share_holding_pre_issue": "4117710",
+    "share_holding_post_issue": "6617710",
+    "pe_ratio": "60.0",
+    "roe": "27.02",
+    "merchant_banker_sebi_reg": "INM000012102",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "revenue_in_cr": "626.76"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Swastika Investmart Limited']",
+      "drhp_value": "['SWASTIKA INVESTMART LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "model is heavily reliant on our ability to effectively grow our turnover and manage our key processes including",
+      "drhp_value": "21 21. Our business requires us to obtain and renew certain registrations, licenses and permits from government and regulatory authorities and the failure to obtain and renew them in a timely manner may adversely affect our business operations. Our business operations require us to obtain and renew from time to time, certain approvals, licenses, registrations and permits, some of which may expire and for which we may have to make an application for obtaining the approval or its renewal. We will be applying for certain approvals relating to our business. If we fail to maintain such registrations and licenses or comply with applicable conditions, or a regulatory authority claims we have not complied, with these conditions, our certificate of registration for carrying on a particular activity may be suspended and/or cancelled and we will not then be able to carry on such activity. This could materially and adversely affect our business, financial condition, and results of operations. We cannot assure you that we will be able to obtain approvals in respect of such applications or any application made by us in the future. For more information about the licenses required in our business ",
+      "note": "source=rhp page=23"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "Trends-Growth-Revenue-Analysis-Forecasts-Outlook-2017-2027F---",
+      "drhp_value": "manufacturing various types of utensils catering to kitchenware",
+      "note": "source=rhp page=68"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "0c79c0d707eb4404644cd3de73ed8abdc3cea6620087eaf31bf131f18ba4e834",
+  "valid": true,
+  "validation_errors": []
+}

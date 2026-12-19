@@ -1,0 +1,492 @@
+{
+  "ipo_id": "hist-2025-445cd3888d",
+  "company_name": "SAFECURE SERVICES LIMITED",
+  "slug": "safecure-services-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7415",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-10-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-10-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-11-03",
+    "source": "rhp",
+    "source_page": 268,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-11-04",
+    "source": "rhp",
+    "source_page": 268,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-11-04",
+    "source": "rhp",
+    "source_page": 268,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-11-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 102.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 306000000.0,
+      "raw": "₹30.6 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 500000000.0,
+      "raw": "₹50.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 85,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "SHAILENDRA MAHESH PANDEY",
+      "RANJU SHAILENDRA PANDEY AND NIKIT SHAILENDRA PANDEY"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategies and drive our future growth.",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2012,
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "5, Fifth Floor, Building No. 6, Old S No. 9, 12, 14 (PT) News No. 62, 66, 69, Opp. Pleasant Park, Mira Bhaynder Road,",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.safecure.in",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing security services",
+    "source": "rhp",
+    "source_page": 101,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2025",
+        "metric": "Revenue",
+        "value": 183230000.0,
+        "raw": "1,832.30"
+      },
+      {
+        "period": "FY 2025",
+        "metric": "Revenue",
+        "value": 731015000.0,
+        "raw": "7,310.15"
+      },
+      {
+        "period": "FY 2024",
+        "metric": "Revenue",
+        "value": 628347000.0,
+        "raw": "6,283.47"
+      },
+      {
+        "period": "FY 2023",
+        "metric": "Revenue",
+        "value": 475394000.0,
+        "raw": "4,753.94"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "PAT",
+        "value": 20162000.0,
+        "raw": "201.62"
+      },
+      {
+        "period": "FY 2025",
+        "metric": "PAT",
+        "value": 60411000.0,
+        "raw": "604.11"
+      },
+      {
+        "period": "FY 2024",
+        "metric": "PAT",
+        "value": 57767000.0,
+        "raw": "577.67"
+      },
+      {
+        "period": "FY 2023",
+        "metric": "PAT",
+        "value": 39959000.0,
+        "raw": "399.59"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "Net Worth",
+        "value": 229419000.0,
+        "raw": "2,294.19"
+      },
+      {
+        "period": "FY 2025",
+        "metric": "Net Worth",
+        "value": 209307000.0,
+        "raw": "2,093.07"
+      },
+      {
+        "period": "FY 2024",
+        "metric": "Net Worth",
+        "value": 150040000.0,
+        "raw": "1,500.40"
+      },
+      {
+        "period": "FY 2023",
+        "metric": "Net Worth",
+        "value": 93292000.0,
+        "raw": "932.92"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "Total Borrowings",
+        "value": 195242000.0,
+        "raw": "1,952.42"
+      },
+      {
+        "period": "FY 2025",
+        "metric": "Total Borrowings",
+        "value": 205479000.0,
+        "raw": "2,054.79"
+      },
+      {
+        "period": "FY 2024",
+        "metric": "Total Borrowings",
+        "value": 142996000.0,
+        "raw": "1,429.96"
+      },
+      {
+        "period": "FY 2023",
+        "metric": "Total Borrowings",
+        "value": 115128000.0,
+        "raw": "1,151.28"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "SUN CAPITAL ADVISORY SERVICES PVT. LTD"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 102.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 81.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -24.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 77.55,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Safecure Services Limited Prospectus & GID_281020251120.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0SVZ01015",
+  "exchange_symbol": "4269",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7415",
+      "source_identifier": "4269",
+      "raw_payload_path": "data/raw/bse/2025/4269.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "safecure-services-limited",
+      "raw_payload_path": "data/raw/bse/2025/safecure-services-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SUN CAPITAL ADVISORY SERVICES PVT. LTD",
+      "normalized_name": "SUN CAPITAL ADVISORY SERVICES Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012591",
+      "website": "https://www.suncapitalservices.co.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7415",
+      "source_identifier": "4269",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "28.86",
+    "roce": "22.48",
+    "merchant_banker_sebi_reg": "INM000012591",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.suncapitalservices.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "73.1",
+    "pat_in_cr": "6.04",
+    "net_worth_in_cr": "20.93",
+    "pat_margin": "8.26",
+    "sale_type": "fresh_only",
+    "pe_ratio": "405.3"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SUN CAPITAL ADVISORY SERVICES PVT. LTD']",
+      "drhp_value": "['Sun Capital Advisory Services Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SUN CAPITAL ADVISORY SERVICES PVT. LTD']",
+      "drhp_value": "['Sun Capital Advisory Services Private Limited']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "ea28e5a032e90804db3679959b3405ca3a11698fc845c6957558b3400fafb1eb",
+  "valid": true,
+  "validation_errors": []
+}

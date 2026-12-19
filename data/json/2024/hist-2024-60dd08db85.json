@@ -1,0 +1,540 @@
+{
+  "ipo_id": "hist-2024-60dd08db85",
+  "company_name": "Jyoti CNC Automation Limited",
+  "slug": "jyoti-cnc-automation-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/jyoti-cnc-automation-limited-rhp_80382.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-01-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-01-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-01-12",
+    "source": "rhp",
+    "source_page": 450,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2024-01-16",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 315.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 331.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000000.0,
+      "raw": "₹1000.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 10000000000.0,
+      "raw": "₹1000.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Company to the extent: (a) that they have promoted our Company; (b) of their"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2007,
+    "source": "rhp",
+    "source_page": 253,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see ‘History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 100,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.equirus.com",
+    "source": "rhp",
+    "source_page": 102,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "capital goods industry which is sensitive to general economic downturn",
+    "source": "rhp",
+    "source_page": 73,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 3622900000.0,
+        "raw": "362.29"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": -2967500000.0,
+        "raw": "(296.75)"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Net Worth",
+        "value": 1866500000.0,
+        "raw": "186.65"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 92925900000.0,
+        "raw": "9,292.59"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 74648700000.0,
+        "raw": "7,464.87"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 58005900000.0,
+        "raw": "5,800.59"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 1506000000.0,
+        "raw": "150.60"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": -4830000000.0,
+        "raw": "(483.00)"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": -7002900000.0,
+        "raw": "(700.29)"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Total Borrowings",
+        "value": 83497400000.0,
+        "raw": "8,349.74"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Total Borrowings",
+        "value": 79215700000.0,
+        "raw": "7,921.57"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Total Borrowings",
+        "value": 72511700000.0,
+        "raw": "7,251.17"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Equirus Capital Private Limited",
+      "ICICI Securities Limited",
+      "SBI Capital Markets Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 331.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 372.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 102.15,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 433.15,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2024/1704264238025.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Jyoti CNC_RHP & GID_080120241901.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Jyoti CNC_Price Band Adv_080120241901.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE980O01024",
+  "exchange_symbol": "544081",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/jyoti-cnc-automation-limited-rhp_80382.html",
+      "source_identifier": "jyoti-cnc-automation-limited-rhp-80382-html",
+      "raw_payload_path": "data/raw/sebi/2024/jyoti-cnc-automation-limited-rhp-80382-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6394",
+      "source_identifier": "3262",
+      "raw_payload_path": "data/raw/bse/2024/3262.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544081",
+      "raw_payload_path": "data/raw/bse/2024/544081.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "jyoti-cnc-automation-limited",
+      "raw_payload_path": "data/raw/bse/2024/jyoti-cnc-automation-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Equirus Capital Private Limited",
+      "normalized_name": "Equirus Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/jyoti-cnc-automation-limited-rhp_80382.html",
+      "source_identifier": "jyoti-cnc-automation-limited-rhp-80382-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/jyoti-cnc-automation-limited-rhp_80382.html",
+      "source_identifier": "jyoti-cnc-automation-limited-rhp-80382-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/jyoti-cnc-automation-limited-rhp_80382.html",
+      "source_identifier": "jyoti-cnc-automation-limited-rhp-80382-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "EQUIRUS CAPITAL PRIVATE LIMITED",
+      "normalized_name": "EQUIRUS CAPITAL PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6394",
+      "source_identifier": "3262",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6394",
+      "source_identifier": "3262",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6394",
+      "source_identifier": "3262",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-01-03",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "67.76",
+    "roce": "5.54",
+    "merchant_banker_sebi_reg": "INM000011286",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.equirus.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "362.29",
+    "revenue_in_cr": "9292.59",
+    "pat_in_cr": "150.6",
+    "pat_margin": "1.62",
+    "roe": "41.57"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "331.0",
+      "drhp_value": "980.0",
+      "note": "source=rhp page=46"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['interested in our Company to the extent: (a) that they have promoted our Company; (b) of their']",
+      "drhp_value": "['PARAKRAMSINH GHANSHYAMSINH JADEJA', 'SAHDEVSINH LALUBHA JADEJA', 'VIKRAMSINH RAGHUVIRSINH RANA', 'AND JYOTI']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "c82caeb9ff7ca6722cd7c786eccbf1029ba17f0b7c776949fa932d90564d117b",
+  "valid": true,
+  "validation_errors": []
+}

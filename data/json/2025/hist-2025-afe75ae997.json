@@ -1,0 +1,536 @@
+{
+  "ipo_id": "hist-2025-afe75ae997",
+  "company_name": "Mother Nutri Foods Limited",
+  "slug": "mother-nutri-foods-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7462",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-11-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-11-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-12-01",
+    "source": "rhp",
+    "source_page": 237,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-12-02",
+    "source": "rhp",
+    "source_page": 237,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-12-02",
+    "source": "rhp",
+    "source_page": 237,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 111.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 117.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000.0,
+      "raw": "₹1.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 22,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 100000000.0,
+      "raw": "₹10.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 23,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "as follows: transactions as per paragraph 6(b) above NA NA NA"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "who may drive high volume orders on an ongoing basis. To remain competitive, we seek to increase our business",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2022,
+    "source": "rhp",
+    "source_page": 223,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Survey No 276/1, opp. Petrol pump Mahuva-Bhavnagar road, at Otha, Mahuva, Bhavnagar - 364295, Gujarat, India",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.mothernutrifoods.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "manufacturing of peanut butter and other products related to peanuts",
+    "source": "rhp",
+    "source_page": 205,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2025",
+        "metric": "Net Worth",
+        "value": 304508000.0,
+        "raw": "3,045.08"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 248853000.0,
+        "raw": "2,488.53"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 104359000.0,
+        "raw": "1,043.59"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 56565000.0,
+        "raw": "565.65"
+      },
+      {
+        "period": "September 30, 2025",
+        "metric": "Revenue",
+        "value": 504714000.0,
+        "raw": "5,047.14"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 904824000.0,
+        "raw": "9,048.24"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 810462000.0,
+        "raw": "8,104.62"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 762586000.0,
+        "raw": "7,625.86"
+      },
+      {
+        "period": "September 30, 2025",
+        "metric": "PAT",
+        "value": 53132000.0,
+        "raw": "531.32"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 64700000.0,
+        "raw": "647.00"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 47794000.0,
+        "raw": "477.94"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 11998000.0,
+        "raw": "119.98"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Marwadi Chandarana Intermediaries Brokers Pvt Ltd"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 117.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 118.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 7.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 124.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_MNFL_251120250946.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_251120250946.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/E:\\inetpub\\LISTING\\RTA\\DocumentsSMEiPO\\252453\\Addendum_Addendum-Mother.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0UH001016",
+  "exchange_symbol": "4320",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7462",
+      "source_identifier": "4320",
+      "raw_payload_path": "data/raw/bse/2025/4320.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "mother-nutri-foods-limited",
+      "raw_payload_path": "data/raw/bse/2025/mother-nutri-foods-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Marwadi Chandarana Intermediaries Brokers Pvt Ltd",
+      "normalized_name": "Marwadi Chandarana Intermediaries Brokers Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013165",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7462",
+      "source_identifier": "4320",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "19.27",
+    "roce": "32.0",
+    "net_worth_in_cr": "24.89",
+    "revenue_in_cr": "90.48",
+    "pat_in_cr": "6.47",
+    "pat_margin": "7.15",
+    "sale_type": "fresh_only"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['as follows: transactions as per paragraph 6(b) above NA NA NA']",
+      "drhp_value": "['CHINTAN RAJNIKANT THAKAR', 'UMESHBHAI KANTILAL SHETH', 'RAJNIKANT INDUBHAI THAKAR']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Marwadi Chandarana Intermediaries Brokers Pvt Ltd']",
+      "drhp_value": "['Marwadi Chandarana Intermediaries Brokers Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Survey No 276/1, opp. Petrol pump Mahuva-Bhavnagar road, at Otha, Mahuva, Bhavnagar - 364295, Gujarat, India",
+      "drhp_value": "Survey No 276/1, Opp. Petrol Pump Mahuva-Bhavnagar Road, At Otha, Mahuva, Bhavnagar – 364295, Gujarat, India.",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.mothernutrifoods.com",
+      "drhp_value": "https://www.fbil.org.in",
+      "note": "source=rhp page=19"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "111.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=266"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "117.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=266"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['as follows: transactions as per paragraph 6(b) above NA NA NA']",
+      "drhp_value": "['CHINTAN RAJNIKANT THAKAR', 'UMESHBHAI KANTILAL SHETH', 'RAJNIKANT INDUBHAI THAKAR']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Marwadi Chandarana Intermediaries Brokers Pvt Ltd']",
+      "drhp_value": "['Marwadi Chandarana Intermediaries Brokers Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Survey No 276/1, opp. Petrol pump Mahuva-Bhavnagar road, at Otha, Mahuva, Bhavnagar - 364295, Gujarat, India",
+      "drhp_value": "Survey No 276/1, Opp. Petrol Pump Mahuva-Bhavnagar Road, At Otha, Mahuva, Bhavnagar – 364295, Gujarat, India.",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.mothernutrifoods.com",
+      "drhp_value": "https://www.fbil.org.in",
+      "note": "source=rhp page=19"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "manufacturing of peanut butter and other products related to peanuts",
+      "drhp_value": "manufacturing of peanut butter",
+      "note": "source=rhp page=205"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "111.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=266"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "117.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=266"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "48d2c180c982894378a602d4fa7c820caed5cb33fce08c851b1c2b61c12e3252",
+  "valid": true,
+  "validation_errors": []
+}

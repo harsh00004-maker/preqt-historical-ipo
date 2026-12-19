@@ -1,0 +1,491 @@
+{
+  "ipo_id": "hist-2025-841115c268",
+  "company_name": "BMW Ventures Limited",
+  "slug": "bmw-ventures-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/bmw-ventures-limited-rhp_96741.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-24",
+    "source": "rhp",
+    "source_page": 388,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-26",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-03-25",
+    "source": "rhp",
+    "source_page": 110,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-09-29",
+    "source": "rhp",
+    "source_page": 388,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-09-30",
+    "source": "rhp",
+    "source_page": 388,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 94.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 99.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 27,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1737500000.0,
+      "raw": "₹173.75 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": 393,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "provided below:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, especially information with respect to our plans and strategies,",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "is situated at least two working days prior to the Bid/ Issue Opening Date. The Issue Price shall be",
+    "source": "rhp",
+    "source_page": 107,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.sarthi.in",
+    "source": "rhp",
+    "source_page": 103,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 120000000000.0,
+        "raw": "12,000"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 25250000000.0,
+        "raw": "2,525"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 280600000.0,
+        "raw": "28.06"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 120000000000.0,
+        "raw": "12,000"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 23990000000.0,
+        "raw": "2,399"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 178000000.0,
+        "raw": "17.80"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 60000000000.0,
+        "raw": "6,000"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 1280000000.0,
+        "raw": "128"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 51100000.0,
+        "raw": "5.11"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Sarthi Capital Advisors Private Limited",
+      "Sarthi Capital Advisors Private Limited^401",
+      "4th Floor",
+      "Manek Plaza",
+      "167",
+      "Vidyanagari Marg",
+      "Kalina",
+      "Santacruz (E)",
+      "Mumbai – 400 098",
+      "ipo@sarthiwm.in",
+      "Pankaj Chaurasia"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Cameo Corporate Services Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 99.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 80.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -23.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 76.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1758515913719.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/BMW_RHP_20250922162623.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Pre_Issue_Ad_20250922162623.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE965W01036",
+  "exchange_symbol": "544543",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/bmw-ventures-limited-rhp_96741.html",
+      "source_identifier": "bmw-ventures-limited-rhp-96741-html",
+      "raw_payload_path": "data/raw/sebi/2025/bmw-ventures-limited-rhp-96741-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544543",
+      "raw_payload_path": "data/raw/bse/2025/544543.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "bmw-ventures-limited",
+      "raw_payload_path": "data/raw/bse/2025/bmw-ventures-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7327",
+      "source_identifier": "4181",
+      "raw_payload_path": "data/raw/bse/2025/4181.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Sarthi Capital Advisors Private Limited",
+      "normalized_name": "Sarthi Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012011",
+      "website": "https://www.sarthi.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7327",
+      "source_identifier": "4181",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Sarthi Capital Advisors Private Limited",
+      "normalized_name": "Sarthi Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012011",
+      "website": "https://www.sarthi.in",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/bmw-ventures-limited-rhp_96741.html",
+      "source_identifier": "bmw-ventures-limited-rhp-96741-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-18",
+    "pe_ratio": "40.13",
+    "roe": "15.62",
+    "roce": "12.8",
+    "merchant_banker_sebi_reg": "INM000012011",
+    "revenue_in_cr": "12000.0",
+    "pat_in_cr": "2399.0",
+    "net_worth_in_cr": "17.8",
+    "pat_margin": "19.99",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.sarthi.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Sarthi Capital Advisors Private Limited', 'Sarthi Capital Advisors Private Limited^401', '4th Floor', 'Manek Plaza', '167', 'Vidyanagari Marg', 'Kalina', 'Santacruz (E)', 'Mumbai – 400 098', 'ipo@sarthiwm.in', 'Pankaj Chaurasia']",
+      "drhp_value": "['Sarthi Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, especially information with respect to our plans and strategies,",
+      "drhp_value": "Page | 77 53) Our business strategy and operational success are influenced by various Key Performance Indicators (KPIs) that we use to measure our performance. If we fail to meet our KPI targets that may have a negative impact on our financial condition. Our business strategy and operational success are influenced by various Key Performance Indicators (KPIs) that we use to measure our performance. These KPIs include metrics such as Revenue, profitability, Capital ratios and liquidity ratios. While these KPIs provide valuable insights into our performance, they are subject to inherent limitations. Our ability to achieve the targets set for these KPIs may be impacted by numerous factors, including but not limited to: 1. Market Conditions: Fluctuations in market demand, competition, and economic conditions can adversely affect our KPIs and, consequently, our overall business performance. 2. Operational Challenges: Any disruptions in our operations, supply chain issues, or changes in customer preferences may affect our ability to meet KPI targets. 3. Management Decisions: Our decisions based on KPI performance may not always yield the expected outcomes, which can lead to less than idea",
+      "note": "source=rhp page=82"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related",
+      "drhp_value": "manufacturing",
+      "note": "source=rhp page=57"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2024', metric='Revenue', value=120000000000.0, raw='12,000'), FinancialRow(period='Fiscal 2024', metric='PAT', value=25250000000.0, raw='2,525'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=280600000.0, raw='28.06'), FinancialRow(period='Fiscal 2025', metric='Revenue', value=120000000000.0, raw='12,000'), FinancialRow(period='Fiscal 2025', metric='PAT', value=23990000000.0, raw='2,399'), FinancialRow(period='Fiscal 2025', metric='Net Worth', value=178000000.0, raw='17.80'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=60000000000.0, raw='6,000'), FinancialRow(period='Fiscal 2023', metric='PAT', value=1280000000.0, raw='128'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=51100000.0, raw='5.11')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2025', metric='Revenue', value=20620352000.0, raw='2,06,203.52'), FinancialRow(period='Fiscal 2024', metric='Revenue', value=19381963000.0, raw='1,93,819.63'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=20150972000.0, raw='2,01,509.72'), FinancialRow(period='Fiscal 2025', metric='PAT', value=328233000.0, raw='3,282.33'), FinancialRow(period='Fiscal 2024', metric='PAT', value=299354000.0, raw='2,993.54'), FinancialRow(period='Fiscal 2023', metric='PAT', value=326586000.0, raw='3,265.86')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "7a3932a237922dfdff8fb8016d6b65f3432957fc83e24ad219185fbd9f79f0ab",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,440 @@
+{
+  "ipo_id": "hist-2025-fd6c3a5085",
+  "company_name": "CHEMKART INDIA LIMITED",
+  "slug": "chemkart-india-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7153",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-07-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-07-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-07-10",
+    "source": "rhp",
+    "source_page": 358,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-07-11",
+    "source": "rhp",
+    "source_page": 358,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-07-11",
+    "source": "rhp",
+    "source_page": 358,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 236.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 248.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000.0,
+      "raw": "₹1.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 29,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 500000000.0,
+      "raw": "₹50.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 147,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "as under:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our strategies, contain forward-looking",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2020,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registered_office": {
+    "value": "Office No. 403/404, 4th Floor, K.L. Accolade, 6th Road, TPS til, Santacruz (East), Mumbai - 400055, Maharashtra, india.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 83,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "trading and processing of nutraceutical products",
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 1320269000.0,
+        "raw": "13,202.69"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 1313778000.0,
+        "raw": "13,137.78"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 145182000.0,
+        "raw": "1,451.82"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 76602000.0,
+        "raw": "766.02"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "SMART HORIZON CAPITAL ADVISORS PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 248.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 250.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 11.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 259.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_030720252005.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisement_030720252005.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0VWL01017",
+  "exchange_symbol": "4007",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7153",
+      "source_identifier": "4007",
+      "raw_payload_path": "data/raw/bse/2025/4007.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "chemkart-india-limited",
+      "raw_payload_path": "data/raw/bse/2025/chemkart-india-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SMART HORIZON CAPITAL ADVISORS PRIVATE LIMITED",
+      "normalized_name": "SMART HORIZON CAPITAL ADVISORS PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013183",
+      "website": "https://www.shcapl.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7153",
+      "source_identifier": "4007",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "45.52",
+    "roce": "8.23",
+    "merchant_banker_sebi_reg": "INM000013183",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.shcapl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "132.03",
+    "pat_in_cr": "14.52",
+    "pat_margin": "11.0",
+    "sale_type": "fresh_only",
+    "pe_ratio": "4.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "248.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Office No. 403/404, 4th Floor, K.L. Accolade, 6th Road, TPS til, Santacruz (East), Mumbai - 400055, Maharashtra, india.",
+      "drhp_value": "of our company, please refer to the chapter titled “History",
+      "note": "source=rhp page=83"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "248.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Office No. 403/404, 4th Floor, K.L. Accolade, 6th Road, TPS til, Santacruz (East), Mumbai - 400055, Maharashtra, india.",
+      "drhp_value": "of our company, please refer to the chapter titled “History",
+      "note": "source=rhp page=83"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "trading and processing of nutraceutical products",
+      "drhp_value": "processing raw materials such as L-Leucine Instant",
+      "note": "source=rhp page=189"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "80fa61868b974dbf3574a676f2359083d97c2fe93ab2ed3e5d8fb1ab08856007",
+  "valid": true,
+  "validation_errors": []
+}

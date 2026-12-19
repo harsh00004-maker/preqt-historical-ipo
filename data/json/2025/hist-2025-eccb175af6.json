@@ -1,0 +1,447 @@
+{
+  "ipo_id": "hist-2025-eccb175af6",
+  "company_name": "Laxmi India Finance Limited",
+  "slug": "laxmi-india-finance-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/laxmi-india-finance-limited-rhp_95526.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-07-29",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-07-31",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-08-01",
+    "source": "rhp",
+    "source_page": 451,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-08-04",
+    "source": "rhp",
+    "source_page": 451,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-08-05",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 150.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 158.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 327300000.0,
+      "raw": "₹32.73 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Company (i) to the extent that they have promoted our Company; (ii) to the extent of their"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and operations in the three preceding Fiscals, we cannot assure you that such conflicts will not arise in future or that we will",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1992,
+    "source": "rhp",
+    "source_page": 180,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Laxmi Finance India Limited",
+    "source": "rhp",
+    "source_page": 83,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.plindia.com",
+    "source": "rhp",
+    "source_page": 85,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific downturns, insolvency, lack of liquidity",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 24000000.0,
+        "raw": "24"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 25000000.0,
+        "raw": "25"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 26000000.0,
+        "raw": "26"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "h PL Capital Markets Private Limited",
+      "PL Capital Markets Private Limited^6th floor",
+      "Tower 2B South Annex",
+      "One World Centre",
+      "Senapati Bapat Marg",
+      "Lower Parel",
+      "Mumbai - 400013 Maharashtra",
+      "India",
+      "laxmiindiaipo@plindia.com",
+      "Uday Patil",
+      "Akanksha Prakash"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 158.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 136.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -24.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 134.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1753185412594.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PBA_20250725163743.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE06WU01026",
+  "exchange_symbol": "544465",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/laxmi-india-finance-limited-rhp_95526.html",
+      "source_identifier": "laxmi-india-finance-limited-rhp-95526-html",
+      "raw_payload_path": "data/raw/sebi/2025/laxmi-india-finance-limited-rhp-95526-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544465",
+      "raw_payload_path": "data/raw/bse/2025/544465.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "laxmi-india-finance-limited",
+      "raw_payload_path": "data/raw/bse/2025/laxmi-india-finance-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7202",
+      "source_identifier": "4057",
+      "raw_payload_path": "data/raw/bse/2025/4057.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "PL Capital Markets Private Limited",
+      "normalized_name": "PL Capital Markets Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7202",
+      "source_identifier": "4057",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "h PL Capital Markets Private Limited",
+      "normalized_name": "h PL Capital Markets Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/laxmi-india-finance-limited-rhp_95526.html",
+      "source_identifier": "laxmi-india-finance-limited-rhp-95526-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-07-22",
+    "roe": "15.66",
+    "merchant_banker_sebi_reg": "INM000011237",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.plindia.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "2.4",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "476.67"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "company_about",
+      "detail_page_value": "and operations in the three preceding Fiscals, we cannot assure you that such conflicts will not arise in future or that we will",
+      "drhp_value": "Some of the information in this section, including information with respect to our business plans and strategies, contain forward-",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "specific downturns, insolvency, lack of liquidity",
+      "drhp_value": "related information contained in this section is derived from the industry repor",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['h PL Capital Markets Private Limited', 'PL Capital Markets Private Limited^6th floor', 'Tower 2B South Annex', 'One World Centre', 'Senapati Bapat Marg', 'Lower Parel', 'Mumbai - 400013 Maharashtra', 'India', 'laxmiindiaipo@plindia.com', 'Uday Patil', 'Akanksha Prakash']",
+      "drhp_value": "['h PL Capital Markets Private Limited', 'LAXMI INDIA FINANCE LIMITED', 'name of our Company was changed to Laxmi India Finance Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2025', metric='Revenue', value=24000000.0, raw='24'), FinancialRow(period='March 31, 2024', metric='Revenue', value=25000000.0, raw='25'), FinancialRow(period='March 31, 2023', metric='Revenue', value=26000000.0, raw='26')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2025', metric='Revenue', value=134630000.0, raw='134.63'), FinancialRow(period='March 31, 2024', metric='Revenue', value=44710000.0, raw='44.71'), FinancialRow(period='March 31, 2023', metric='Revenue', value=44370000.0, raw='44.37')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:41:04.580878+00:00",
+  "content_hash": "28852ee10bc9b8dffd5293eac44d7d7f91bf4baf7e5e80051c92c70e5860127d",
+  "valid": true,
+  "validation_errors": []
+}

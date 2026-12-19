@@ -1,0 +1,403 @@
+{
+  "ipo_id": "hist-INE0S7C01019",
+  "company_name": "Deccan Transcon Leasing",
+  "slug": "deccan-transcon-leasing",
+  "detail_url": "https://www.chittorgarh.com/ipo/deccan-transcon-leasing-ipo/1850/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-09-13",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-19",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "refund_date": {
+    "value": "2024-09-23",
+    "source": "rhp",
+    "source_page": 258,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-23",
+    "source": "rhp",
+    "source_page": 258,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-24",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 102.0,
+    "source": "rhp",
+    "source_page": 101,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 108.0,
+    "source": "rhp",
+    "source_page": 101,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 13,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 650600000.0,
+      "raw": "₹65.06 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 596592000.0,
+      "raw": "₹59.6592 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 54000000.0,
+      "raw": "₹5.4 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "JAIDEV MENON PARATH",
+      "KARTHIKA MENON",
+      "MIRIYALA SHEKHAR",
+      "PRANAV JAIDEV AND"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "32 SECTION III- RISK FACTORS An investment in our Equity Shares involves a high degree of risk. Prospective investors should carefully consider all information in this Prospectus, including the risks and uncertainties described below, before making an investment in our Equity Shares. If any or some combination of the following risks actually occur, our business, prospects, financial condition and results of operations could suffer, the trading price of our Equity Shares could decline, and prospective investors may lose all or part of their investment. Investors should pay particular attention to the fact that we are subject to extensive regulatory environment in India and overseas that may differ significantly from one jurisdiction to other. We have described the risks and uncertainties that our management believes are material, but these risks and uncertainties may not be the only ones we face. Some risks may be unknown to us and other risks, currently believed to be immaterial, could be or become material. To obtain a complete understanding of our business, prospective investors should read this section in conjunction with the sections “Our Business”, “Industry Overview”, “Manage",
+    "source": "rhp",
+    "source_page": 35,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2007,
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "s of our Company, please refer to the section titled “History and",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.deccantrans.com",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "the transportation of bulk liquids",
+    "source": "rhp",
+    "source_page": 36,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 153637600000.0,
+        "raw": "15,363.76"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 180617600000.0,
+        "raw": "18,061.76"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 153194000000.0,
+        "raw": "15,319.40"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 11818900000.0,
+        "raw": "1,181.89"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 8557000000.0,
+        "raw": "855.70"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 5191000000.0,
+        "raw": "519.10"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Unistone Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "LINK INTIME INDIA PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 108.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/DeccanTransconLeasingLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0S7C01019",
+  "exchange_symbol": "DECCANTRAN",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/deccan-transcon-leasing-ipo/1850/",
+      "source_identifier": "ch-INE0S7C01019",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0S7C01019.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Unistone Capital",
+      "normalized_name": "Unistone Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012449",
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/deccan-transcon-leasing-ipo/1850/",
+      "source_identifier": "ch-INE0S7C01019",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "102.0",
+    "roe": "45.03",
+    "roce": "41.43",
+    "merchant_banker_sebi_reg": "INM000012449",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.unistonecapital.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "15363.76",
+    "pat_in_cr": "1181.89",
+    "pat_margin": "7.69"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "d893378b0d8a767cf919a23092ce93cd1829eb280f4676a021ecaa3d6277e43e",
+  "valid": true,
+  "validation_errors": []
+}

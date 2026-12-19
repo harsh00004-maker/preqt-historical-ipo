@@ -1,0 +1,396 @@
+{
+  "ipo_id": "hist-INE0P8X01016",
+  "company_name": "Agarwal Toughened Glass India",
+  "slug": "agarwal-toughened-glass-india",
+  "detail_url": "https://www.chittorgarh.com/ipo/agarwal-toughened-glass-india-ipo/1914/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-11-28",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-12-02",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-11-19",
+    "source": "rhp",
+    "source_page": 12,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-12-03",
+    "source": "rhp",
+    "source_page": 65,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-12-04",
+    "source": "rhp",
+    "source_page": 65,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-12-05",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 269,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 269,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "rhp",
+    "source_page": 8,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 626400000.0,
+      "raw": "₹62.64 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 254,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "ANITA AGARWAL",
+      "MAHESH KUMAR AGARWAL",
+      "UMA SHANKAR AGARWAL"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "36 our business. For further details on the licenses obtained by our Company and licenses for which renewal applications have been made, kindly refer the chapter titled “Government and Other Approvals” beginning on page 195 of this Prospectus. 17. We are dependent on information technology systems in carrying out our business activities and it forms an integral part of our business. Further, if we are unable to adapt to technological changes and successfully implement new technologies or if we face failure of our information technology systems, we may not be able to compete effectively which may result in higher costs and would adversely affect our business and results of operations. We are dependent on information technology system in connection with carrying out our business activities and such systems form an integral part of our business. Any failure of our information technology systems could result in business interruptions, including the loss of our customers, loss of reputation and weakening of our competitive position, and could have a material adverse effect on our business, financial condition and results of operations. Additionally, our information technology systems, s",
+    "source": "rhp",
+    "source_page": 36,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2009,
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located), each with wide circulation at least two working days prior",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.agarwaltuff.com",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing Toughened Glasses",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31,2024",
+        "metric": "Revenue",
+        "value": 38327800000.0,
+        "raw": "3,832.78"
+      },
+      {
+        "period": "March 31,2023",
+        "metric": "Revenue",
+        "value": 39950300000.0,
+        "raw": "3,995.03"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 33409400000.0,
+        "raw": "3,340.94"
+      },
+      {
+        "period": "March 31,2024",
+        "metric": "PAT",
+        "value": 8685200000.0,
+        "raw": "868.52"
+      },
+      {
+        "period": "March 31,2023",
+        "metric": "PAT",
+        "value": 969700000.0,
+        "raw": "96.97"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 501800000.0,
+        "raw": "50.18"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Cumulative Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFIN TECHNOLOGIES LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 108.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/AgarwalToughenedGlassIndiaLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0P8X01016",
+  "exchange_symbol": "AGARWALTUF",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/agarwal-toughened-glass-india-ipo/1914/",
+      "source_identifier": "ch-INE0P8X01016",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0P8X01016.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Cumulative Capital",
+      "normalized_name": "Cumulative Capital",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/agarwal-toughened-glass-india-ipo/1914/",
+      "source_identifier": "ch-INE0P8X01016",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "105.0",
+    "roe": "24.43",
+    "roce": "11.94",
+    "merchant_banker_sebi_reg": "INM000013129",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.cumulativecapital.group",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "3832.78",
+    "pat_in_cr": "868.52",
+    "pat_margin": "22.66"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "35a884ba013513b86797b168e8eb1837520a63867e5e9adc65f402213bc8a6c7",
+  "valid": true,
+  "validation_errors": []
+}

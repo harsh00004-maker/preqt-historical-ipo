@@ -1,0 +1,591 @@
+{
+  "ipo_id": "hist-2025-5854cc7a1e",
+  "company_name": "Orkla India Limited",
+  "slug": "orkla-india-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/orkla-india-limited-rhp_97836.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-10-29",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-10-31",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-11-03",
+    "source": "rhp",
+    "source_page": 436,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-11-04",
+    "source": "rhp",
+    "source_page": 436,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-11-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 695.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 730.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 20,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 377000000.0,
+      "raw": "₹37.7 Cr"
+    },
+    "source": "rhp",
+    "source_page": 310,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 443,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Orkla ASA",
+      "Orkla Asia Holding AS",
+      "Orkla"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 90.01,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following discussion, including information with respect to our business plans and",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1918,
+    "source": "rhp",
+    "source_page": 259,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "The address of our Registered Office is as follows:",
+    "source": "rhp",
+    "source_page": 100,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.icicisecurities.com",
+    "source": "rhp",
+    "source_page": 101,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related statistical and operational information relating",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": null,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI Securities Limited",
+      "Citigroup Global Markets India Private Limited",
+      "J.P. Morgan India Private Limited",
+      "Kotak Mahindra Capital Company Limited",
+      "KFin Technologies Limited",
+      "ICICI Securities Limited^ICICI Venture House",
+      "Appasaheb Marathe Marg",
+      "Prabhadevi",
+      "Mumbai – 400 025 Maharashtra",
+      "India",
+      "orkla.ipo@icicisecurities.com",
+      "Tanya Tiwari/ Ashik Joisar",
+      "Citigroup Global Markets India Private Limited^1202",
+      "12th Floor",
+      "First International Financial Centre",
+      "G-Block C 54 & 55",
+      "Bandra Kurla Complex Bandra (East) Mumbai 400 098 Maharashtra",
+      "orklaindia.ipo@citi.com#J.P. Morgan India Private Limited^J.P. Morgan Tower",
+      "Off C.S.T Road Kalina",
+      "Santacruz (East) Mumbai 400 098 Maharashtra",
+      "orkla_india_ipo@jpmorgan.com#Kotak Mahindra Capital Company Limited^27 BKC",
+      "1st Floor",
+      "Plot No. C – 27 “G” Block Bandra Kurla Complex Bandra (East) Mumbai 400 051 Maharashtra",
+      "orklaindia.ipo@kotak.com"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 104,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 730.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 751.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -16.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 713.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2025/1763620246979.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Orkla_India_Limited_RHP_20251027115934.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Orkla_India_Limited_price_band_ad_final_20251027103209.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE16NZ01023",
+  "exchange_symbol": "544595",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/orkla-india-limited-rhp_97836.html",
+      "source_identifier": "orkla-india-limited-rhp-97836-html",
+      "raw_payload_path": "data/raw/sebi/2025/orkla-india-limited-rhp-97836-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544595",
+      "raw_payload_path": "data/raw/bse/2025/544595.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "orkla-india-limited",
+      "raw_payload_path": "data/raw/bse/2025/orkla-india-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7413",
+      "source_identifier": "4267",
+      "raw_payload_path": "data/raw/bse/2025/4267.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7413",
+      "source_identifier": "4267",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7413",
+      "source_identifier": "4267",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7413",
+      "source_identifier": "4267",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/orkla-india-limited-rhp_97836.html",
+      "source_identifier": "orkla-india-limited-rhp-97836-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/orkla-india-limited-rhp_97836.html",
+      "source_identifier": "orkla-india-limited-rhp-97836-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/orkla-india-limited-rhp_97836.html",
+      "source_identifier": "orkla-india-limited-rhp-97836-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/orkla-india-limited-rhp_97836.html",
+      "source_identifier": "orkla-india-limited-rhp-97836-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/orkla-india-limited-rhp_97836.html",
+      "source_identifier": "orkla-india-limited-rhp-97836-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-10-23",
+    "pe_ratio": "90.1",
+    "roce": "6.1",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "roe": "100.05",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following discussion, including information with respect to our business plans and",
+      "drhp_value": "and financial performance, and because such measures are frequently used by securities analysts, investors and",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'Kotak Mahindra Capital Company Limited', 'KFin Technologies Limited', 'ICICI Securities Limited^ICICI Venture House', 'Appasaheb Marathe Marg', 'Prabhadevi', 'Mumbai – 400 025 Maharashtra', 'India', 'orkla.ipo@icicisecurities.com', 'Tanya Tiwari/ Ashik Joisar', 'Citigroup Global Markets India Private Limited^1202', '12th Floor', 'First International Financial Centre', 'G-Block C 54 & 55', 'Bandra Kurla Complex Bandra (East) Mumbai 400 098 Maharashtra', 'orklaindia.ipo@citi.com#J.P. Morgan India Private Limited^J.P. Morgan Tower', 'Off C.S.T Road Kalina', 'Santacruz (East) Mumbai 400 098 Maharashtra', 'orkla_india_ipo@jpmorgan.com#Kotak Mahindra Capital Company Limited^27 BKC', '1st Floor', 'Plot No. C – 27 “G” Block Bandra Kurla Complex Bandra (East) Mumbai 400 051 Maharashtra', 'orklaindia.ipo@kotak.com']",
+      "drhp_value": "['ICICI Securities Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'Kotak Mahindra Capital Company Limited', 'KFin Technologies Limited', 'ORKLA INDIA LIMITED', 'OUR PROMOTERS: ORKLA ASA, ORKLA ASIA HOLDING AS AND ORKLA ASIA PACIFIC PTE. LTD.']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "730.0",
+      "drhp_value": "414.0",
+      "note": "source=rhp page=425"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Orkla ASA', 'Orkla Asia Holding AS', 'Orkla']",
+      "drhp_value": "['ORKLA ASA', 'ORKLA ASIA HOLDING AS AND ORKLA ASIA PACIFIC PTE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following discussion, including information with respect to our business plans and",
+      "drhp_value": "and financial performance, and because such measures are frequently used by securities analysts, investors and",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'Kotak Mahindra Capital Company Limited', 'KFin Technologies Limited', 'ICICI Securities Limited^ICICI Venture House', 'Appasaheb Marathe Marg', 'Prabhadevi', 'Mumbai – 400 025 Maharashtra', 'India', 'orkla.ipo@icicisecurities.com', 'Tanya Tiwari/ Ashik Joisar', 'Citigroup Global Markets India Private Limited^1202', '12th Floor', 'First International Financial Centre', 'G-Block C 54 & 55', 'Bandra Kurla Complex Bandra (East) Mumbai 400 098 Maharashtra', 'orklaindia.ipo@citi.com#J.P. Morgan India Private Limited^J.P. Morgan Tower', 'Off C.S.T Road Kalina', 'Santacruz (East) Mumbai 400 098 Maharashtra', 'orkla_india_ipo@jpmorgan.com#Kotak Mahindra Capital Company Limited^27 BKC', '1st Floor', 'Plot No. C – 27 “G” Block Bandra Kurla Complex Bandra (East) Mumbai 400 051 Maharashtra', 'orklaindia.ipo@kotak.com']",
+      "drhp_value": "['ICICI Securities Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'Kotak Mahindra Capital Company Limited', 'KFin Technologies Limited', 'ORKLA INDIA LIMITED', 'OUR PROMOTERS: ORKLA ASA, ORKLA ASIA HOLDING AS AND ORKLA ASIA PACIFIC PTE. LTD.']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "730.0",
+      "drhp_value": "414.0",
+      "note": "source=rhp page=425"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Orkla ASA', 'Orkla Asia Holding AS', 'Orkla']",
+      "drhp_value": "['ORKLA ASA', 'ORKLA ASIA HOLDING AS AND ORKLA ASIA PACIFIC PTE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following discussion, including information with respect to our business plans and",
+      "drhp_value": "and financial performance, and because such measures are frequently used by securities analysts, investors and",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'Kotak Mahindra Capital Company Limited', 'KFin Technologies Limited', 'ICICI Securities Limited^ICICI Venture House', 'Appasaheb Marathe Marg', 'Prabhadevi', 'Mumbai – 400 025 Maharashtra', 'India', 'orkla.ipo@icicisecurities.com', 'Tanya Tiwari/ Ashik Joisar', 'Citigroup Global Markets India Private Limited^1202', '12th Floor', 'First International Financial Centre', 'G-Block C 54 & 55', 'Bandra Kurla Complex Bandra (East) Mumbai 400 098 Maharashtra', 'orklaindia.ipo@citi.com#J.P. Morgan India Private Limited^J.P. Morgan Tower', 'Off C.S.T Road Kalina', 'Santacruz (East) Mumbai 400 098 Maharashtra', 'orkla_india_ipo@jpmorgan.com#Kotak Mahindra Capital Company Limited^27 BKC', '1st Floor', 'Plot No. C – 27 “G” Block Bandra Kurla Complex Bandra (East) Mumbai 400 051 Maharashtra', 'orklaindia.ipo@kotak.com']",
+      "drhp_value": "['ICICI Securities Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'Kotak Mahindra Capital Company Limited', 'KFin Technologies Limited', 'ORKLA INDIA LIMITED', 'OUR PROMOTERS: ORKLA ASA, ORKLA ASIA HOLDING AS AND ORKLA ASIA PACIFIC PTE. LTD.']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "730.0",
+      "drhp_value": "414.0",
+      "note": "source=rhp page=425"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Orkla ASA', 'Orkla Asia Holding AS', 'Orkla']",
+      "drhp_value": "['ORKLA ASA', 'ORKLA ASIA HOLDING AS AND ORKLA ASIA PACIFIC PTE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following discussion, including information with respect to our business plans and",
+      "drhp_value": "and financial performance, and because such measures are frequently used by securities analysts, investors and",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'Kotak Mahindra Capital Company Limited', 'KFin Technologies Limited', 'ICICI Securities Limited^ICICI Venture House', 'Appasaheb Marathe Marg', 'Prabhadevi', 'Mumbai – 400 025 Maharashtra', 'India', 'orkla.ipo@icicisecurities.com', 'Tanya Tiwari/ Ashik Joisar', 'Citigroup Global Markets India Private Limited^1202', '12th Floor', 'First International Financial Centre', 'G-Block C 54 & 55', 'Bandra Kurla Complex Bandra (East) Mumbai 400 098 Maharashtra', 'orklaindia.ipo@citi.com#J.P. Morgan India Private Limited^J.P. Morgan Tower', 'Off C.S.T Road Kalina', 'Santacruz (East) Mumbai 400 098 Maharashtra', 'orkla_india_ipo@jpmorgan.com#Kotak Mahindra Capital Company Limited^27 BKC', '1st Floor', 'Plot No. C – 27 “G” Block Bandra Kurla Complex Bandra (East) Mumbai 400 051 Maharashtra', 'orklaindia.ipo@kotak.com']",
+      "drhp_value": "['ICICI Securities Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'Kotak Mahindra Capital Company Limited', 'KFin Technologies Limited', 'ORKLA INDIA LIMITED', 'OUR PROMOTERS: ORKLA ASA, ORKLA ASIA HOLDING AS AND ORKLA ASIA PACIFIC PTE. LTD.']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "730.0",
+      "drhp_value": "414.0",
+      "note": "source=rhp page=425"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Orkla ASA', 'Orkla Asia Holding AS', 'Orkla']",
+      "drhp_value": "['ORKLA ASA', 'ORKLA ASIA HOLDING AS AND ORKLA ASIA PACIFIC PTE']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "9a6af187d7c76f9a1ff80cfea7a9502ebbb87112051978b1056a544691e02da9",
+  "valid": true,
+  "validation_errors": []
+}

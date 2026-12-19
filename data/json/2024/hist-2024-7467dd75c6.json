@@ -1,0 +1,494 @@
+{
+  "ipo_id": "hist-2024-7467dd75c6",
+  "company_name": "CLINITECH LABORATORY LIMITED",
+  "slug": "clinitech-laboratory-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6659",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-07-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-07-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-07-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "refund_date": {
+    "value": "2024-07-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "credit_date": {
+    "value": "2024-07-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_date": {
+    "value": "2024-08-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 96.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 57800000.0,
+      "raw": "₹5.78 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table below:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations and affect our ability to continue to manage and expand our business. The loss of service of the Promoters",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2010,
+    "source": "rhp",
+    "source_page": 129,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and other details, please refer “History and Certain Other",
+    "source": "rhp",
+    "source_page": 44,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.ctllab.in",
+    "source": "rhp",
+    "source_page": 44,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Summary of Business",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 64392000.0,
+        "raw": "643.92"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 63634000.0,
+        "raw": "636.34"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 64570000.0,
+        "raw": "645.70"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "EBITDA",
+        "value": 10166000.0,
+        "raw": "101.66"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "EBITDA",
+        "value": 13669000.0,
+        "raw": "136.69"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "EBITDA",
+        "value": 11392000.0,
+        "raw": "113.92"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 3712000.0,
+        "raw": "37.12"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 6131000.0,
+        "raw": "61.31"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 5126000.0,
+        "raw": "51.26"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 35480000.0,
+        "raw": "354.80"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 23808000.0,
+        "raw": "238.08"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 18481000.0,
+        "raw": "184.81"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Inventure Merchant Banker Services Private LTD",
+      "Inventure Merchant Banker"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "INVENTURE MERCHANT BANKER SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 96.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 115.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 24.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 120.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Clinitech - RHP & GID_240720241413.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/346378/SME_IPO%20Open/ClinitechLaboratoryLimited_20240716164721.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0QMR01015",
+  "exchange_symbol": "544220",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6659",
+      "source_identifier": "3524",
+      "raw_payload_path": "data/raw/bse/2024/3524.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "clinitech-laboratory-limited",
+      "raw_payload_path": "data/raw/bse/2024/clinitech-laboratory-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/clinitech-laboratory-ipo/1783/",
+      "source_identifier": "ch-INE0QMR01015",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0QMR01015.json",
+      "fetched_at": "2026-12-17T10:57:13.821844+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Inventure Merchant Banker Services Private LTD",
+      "normalized_name": "Inventure Merchant Banker Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012003",
+      "website": "https://www.inventuremerchantbanker.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6659",
+      "source_identifier": "3524",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Inventure Merchant Banker",
+      "normalized_name": "Inventure Merchant Banker",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012003",
+      "website": "https://www.inventuremerchantbanker.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/clinitech-laboratory-ipo/1783/",
+      "source_identifier": "ch-INE0QMR01015",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "96.0",
+    "roe": "10.46",
+    "merchant_banker_sebi_reg": "INM000012003",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.inventuremerchantbanker.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "6.44",
+    "ebitda_in_cr": "1.02",
+    "pat_in_cr": "0.37",
+    "net_worth_in_cr": "3.55",
+    "pat_margin": "5.76"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=57800000.0 raw='₹5.78 Cr'",
+      "drhp_value": "amount=57830000.0 raw='₹5.783 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['set forth in the table below:']",
+      "drhp_value": "['pledged']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "operations and affect our ability to continue to manage and expand our business. The loss of service of the Promoters",
+      "drhp_value": "Following information is qualified in its entirety by, and should be read together with, the more detailed financial and",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "Summary of Business",
+      "drhp_value": "providing pathology",
+      "note": "source=rhp page=129"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "3c64f61c68fedf153ce5f0473bc7f4072cf00cf09b1766db12fa181bbe777ad5",
+  "valid": true,
+  "validation_errors": []
+}

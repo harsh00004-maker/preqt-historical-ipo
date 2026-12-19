@@ -1,0 +1,477 @@
+{
+  "ipo_id": "hist-2025-5395a51ab0",
+  "company_name": "GLOBAL OCEAN LOGISTICS INDIA LIMITED",
+  "slug": "global-ocean-logistics-india-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7506",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-12-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-12-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-12-22",
+    "source": "rhp",
+    "source_page": 244,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-12-23",
+    "source": "rhp",
+    "source_page": 244,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-12-23",
+    "source": "rhp",
+    "source_page": 244,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 74.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 78.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 38992000.0,
+      "raw": "₹3.8992 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 100000000.0,
+      "raw": "₹10.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 25,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "NIRAJ NANDKISHOR NARSARIA AND ANAND MEHTA"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "To obtain a complete understanding of our Company and its business, prospective investors should read this section in",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2004,
+    "source": "rhp",
+    "source_page": 165,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "& Corporate Office of our Company",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.ib.marwadichandaranagroup.com",
+    "source": "rhp",
+    "source_page": 65,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "wise revenue contribution",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 17387900000.0,
+        "raw": "1,738.79"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 8572700000.0,
+        "raw": "857.27"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 5939200000.0,
+        "raw": "593.92"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 190559100000.0,
+        "raw": "19,055.91"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 102202400000.0,
+        "raw": "10,220.24"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 189009500000.0,
+        "raw": "18,900.95"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 6815100000.0,
+        "raw": "681.51"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 2633500000.0,
+        "raw": "263.35"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 3825900000.0,
+        "raw": "382.59"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Total Borrowings",
+        "value": 1149600000.0,
+        "raw": "114.96"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Total Borrowings",
+        "value": 4032100000.0,
+        "raw": "403.21"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Total Borrowings",
+        "value": 5386100000.0,
+        "raw": "538.61"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Marwadi Chandarana Intermediaries Brokers Private"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Kfin Technologies Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": "SME Platform of BSE Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_price_final": {
+    "value": 78.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 79.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 1.29,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 79.29,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum to RHP_171220250946.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price_Band_Advertisment_161220251303.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1ITY01011",
+  "exchange_symbol": "4364",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7506",
+      "source_identifier": "4364",
+      "raw_payload_path": "data/raw/bse/2025/4364.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "global-ocean-logistics-india-limited",
+      "raw_payload_path": "data/raw/bse/2025/global-ocean-logistics-india-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Marwadi Chandarana Intermediaries Brokers Private",
+      "normalized_name": "Marwadi Chandarana Intermediaries Brokers Private",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013165",
+      "website": "https://www.ib.marwadichandaranagroup.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7506",
+      "source_identifier": "4364",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "3.0",
+    "roe": "20.71",
+    "roce": "42.48",
+    "merchant_banker_sebi_reg": "INM000013165",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.ib.marwadichandaranagroup.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "sale_type": "fresh_only",
+    "net_worth_in_cr": "1738.79",
+    "revenue_in_cr": "19055.91",
+    "pat_in_cr": "681.51",
+    "pat_margin": "3.58"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "74.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "78.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "To obtain a complete understanding of our Company and its business, prospective investors should read this section in",
+      "drhp_value": "will depend greatly on our ability to effectively implement our business and growth strategies.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Marwadi Chandarana Intermediaries Brokers Private']",
+      "drhp_value": "['Marwadi Chandarana Intermediaries Brokers Private Limited']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "b85c0e3658eeec8df7aea37c2d62362c594e90ccce9d714fe7a6f3ce84bfe93e",
+  "valid": true,
+  "validation_errors": []
+}

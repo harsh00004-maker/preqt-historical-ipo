@@ -1,0 +1,521 @@
+{
+  "ipo_id": "hist-2024-4cadd62e7d",
+  "company_name": "Garuda Construction and Engineering Limited",
+  "slug": "garuda-construction-and-engineering-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/oct-2024/garuda-construction-and-engineering-limited-rhp_87190.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-10-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-10-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-10-11",
+    "source": "rhp",
+    "source_page": 355,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2022-04-20",
+    "source": "rhp",
+    "source_page": 351,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2024-10-15",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 90.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 95.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 157,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1891000000.0,
+      "raw": "₹189.1 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": 362,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Pravinkumar Brijendra Kumar Agarwal",
+      "PKH"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "may be materially and adversely affected and it could damage our reputation, and limit our growth, business",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2009,
+    "source": "rhp",
+    "source_page": 238,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see \"History and Certain",
+    "source": "rhp",
+    "source_page": 86,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.corpwis.com",
+    "source": "rhp",
+    "source_page": 87,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information contained in this section is derived from the Company Commis",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 417904000.0,
+        "raw": "4,179.04"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 770208000.0,
+        "raw": "7,702.08"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 271685000.0,
+        "raw": "2,716.85"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 187822000.0,
+        "raw": "1,878.22"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 119902000.0,
+        "raw": "1,199.02"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Corpwis Advisors Private Limited",
+      "GARUDA CONSTRUCTION AND ENGINEERING LIMITED",
+      "OUR PROMOTERS : PRAVINKUMAR BRIJENDRA KUMAR AGARWAL",
+      "PKH VENTURES LIMITED",
+      "AND MAKINDIAN TOWNSHIP PRIVATE LIMITED"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 95.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 103.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 11.83,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 106.83,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2024/1727775469844.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_041020241932.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/FinancialExpress_Priceband_20241004150457.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum_PriceBand_AD_081020241313.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0JVO01026",
+  "exchange_symbol": "544271",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2024/garuda-construction-and-engineering-limited-rhp_87190.html",
+      "source_identifier": "garuda-construction-and-engineering-limited-rhp-87190-html",
+      "raw_payload_path": "data/raw/sebi/2024/garuda-construction-and-engineering-limited-rhp-87190-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6801",
+      "source_identifier": "3655",
+      "raw_payload_path": "data/raw/bse/2024/3655.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544271",
+      "raw_payload_path": "data/raw/bse/2024/544271.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "garuda-construction-and-engineering-limited",
+      "raw_payload_path": "data/raw/bse/2024/garuda-construction-and-engineering-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Corpwis Advisors Private Limited",
+      "normalized_name": "Corpwis Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2024/garuda-construction-and-engineering-limited-rhp_87190.html",
+      "source_identifier": "garuda-construction-and-engineering-limited-rhp-87190-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "GARUDA CONSTRUCTION AND ENGINEERING LIMITED",
+      "normalized_name": "GARUDA CONSTRUCTION AND ENGINEERING LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2024/garuda-construction-and-engineering-limited-rhp_87190.html",
+      "source_identifier": "garuda-construction-and-engineering-limited-rhp-87190-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "OUR PROMOTERS : PRAVINKUMAR BRIJENDRA KUMAR AGARWAL",
+      "normalized_name": "OUR PROMOTERS : PRAVINKUMAR BRIJENDRA KUMAR AGARWAL",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2024/garuda-construction-and-engineering-limited-rhp_87190.html",
+      "source_identifier": "garuda-construction-and-engineering-limited-rhp-87190-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "PKH VENTURES LIMITED",
+      "normalized_name": "PKH VENTURES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2024/garuda-construction-and-engineering-limited-rhp_87190.html",
+      "source_identifier": "garuda-construction-and-engineering-limited-rhp-87190-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "AND MAKINDIAN TOWNSHIP PRIVATE LIMITED",
+      "normalized_name": "AND MAKINDIAN TOWNSHIP PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2024/garuda-construction-and-engineering-limited-rhp_87190.html",
+      "source_identifier": "garuda-construction-and-engineering-limited-rhp-87190-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Corpwis Advisors Private Limited",
+      "normalized_name": "Corpwis Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6801",
+      "source_identifier": "3655",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-10-01",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "1.0",
+    "roe": "36.14",
+    "roce": "46.69",
+    "merchant_banker_sebi_reg": "INM000012962",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.corpwis.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "41.79",
+    "revenue_in_cr": "77.02",
+    "ebitda_in_cr": "27.17",
+    "pat_in_cr": "18.78",
+    "pat_margin": "24.39"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Corpwis Advisors Private Limited', 'GARUDA CONSTRUCTION AND ENGINEERING LIMITED', 'OUR PROMOTERS : PRAVINKUMAR BRIJENDRA KUMAR AGARWAL', 'PKH VENTURES LIMITED', 'AND MAKINDIAN TOWNSHIP PRIVATE LIMITED']",
+      "drhp_value": "['Corpwis Advisors Private Limited', 'GARUDA CONSTRUCTION AND ENGINEERING LIMITED', 'OUR PROMOTERS : PRAVINKUMAR BRIJENDRA KUMAR AGARWAL, PKH VENTURES LIMITED', 'AND MAKINDIAN TOWNSHIP PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=1891000000.0 raw='₹189.1 Cr'",
+      "drhp_value": "amount=21400000.0 raw='₹2.14 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Pravinkumar Brijendra Kumar Agarwal', 'PKH']",
+      "drhp_value": "['PKH Ventures Limited (formerly known as “P']",
+      "note": "source=rhp page=54"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "may be materially and adversely affected and it could damage our reputation, and limit our growth, business",
+      "drhp_value": "56 We receive our payments on periodical billing basis or based on milestone achievements according to the terms of our agreements with our clients which directly affects our cash flows. Our trade receivables constitute a significant portion of our total assets, being 77.74%, 77.14%, 43.65% and 27.17% for the period ended April 30, 2024 and for the Fiscals 2024, 2023 and 2022 respectively. We, therefore, face the risk associated with timely receipt of trade receivables. Any increase in the receivable cycles or defaults in receipt of payments from clients may strain our working capital limits. Our failure to maintain receivables cycle within acceptable limits could have an adverse impact on our cash flows, financial condition and business. 38. Our business is exposed to various implementation risks and other uncertainties which may adversely affect our business, results of operations and financial condition. Our order book sets forth our expected revenues from uncompleted portions of the construction contracts received. However, project delays, modifications in the scope or cancellations may occur from time to time due to either a client’s or our default, incidents of force majeure ",
+      "note": "source=rhp page=59"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information contained in this section is derived from the Company Commis",
+      "drhp_value": "construction industry",
+      "note": "source=rhp page=27"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "16d4227c2a1af2dfdef67cddabfa3fd334abdc805102de2bcd6a69cb6ae6a1e3",
+  "valid": true,
+  "validation_errors": []
+}

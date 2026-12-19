@@ -1,0 +1,516 @@
+{
+  "ipo_id": "hist-2025-202aef0378",
+  "company_name": "Indiqube Spaces Limited",
+  "slug": "indiqube-spaces-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/indiqube-spaces-limited-rhp_95623.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-07-23",
+    "source": "rhp",
+    "source_page": 474,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-07-25",
+    "source": "rhp",
+    "source_page": 474,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-07-28",
+    "source": "rhp",
+    "source_page": 474,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-07-29",
+    "source": "rhp",
+    "source_page": 474,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 225.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 237.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 6500000000.0,
+      "raw": "₹650.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 6500000000.0,
+      "raw": "₹650.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 500000000.0,
+      "raw": "₹50.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "RISHI DAS",
+      "MEGHNA AGARWAL",
+      "AND ANSHUMAN DAS"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2015,
+    "source": "rhp",
+    "source_page": 350,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company was shifted from the state of Uttar Pradesh to the",
+    "source": "rhp",
+    "source_page": 86,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.icicisecurities.com",
+    "source": "rhp",
+    "source_page": 87,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "enhancing the value of assets through strategic upgrades",
+    "source": "rhp",
+    "source_page": 44,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 60000000.0,
+        "raw": "6.00"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 736900000.0,
+        "raw": "73.69"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 90000000.0,
+        "raw": "9.00"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 60000000.0,
+        "raw": "6.00"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 1231400000.0,
+        "raw": "123.14"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 70000000.0,
+        "raw": "7.00"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 10000000.0,
+        "raw": "1.00"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 6200000.0,
+        "raw": "0.62"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 60000000.0,
+        "raw": "6.00"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI Securities Limited",
+      "JM Financial Limited",
+      "ICICI Securities Limited^ICICI Venture House",
+      "Appasaheb Marathe Marg",
+      "Prabhadevi",
+      "Mumbai 400 025 Maharashtra",
+      "India",
+      "indiqube.ipo@icicisecurities.com",
+      "Ashik Joisar/Rahul Sharma#JM Financial Limited^7th Floor",
+      "Cnergy",
+      "Appa Saheb Marathe Marg Prabhadevi",
+      "Mumbai 400 051 Maharashtra",
+      "indiqube.ipo@jmfl.com",
+      "Prachee Dhuri"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 89,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 237.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 218.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -19.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 217.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1753677505359.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Indiquibe_20250721165203.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE06ST01018",
+  "exchange_symbol": "544454",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/indiqube-spaces-limited-rhp_95623.html",
+      "source_identifier": "indiqube-spaces-limited-rhp-95623-html",
+      "raw_payload_path": "data/raw/sebi/2025/indiqube-spaces-limited-rhp-95623-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544454",
+      "raw_payload_path": "data/raw/bse/2025/544454.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "indiqube-spaces-limited",
+      "raw_payload_path": "data/raw/bse/2025/indiqube-spaces-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7190",
+      "source_identifier": "4044",
+      "raw_payload_path": "data/raw/bse/2025/4044.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7190",
+      "source_identifier": "4044",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7190",
+      "source_identifier": "4044",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/indiqube-spaces-limited-rhp_95623.html",
+      "source_identifier": "indiqube-spaces-limited-rhp-95623-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/indiqube-spaces-limited-rhp_95623.html",
+      "source_identifier": "indiqube-spaces-limited-rhp-95623-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-07-25",
+    "roce": "34.21",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "revenue_in_cr": "1.0",
+    "pat_in_cr": "0.62",
+    "net_worth_in_cr": "6.0",
+    "pat_margin": "62.0",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Bengaluru",
+    "roe": "10.33",
+    "pe_ratio": "66.12"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'JM Financial Limited', 'ICICI Securities Limited^ICICI Venture House', 'Appasaheb Marathe Marg', 'Prabhadevi', 'Mumbai 400 025 Maharashtra', 'India', 'indiqube.ipo@icicisecurities.com', 'Ashik Joisar/Rahul Sharma#JM Financial Limited^7th Floor', 'Cnergy', 'Appa Saheb Marathe Marg Prabhadevi', 'Mumbai 400 051 Maharashtra', 'indiqube.ipo@jmfl.com', 'Prachee Dhuri']",
+      "drhp_value": "['ICICI Securities Limited', 'JM Financial Limited', 'INDIQUBE SPACES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "237.0",
+      "drhp_value": "643.0",
+      "note": "source=rhp page=464"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+      "drhp_value": "54 25. Any decline in occupancy rates and inability to secure new tenants could adversely affect our business, results of operations, and financial condition. Our business operations and financial performance are significantly dependent on maintaining high occupancy rates across our centers. As of March 31, 2025, our occupancy rate was 85.12%. The table below sets forth our occupancy rates as of the dates indicated: Particulars As of March 31, 2025 As of March 31, 2024 As of March 31, 2023 Occupancy (%) 85.12 80.21 83.68 Note: Occupancy % is calculated as occupied area/seats divided by rentable area/seats. Any decline in occupancy rates can adversely affect our revenue and profitability. Our ability to maintain or improve occupancy rates is subject to various factors, including the demand for flexible workspace solutions, economic conditions, and competition. In the event of early cancellation or expiry of lease terms by our clients, we may face challenges in finding new tenants to occupy the vacated spaces. This could result in increased vacancy rates and reduced revenue from operations. Furthermore, our lease agreements with clients typically include a lock-in period, post which ",
+      "note": "source=rhp page=54"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "fbaed3f3105db333a1532c49a2c296ba8b5d4a191a3dd4d8e9e3df2fc309732d",
+  "valid": true,
+  "validation_errors": []
+}

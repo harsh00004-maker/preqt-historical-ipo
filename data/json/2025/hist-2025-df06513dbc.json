@@ -1,0 +1,441 @@
+{
+  "ipo_id": "hist-2025-df06513dbc",
+  "company_name": "Nanta Tech Limited",
+  "slug": "nanta-tech-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7516",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-12-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-12-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-12-29",
+    "source": "rhp",
+    "source_page": 301,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-12-30",
+    "source": "rhp",
+    "source_page": 301,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-12-30",
+    "source": "rhp",
+    "source_page": 301,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 209.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 220.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000.0,
+      "raw": "₹1.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 500000000.0,
+      "raw": "₹50.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 114,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 60.0,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "held in dematerialized form"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "This chapter should be read in conjunction with, and is qualified in its entirety by, the more detailed information about",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2023,
+    "source": "rhp",
+    "source_page": 38,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our company, please refer to the chapter titled “History",
+    "source": "rhp",
+    "source_page": 77,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.nantatech.com",
+    "source": "rhp",
+    "source_page": 77,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "supply",
+    "source": "rhp",
+    "source_page": 166,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 512356000.0,
+        "raw": "5,123.56"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 265962000.0,
+        "raw": "2,659.62"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 95572000.0,
+        "raw": "955.72"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "EBITDA",
+        "value": 64832000.0,
+        "raw": "648.32"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "EBITDA",
+        "value": 38986000.0,
+        "raw": "389.86"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "EBITDA",
+        "value": 9741000.0,
+        "raw": "97.41"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 47581000.0,
+        "raw": "475.81"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 25928000.0,
+        "raw": "259.28"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 1734000.0,
+        "raw": "17.34"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Smart Horizon Capital Advisors Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 220.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 234.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 25.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 245.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP&GID_221220251741.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_221220251741.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0YJA01011",
+  "exchange_symbol": "4372",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7516",
+      "source_identifier": "4372",
+      "raw_payload_path": "data/raw/bse/2025/4372.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "nanta-tech-limited",
+      "raw_payload_path": "data/raw/bse/2025/nanta-tech-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Smart Horizon Capital Advisors Private Limited",
+      "normalized_name": "Smart Horizon Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013183",
+      "website": "https://www.shcapl.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7516",
+      "source_identifier": "4372",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "7.88",
+    "roe": "12.03",
+    "roce": "20.54",
+    "merchant_banker_sebi_reg": "INM000013183",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.shcapl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "51.24",
+    "ebitda_in_cr": "6.48",
+    "pat_in_cr": "4.76",
+    "pat_margin": "9.29",
+    "sale_type": "fresh_only"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "220.0",
+      "drhp_value": "164.0",
+      "note": "source=rhp page=88"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "3a014d5ada00c45fd1664f71b0d6b56b5ee75983330d97c9b6de38d1c76ab05c",
+  "valid": true,
+  "validation_errors": []
+}

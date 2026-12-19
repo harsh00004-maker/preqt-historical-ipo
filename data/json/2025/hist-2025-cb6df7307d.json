@@ -1,0 +1,491 @@
+{
+  "ipo_id": "hist-2025-cb6df7307d",
+  "company_name": "ACE ALPHA TECH LIMITED",
+  "slug": "ace-alpha-tech-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7141",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-06-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-06-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-07-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "refund_date": {
+    "value": "2025-07-01",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-07-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_date": {
+    "value": "2025-07-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 65.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 69.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000.0,
+      "raw": "₹1.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 22,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "GAURAV SHARMA AND ARIKA SECURITIES PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategy, our revenue and profitability, planned projects and other matters discussed in the Red Herring Prospectus regarding",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2012,
+    "source": "rhp",
+    "source_page": 4,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Ace Alpha Tech Limited",
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.acealphatech.in",
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "catering to high-volume traders",
+    "source": "rhp",
+    "source_page": 21,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "lead_managers": {
+    "value": [
+      "Narnolia Financial Services Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SKYLINE FINANCIAL SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 69.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 81.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 16.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 85.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_250620251555.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum to RHP_250620251555.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_250620251156.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0S9X01011",
+  "exchange_symbol": "3995",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7141",
+      "source_identifier": "3995",
+      "raw_payload_path": "data/raw/bse/2025/3995.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "ace-alpha-tech-limited",
+      "raw_payload_path": "data/raw/bse/2025/ace-alpha-tech-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Narnolia Financial Services Limited",
+      "normalized_name": "Narnolia Financial Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010791",
+      "website": "https://www.narnolia.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7141",
+      "source_identifier": "3995",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "1.0",
+    "roe": "27.7",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000010791",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.narnolia.com",
+    "merchant_banker_headquarters": "Kolkata",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "65.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "69.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Narnolia Financial Services Limited']",
+      "drhp_value": "['NARNOLIA FINANCIAL SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "strategy, our revenue and profitability, planned projects and other matters discussed in the Red Herring Prospectus regarding",
+      "drhp_value": "31 all information relating to the educational qualifications and experiences of our Promoter and Director of this Red Herring Prospectus are complete, true and accurate. 20) Our success depends on our ability to develop and maintain successful relationships with merchants. Misconduct by our employees or failure of our internal processes could harm us by impairing our ability to attract and retain customers. Employee misconduct or the failure of our internal processes and procedures has the potential to negatively impact us by compromising our ability to attract and retain customers, exposing us to significant legal liability, and causing reputational harm. Our business is inherently susceptible to the risks associated with employee misconduct or the breakdown of internal processes and procedures. Examples of employee misconduct include the improper use or disclosure of confidential information, leading to potential legal battles and severe damage to our reputation or financial standing. Despite our efforts to monitor, detect, and prevent fraud or misappropriation by employees through various internal control measures, internal policies, and insurance coverage, these precautions ma",
+      "note": "source=rhp page=33"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "65.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "69.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Narnolia Financial Services Limited']",
+      "drhp_value": "['NARNOLIA FINANCIAL SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "strategy, our revenue and profitability, planned projects and other matters discussed in the Red Herring Prospectus regarding",
+      "drhp_value": "31 all information relating to the educational qualifications and experiences of our Promoter and Director of this Red Herring Prospectus are complete, true and accurate. 20) Our success depends on our ability to develop and maintain successful relationships with merchants. Misconduct by our employees or failure of our internal processes could harm us by impairing our ability to attract and retain customers. Employee misconduct or the failure of our internal processes and procedures has the potential to negatively impact us by compromising our ability to attract and retain customers, exposing us to significant legal liability, and causing reputational harm. Our business is inherently susceptible to the risks associated with employee misconduct or the breakdown of internal processes and procedures. Examples of employee misconduct include the improper use or disclosure of confidential information, leading to potential legal battles and severe damage to our reputation or financial standing. Despite our efforts to monitor, detect, and prevent fraud or misappropriation by employees through various internal control measures, internal policies, and insurance coverage, these precautions ma",
+      "note": "source=rhp page=33"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "65.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "69.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Narnolia Financial Services Limited']",
+      "drhp_value": "['NARNOLIA FINANCIAL SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "strategy, our revenue and profitability, planned projects and other matters discussed in the Red Herring Prospectus regarding",
+      "drhp_value": "31 all information relating to the educational qualifications and experiences of our Promoter and Director of this Red Herring Prospectus are complete, true and accurate. 20) Our success depends on our ability to develop and maintain successful relationships with merchants. Misconduct by our employees or failure of our internal processes could harm us by impairing our ability to attract and retain customers. Employee misconduct or the failure of our internal processes and procedures has the potential to negatively impact us by compromising our ability to attract and retain customers, exposing us to significant legal liability, and causing reputational harm. Our business is inherently susceptible to the risks associated with employee misconduct or the breakdown of internal processes and procedures. Examples of employee misconduct include the improper use or disclosure of confidential information, leading to potential legal battles and severe damage to our reputation or financial standing. Despite our efforts to monitor, detect, and prevent fraud or misappropriation by employees through various internal control measures, internal policies, and insurance coverage, these precautions ma",
+      "note": "source=rhp page=33"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "65.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "69.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Narnolia Financial Services Limited']",
+      "drhp_value": "['NARNOLIA FINANCIAL SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "strategy, our revenue and profitability, planned projects and other matters discussed in the Red Herring Prospectus regarding",
+      "drhp_value": "31 all information relating to the educational qualifications and experiences of our Promoter and Director of this Red Herring Prospectus are complete, true and accurate. 20) Our success depends on our ability to develop and maintain successful relationships with merchants. Misconduct by our employees or failure of our internal processes could harm us by impairing our ability to attract and retain customers. Employee misconduct or the failure of our internal processes and procedures has the potential to negatively impact us by compromising our ability to attract and retain customers, exposing us to significant legal liability, and causing reputational harm. Our business is inherently susceptible to the risks associated with employee misconduct or the breakdown of internal processes and procedures. Examples of employee misconduct include the improper use or disclosure of confidential information, leading to potential legal battles and severe damage to our reputation or financial standing. Despite our efforts to monitor, detect, and prevent fraud or misappropriation by employees through various internal control measures, internal policies, and insurance coverage, these precautions ma",
+      "note": "source=rhp page=33"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "686e15e8fa64a5a52904c4a309c8bd537fb28d38dea04fd93d0f2e226e497db1",
+  "valid": true,
+  "validation_errors": []
+}

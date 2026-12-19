@@ -1,0 +1,525 @@
+{
+  "ipo_id": "hist-2024-88799f3486",
+  "company_name": "Zinka Logistics Solutions Limited",
+  "slug": "zinka-logistics-solutions-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/zinka-logistics-solutions-limited-rhp_88393.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-11-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-11-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-11-19",
+    "source": "rhp",
+    "source_page": 413,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-11-20",
+    "source": "rhp",
+    "source_page": 413,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-11-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 259.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 273.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 54,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 5500000000.0,
+      "raw": "₹550.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 5500000000.0,
+      "raw": "₹550.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 422,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Rajesh Kumar Naidu Yabaji",
+      "Chanakya Hridaya",
+      "Ramasubramanian Balasubramaniam"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "arrangements, including with FASTag Partner Banks and Financial Partners, are subject to modification in",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2019,
+    "source": "rhp",
+    "source_page": 129,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Zinka Logistics Solutions Limited",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.axiscapital.co.in",
+    "source": "rhp",
+    "source_page": 85,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing technology-based logistics products",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Axis Capital Limited",
+      "Morgan Stanley India Company Private Limited",
+      "JM Financial Limited",
+      "IIFL Capital Services Limited",
+      "KFin Technologies Limited",
+      "Morgan Stanley India Company PrivateLimited",
+      "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 86,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 273.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 279.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -12.8,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 260.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2024/1731409759538.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/ZinkaLogisticsSolutionsLimitedRedHerringProspectus_20241111174603.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PriceBandAdZinka_20241111154100.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/ZinkaAddendum_20241111154100.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/ZinkaAddendum_20241111174603.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0UIZ01018",
+  "exchange_symbol": "544288",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/zinka-logistics-solutions-limited-rhp_88393.html",
+      "source_identifier": "zinka-logistics-solutions-limited-rhp-88393-html",
+      "raw_payload_path": "data/raw/sebi/2024/zinka-logistics-solutions-limited-rhp-88393-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6845",
+      "source_identifier": "3701",
+      "raw_payload_path": "data/raw/bse/2024/3701.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544288",
+      "raw_payload_path": "data/raw/bse/2024/544288.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "zinka-logistics-solutions-limited",
+      "raw_payload_path": "data/raw/bse/2024/zinka-logistics-solutions-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/zinka-logistics-solutions-limited-rhp_88393.html",
+      "source_identifier": "zinka-logistics-solutions-limited-rhp-88393-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/zinka-logistics-solutions-limited-rhp_88393.html",
+      "source_identifier": "zinka-logistics-solutions-limited-rhp-88393-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/zinka-logistics-solutions-limited-rhp_88393.html",
+      "source_identifier": "zinka-logistics-solutions-limited-rhp-88393-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/zinka-logistics-solutions-limited-rhp_88393.html",
+      "source_identifier": "zinka-logistics-solutions-limited-rhp-88393-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/zinka-logistics-solutions-limited-rhp_88393.html",
+      "source_identifier": "zinka-logistics-solutions-limited-rhp-88393-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6845",
+      "source_identifier": "3701",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company PrivateLimited",
+      "normalized_name": "Morgan Stanley India Company PrivateLimited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6845",
+      "source_identifier": "3701",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6845",
+      "source_identifier": "3701",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "normalized_name": "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6845",
+      "source_identifier": "3701",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-11-08",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "20.2",
+    "roe": "9.39",
+    "roce": "1.5",
+    "merchant_banker_sebi_reg": "INM000012029",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axiscapital.co.in",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'Morgan Stanley India Company Private Limited', 'JM Financial Limited', 'IIFL Capital Services Limited', 'KFin Technologies Limited', 'Morgan Stanley India Company PrivateLimited', 'IIFL Capital Services Limited (formerly known as IIFL Securities Limited)']",
+      "drhp_value": "['Axis Capital Limited', 'Morgan Stanley India Company Private Limited', 'JM Financial Limited', 'IIFL Capital Services Limited', 'KFin Technologies Limited', 'ZINKA LOGISTICS SOLUTIONS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2024', metric='Revenue', value=20230000000.0, raw='2023'), FinancialRow(period='Fiscal 2024', metric='PAT', value=20240000000.0, raw='2024'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=20230000000.0, raw='2023'), FinancialRow(period='Fiscal 165', metric='Revenue', value=20240000000.0, raw='2024'), FinancialRow(period='Fiscal 165', metric='PAT', value=20230000000.0, raw='2023'), FinancialRow(period='Fiscal 165', metric='Net Worth', value=20240000000.0, raw='2024')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2024', metric='Revenue', value=20230000000.0, raw='2023'), FinancialRow(period='Fiscal 2024', metric='PAT', value=20240000000.0, raw='2024'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=20230000000.0, raw='2023')]",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2024-11-22",
+      "drhp_value": "2024-11-21",
+      "note": "source=rhp page=413"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "arrangements, including with FASTag Partner Banks and Financial Partners, are subject to modification in",
+      "drhp_value": "48 Our business could also be impacted by the failure of telecommunications network operators to provide us with the requisite bandwidth which could interfere with the speed and availability of our platform. Further, any breakdown at the level of our service providers (including in relation to internet, cloud hosting, data processing, storage, mapping and navigation services) and our partners (i.e., OMC Partners, FASTag Partner Banks and Financial Partners) could impact our operations. Any error, interruption or disruption in the functioning of the Android enabled applications that we depend on, could lead to incorrect payments, delayed payments and overall delays in processing of orders, any of which may have an adverse impact on our business, results of operations and financial condition. While we have not faced any material instances of technology disruption in the three months ended June 30, 2024 and Fiscals 2024, 2023 and 2022, there can be no assurance that these instances will not occur in the future. In addition, in order to perform reliably, the fixed telecommunications networks and internet infrastructure of internet service providers in India, and in any other locations ",
+      "note": "source=rhp page=52"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "9df3ce679b9c13f5751c953eeb34b2a1e6c31f64918f4088378b24be1207c571",
+  "valid": true,
+  "validation_errors": []
+}

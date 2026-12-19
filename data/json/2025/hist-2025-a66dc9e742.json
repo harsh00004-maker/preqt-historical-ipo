@@ -1,0 +1,503 @@
+{
+  "ipo_id": "hist-2025-a66dc9e742",
+  "company_name": "RETAGGIO INDUSTRIES LIMITED",
+  "slug": "retaggio-industries-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7016",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-03-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-04-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-04-02",
+    "source": "rhp",
+    "source_page": 222,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-04-03",
+    "source": "rhp",
+    "source_page": 222,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-04-03",
+    "source": "rhp",
+    "source_page": 222,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-04-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 25.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 6000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 154950000.0,
+      "raw": "₹15.495 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 74,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table below:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "prospects, financial conditions and results of operations.",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2022,
+    "source": "rhp",
+    "source_page": 208,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Unit-204, Options Primo, Plot No.X-2, Next to Akruti Software Park, Andheri E,",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.retaggioindustries.com",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2024",
+        "metric": "Net Worth",
+        "value": 193877000.0,
+        "raw": "1,938.77"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 185763000.0,
+        "raw": "1,857.63"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 152694000.0,
+        "raw": "1,526.94"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 436000.0,
+        "raw": "4.36"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "Revenue",
+        "value": 90289000.0,
+        "raw": "902.89"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 232783000.0,
+        "raw": "2,327.83"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 230659000.0,
+        "raw": "2,306.59"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "PAT",
+        "value": 8113000.0,
+        "raw": "81.13"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 33411000.0,
+        "raw": "334.11"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 30899000.0,
+        "raw": "308.99"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": -64000.0,
+        "raw": "(0.64)"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "Total Borrowings",
+        "value": 113881000.0,
+        "raw": "1,138.81"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 114020000.0,
+        "raw": "1,140.20"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 108907000.0,
+        "raw": "1,089.07"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Gretex Corporate Services Pvt Ltd"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 25.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 25.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 0.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 25.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Rettagio_Prospectus & GID_260320251559.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0KWJ01014",
+  "exchange_symbol": "3873",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7016",
+      "source_identifier": "3873",
+      "raw_payload_path": "data/raw/bse/2025/3873.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "retaggio-industries-limited",
+      "raw_payload_path": "data/raw/bse/2025/retaggio-industries-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Gretex Corporate Services Pvt Ltd",
+      "normalized_name": "Gretex Corporate Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012177",
+      "website": "https://www.gretexcorporate.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7016",
+      "source_identifier": "3873",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "4.18",
+    "roce": "70.26",
+    "merchant_banker_sebi_reg": "INM000012177",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.gretexcorporate.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "18.58",
+    "revenue_in_cr": "23.28",
+    "pat_in_cr": "3.34",
+    "pat_margin": "14.35",
+    "sale_type": "fresh_only",
+    "pe_ratio": "25.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Gretex Corporate Services Pvt Ltd']",
+      "drhp_value": "['GRETEX CORPORATE SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2025-04-02",
+      "drhp_value": "2025-04-01",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-04-07",
+      "drhp_value": "2025-04-04",
+      "note": "source=rhp page=222"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Gretex Corporate Services Pvt Ltd']",
+      "drhp_value": "['GRETEX CORPORATE SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2025-04-02",
+      "drhp_value": "2025-04-01",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-04-07",
+      "drhp_value": "2025-04-04",
+      "note": "source=rhp page=222"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "fddd8b90cd99fe7e94511a06fe44a41da2bffc7cb16725db76917c6b8f9f4944",
+  "valid": true,
+  "validation_errors": []
+}

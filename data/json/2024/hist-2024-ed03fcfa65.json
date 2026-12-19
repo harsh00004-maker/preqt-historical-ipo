@@ -1,0 +1,616 @@
+{
+  "ipo_id": "hist-2024-ed03fcfa65",
+  "company_name": "Suraksha Diagnostic Limited",
+  "slug": "suraksha-diagnostic-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/suraksha-diagnostic-limited-rhp_88772.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-11-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-12-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2024-12-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 420.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 441.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 34,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 5923700000.0,
+      "raw": "₹592.37 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "also Directors of the Company"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, including information with respect to our plans and strategies,",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2005,
+    "source": "rhp",
+    "source_page": 305,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "address of our Company, see ‘History and",
+    "source": "rhp",
+    "source_page": 88,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.icicisecurities.com",
+    "source": "rhp",
+    "source_page": 91,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "same line of business or have the same product portfolio as our Company",
+    "source": "rhp",
+    "source_page": 242,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 19224400000.0,
+        "raw": "1,922.44"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 2430100000.0,
+        "raw": "243.01"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 237010000000.0,
+        "raw": "23,701"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 17115800000.0,
+        "raw": "1,711.58"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 2376700000.0,
+        "raw": "237.67"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 258340000000.0,
+        "raw": "25,834"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 13178100000.0,
+        "raw": "1,317.81"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 3188500000.0,
+        "raw": "318.85"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 413090000000.0,
+        "raw": "41,309"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI SECURITIES LIMITED",
+      "NUVAMA WEALTH MANAGEMENT LIMITED",
+      "SBI CAPITAL MARKETS LIMITED",
+      "KFIN TECHNOLOGIES LIMITED",
+      "SURAKSHA DIAGNOSTIC LIMITED",
+      "Our Company was incorporated as ‘Suraksha Diagnostic Private Limited’ as a private limited",
+      "ICICI Securities Limited",
+      "Nuvama Wealth Management Limited",
+      "SBI Capital Markets Limited",
+      "Name: KFin Technologies Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 93,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 441.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 437.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -23.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 417.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2024/1732605381552.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Suraksha Diagnostic Limited - RHP & GID_271120241843.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PriceBandAd_20241127141248.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE877V01027",
+  "exchange_symbol": "544293",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/suraksha-diagnostic-limited-rhp_88772.html",
+      "source_identifier": "suraksha-diagnostic-limited-rhp-88772-html",
+      "raw_payload_path": "data/raw/sebi/2024/suraksha-diagnostic-limited-rhp-88772-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6857",
+      "source_identifier": "3713",
+      "raw_payload_path": "data/raw/bse/2024/3713.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544293",
+      "raw_payload_path": "data/raw/bse/2024/544293.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "suraksha-diagnostic-limited",
+      "raw_payload_path": "data/raw/bse/2024/suraksha-diagnostic-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ICICI SECURITIES LIMITED",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/suraksha-diagnostic-limited-rhp_88772.html",
+      "source_identifier": "suraksha-diagnostic-limited-rhp-88772-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "NUVAMA WEALTH MANAGEMENT LIMITED",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/suraksha-diagnostic-limited-rhp_88772.html",
+      "source_identifier": "suraksha-diagnostic-limited-rhp-88772-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI CAPITAL MARKETS LIMITED",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/suraksha-diagnostic-limited-rhp_88772.html",
+      "source_identifier": "suraksha-diagnostic-limited-rhp-88772-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFIN TECHNOLOGIES LIMITED",
+      "normalized_name": "KFIN TECHNOLOGIES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/suraksha-diagnostic-limited-rhp_88772.html",
+      "source_identifier": "suraksha-diagnostic-limited-rhp-88772-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "SURAKSHA DIAGNOSTIC LIMITED",
+      "normalized_name": "SURAKSHA DIAGNOSTIC LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/suraksha-diagnostic-limited-rhp_88772.html",
+      "source_identifier": "suraksha-diagnostic-limited-rhp-88772-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Our Company was incorporated as ‘Suraksha Diagnostic Private Limited’ as a private limited",
+      "normalized_name": "Our Company was incorporated as ‘Suraksha Diagnostic Private Limited’ as a private limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/suraksha-diagnostic-limited-rhp_88772.html",
+      "source_identifier": "suraksha-diagnostic-limited-rhp-88772-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/suraksha-diagnostic-limited-rhp_88772.html",
+      "source_identifier": "suraksha-diagnostic-limited-rhp-88772-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/suraksha-diagnostic-limited-rhp_88772.html",
+      "source_identifier": "suraksha-diagnostic-limited-rhp-88772-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/suraksha-diagnostic-limited-rhp_88772.html",
+      "source_identifier": "suraksha-diagnostic-limited-rhp-88772-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Name: KFin Technologies Limited",
+      "normalized_name": "Name: KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2024/suraksha-diagnostic-limited-rhp_88772.html",
+      "source_identifier": "suraksha-diagnostic-limited-rhp-88772-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6857",
+      "source_identifier": "3713",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6857",
+      "source_identifier": "3713",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6857",
+      "source_identifier": "3713",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-11-25",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "89.61",
+    "roce": "6.0",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "1922.44",
+    "pat_in_cr": "243.01",
+    "net_worth_in_cr": "23701.0",
+    "pat_margin": "12.64",
+    "roe": "1.03"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "441.0",
+      "drhp_value": "679.0",
+      "note": "source=rhp page=401"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=5923700000.0 raw='₹592.37 Cr'",
+      "drhp_value": "amount=10000000.0 raw='₹1.0 Cr'",
+      "note": "source=rhp page=22"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2024', metric='Revenue', value=19224400000.0, raw='1,922.44'), FinancialRow(period='Fiscal 2024', metric='PAT', value=2430100000.0, raw='243.01'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=237010000000.0, raw='23,701'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=17115800000.0, raw='1,711.58'), FinancialRow(period='Fiscal 2023', metric='PAT', value=2376700000.0, raw='237.67'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=258340000000.0, raw='25,834'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=13178100000.0, raw='1,317.81'), FinancialRow(period='Fiscal 2022', metric='PAT', value=3188500000.0, raw='318.85'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=413090000000.0, raw='41,309')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2024', metric='Revenue', value=22226000000.0, raw='2,222.60'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=19368700000.0, raw='1,936.87'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=22576800000.0, raw='2,257.68'), FinancialRow(period='Fiscal 2024', metric='PAT', value=2312700000.0, raw='231.27'), FinancialRow(period='Fiscal 2023', metric='PAT', value=606500000.0, raw='60.65'), FinancialRow(period='Fiscal 2022', metric='PAT', value=2082400000.0, raw='208.24'), FinancialRow(period='Fiscal 2024', metric='EBITDA', value=7361800000.0, raw='736.18'), FinancialRow(period='Fiscal 2023', metric='EBITDA', value=4747900000.0, raw='474.79'), FinancialRow(period='Fiscal 2022', metric='EBITDA', value=6525300000.0, raw='652.53')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "a6a5796ffbd6ee14abad416fbe29d5c6c740b0ea1b8013161dc0b048097fbfa6",
+  "valid": true,
+  "validation_errors": []
+}

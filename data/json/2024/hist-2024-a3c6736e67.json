@@ -1,0 +1,428 @@
+{
+  "ipo_id": "hist-2024-a3c6736e67",
+  "company_name": "SHIVAM CHEMICALS LTD",
+  "slug": "shivam-chemicals-ltd",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6542",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-04-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-04-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-04-26",
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-04-29",
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-04-29",
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-04-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 44.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 3000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 201800000.0,
+      "raw": "₹20.18 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 26,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "below:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations and financial conditions may be adversely affected.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": ", please refer the chapter",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.shivamchem.com",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "animal feed industry",
+    "source": "rhp",
+    "source_page": 20,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2023",
+        "metric": "Net Worth",
+        "value": 139964000.0,
+        "raw": "1,399.64"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 132885000.0,
+        "raw": "1,328.85"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 97141000.0,
+        "raw": "971.41"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 52771000.0,
+        "raw": "527.71"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "ARYAMAN FINANCIAL SERVICES LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "ARYAMAN FINANCIAL SERVICES LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": "SME Platform of BSE Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_price_final": {
+    "value": 44.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 48.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 3.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 47.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Shivam Chemicals Limited_220420241513.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0SGR01013",
+  "exchange_symbol": "544165",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6542",
+      "source_identifier": "3407",
+      "raw_payload_path": "data/raw/bse/2024/3407.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "shivam-chemicals-limited",
+      "raw_payload_path": "data/raw/bse/2024/shivam-chemicals-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ARYAMAN FINANCIAL SERVICES LIMITED",
+      "normalized_name": "ARYAMAN FINANCIAL SERVICES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011344",
+      "website": "https://www.afsl.co.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6542",
+      "source_identifier": "3407",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "44.0",
+    "roe": "5.06",
+    "roce": "6.74",
+    "merchant_banker_sebi_reg": "INM000011344",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.afsl.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "13.29"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=201800000.0 raw='₹20.18 Cr'",
+      "drhp_value": "amount=201828000.0 raw='₹20.1828 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['below:']",
+      "drhp_value": "['or were associated as a promoters', 'director or person in control', 'are debarred or prohibited']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ARYAMAN FINANCIAL SERVICES LIMITED']",
+      "drhp_value": "['ARYAMAN FINANCIAL SERVICES LIMITED', 'SHIVAM CHEMICALS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2024-04-25",
+      "drhp_value": "2024-04-23",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "operations and financial conditions may be adversely affected.",
+      "drhp_value": "26 sufficient quantities, there may be an adverse effect on our business, cash flows and results of operations. Our business requires significant working capital, including in connection with trading activity as well as in manufacturing activity which is carried out by our subsidiary company. The actual amount of our future working capital requirements may differ from estimates as a result of, among other factors, unanticipated expenses, fluctuations in traded item prices, economic conditions, changes in the terms of our financing arrangements, changes in the credit terms of customers and suppliers, inventory fluctuations, additional market developments and new opportunities in the animal feed business. We also avail suppliers‘ credit from lender For the financial years 2023, 2022 and 2021, the working capital cycle of our Company was 20 days, 12 days and 20 days respectively, based on standalone financials of Shivam chemicals Ltd & our working capital requirement in our subsidiary company is projected based taken on management judgment. Our sources of additional financing, required to meet our working capital needs, may include the incurrence of debt, the issue of equity or debt s",
+      "note": "source=rhp page=29"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "938b2f4bb403f4a3ca65fd3a82c9ea999f4075ea5483a1120a6a00534ea2c337",
+  "valid": true,
+  "validation_errors": []
+}

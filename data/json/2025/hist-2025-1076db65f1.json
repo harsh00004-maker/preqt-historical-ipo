@@ -1,0 +1,446 @@
+{
+  "ipo_id": "hist-2025-1076db65f1",
+  "company_name": "GLOBTIER INFOTECH LIMITED",
+  "slug": "globtier-infotech-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7254",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-08-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-08-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-08-29",
+    "source": "sebi",
+    "source_page": 293,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-09-01",
+    "source": "sebi",
+    "source_page": 293,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-09-01",
+    "source": "sebi",
+    "source_page": 293,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 72.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 274406000.0,
+      "raw": "₹27.4406 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 27440600000.0,
+      "raw": "₹2744.06 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 36100000.0,
+      "raw": "₹3.61 Cr"
+    },
+    "source": "sebi",
+    "source_page": 297,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "not interested as a member of a firm or company",
+      "and no sum has been paid or agreed to be"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "– Business Operations – Employees\" on page 137.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2023,
+    "source": "sebi",
+    "source_page": 173,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our company is situated at B-67, 3rd Floor, Sector 67, Gautam Buddha",
+    "source": "sebi",
+    "source_page": 79,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.globtierinfotech.com",
+    "source": "sebi",
+    "source_page": 79,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "same industry and may have similar offerings or end use applications",
+    "source": "sebi",
+    "source_page": 123,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 202850000.0,
+        "raw": "2028.50"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 145589000.0,
+        "raw": "1455.89"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 108230000.0,
+        "raw": "1082.30"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 943896000.0,
+        "raw": "9438.96"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 881759000.0,
+        "raw": "8817.59"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 862449000.0,
+        "raw": "8624.49"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 54963000.0,
+        "raw": "549.63"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 37359000.0,
+        "raw": "373.59"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 33502000.0,
+        "raw": "335.02"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Total Borrowings",
+        "value": 122101000.0,
+        "raw": "1221.01"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 126015000.0,
+        "raw": "1260.15"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 80572000.0,
+        "raw": "805.72"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "SHANNON ADVISORS PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SKYLINE FINANCIAL SERVICES PRIVATE LIMITED",
+    "source": "sebi",
+    "source_page": 81,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 72.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 57.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -17.28,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 54.72,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum to Prospectus_220820251450.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE12P601017",
+  "exchange_symbol": "4109",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7254",
+      "source_identifier": "4109",
+      "raw_payload_path": "data/raw/bse/2025/4109.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "globtier-infotech-limited",
+      "raw_payload_path": "data/raw/bse/2025/globtier-infotech-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SHANNON ADVISORS PRIVATE LIMITED",
+      "normalized_name": "SHANNON ADVISORS PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013174",
+      "website": "https://www.shannon.co.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7254",
+      "source_identifier": "4109",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "30.86",
+    "roe": "31.69",
+    "roce": "47.68",
+    "merchant_banker_sebi_reg": "INM000013174",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.shannon.co.in",
+    "merchant_banker_headquarters": "Noida",
+    "sale_type": "fresh_and_ofs",
+    "net_worth_in_cr": "20.29",
+    "revenue_in_cr": "94.39",
+    "pat_in_cr": "5.5",
+    "pat_margin": "5.82"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "552b2122b6eea67309ab21a748b40c0e6c9d2c12cf51c6a112123384a72a155e",
+  "valid": true,
+  "validation_errors": []
+}

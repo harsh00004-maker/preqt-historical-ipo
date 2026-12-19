@@ -1,0 +1,529 @@
+{
+  "ipo_id": "hist-2025-dc345398a4",
+  "company_name": "ASSTON PHARMACEUTICALS LIMITED",
+  "slug": "asston-pharmaceuticals-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7161",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-07-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-07-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-07-14",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-07-15",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-07-15",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-16",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 115.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 123.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000.0,
+      "raw": "₹1.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 119,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table below:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "33 | P a g e Our business is working capital intensive as we require significant capital to operate and expand our Manufacturing Facilities. Our historical working capital expenditure has been and is expected to be primarily used towards the working capital requirements. Historically, we have funded our working capital expenditure requirements through a combination of equity or internal accruals and loans. The actual amount and timing of our future working capital requirements may differ from estimates as a result of, among other factors, unforeseen delays or cost overruns, unanticipated expenses, regulatory changes, delay in obtaining regulatory approvals, economic conditions, engineering design changes, weather related delays, technological changes and additional market developments and new opportunities in the automotive components industry. Our sources of additional financing required to meet our working capital expenditure plans may include the incurrence of debt or the issue of equity or debt securities or a combination of both. If we decide to raise additional funds through the incurrence of debt, our interest and debt repayment obligations will increase, and could have a si",
+    "source": "rhp",
+    "source_page": 36,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2019,
+    "source": "rhp",
+    "source_page": 154,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "4th Floor, Office No A-431, Balaji Bhavan, Plot No 42A Sector-11, CBD Belapur, Navi Mumbai, Thane — 400 614, Maharashtra, India.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.asstonpharmaceuticals.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "manufacturing pharmaceutical products",
+    "source": "rhp",
+    "source_page": 42,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2024-25",
+        "metric": "Revenue",
+        "value": 250392000.0,
+        "raw": "2,503.92"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "Revenue",
+        "value": 155862000.0,
+        "raw": "1,558.62"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Revenue",
+        "value": 65380000.0,
+        "raw": "653.80"
+      },
+      {
+        "period": "FY 2024-25",
+        "metric": "EBITDA",
+        "value": 61593000.0,
+        "raw": "615.93"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "EBITDA",
+        "value": 25458000.0,
+        "raw": "254.58"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "EBITDA",
+        "value": 15166000.0,
+        "raw": "151.66"
+      },
+      {
+        "period": "FY 2024-25",
+        "metric": "PAT",
+        "value": 43251000.0,
+        "raw": "432.51"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "PAT",
+        "value": 13603000.0,
+        "raw": "136.03"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "PAT",
+        "value": 10566000.0,
+        "raw": "105.66"
+      },
+      {
+        "period": "FY 2024-25",
+        "metric": "Net Worth",
+        "value": 107176000.0,
+        "raw": "1,071.76"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "Net Worth",
+        "value": 63925000.0,
+        "raw": "639.25"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Net Worth",
+        "value": 19859000.0,
+        "raw": "198.59"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Sobhagya Capital Options Ltd"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MAASHITLA SECURITIES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 123.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 119.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 1.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 124.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_070720251939.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisement_070720251939.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0SJX01015",
+  "exchange_symbol": "4015",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7161",
+      "source_identifier": "4015",
+      "raw_payload_path": "data/raw/bse/2025/4015.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "asston-pharmaceuticals-limited",
+      "raw_payload_path": "data/raw/bse/2025/asston-pharmaceuticals-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Sobhagya Capital Options Ltd",
+      "normalized_name": "Sobhagya Capital Options Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008571",
+      "website": "https://www.sobhagyacapital.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7161",
+      "source_identifier": "4015",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "merchant_banker_sebi_reg": "INM000008571",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.sobhagyacapital.com",
+    "roe": "10.98",
+    "roce": "50.0",
+    "merchant_banker_headquarters": "Noida",
+    "revenue_in_cr": "25.04",
+    "ebitda_in_cr": "6.16",
+    "pat_in_cr": "4.33",
+    "net_worth_in_cr": "10.72",
+    "pat_margin": "17.27",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "1.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "115.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "123.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Sobhagya Capital Options Ltd']",
+      "drhp_value": "['SOBHAGYA CAPITAL OPTIONS PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "123.0",
+      "drhp_value": "363.0",
+      "note": "source=rhp page=87"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "4th Floor, Office No A-431, Balaji Bhavan, Plot No 42A Sector-11, CBD Belapur, Navi Mumbai, Thane — 400 614, Maharashtra, India.",
+      "drhp_value": "4th Floor, Office No A-431 Balaji Bhavan, Plot No 42A Sector-11 CBD",
+      "note": "source=rhp page=73"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.asstonpharmaceuticals.com",
+      "drhp_value": "https://www.asstonpharmaceuticals.com",
+      "note": "source=rhp page=73"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "115.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "123.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Sobhagya Capital Options Ltd']",
+      "drhp_value": "['SOBHAGYA CAPITAL OPTIONS PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "123.0",
+      "drhp_value": "363.0",
+      "note": "source=rhp page=87"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "4th Floor, Office No A-431, Balaji Bhavan, Plot No 42A Sector-11, CBD Belapur, Navi Mumbai, Thane — 400 614, Maharashtra, India.",
+      "drhp_value": "4th Floor, Office No A-431 Balaji Bhavan, Plot No 42A Sector-11 CBD",
+      "note": "source=rhp page=73"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.asstonpharmaceuticals.com",
+      "drhp_value": "https://www.asstonpharmaceuticals.com",
+      "note": "source=rhp page=73"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "598a2954ce52ab1c1fdfa15f3f25584e9354fa011936334748dc66c196d5e134",
+  "valid": true,
+  "validation_errors": []
+}

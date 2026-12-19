@@ -1,0 +1,549 @@
+{
+  "ipo_id": "hist-2025-947f8f97a3",
+  "company_name": "Smartworks Coworking Spaces Limited",
+  "slug": "smartworks-coworking-spaces-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/smartworks-coworking-spaces-limited-rhp_95069.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-07-10",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-07-14",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-06-15",
+    "source": "rhp",
+    "source_page": 481,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2025-07-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 387.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 407.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4450000000.0,
+      "raw": "₹445.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 4450000000.0,
+      "raw": "₹445.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Neetish Sarda",
+      "Harsh Binani",
+      "Saumya Binani"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, especially information with respect to our plans and strategies,",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2024,
+    "source": "rhp",
+    "source_page": 300,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company,",
+    "source": "rhp",
+    "source_page": 121,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.jmfl.com",
+    "source": "rhp",
+    "source_page": 122,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information contained in this section is derived from the industry repor",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 137405600000.0,
+        "raw": "13,740.56"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "BOB Capital Markets Limited",
+      "Kotak Mahindra Capital Company Limited",
+      "SMARTWORKS COWORKING SPACES LIMITED",
+      "INM000010361 BOB Capital Markets Limited",
+      "JM Financial Limited^7th Floor",
+      "Cnergy",
+      "Appasaheb Marathe Marg Prabhadevi",
+      "Mumbai – 400 025 Maharashtra",
+      "India",
+      "smartworks.ipo@jmfl.com",
+      "Prachee Dhuri#BOB Capital Markets Limited^1704",
+      "B Wing",
+      "17th Floor",
+      "Parinee Crescenzo",
+      "Plot No. C – 38/39",
+      "G Block",
+      "Bandra Kurla Complex Bandra (East)",
+      "Mumbai - 400 051 Maharashtra",
+      "smartworks.ipo@bobcaps.in",
+      "Nivedika Chavan#IIFL Capital Services Limited^24th Floor",
+      "One Lodha Place",
+      "Senapati Bapat Marg Lower Parel (West)",
+      "Mumbai 400 013 Maharashtra",
+      "smartworks.ipo@iiflcap.com",
+      "Pawan Jain / Yogesh Malpani#Kotak Mahindra Capital Company Limited^1st Floor",
+      "27 BKC",
+      "Plot No. 27",
+      "smartworks.ipo@kotak.com",
+      "Ganesh Rane"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 407.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 436.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 38.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 445.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1751870279793.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBandAdSmartworksCoworkingSpacesLimited_20250707183348.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0NAZ01010",
+  "exchange_symbol": "544447",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/smartworks-coworking-spaces-limited-rhp_95069.html",
+      "source_identifier": "smartworks-coworking-spaces-limited-rhp-95069-html",
+      "raw_payload_path": "data/raw/sebi/2025/smartworks-coworking-spaces-limited-rhp-95069-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544447",
+      "raw_payload_path": "data/raw/bse/2025/544447.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "smartworks-coworking-spaces-limited",
+      "raw_payload_path": "data/raw/bse/2025/smartworks-coworking-spaces-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7163",
+      "source_identifier": "4017",
+      "raw_payload_path": "data/raw/bse/2025/4017.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7163",
+      "source_identifier": "4017",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BOB Capital Markets Limited",
+      "normalized_name": "BOB Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000009926",
+      "website": "https://www.bobcaps.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7163",
+      "source_identifier": "4017",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7163",
+      "source_identifier": "4017",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7163",
+      "source_identifier": "4017",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/smartworks-coworking-spaces-limited-rhp_95069.html",
+      "source_identifier": "smartworks-coworking-spaces-limited-rhp-95069-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BOB Capital Markets Limited",
+      "normalized_name": "BOB Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000009926",
+      "website": "https://www.bobcaps.in",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/smartworks-coworking-spaces-limited-rhp_95069.html",
+      "source_identifier": "smartworks-coworking-spaces-limited-rhp-95069-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/smartworks-coworking-spaces-limited-rhp_95069.html",
+      "source_identifier": "smartworks-coworking-spaces-limited-rhp-95069-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SMARTWORKS COWORKING SPACES LIMITED",
+      "normalized_name": "SMARTWORKS COWORKING SPACES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/smartworks-coworking-spaces-limited-rhp_95069.html",
+      "source_identifier": "smartworks-coworking-spaces-limited-rhp-95069-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "INM000010361 BOB Capital Markets Limited",
+      "normalized_name": "INM000010361 BOB Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/smartworks-coworking-spaces-limited-rhp_95069.html",
+      "source_identifier": "smartworks-coworking-spaces-limited-rhp-95069-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-07-07",
+    "pe_ratio": "63.18",
+    "roce": "42.3",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "revenue_in_cr": "13740.56",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['Neetish Sarda', 'Harsh Binani', 'Saumya Binani']",
+      "drhp_value": "['not involved in any other ventures']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'BOB Capital Markets Limited', 'Kotak Mahindra Capital Company Limited', 'SMARTWORKS COWORKING SPACES LIMITED', 'INM000010361 BOB Capital Markets Limited', 'JM Financial Limited^7th Floor', 'Cnergy', 'Appasaheb Marathe Marg Prabhadevi', 'Mumbai – 400 025 Maharashtra', 'India', 'smartworks.ipo@jmfl.com', 'Prachee Dhuri#BOB Capital Markets Limited^1704', 'B Wing', '17th Floor', 'Parinee Crescenzo', 'Plot No. C – 38/39', 'G Block', 'Bandra Kurla Complex Bandra (East)', 'Mumbai - 400 051 Maharashtra', 'smartworks.ipo@bobcaps.in', 'Nivedika Chavan#IIFL Capital Services Limited^24th Floor', 'One Lodha Place', 'Senapati Bapat Marg Lower Parel (West)', 'Mumbai 400 013 Maharashtra', 'smartworks.ipo@iiflcap.com', 'Pawan Jain / Yogesh Malpani#Kotak Mahindra Capital Company Limited^1st Floor', '27 BKC', 'Plot No. 27', 'smartworks.ipo@kotak.com', 'Ganesh Rane']",
+      "drhp_value": "['JM Financial Limited', 'BOB Capital Markets Limited', 'Kotak Mahindra Capital Company Limited', 'SMARTWORKS COWORKING SPACES LIMITED', 'INM000010361 BOB Capital Markets Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, especially information with respect to our plans and strategies,",
+      "drhp_value": "42 development in the relevant neighbourhood or decline in economic conditions and availability of better suited alternate locations, may make a location less attractive. Any decrease in demand for workspaces in the locations where we operate could result in reduced lease rental rates and decline in Occupancy of such Centres, which in turn will lead to decrease in our revenue, adversely affecting our business, cash flow, results of operations and financial condition. 2. Our business is focused on Clients who typically require over 300 Seats across multiple Centres and cities. We may not have equal negotiating power with such Clients and it may be difficult for us to find suitable replacements upon termination of agreements with such Clients, which could adversely affect our business, cash flows, results of operation and financial performance. We typically focus on mid-to large Enterprise Clients whose workspace needs exceed 300 Seats, often across multiple Centres and cities, across India and 63.44%, 59.98% and 55.85% of our Rental Revenues for the Fiscals 2025, 2024 and 2023, respectively was generated from Clients with over 300 Seats. Such Clients, given the nature of their requi",
+      "note": "source=rhp page=45"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information contained in this section is derived from the industry repor",
+      "drhp_value": "serving large Enterprises that have large teams",
+      "note": "source=rhp page=257"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2025', metric='Revenue', value=137405600000.0, raw='13,740.56')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2025', metric='Net Worth', value=10751300000.0, raw='1,075.13'), FinancialRow(period='March 31, 2024', metric='Net Worth', value=5000700000.0, raw='500.07'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=3146600000.0, raw='314.66'), FinancialRow(period='March 31, 2025', metric='Revenue', value=137405600000.0, raw='13,740.56'), FinancialRow(period='March 31, 2024', metric='Revenue', value=103936400000.0, raw='10,393.64'), FinancialRow(period='March 31, 2023', metric='Revenue', value=71139200000.0, raw='7,113.92'), FinancialRow(period='March 31, 2025', metric='Total Borrowings', value=39777000000.0, raw='3,977.70'), FinancialRow(period='March 31, 2024', metric='Total Borrowings', value=42735000000.0, raw='4,273.50'), FinancialRow(period='March 31, 2023', metric='Total Borrowings', value=51538900000.0, raw='5,153.89')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "f2c07e52cf67908525058e732c47d167431bfc09e1d85834364f2d54dbea5476",
+  "valid": true,
+  "validation_errors": []
+}

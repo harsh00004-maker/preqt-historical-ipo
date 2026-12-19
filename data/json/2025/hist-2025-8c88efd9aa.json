@@ -1,0 +1,430 @@
+{
+  "ipo_id": "hist-2025-8c88efd9aa",
+  "company_name": "Dev Accelerator Limited",
+  "slug": "dev-accelerator-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/dev-accelerator-limited-rhp_96412.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-10",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-12",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-02-22",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-09-16",
+    "source": "rhp",
+    "source_page": 406,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-09-16",
+    "source": "rhp",
+    "source_page": 406,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 56.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 61.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 257500000.0,
+      "raw": "₹25.75 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 418,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "PARTH NAIMESHBHAI SHAH",
+      "UMESH SATISHKUMAR UTTAMCHANDANI"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence in interest",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2020,
+    "source": "rhp",
+    "source_page": 294,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": ", see “History and Certain Corporate Matters - Changes in the",
+    "source": "rhp",
+    "source_page": 91,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.devx.work",
+    "source": "rhp",
+    "source_page": 91,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "same line of business as our Company",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 15887500000.0,
+        "raw": "1,588.75"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Pantomath Capital Advisors Private Limited",
+      "Pantomath Capital Advisors PrivateLimited^406-408",
+      "Keshva Premises",
+      "Behind Family CourtBandra Kurla Complex",
+      "Bandra East",
+      "Mumbai",
+      "Maharashtra",
+      "400051",
+      "91 22 26598690",
+      "91 22 26598687/91",
+      "devx.ipo@pantomathgroup.com",
+      "Kaushal Patwa"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFIN Technologies Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 61.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 61.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 3.36,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 64.36,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1756961828468.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_090920251720.PDF"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0VOV01021",
+  "exchange_symbol": "544513",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/dev-accelerator-limited-rhp_96412.html",
+      "source_identifier": "dev-accelerator-limited-rhp-96412-html",
+      "raw_payload_path": "data/raw/sebi/2025/dev-accelerator-limited-rhp-96412-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544513",
+      "raw_payload_path": "data/raw/bse/2025/544513.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "dev-accelerator-limited",
+      "raw_payload_path": "data/raw/bse/2025/dev-accelerator-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7283",
+      "source_identifier": "4138",
+      "raw_payload_path": "data/raw/bse/2025/4138.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Pantomath Capital Advisors PrivateLimited",
+      "normalized_name": "Pantomath Capital Advisors PrivateLimited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7283",
+      "source_identifier": "4138",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Pantomath Capital Advisors Private Limited",
+      "normalized_name": "Pantomath Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012110",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/dev-accelerator-limited-rhp_96412.html",
+      "source_identifier": "dev-accelerator-limited-rhp-96412-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-04",
+    "pe_ratio": "60.95",
+    "merchant_banker_sebi_reg": "INM000012110",
+    "revenue_in_cr": "1588.75",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.pantomathgroup.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=257500000.0 raw='₹25.75 Cr'",
+      "drhp_value": "amount=30000.0 raw='₹0.003 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence in interest",
+      "drhp_value": "and growth strategies, competitive pressures, variations in prices and interest rates, and other general influences impacting",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Pantomath Capital Advisors Private Limited', 'Pantomath Capital Advisors PrivateLimited^406-408', 'Keshva Premises', 'Behind Family CourtBandra Kurla Complex', 'Bandra East', 'Mumbai', 'Maharashtra', '400051', '91 22 26598690', '91 22 26598687/91', 'devx.ipo@pantomathgroup.com', 'Kaushal Patwa']",
+      "drhp_value": "['Pantomath Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "86e5fd2c4f1e8d987f4c0149def5d02fc25fe36b1aaf042d91bc0e96362b738e",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,410 @@
+{
+  "ipo_id": "hist-2024-b5af34adfa",
+  "company_name": "CHATHA FOODS LIMITED",
+  "slug": "chatha-foods-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6499",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-03-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-03-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-03-26",
+    "source": "rhp",
+    "source_page": 224,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-03-27",
+    "source": "rhp",
+    "source_page": 224,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-03-27",
+    "source": "rhp",
+    "source_page": 224,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-03-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 53.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 56.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 238800000.0,
+      "raw": "₹23.88 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 340000000.0,
+      "raw": "₹34.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "PARAMJIT SINGH CHATHA",
+      "GURPREET CHATHA",
+      "GURCHARAN SINGH GOSAL AND ANMOLDEEP SINGH"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations and adversely affect our results of operations. Our operation could also be disrupted if our clients are",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "Corporate Office",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.cfpl.net.in",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "production of processed",
+    "source": "rhp",
+    "source_page": 27,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 342299999.99999994,
+        "raw": "34.23"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 87334100000.0,
+        "raw": "8,733.41"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "INDORIENT FINANCIAL SERVICES LTD"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Skyline Financial Services Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 56.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 73.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 20.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 76.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/chatha food_180320241127.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/11. Chatha Foods_Advertisement_Final_180320241127.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0AH901011",
+  "exchange_symbol": "544151",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6499",
+      "source_identifier": "3367",
+      "raw_payload_path": "data/raw/bse/2024/3367.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "chatha-foods-limited",
+      "raw_payload_path": "data/raw/bse/2024/chatha-foods-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "INDORIENT FINANCIAL SERVICES LTD",
+      "normalized_name": "INDORIENT FINANCIAL SERVICES Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012661",
+      "website": "https://www.indorient.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6499",
+      "source_identifier": "3367",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "53.0",
+    "roe": "14.54",
+    "roce": "14.81",
+    "merchant_banker_sebi_reg": "INM000012661",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.indorient.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "34.23"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=238800000.0 raw='₹23.88 Cr'",
+      "drhp_value": "amount=340000000.0 raw='₹34.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['INDORIENT FINANCIAL SERVICES LTD']",
+      "drhp_value": "['Indorient Financial Services Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2023', metric='Revenue', value=342299999.99999994, raw='34.23'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=87334100000.0, raw='8,733.41')]",
+      "drhp_value": "[FinancialRow(period='September 30, 2023', metric='EBITDA', value=6596400000.0, raw='659.64'), FinancialRow(period='Fiscal 2023', metric='EBITDA', value=7089500000.0, raw='708.95'), FinancialRow(period='Fiscal 2022', metric='EBITDA', value=4458100000.0, raw='445.81'), FinancialRow(period='Fiscal 2021', metric='EBITDA', value=-2035000000.0, raw='(203.50)'), FinancialRow(period='September 30, 2023', metric='PAT', value=3410400000.0, raw='341.04'), FinancialRow(period='Fiscal 2023', metric='PAT', value=2452000000.0, raw='245.20'), FinancialRow(period='Fiscal 2022', metric='PAT', value=672400000.0, raw='67.24'), FinancialRow(period='Fiscal 2021', metric='PAT', value=-4003500000.0, raw='(400.35)'), FinancialRow(period='September 30, 2023', metric='Net Worth', value=25161500000.0, raw='2,516.15'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=21751200000.0, raw='2,175.12'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=19299300000.0, raw='1,929.93'), FinancialRow(period='Fiscal 2021', metric='Net Worth', value=18626800000.0, raw='1,862.68')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "b5254cdbe8da9cab301942a5ccb26f126177ad8a610e9e3776d177ee3f2a4807",
+  "valid": true,
+  "validation_errors": []
+}

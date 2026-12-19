@@ -1,0 +1,380 @@
+{
+  "ipo_id": "hist-INE0R0201012",
+  "company_name": "Lamosaic India",
+  "slug": "lamosaic-india",
+  "detail_url": "https://www.chittorgarh.com/ipo/lamosaic-india-ipo/1908/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-11-21",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-11-26",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-11-27",
+    "source": "rhp",
+    "source_page": 206,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-11-28",
+    "source": "rhp",
+    "source_page": 206,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-11-28",
+    "source": "rhp",
+    "source_page": 207,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-11-29",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 41,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 612000000.0,
+      "raw": "₹61.2 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "pledged"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "88 BUSINESS OVERVIEW This section should be read in conjunction with, and is qualified in its entirety by, the detailed information about our Company and its financial statements, including the notes thereto, in the section titled ‘Risk Factors’, ‘Financial Statement' and the chapter titled ‘Management Discussion and Analysis of Financial Condition and Results of Operations’ beginning on page no. 20, 134 and 161 respectively, of this Prospectus. Unless otherwise stated or the context otherwise requires, in relation to business operations, in this section of this Prospectus, all references to \"we\", \"us\", \"our\" and \"our Company\" are to Lamosaic India Limited. In January 2020, our promoters (erstwhile partners) started a trading business under the name and style of “Swastik Marketing”. Under this firm, the products such as flush doors, decorative laminates, acrylic sheets, printing paper (base), plywood, etc were sold under the brand name of “Swastik”. We sell our products to primarily real estate and infrastructure industry for commercial and residential usage, Construction Industry, Interior Decor, Furniture, Plywood Industry etc. In FY 2024, our partnership firm was converted to a ",
+    "source": "rhp",
+    "source_page": 92,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2023,
+    "source": "rhp",
+    "source_page": 20,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "2ndFloor, Viraj Towers, Near Andheri Flyover (North End), Western",
+    "source": "rhp",
+    "source_page": 47,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.lamosaic.in",
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "trading of Decorative Laminate Sheets",
+    "source": "rhp",
+    "source_page": 27,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2024",
+        "metric": "Net Worth",
+        "value": 200000.0,
+        "raw": "2"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 72780000.0,
+        "raw": "727.80"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 72780000.0,
+        "raw": "727.80"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 114333000.0,
+        "raw": "1143.33"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Inventure Merchant Banker"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFIN TECHNOLOGIES LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 200.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/LamosaicIndiaLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0R0201012",
+  "exchange_symbol": "LAMOSAIC",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/lamosaic-india-ipo/1908/",
+      "source_identifier": "ch-INE0R0201012",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0R0201012.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Inventure Merchant Banker",
+      "normalized_name": "Inventure Merchant Banker",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/lamosaic-india-ipo/1908/",
+      "source_identifier": "ch-INE0R0201012",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "13.52",
+    "roe": "41.36",
+    "roce": "7.05",
+    "merchant_banker_sebi_reg": "INM000012003",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.lamosaic.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "7.28"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "2cf36f66d75bec0a0adfd250587be7ce1f80ef419a6d1a48a6054e67c42f1eb9",
+  "valid": true,
+  "validation_errors": []
+}

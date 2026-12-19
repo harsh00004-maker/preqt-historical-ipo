@@ -1,0 +1,927 @@
+{
+  "ipo_id": "hist-2025-9868351588",
+  "company_name": "ICICI Prudential Asset Management Company Limited",
+  "slug": "icici-prudential-asset-management-company-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-12-12",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-12-16",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-12-17",
+    "source": "rhp",
+    "source_page": 433,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-12-18",
+    "source": "rhp",
+    "source_page": 433,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 2061.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 2165.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 20000000.0,
+      "raw": "₹2.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "ICICI Bank Limited",
+      "Prudential Corporation Holdings Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "as we derive a significant portion of our revenues from management fees under such agreements. In addition, our",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1993,
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "address, see “History and Certain Corporate Matters”",
+    "source": "rhp",
+    "source_page": 78,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.online.citibank.co",
+    "source": "rhp",
+    "source_page": 79,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "same geographies as our Company",
+    "source": "rhp",
+    "source_page": 49,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2025",
+        "metric": "Revenue",
+        "value": 29496100000.0,
+        "raw": "29,496.1"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "Revenue",
+        "value": 24582300000.0,
+        "raw": "24,582.3"
+      },
+      {
+        "period": "September 30, 2025",
+        "metric": "PAT",
+        "value": 16177400000.0,
+        "raw": "16,177.4"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "PAT",
+        "value": 13271100000.0,
+        "raw": "13,271.1"
+      },
+      {
+        "period": "September 30, 2025",
+        "metric": "Net Worth",
+        "value": 39215600000.0,
+        "raw": "39,215.6"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "Net Worth",
+        "value": 32722800000.0,
+        "raw": "32,722.8"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Citigroup Global Markets India Private Limited",
+      "Morgan Stanley India Company Private Limited",
+      "Goldman Sachs (India) Securities Private Limited",
+      "BofA Securities India Limited",
+      "Avendus Capital Private Limited",
+      "Axis Capital Limited",
+      "BNP Paribas",
+      "CLSA India Private Limited",
+      "HDFC Bank Limited",
+      "IIFL Capital Services Limited",
+      "JM Financial Limited",
+      "Kotak Mahindra Capital Company Limited",
+      "Motilal Oswal Investment Advisors Limited",
+      "Nomura Financial Advisory and Securities (India) Private Limited",
+      "Nuvama Wealth Management Limited",
+      "SBI Capital Markets Limited",
+      "UBS Securities India Private Limited",
+      "KFin Technologies Limited",
+      "Citigroup Global Markets India Private Limited^Mumbai",
+      "iciciprudentialamcipo@citi.com",
+      "Samrat Choudhary#ICICI Securities Limited^Mumbai",
+      "ipamc.ipo@icicisecurities.com",
+      "Ramesh Vaswana / Rahul Sharma#Morgan Stanley India Company Private Limited^Mumbai",
+      "icicipruamc_ipo@morganstanley.com",
+      "Param Purohit#Goldman Sachs (India) Securities Private Limited^Mumbai",
+      "icicipruamcipo@gs.com",
+      "Saurav S / Nishigandha Kulkarni#BofA Securities India Limited^Mumbai",
+      "dg.ipru_amc_ipo@bofa.com",
+      "Sahil H. Jain#Avendus Capital Private Limited^Mumbai",
+      "icicipruamc.ipo@avendus.com",
+      "Sarthak Sawa#Axis Capital Limited^Mumbai",
+      "icicipruamc.ipo@axiscap.in",
+      "Pratik Pednekar#BNP Paribas^Mumbai",
+      "DL.icicipruamcipo@bnpparibas.com",
+      "Mahabir Kochar#CLSA India Private Limited^Mumbai",
+      "ipamc.IPO@clsa.com",
+      "Siddhant Thakur / Akhil Viswatmula#HDFC Bank Limited^Mumbai",
+      "icicipruamc.ipo@hdfcbank.com",
+      "Gaurav Khandelwal / Souradeep Ghosh#IIFL Capital Services Limited (formerly known as IIFL Securities Limited)^Mumbai",
+      "iciciprudentialamc.ipo@iiflcap.com",
+      "Yogesh Malpani / Pawan Jain#JM Financial Limited^Mumbai",
+      "ipamc.ipo@jmfl.com",
+      "Prachee Dhuri#Kotak Mahindra Capital Company Limited^Mumbai",
+      "iciciprudentialamc.ipo@kotak.com",
+      "Ganesh Rane#Motilal Oswal Investment Advisors Limited^Mumbai",
+      "iciciprudentialamc.ipo@motilaloswal.com",
+      "Kunal Thakkar/Shashank Pisat#Nomura Financial Advisory and Securities (India) Private Limited^Mumbai",
+      "icicipruamcipo@nomura.com",
+      "Vishal Kanjani / Pradeep Tewani#Nuvama Wealth Management Limited^Mumbai",
+      "iciciprudentialamc@nuvama.com",
+      "Lokesh Shah#SBI Capital Markets Limited^Mumbai",
+      "iciciprudentialamc.ipo@sbicaps.com",
+      "Kristina Dias#UBS Securities India Private Limited^Mumbai",
+      "iciciprudentialamcipo@ubs.com",
+      "Abhishek Joshi"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 81,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 2165.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 2606.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 421.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 2586.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2025/1765187752666.PDF"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/ICICI_Pru_PricebandAdvt_20251209164837.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE346A01027",
+  "exchange_symbol": "544658",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "raw_payload_path": "data/raw/sebi/2025/icici-prudential-asset-management-company-limited-rhp-98228-.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544658",
+      "raw_payload_path": "data/raw/bse/2025/544658.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "icici-prudential-asset-management-company-limited",
+      "raw_payload_path": "data/raw/bse/2025/icici-prudential-asset-management-company-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "raw_payload_path": "data/raw/bse/2025/4356.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Goldman Sachs (India) Securities Private Limited",
+      "normalized_name": "Goldman Sachs (India) Securities Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011054",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BofA Securities India Limited",
+      "normalized_name": "BofA Securities India Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011625",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Avendus Capital Private Limited",
+      "normalized_name": "Avendus Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BNP Paribas",
+      "normalized_name": "BNP Paribas",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "CLSA India Private Limited",
+      "normalized_name": "CLSA India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "HDFC Bank Limited",
+      "normalized_name": "HDFC Bank Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "normalized_name": "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "UBS Securities India Private Limited",
+      "normalized_name": "UBS Securities India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7497",
+      "source_identifier": "4356",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Goldman Sachs (India) Securities Private Limited",
+      "normalized_name": "Goldman Sachs (India) Securities Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011054",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BofA Securities India Limited",
+      "normalized_name": "BofA Securities India Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011625",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Avendus Capital Private Limited",
+      "normalized_name": "Avendus Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BNP Paribas",
+      "normalized_name": "BNP Paribas",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "CLSA India Private Limited",
+      "normalized_name": "CLSA India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "HDFC Bank Limited",
+      "normalized_name": "HDFC Bank Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "UBS Securities India Private Limited",
+      "normalized_name": "UBS Securities India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2025/icici-prudential-asset-management-company-limited-rhp_98228.html",
+      "source_identifier": "icici-prudential-asset-management-company-limited-rhp-98228-",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-12-08",
+    "pe_ratio": "45.2",
+    "roe": "86.8",
+    "merchant_banker_sebi_reg": "INM000010718",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.online.citibank.co",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "2949.61",
+    "pat_in_cr": "1617.74",
+    "net_worth_in_cr": "3921.56",
+    "pat_margin": "54.85",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['ICICI Bank Limited', 'Prudential Corporation Holdings Limited']",
+      "drhp_value": "['the only Shareholders** of our Company']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "as we derive a significant portion of our revenues from management fees under such agreements. In addition, our",
+      "drhp_value": "Some of the information in this section, including information with respect to our plans and strategies, contains forward-",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Citigroup Global Markets India Private Limited', 'Morgan Stanley India Company Private Limited', 'Goldman Sachs (India) Securities Private Limited', 'BofA Securities India Limited', 'Avendus Capital Private Limited', 'Axis Capital Limited', 'BNP Paribas', 'CLSA India Private Limited', 'HDFC Bank Limited', 'IIFL Capital Services Limited', 'JM Financial Limited', 'Kotak Mahindra Capital Company Limited', 'Motilal Oswal Investment Advisors Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'Nuvama Wealth Management Limited', 'SBI Capital Markets Limited', 'UBS Securities India Private Limited', 'KFin Technologies Limited', 'Citigroup Global Markets India Private Limited^Mumbai', 'iciciprudentialamcipo@citi.com', 'Samrat Choudhary#ICICI Securities Limited^Mumbai', 'ipamc.ipo@icicisecurities.com', 'Ramesh Vaswana / Rahul Sharma#Morgan Stanley India Company Private Limited^Mumbai', 'icicipruamc_ipo@morganstanley.com', 'Param Purohit#Goldman Sachs (India) Securities Private Limited^Mumbai', 'icicipruamcipo@gs.com', 'Saurav S / Nishigandha Kulkarni#BofA Securities India Limited^Mumbai', 'dg.ipru_amc_ipo@bofa.com', 'Sahil H. Jain#Avendus Capital Private Limited^Mumbai', 'icicipruamc.ipo@avendus.com', 'Sarthak Sawa#Axis Capital Limited^Mumbai', 'icicipruamc.ipo@axiscap.in', 'Pratik Pednekar#BNP Paribas^Mumbai', 'DL.icicipruamcipo@bnpparibas.com', 'Mahabir Kochar#CLSA India Private Limited^Mumbai', 'ipamc.IPO@clsa.com', 'Siddhant Thakur / Akhil Viswatmula#HDFC Bank Limited^Mumbai', 'icicipruamc.ipo@hdfcbank.com', 'Gaurav Khandelwal / Souradeep Ghosh#IIFL Capital Services Limited (formerly known as IIFL Securities Limited)^Mumbai', 'iciciprudentialamc.ipo@iiflcap.com', 'Yogesh Malpani / Pawan Jain#JM Financial Limited^Mumbai', 'ipamc.ipo@jmfl.com', 'Prachee Dhuri#Kotak Mahindra Capital Company Limited^Mumbai', 'iciciprudentialamc.ipo@kotak.com', 'Ganesh Rane#Motilal Oswal Investment Advisors Limited^Mumbai', 'iciciprudentialamc.ipo@motilaloswal.com', 'Kunal Thakkar/Shashank Pisat#Nomura Financial Advisory and Securities (India) Private Limited^Mumbai', 'icicipruamcipo@nomura.com', 'Vishal Kanjani / Pradeep Tewani#Nuvama Wealth Management Limited^Mumbai', 'iciciprudentialamc@nuvama.com', 'Lokesh Shah#SBI Capital Markets Limited^Mumbai', 'iciciprudentialamc.ipo@sbicaps.com', 'Kristina Dias#UBS Securities India Private Limited^Mumbai', 'iciciprudentialamcipo@ubs.com', 'Abhishek Joshi']",
+      "drhp_value": "['Citigroup Global Markets India Private Limited', 'Morgan Stanley India Company Private Limited', 'Goldman Sachs (India) Securities Private Limited', 'BofA Securities India Limited', 'Avendus Capital Private Limited', 'Axis Capital Limited', 'BNP Paribas', 'CLSA India Private Limited', 'HDFC Bank Limited', 'IIFL Capital Services Limited', 'JM Financial Limited', 'Kotak Mahindra Capital Company Limited', 'Motilal Oswal Investment Advisors Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'Nuvama Wealth Management Limited', 'SBI Capital Markets Limited', 'UBS Securities India Private Limited', 'KFin Technologies Limited', 'ICICI PRUDENTIAL ASSET MANAGEMENT COMPANY LIMITED', 'THE PROMOTERS OF OUR COMPANY ARE ICICI BANK LIMITED', 'AND PRUDENTIAL CORPORATION HOLDINGS LIMITED', 'INM000012029 BNP Paribas', 'KFIN TECHNOLOGIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "2165.0",
+      "drhp_value": "414.0",
+      "note": "source=rhp page=425"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='September 30, 2025', metric='Revenue', value=29496100000.0, raw='29,496.1'), FinancialRow(period='September 30, 2024', metric='Revenue', value=24582300000.0, raw='24,582.3'), FinancialRow(period='September 30, 2025', metric='PAT', value=16177400000.0, raw='16,177.4'), FinancialRow(period='September 30, 2024', metric='PAT', value=13271100000.0, raw='13,271.1'), FinancialRow(period='September 30, 2025', metric='Net Worth', value=39215600000.0, raw='39,215.6'), FinancialRow(period='September 30, 2024', metric='Net Worth', value=32722800000.0, raw='32,722.8')]",
+      "drhp_value": "[FinancialRow(period='September 30, 2025', metric='Revenue', value=29496100000.0, raw='29,496.1'), FinancialRow(period='September 30, 2024', metric='Revenue', value=24582300000.0, raw='24,582.3'), FinancialRow(period='March 31, 2025', metric='Revenue', value=49796700000.0, raw='49,796.7'), FinancialRow(period='September 30, 2025', metric='PAT', value=16177400000.0, raw='16,177.4'), FinancialRow(period='September 30, 2024', metric='PAT', value=13271100000.0, raw='13,271.1'), FinancialRow(period='March 31, 2025', metric='PAT', value=26506600000.0, raw='26,506.6'), FinancialRow(period='September 30, 2025', metric='Net Worth', value=39215600000.0, raw='39,215.6'), FinancialRow(period='September 30, 2024', metric='Net Worth', value=32722800000.0, raw='32,722.8'), FinancialRow(period='March 31, 2025', metric='Net Worth', value=35169400000.0, raw='35,169.4')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "ddd7beb2e70e08dde17d00795158b3a82467b792fc95161ae50132ab18c334c6",
+  "valid": true,
+  "validation_errors": []
+}

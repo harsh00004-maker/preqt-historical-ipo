@@ -1,0 +1,440 @@
+{
+  "ipo_id": "hist-2025-34fb910877",
+  "company_name": "NIS MANAGEMENT LIMITED",
+  "slug": "nis-management-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7255",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-08-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-08-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-08-29",
+    "source": "rhp",
+    "source_page": 351,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-08-29",
+    "source": "rhp",
+    "source_page": 351,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-09-01",
+    "source": "rhp",
+    "source_page": 351,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 105.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 111.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 7440000000.0,
+      "raw": "₹744.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "fully paid-up",
+      "none of the Equity Shares held by our Promoters are under pledged"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "NIS Management Limited technology systems from such disruptions, any such disruption may result in the loss of key information and/or disruption of our business processes, which could adversely affect our business, cash flows, and results of operations. Further, our business operations involve access by our personnel to customers’ operational and other confidential information, and our employees are required to securely handle and transmit confidential information about our customers. While there have been no past instances of disruption or breach of customer data, there can be no assurance that in the future we will not be subjected to claims relating to abuse of confidential information by our employees or proceedings related to intentional or unintentional exposure of our customers’ confidential information. 24. We are dependent upon the business experience and skill of our promoters and management personnel. Loss of our senior management or our inability to attract or retain such qualified personnel could adversely affect our business, results of operations, and financial condition. We believe that our management team plays a key role in the development of our business and we b",
+    "source": "rhp",
+    "source_page": 40,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2007,
+    "source": "rhp",
+    "source_page": 130,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "s of our Company, please refer to the section titled \"Our History and Certain",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.nis.co.in",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 1413573000.0,
+        "raw": "14,135.73"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 1253761000.0,
+        "raw": "12,537.61"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 1092322000.0,
+        "raw": "10,923.22"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 152294000.0,
+        "raw": "1,522.94"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 155807000.0,
+        "raw": "1,558.07"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 134806000.0,
+        "raw": "1,348.06"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Total Borrowings",
+        "value": 34393000.0,
+        "raw": "343.93"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 71679000.0,
+        "raw": "716.79"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 124410000.0,
+        "raw": "1,244.10"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 111.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 108.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -8.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 102.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_220820252100.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_220820252100.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0M3X01010",
+  "exchange_symbol": "4110",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7255",
+      "source_identifier": "4110",
+      "raw_payload_path": "data/raw/bse/2025/4110.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "nis-management-limited",
+      "raw_payload_path": "data/raw/bse/2025/nis-management-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED",
+      "normalized_name": "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012537",
+      "website": "https://www.shareindia.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7255",
+      "source_identifier": "4110",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "11.42",
+    "roce": "17.63",
+    "merchant_banker_sebi_reg": "INM000012537",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.shareindia.com",
+    "merchant_banker_headquarters": "Noida",
+    "net_worth_in_cr": "141.36",
+    "pat_in_cr": "15.23",
+    "sale_type": "fresh_only",
+    "pe_ratio": "105.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "5e004f655e7b69ab6e8d6dc1a274651d84fa0750da8222a9ab96eef2219e5eda",
+  "valid": true,
+  "validation_errors": []
+}

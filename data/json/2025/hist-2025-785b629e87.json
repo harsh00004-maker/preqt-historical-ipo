@@ -1,0 +1,579 @@
+{
+  "ipo_id": "hist-2025-785b629e87",
+  "company_name": "Ajax Engineering Ltd",
+  "slug": "ajax-engineering-ltd",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/ajax-engineering-ltd-rhp_91647.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-02-10",
+    "source": "rhp",
+    "source_page": 342,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-02-12",
+    "source": "rhp",
+    "source_page": 342,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-02-13",
+    "source": "rhp",
+    "source_page": 342,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-02-14",
+    "source": "rhp",
+    "source_page": 342,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-02-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 599.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 629.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000.0,
+      "raw": "₹1.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 18,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Company to the extent: (i) that they have promoted our Company to the extent of their"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies, contain forward-",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1992,
+    "source": "rhp",
+    "source_page": 217,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and",
+    "source": "rhp",
+    "source_page": 76,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.icicisecurities.com",
+    "source": "rhp",
+    "source_page": 77,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information contained in this section is derived from the industry repor",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2024",
+        "metric": "Revenue",
+        "value": 76998500000.0,
+        "raw": "7,699.85"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Revenue",
+        "value": 68485900000.0,
+        "raw": "6,848.59"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI Securities Limited",
+      "Citigroup Global Markets India Private Limited",
+      "JM Financial Limited",
+      "Nuvama Wealth Management Limited",
+      "SBI Capital Markets Limited",
+      "Nuvama Wealth Management Limited^801-804",
+      "Wing A",
+      "Building No 3",
+      "Inspire BKC G Block",
+      "Bandra Kurla Complex Bandra East",
+      "Mumbai 400 051 Maharashtra",
+      "India",
+      "ajax.ipo@nuvama.com",
+      "Pari Vaya#SBI Capital Markets Limited^1501",
+      "15th Floor",
+      "A & B Wing",
+      "Parinee Crescenzo Building",
+      "G Block",
+      "Bandra Kurla Complex Bandra (East)",
+      "ajax.ipo@sbicaps.com",
+      "Raghavendra Bhat/Aditya Deshpande#ICICI Securities Limited^ICICI Venture House",
+      "Appasaheb Marathe Marg Prabhadevi Mumbai 400 025",
+      "Maharashtra",
+      "ajax.ipo@icicisecurities.com",
+      "Nikita Chirania/ Abhijit Diwan#Citigroup Global Markets India Private Limited^1202",
+      "12th Floor",
+      "First International Financial Centre G Block",
+      "Mumbai 400 098 Maharashtra",
+      "ajax.ipo@citi.com",
+      "Karan Singh Hundal#JM Financial Limited^7th Floor",
+      "Cnergy Appasaheb Marathe Marg",
+      "Prabhadevi Mumbai 400 025",
+      "ajax.ipo@jmfl.com",
+      "Prachee Dhuri"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 78,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 593.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -33.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 595.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2025/1738739711188.PDF"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/AJAXPB_20250206112602.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/AJAXSM_20250206112602.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Banks_20250206112602.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/AJAX-ADDENDUM_070220251131.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE274Y01021",
+  "exchange_symbol": "544356",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/ajax-engineering-ltd-rhp_91647.html",
+      "source_identifier": "ajax-engineering-ltd-rhp-91647-html",
+      "raw_payload_path": "data/raw/sebi/2025/ajax-engineering-ltd-rhp-91647-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544356",
+      "raw_payload_path": "data/raw/bse/2025/544356.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "ajax-engineering-limited",
+      "raw_payload_path": "data/raw/bse/2025/ajax-engineering-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6968",
+      "source_identifier": "3824",
+      "raw_payload_path": "data/raw/bse/2025/3824.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6968",
+      "source_identifier": "3824",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6968",
+      "source_identifier": "3824",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6968",
+      "source_identifier": "3824",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6968",
+      "source_identifier": "3824",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6968",
+      "source_identifier": "3824",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/ajax-engineering-ltd-rhp_91647.html",
+      "source_identifier": "ajax-engineering-ltd-rhp-91647-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/ajax-engineering-ltd-rhp_91647.html",
+      "source_identifier": "ajax-engineering-ltd-rhp-91647-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/ajax-engineering-ltd-rhp_91647.html",
+      "source_identifier": "ajax-engineering-ltd-rhp-91647-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/ajax-engineering-ltd-rhp_91647.html",
+      "source_identifier": "ajax-engineering-ltd-rhp-91647-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/ajax-engineering-ltd-rhp_91647.html",
+      "source_identifier": "ajax-engineering-ltd-rhp-91647-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-02-05",
+    "roe": "10.14",
+    "roce": "25.0",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Bengaluru",
+    "revenue_in_cr": "7699.85",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "54.24"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1.0",
+      "drhp_value": "[bse] 629.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1.0",
+      "drhp_value": "[bse] 629.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'Citigroup Global Markets India Private Limited', 'JM Financial Limited', 'Nuvama Wealth Management Limited', 'SBI Capital Markets Limited', 'Nuvama Wealth Management Limited^801-804', 'Wing A', 'Building No 3', 'Inspire BKC G Block', 'Bandra Kurla Complex Bandra East', 'Mumbai 400 051 Maharashtra', 'India', 'ajax.ipo@nuvama.com', 'Pari Vaya#SBI Capital Markets Limited^1501', '15th Floor', 'A & B Wing', 'Parinee Crescenzo Building', 'G Block', 'Bandra Kurla Complex Bandra (East)', 'ajax.ipo@sbicaps.com', 'Raghavendra Bhat/Aditya Deshpande#ICICI Securities Limited^ICICI Venture House', 'Appasaheb Marathe Marg Prabhadevi Mumbai 400 025', 'Maharashtra', 'ajax.ipo@icicisecurities.com', 'Nikita Chirania/ Abhijit Diwan#Citigroup Global Markets India Private Limited^1202', '12th Floor', 'First International Financial Centre G Block', 'Mumbai 400 098 Maharashtra', 'ajax.ipo@citi.com', 'Karan Singh Hundal#JM Financial Limited^7th Floor', 'Cnergy Appasaheb Marathe Marg', 'Prabhadevi Mumbai 400 025', 'ajax.ipo@jmfl.com', 'Prachee Dhuri']",
+      "drhp_value": "['ICICI Securities Limited', 'Citigroup Global Markets India Private Limited', 'JM Financial Limited', 'Nuvama Wealth Management Limited', 'SBI Capital Markets Limited', 'AJAX ENGINEERING LIMITED', 'Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies, contain forward-",
+      "drhp_value": "30 We source our materials on a purchase order basis and do not enter into long-term contracts with our suppliers, making our business vulnerable to fluctuations in materials prices. Prices of materials are influenced by factors beyond our control, including production capacity constraints, transportation costs, infrastructure disruptions, regulatory changes, government policies, labor unrest, and competitive demand. Additionally, rising material costs and inflation can squeeze margins further. As of September 30, 2024, we have a diversified supplier base of 546 suppliers from whom we source our materials. We also have a network of alternate suppliers and do not rely on any single supplier for the supply of any of our principal materials. The table below sets forth the cost of raw materials supplied from our ten largest suppliers for the six months period ended September 30, 2024 and September 30, 2023, and the Financial Years indicated: Particulars For the six months period ended September 30, For the Financial Year 2024 2023 2024 2023 2022 Cost of raw materials and traded goods supplied from ten largest suppliers (₹ in millions) 4,108.94 2,778.15 6,188.75 3,590.63 2,018.05 Cost o",
+      "note": "source=rhp page=35"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='September 30, 2024', metric='Revenue', value=76998500000.0, raw='7,699.85'), FinancialRow(period='September 30, 2023', metric='Revenue', value=68485900000.0, raw='6,848.59')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2024', metric='Revenue', value=174140300000.0, raw='17,414.03'), FinancialRow(period='March 31, 2023', metric='Revenue', value=115112800000.0, raw='11,511.28'), FinancialRow(period='March 31, 2022', metric='Revenue', value=76328900000.0, raw='7,632.89'), FinancialRow(period='March 31, 2024', metric='PAT', value=22514900000.0, raw='2,251.49'), FinancialRow(period='March 31, 2023', metric='PAT', value=13590400000.0, raw='1,359.04'), FinancialRow(period='March 31, 2022', metric='PAT', value=6620800000.0, raw='662.08')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:41:04.580878+00:00",
+  "content_hash": "2398bdf2a54590b2dab313b126c40e84c7a17e9f219cf4c723ba9d4757ba000d",
+  "valid": true,
+  "validation_errors": []
+}

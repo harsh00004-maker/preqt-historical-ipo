@@ -1,0 +1,629 @@
+{
+  "ipo_id": "hist-2025-ffc55a80fd",
+  "company_name": "Lenskart Solutions Limited",
+  "slug": "lenskart-solutions-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/lenskart-solutions-limited-rhp_97530.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-10-31",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-11-04",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-11-06",
+    "source": "rhp",
+    "source_page": 990,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-11-07",
+    "source": "rhp",
+    "source_page": 990,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-11-07",
+    "source": "rhp",
+    "source_page": 990,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-11-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 382.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 402.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 21500000000.0,
+      "raw": "₹2150.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 21500000000.0,
+      "raw": "₹2150.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "PEYUSH BANSAL",
+      "NEHA BANSAL",
+      "AMIT CHAUDHARY AND SUMEET KAPAHI"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies, contain forward-",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2018,
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain",
+    "source": "rhp",
+    "source_page": 128,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.avendus.com",
+    "source": "rhp",
+    "source_page": 129,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "eyewear industry",
+    "source": "rhp",
+    "source_page": 81,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2025",
+        "metric": "Net Worth",
+        "value": 61768660000.0,
+        "raw": "61,768.66"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Net Worth",
+        "value": 57949220000.0,
+        "raw": "57,949.22"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "Revenue",
+        "value": 18944550000.0,
+        "raw": "18,944.55"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Revenue",
+        "value": 15204260000.0,
+        "raw": "15,204.26"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "PAT",
+        "value": 611730000.0,
+        "raw": "611.73"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "PAT",
+        "value": -109570000.0,
+        "raw": "(109.57)"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "Total Borrowings",
+        "value": 3354820000.0,
+        "raw": "3,354.82"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Total Borrowings",
+        "value": 3783390000.0,
+        "raw": "3,783.39"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Kotak Mahindra Capital Company Limited",
+      "Morgan Stanley India Company Private Limited",
+      "Avendus Capital Private Limited",
+      "Citigroup Global Markets India Private Limited",
+      "Axis Capital Limited",
+      "Intensive Fiscal Services Private Limited",
+      "Kotak Mahindra Capital Company Limited^27 BKC",
+      "1st Floor",
+      "Plot No. C – 27G Block Bandra Kurla Complex Bandra (East)",
+      "Mumbai - 400 051Maharashtra",
+      "India",
+      "lenskart.ipo@kotak.com",
+      "Ganesh Rane",
+      "MORGAN STANLEY INDIA COMPANY PVT LTD^Altimus",
+      "Level 30 and 40 Pandurang Budhkar Marg",
+      "Worli",
+      "Mumbai",
+      "Maharashtra",
+      "022-2209 6601 / 02",
+      "+91 22 6648 0050",
+      "lenskartipo@morganstanley.com#AVENDUS CAPITAL PVT. LTD^Platina Building",
+      "9th Floor 901",
+      "Plot No C-59",
+      "Bandra Kurla Complex",
+      "Bandra (East)BKC",
+      "BANDRA (E)",
+      "022-66480040",
+      "022-66480050",
+      "lenskart.ipo@avendus.com#Citigroup Global Markets India Private Limited^1202",
+      "12th Floor",
+      "First International Financial CentreG-Block",
+      "Bandra Kurla ComplexBandra (East)",
+      "400 051",
+      "91 22 6175 9898",
+      "91 22 6175 9999",
+      "lenskart.ipo@citi.com#AXIS CAPITAL LIMITED^1st floor",
+      "Axis HouseC-2 Wadia International CentreP.B. Marg",
+      "400025",
+      "91 22 4325 3000",
+      "91 22 4325 2183",
+      "lenskart.ipo@axiscap.in#INTENSIVE FISCAL SERVICES PRIVATE LIMITED^914",
+      "9th Floor",
+      "Raheja Chambers",
+      "Free Press Journal MargNariman Point",
+      "Mumbai - 400 021",
+      "400 021",
+      "91 22 2287 0446",
+      "91 22 2287 0443 / 0444 / 0445",
+      "lenskart.ipo@intensivefiscal.com"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 402.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 390.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 1.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 403.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1761802414095.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Lenskart Solutions Limited - Addendum cum  Corrigendum to RHP_311020251258.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/LenskartSolutionsLimitedPricebandad17_20251028150355.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE956O01016",
+  "exchange_symbol": "544600",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/lenskart-solutions-limited-rhp_97530.html",
+      "source_identifier": "lenskart-solutions-limited-rhp-97530-html",
+      "raw_payload_path": "data/raw/sebi/2025/lenskart-solutions-limited-rhp-97530-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544600",
+      "raw_payload_path": "data/raw/bse/2025/544600.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "lenskart-solutions-limited",
+      "raw_payload_path": "data/raw/bse/2025/lenskart-solutions-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7416",
+      "source_identifier": "4270",
+      "raw_payload_path": "data/raw/bse/2025/4270.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7416",
+      "source_identifier": "4270",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "AVENDUS CAPITAL PVT. LTD",
+      "normalized_name": "AVENDUS CAPITAL Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7416",
+      "source_identifier": "4270",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7416",
+      "source_identifier": "4270",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "AXIS CAPITAL LIMITED",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7416",
+      "source_identifier": "4270",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "INTENSIVE FISCAL SERVICES PRIVATE LIMITED",
+      "normalized_name": "INTENSIVE FISCAL SERVICES PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7416",
+      "source_identifier": "4270",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/lenskart-solutions-limited-rhp_97530.html",
+      "source_identifier": "lenskart-solutions-limited-rhp-97530-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/lenskart-solutions-limited-rhp_97530.html",
+      "source_identifier": "lenskart-solutions-limited-rhp-97530-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Avendus Capital Private Limited",
+      "normalized_name": "Avendus Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/lenskart-solutions-limited-rhp_97530.html",
+      "source_identifier": "lenskart-solutions-limited-rhp-97530-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/lenskart-solutions-limited-rhp_97530.html",
+      "source_identifier": "lenskart-solutions-limited-rhp-97530-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/lenskart-solutions-limited-rhp_97530.html",
+      "source_identifier": "lenskart-solutions-limited-rhp-97530-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Intensive Fiscal Services Private Limited",
+      "normalized_name": "Intensive Fiscal Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/lenskart-solutions-limited-rhp_97530.html",
+      "source_identifier": "lenskart-solutions-limited-rhp-97530-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-10-30",
+    "roe": "0.97",
+    "roce": "3.58",
+    "merchant_banker_sebi_reg": "INM000008704",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.avendus.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "6176.87",
+    "revenue_in_cr": "1894.45",
+    "pat_in_cr": "61.17",
+    "pat_margin": "3.23"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'Morgan Stanley India Company Private Limited', 'Avendus Capital Private Limited', 'Citigroup Global Markets India Private Limited', 'Axis Capital Limited', 'Intensive Fiscal Services Private Limited', 'Kotak Mahindra Capital Company Limited^27 BKC', '1st Floor', 'Plot No. C – 27G Block Bandra Kurla Complex Bandra (East)', 'Mumbai - 400 051Maharashtra', 'India', 'lenskart.ipo@kotak.com', 'Ganesh Rane', 'MORGAN STANLEY INDIA COMPANY PVT LTD^Altimus', 'Level 30 and 40 Pandurang Budhkar Marg', 'Worli', 'Mumbai', 'Maharashtra', '022-2209 6601 / 02', '+91 22 6648 0050', 'lenskartipo@morganstanley.com#AVENDUS CAPITAL PVT. LTD^Platina Building', '9th Floor 901', 'Plot No C-59', 'Bandra Kurla Complex', 'Bandra (East)BKC', 'BANDRA (E)', '022-66480040', '022-66480050', 'lenskart.ipo@avendus.com#Citigroup Global Markets India Private Limited^1202', '12th Floor', 'First International Financial CentreG-Block', 'Bandra Kurla ComplexBandra (East)', '400 051', '91 22 6175 9898', '91 22 6175 9999', 'lenskart.ipo@citi.com#AXIS CAPITAL LIMITED^1st floor', 'Axis HouseC-2 Wadia International CentreP.B. Marg', '400025', '91 22 4325 3000', '91 22 4325 2183', 'lenskart.ipo@axiscap.in#INTENSIVE FISCAL SERVICES PRIVATE LIMITED^914', '9th Floor', 'Raheja Chambers', 'Free Press Journal MargNariman Point', 'Mumbai - 400 021', '400 021', '91 22 2287 0446', '91 22 2287 0443 / 0444 / 0445', 'lenskart.ipo@intensivefiscal.com']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'Morgan Stanley India Company Private Limited', 'Avendus Capital Private Limited', 'Citigroup Global Markets India Private Limited', 'Axis Capital Limited', 'Intensive Fiscal Services Private Limited', 'LENSKART SOLUTIONS LIMITED', 'Company Private Limited', 'INM000010718 Axis Capital Limited', 'INM000012029 Intensive Fiscal Services Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies, contain forward-",
+      "drhp_value": "71 Years that materially and adversely affected our results of operations and financial condition, there can be no assurance that such events will not occur in the future. There can be no assurance that new stores will generate sufficient sales or profitability to cover associated costs or achieve our anticipated return on investment, which could adversely affect our business, results of operations, financial condition, and cash flows. Set out below are details of our rent and total expenses for the periods and financial years indicated and total lease liabilities as of the dates indicated: Particulars For the three months ended June 30, For the Financial Year ended March 31, 2025 2024 2025 2024 2023 Rent (₹ in million) (A) 436.48 280.72 1,397.71 1,080.83 595.03 Total expenses (₹ in million) (B) 18,365.80 15,606.22 66,194.78 55,495.94 40,250.74 Rent as a percentage of total expenses (%) (A)/(B) 2.38% 1.80% 2.11% 1.95% 1.48% Particulars As of June 30, As of March 31, 2025 2024 2025 2024 2023 (₹ in million) Non-current liabilities – Financial liabilities – Lease liabilities (₹ in million) (A) 18,237.50 13,795.30 17,011.90 12,906.43 10,875.84 Current liabilities – Financial liabilitie",
+      "note": "source=rhp page=76"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='June 30, 2025', metric='Net Worth', value=61768660000.0, raw='61,768.66'), FinancialRow(period='June 30, 2024', metric='Net Worth', value=57949220000.0, raw='57,949.22'), FinancialRow(period='June 30, 2025', metric='Revenue', value=18944550000.0, raw='18,944.55'), FinancialRow(period='June 30, 2024', metric='Revenue', value=15204260000.0, raw='15,204.26'), FinancialRow(period='June 30, 2025', metric='PAT', value=611730000.0, raw='611.73'), FinancialRow(period='June 30, 2024', metric='PAT', value=-109570000.0, raw='(109.57)'), FinancialRow(period='June 30, 2025', metric='Total Borrowings', value=3354820000.0, raw='3,354.82'), FinancialRow(period='June 30, 2024', metric='Total Borrowings', value=3783390000.0, raw='3,783.39')]",
+      "drhp_value": "[FinancialRow(period='June 30, 2025', metric='Net Worth', value=617686600000.0, raw='61,768.66'), FinancialRow(period='June 30, 2024', metric='Net Worth', value=579492200000.0, raw='57,949.22'), FinancialRow(period='March 31, 2024', metric='Net Worth', value=564237800000.0, raw='56,423.78'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=544447900000.0, raw='54,444.79'), FinancialRow(period='June 30, 2025', metric='Revenue', value=189445500000.0, raw='18,944.55'), FinancialRow(period='June 30, 2024', metric='Revenue', value=152042600000.0, raw='15,204.26'), FinancialRow(period='March 31, 2024', metric='Revenue', value=542770300000.0, raw='54,277.03'), FinancialRow(period='March 31, 2023', metric='Revenue', value=378802800000.0, raw='37,880.28'), FinancialRow(period='June 30, 2025', metric='PAT', value=6117300000.0, raw='611.73'), FinancialRow(period='June 30, 2024', metric='PAT', value=-1095700000.0, raw='(109.57)'), FinancialRow(period='March 31, 2024', metric='PAT', value=-1015400000.0, raw='(101.54)'), FinancialRow(period='March 31, 2023', metric='PAT', value=-6375700000.0, raw='(637.57)'), FinancialRow(period='June 30, 2025', metric='Total Borrowings', value=33548200000.0, raw='3,354.82'), FinancialRow(period='June 30, 2024', metric='Total Borrowings', value=37833900000.0, raw='3,783.39'), FinancialRow(period='March 31, 2024', metric='Total Borrowings', value=49715400000.0, raw='4,971.54'), FinancialRow(period='March 31, 2023', metric='Total Borrowings', value=91720800000.0, raw='9,172.08')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "8dcd9533bfe252290698fc20aaadc9932275176eeb810dc4a22e608b815e8239",
+  "valid": true,
+  "validation_errors": []
+}

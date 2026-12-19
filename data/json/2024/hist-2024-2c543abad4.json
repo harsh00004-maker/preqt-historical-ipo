@@ -1,0 +1,475 @@
+{
+  "ipo_id": "hist-2024-2c543abad4",
+  "company_name": "CITICHEM INDIA LIMITED",
+  "slug": "citichem-india-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6909",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-12-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-12-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-01-01",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-01-02",
+    "source": "rhp",
+    "source_page": 227,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-01-02",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-01-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 70.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 126000000.0,
+      "raw": "₹12.6 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 27970000.0,
+      "raw": "₹2.797 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "also a director",
+      "to avoid the repetition of litigation details under Promoter Category is remain Nil"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "on few customers may adversely affect us in case we lose one or more contracts with these customers. Significant revenue",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1992,
+    "source": "rhp",
+    "source_page": 156,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "s of our Company, please refer to the section titled ‘History and Certain",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.citichemindia.com",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "india )",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "2023-24",
+        "metric": "Revenue",
+        "value": 196058000.0,
+        "raw": "1,960.58"
+      },
+      {
+        "period": "2022-23",
+        "metric": "Revenue",
+        "value": 209407000.0,
+        "raw": "2,094.07"
+      },
+      {
+        "period": "2021-22",
+        "metric": "Revenue",
+        "value": 852164000.0,
+        "raw": "8,521.64"
+      },
+      {
+        "period": "2023-24",
+        "metric": "EBITDA",
+        "value": 17929000.0,
+        "raw": "179.29"
+      },
+      {
+        "period": "2022-23",
+        "metric": "EBITDA",
+        "value": 5840000.0,
+        "raw": "58.40"
+      },
+      {
+        "period": "2021-22",
+        "metric": "EBITDA",
+        "value": 4471000.0,
+        "raw": "44.71"
+      },
+      {
+        "period": "2023-24",
+        "metric": "PAT",
+        "value": 11183000.0,
+        "raw": "111.83"
+      },
+      {
+        "period": "2022-23",
+        "metric": "PAT",
+        "value": 3626000.0,
+        "raw": "36.26"
+      },
+      {
+        "period": "2021-22",
+        "metric": "PAT",
+        "value": 2394000.0,
+        "raw": "23.94"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Horizon Management Private Ltd",
+      "Horizon Management"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 70.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 70.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": 68.28,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Citichem RHP & GID_261220241415.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/323025/SME_IPO%20Open/Citichem%20Prospectus_20241223140256.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/323025/Addendum_DP_Citichem_20241206161608.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0A8401016",
+  "exchange_symbol": "544324",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6909",
+      "source_identifier": "3767",
+      "raw_payload_path": "data/raw/bse/2024/3767.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/citichem-india-ipo/1947/",
+      "source_identifier": "ch-INE0A8401016",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0A8401016.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Horizon Management Private Ltd",
+      "normalized_name": "Horizon Management Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012926",
+      "website": "https://www.horizonmanagement.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6909",
+      "source_identifier": "3767",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Horizon Management",
+      "normalized_name": "Horizon Management",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/citichem-india-ipo/1947/",
+      "source_identifier": "ch-INE0A8401016",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "70.0",
+    "roce": "0.01",
+    "merchant_banker_sebi_reg": "INM000012926",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.horizonmanagement.in",
+    "merchant_banker_headquarters": "Kolkata",
+    "revenue_in_cr": "19.61",
+    "ebitda_in_cr": "1.79",
+    "pat_in_cr": "1.12",
+    "pat_margin": "5.7"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Horizon Management Private Ltd']",
+      "drhp_value": "['HORIZON MANAGEMENT PRIVATE LIMITED', 'KFIN TECHNOLOGIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "fresh_issue_size",
+      "detail_page_value": "amount=27970000.0 raw='₹2.797 Cr'",
+      "drhp_value": "amount=28000000.0 raw='₹2.8 Cr'",
+      "note": "source=rhp page=81"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "on few customers may adversely affect us in case we lose one or more contracts with these customers. Significant revenue",
+      "drhp_value": "43 In response to such developments, legislators and financial regulators in the United States and other jurisdictions, including India, implemented a number of policy measures designed to add stability to the financial markets. However, the overall long-term effect of these and other legislative and regulatory efforts on the global financial markets is uncertain, and they may not have the intended stabilizing effects. Any significant financial disruption could have a material adverse effect on our business, financial condition and results of operation. These developments, or the perception that any of them could occur, have had and may continue to have a material adverse effect on global economic conditions and the stability of global financial markets, and may significantly reduce global market liquidity, restrict the ability of key market participants to operate in certain financial markets or restrict our access to capital. This could have a material adverse effect on our business, financial condition and results of operations and reduce the price of our Equity Shares. 47. Significant differences exist between Indian GAAP and other accounting principles, such as U.S. GAAP and I",
+      "note": "source=rhp page=43"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "india )",
+      "drhp_value": "trading & Importers",
+      "note": "source=rhp page=156"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T10:32:27.613541+00:00",
+  "content_hash": "eb934ae6679fad41a8b35cbb104cae7399e2e17f8743b0525994cc60d5ec70e5",
+  "valid": true,
+  "validation_errors": []
+}

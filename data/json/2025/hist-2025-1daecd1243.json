@@ -1,0 +1,517 @@
+{
+  "ipo_id": "hist-2025-1daecd1243",
+  "company_name": "Urban Company Limited",
+  "slug": "urban-company-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/urban-company-limited-rhp_96511.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-10",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-12",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-09-15",
+    "source": "rhp",
+    "source_page": 483,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-09-16",
+    "source": "rhp",
+    "source_page": 483,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 98.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 103.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4720000000.0,
+      "raw": "₹472.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 4720000000.0,
+      "raw": "₹472.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 19000000000.0,
+      "raw": "₹1900.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "ABHIRAJ SINGH BHAL",
+      "RAGHAV CHANDRA AND VARUN KHAITAN"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and reputation may be materially and adversely affected.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2024,
+    "source": "rhp",
+    "source_page": 454,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate Matters –",
+    "source": "rhp",
+    "source_page": 100,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.urbancompany.com",
+    "source": "rhp",
+    "source_page": 100,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information contained in this Red Herring Prospectus is",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2025",
+        "metric": "Net Worth",
+        "value": 182967500000.0,
+        "raw": "18,296.75"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Net Worth",
+        "value": 138962100000.0,
+        "raw": "13,896.21"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 179582100000.0,
+        "raw": "17,958.21"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 129264100000.0,
+        "raw": "12,926.41"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "PERSON Kotak Mahindra Capital Company Limited",
+      "Kotak Mahindra Capital Company Limited^27 BKC",
+      "1st floor",
+      "Plot No. C- 27",
+      "“G” BlockBandra Kurla ComplexBandra (East)",
+      "Mumbai",
+      "Maharashtra",
+      "400 051",
+      "91224336000",
+      "#MORGAN STANLEY INDIA COMPANY PVT LTD^18F / 19F",
+      "ONE INDIABULLS CENTRE",
+      "TOWER 2",
+      "841 SENAPATI BAPAT MARG",
+      "022-2209 6601 / 02",
+      "022-2209 6600",
+      "#GOLDMAN SACHS(INDIA) SECURITIES PVT. LTD.^951 - A RATIONAL HOUSE",
+      "APPASAHEB MARATHE MARGPRABHADEVI",
+      "022-66169090",
+      "022-66169000",
+      "#JM Financial Limited^7th Floor",
+      "Cnergy",
+      "Appasaheb Marathe Marg",
+      "Prabhadevi",
+      "400 025",
+      "91 22 6630 3330",
+      "91 22 6630 3030"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 103.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 161.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 64.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 167.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1757482211827.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Adendum to RHP_090920251757.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP_090920251757.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisement_090920251757.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0CAZ01013",
+  "exchange_symbol": "544515",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/urban-company-limited-rhp_96511.html",
+      "source_identifier": "urban-company-limited-rhp-96511-html",
+      "raw_payload_path": "data/raw/sebi/2025/urban-company-limited-rhp-96511-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544515",
+      "raw_payload_path": "data/raw/bse/2025/544515.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "urban-company-limited",
+      "raw_payload_path": "data/raw/bse/2025/urban-company-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7286",
+      "source_identifier": "4141",
+      "raw_payload_path": "data/raw/bse/2025/4141.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7286",
+      "source_identifier": "4141",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "MORGAN STANLEY INDIA COMPANY PVT LTD",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7286",
+      "source_identifier": "4141",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "GOLDMAN SACHS(INDIA) SECURITIES PVT. LTD.",
+      "normalized_name": "Goldman Sachs (India) Securities Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011054",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7286",
+      "source_identifier": "4141",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7286",
+      "source_identifier": "4141",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "PERSON Kotak Mahindra Capital Company Limited",
+      "normalized_name": "PERSON Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/urban-company-limited-rhp_96511.html",
+      "source_identifier": "urban-company-limited-rhp-96511-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-09",
+    "merchant_banker_sebi_reg": "INM000008704",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.morganstanley.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "17958.21"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "offer_for_sale_size",
+      "detail_page_value": "amount=19000000000.0 raw='₹1900.0 Cr'",
+      "drhp_value": "amount=3900000000.0 raw='₹390.0 Cr'",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information contained in this Red Herring Prospectus is",
+      "drhp_value": "wide cost pressures could also affect consumer behavior and lead to a decline in",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['PERSON Kotak Mahindra Capital Company Limited', 'Kotak Mahindra Capital Company Limited^27 BKC', '1st floor', 'Plot No. C- 27', '“G” BlockBandra Kurla ComplexBandra (East)', 'Mumbai', 'Maharashtra', '400 051', '91224336000', '#MORGAN STANLEY INDIA COMPANY PVT LTD^18F / 19F', 'ONE INDIABULLS CENTRE', 'TOWER 2', '841 SENAPATI BAPAT MARG', '022-2209 6601 / 02', '022-2209 6600', '#GOLDMAN SACHS(INDIA) SECURITIES PVT. LTD.^951 - A RATIONAL HOUSE', 'APPASAHEB MARATHE MARGPRABHADEVI', '022-66169090', '022-66169000', '#JM Financial Limited^7th Floor', 'Cnergy', 'Appasaheb Marathe Marg', 'Prabhadevi', '400 025', '91 22 6630 3330', '91 22 6630 3030']",
+      "drhp_value": "['PERSON Kotak Mahindra Capital Company Limited', 'URBAN COMPANY LIMITED', 'Our Company was incorporated as “UrbanClap Technologies India Private Limited”, a private limited', 'Kotak Mahindra Capital Company Limited', 'Morgan Stanley India Company Private Limited', 'Goldman Sachs (India) Securities Private Limited', 'JM Financial Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='June 30, 2025', metric='Net Worth', value=182967500000.0, raw='18,296.75'), FinancialRow(period='June 30, 2024', metric='Net Worth', value=138962100000.0, raw='13,896.21'), FinancialRow(period='March 31, 2025', metric='Net Worth', value=179582100000.0, raw='17,958.21'), FinancialRow(period='March 31, 2024', metric='Net Worth', value=129264100000.0, raw='12,926.41')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2025', metric='Net Worth', value=124800000.0, raw='12.48'), FinancialRow(period='June 30, 2025', metric='Net Worth', value=98000000.0, raw='9.80')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "30d94d8b035ccd7dfef2ed58bc2b4d260c936d3dc38634991559082e33cf02e4",
+  "valid": true,
+  "validation_errors": []
+}

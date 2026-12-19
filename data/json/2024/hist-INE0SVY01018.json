@@ -1,0 +1,369 @@
+{
+  "ipo_id": "hist-INE0SVY01018",
+  "company_name": "Kataria Industries",
+  "slug": "kataria-industries",
+  "detail_url": "https://www.chittorgarh.com/ipo/kataria-industries-ipo/1777/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:57:13.821844+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-07-16",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-07-19",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-07-22",
+    "source": "rhp",
+    "source_page": 227,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-07-23",
+    "source": "rhp",
+    "source_page": 227,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-07-23",
+    "source": "rhp",
+    "source_page": 227,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-07-24",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 5,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "rhp",
+    "source_page": 6,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 545700000.0,
+      "raw": "₹54.57 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "SUNIL KATARIA",
+      "ARUN KATARIA",
+      "ANOOP KATARIA"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "BUSINESS OVERVIEW In this section, any reference to “we”, “us” or “our”, “Kataria” and “KIL” refers to Kataria Industries Limited. Unless stated otherwise, the financial data in this section is as per our restated financial statements prepared in accordance with Indian Accounting Policies set forth elsewhere in this Prospectus. The following information should be read together with more detailed financial and other information included in Prospectus, including the information contained in the chapter titled “Risk Factors”, “Restated Financial Statement” and “Management Discussion and Analysis of Financial Conditions and Results of Operations” beginning on page no. 19, 148 and 182 respectively. Overview We are engaged in the manufacturing and supply of Low Relaxation Pre-stressed Concrete (LRPC) Strands and Steel Wires, Post-tensioning (PT) Anchorage System (Anchor Cone, Anchor Head and Wedges), HDPE Single Wall Corrugated (SWC) Sheathing Ducts, Couplers and Aluminium Conductors. Our wide variety of products are utilized in various sectors including Infrastructure, Roads – Bridges & Flyovers, Metros, Railways, High Rise Buildings, Atomic Reactors, LNG Tanks, Power Transmission & Dis",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2004,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "registered_office": {
+    "value": "of company is shifted from State of Maharashtra to state of",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.katariaindustries.co.in",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing",
+    "source": "rhp",
+    "source_page": 158,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "lead_managers": {
+    "value": [
+      "Interactive Financial"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Interactive Financial Services Limited",
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 96.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/KatariaIndustriesLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0SVY01018",
+  "exchange_symbol": "KATARIA",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/kataria-industries-ipo/1777/",
+      "source_identifier": "ch-INE0SVY01018",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0SVY01018.json",
+      "fetched_at": "2026-12-17T10:57:13.821844+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Interactive Financial",
+      "normalized_name": "Interactive Financial",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012856",
+      "website": "https://www.ifinservices.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/kataria-industries-ipo/1777/",
+      "source_identifier": "ch-INE0SVY01018",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "96.0",
+    "roe": "24.53",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012856",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.ifinservices.in",
+    "merchant_banker_headquarters": "Ahmedabad"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=545700000.0 raw='₹54.57 Cr'",
+      "drhp_value": "amount=21531200000.0 raw='₹2153.12 Cr'",
+      "note": "source=rhp page=215"
+    }
+  ],
+  "first_seen_at": "2026-12-17T10:57:13.821844+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "1aff4f51bc2f421e51ce2dbfe16acd37e6c9495390a75fa4c598ad49a6d0b71c",
+  "valid": true,
+  "validation_errors": []
+}

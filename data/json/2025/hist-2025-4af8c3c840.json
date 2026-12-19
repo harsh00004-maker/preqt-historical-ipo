@@ -1,0 +1,482 @@
+{
+  "ipo_id": "hist-2025-4af8c3c840",
+  "company_name": "GALLARD STEEL LIMITED",
+  "slug": "gallard-steel-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7450",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-11-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-11-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-11-24",
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-11-25",
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-11-25",
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-11-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 142.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 150.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 20000000.0,
+      "raw": "₹2.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 254,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Zakiuddin Sujauddin",
+      "Hakimuddin Ghantawala",
+      "Kaid Johar Kalabhai",
+      "Zahabiya Kalabhai",
+      "Mariya Zakiuddin Sujauddin"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "44 devote other resources to our business expansions, among others. As we continue to grow, managing our business will become more complicated as we develop a wider product mix, some of which we may have less experience in. In addition, as we increase our product offerings, we will need to work with a larger number of clientele and maintain and expand mutually beneficial relationships with our existing and new clientele. Our inability to manage the expansion of our products range, customer base and manufacturing capacities and execute our growth strategy in a timely manner or within budget estimates, or our inability to meet the expectations to track the changing preferences of our customers or other stakeholders could have an adverse effect on our business, results of operations and financial condition. For details in respect of our business strategies, please refer to section “Business – Strategies” on page 110 of this RHP. We cannot assure you that we will be able to effectively manage our growth, that our current personnel, infrastructure, systems, procedures and controls or any measures to enhance them will be adequate and successful to support our expanding operations or that",
+    "source": "rhp",
+    "source_page": 47,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2015,
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "G-1, Sukh Sneh apartment, plot no. 168-M, Khatiwala tank, Indore, Madhya Pradesh - 452-014",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.gallardsteel.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific factors",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2025",
+        "metric": "Revenue",
+        "value": 321351000.0,
+        "raw": "3,213.51"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 535240000.0,
+        "raw": "5,352.40"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 278609000.0,
+        "raw": "2,786.09"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 216478000.0,
+        "raw": "2,164.78"
+      },
+      {
+        "period": "September 30, 2025",
+        "metric": "PAT",
+        "value": 42931000.0,
+        "raw": "429.31"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 60667000.0,
+        "raw": "606.67"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 31956000.0,
+        "raw": "319.56"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 11349000.0,
+        "raw": "113.49"
+      },
+      {
+        "period": "September 30, 2025",
+        "metric": "Total Borrowings",
+        "value": 191314000.0,
+        "raw": "1,913.14"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Total Borrowings",
+        "value": 203786000.0,
+        "raw": "2,037.86"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 175913000.0,
+        "raw": "1,759.13"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 94079000.0,
+        "raw": "940.79"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Seren Capital Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "ANKIT CONSULTANCY PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 150.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 223.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 84.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 234.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GSL RHP & GID_171120251025.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisement-compressed_20251113180636_171120251025.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0BUQ01012",
+  "exchange_symbol": "4304",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7450",
+      "source_identifier": "4304",
+      "raw_payload_path": "data/raw/bse/2025/4304.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "gallard-steel-limited",
+      "raw_payload_path": "data/raw/bse/2025/gallard-steel-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Seren Capital Private Limited",
+      "normalized_name": "Seren Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013156",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7450",
+      "source_identifier": "4304",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "39.22",
+    "roe": "43.16",
+    "roce": "26.59",
+    "merchant_banker_sebi_reg": "INM000013156",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "53.52",
+    "pat_in_cr": "6.07",
+    "pat_margin": "11.33",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "142.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "150.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "142.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "150.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "8409fd1f49d8b88cef583392a5ced1cb67c0346ddb710ec2858b2baede5a88ea",
+  "valid": true,
+  "validation_errors": []
+}

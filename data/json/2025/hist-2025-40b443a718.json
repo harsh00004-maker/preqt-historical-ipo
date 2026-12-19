@@ -1,0 +1,442 @@
+{
+  "ipo_id": "hist-2025-40b443a718",
+  "company_name": "Scoda Tubes Limited",
+  "slug": "scoda-tubes-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/may-2025/scoda-tubes-limited-rhp_94133.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-05-28",
+    "source": "rhp",
+    "source_page": 351,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-05-30",
+    "source": "rhp",
+    "source_page": 351,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-06-02",
+    "source": "rhp",
+    "source_page": 351,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-06-03",
+    "source": "rhp",
+    "source_page": 351,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-06-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 130.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 140.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 2200000000.0,
+      "raw": "₹220.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 2200000000.0,
+      "raw": "₹220.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 359,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "SAMARTH PATEL",
+      "JAGRUTKUMAR PATEL",
+      "RAVI PATEL",
+      "SAURABH PATEL",
+      "VIPULKUMAR PATEL"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2008,
+    "source": "rhp",
+    "source_page": 106,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain corporate Matters -",
+    "source": "rhp",
+    "source_page": 94,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.scodatubes.com",
+    "source": "rhp",
+    "source_page": 94,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information contained in this section is derived from a",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 36117100000.0,
+        "raw": "3,611.71"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "MONARCH NETWORTH CAPITAL LIMITED",
+      "Monarch Networth Capital Limited^4th Floor",
+      "B Wing",
+      "Laxmi Towers",
+      "G Block",
+      "Bandra Kurla Complex",
+      "Bandra (East)",
+      "Mumbai – 400 051",
+      "ecm@mnclgroup.com",
+      "Saahil Kinkhabwala/Aayushi Poddar"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG INTIME INDIA PRIVATE LIMITED",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 140.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 140.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 6.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 146.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/may-2025/1748249097860.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/SCODATUBESLIMITEDPriceBandAdFinal_20250526163907.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE090501011",
+  "exchange_symbol": "544411",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2025/scoda-tubes-limited-rhp_94133.html",
+      "source_identifier": "scoda-tubes-limited-rhp-94133-html",
+      "raw_payload_path": "data/raw/sebi/2025/scoda-tubes-limited-rhp-94133-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544411",
+      "raw_payload_path": "data/raw/bse/2025/544411.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "scoda-tubes-limited",
+      "raw_payload_path": "data/raw/bse/2025/scoda-tubes-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7093",
+      "source_identifier": "3948",
+      "raw_payload_path": "data/raw/bse/2025/3948.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Monarch Networth Capital Limited",
+      "normalized_name": "Monarch Networth Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011013",
+      "website": "https://www.kfintech.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7093",
+      "source_identifier": "3948",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "MONARCH NETWORTH CAPITAL LIMITED",
+      "normalized_name": "MONARCH NETWORTH CAPITAL LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011013",
+      "website": "https://www.kfintech.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2025/scoda-tubes-limited-rhp_94133.html",
+      "source_identifier": "scoda-tubes-limited-rhp-94133-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-05-23",
+    "roe": "17.36",
+    "roce": "13.67",
+    "merchant_banker_sebi_reg": "INM000011013",
+    "revenue_in_cr": "3611.71",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.mnclgroup.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "pe_ratio": "2.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['MONARCH NETWORTH CAPITAL LIMITED', 'Monarch Networth Capital Limited^4th Floor', 'B Wing', 'Laxmi Towers', 'G Block', 'Bandra Kurla Complex', 'Bandra (East)', 'Mumbai – 400 051', 'ecm@mnclgroup.com', 'Saahil Kinkhabwala/Aayushi Poddar']",
+      "drhp_value": "['MONARCH NETWORTH CAPITAL LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "140.0",
+      "drhp_value": "125.0",
+      "note": "source=rhp page=13"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+      "drhp_value": "34 3. Our business and profitability are substantially dependent on the demand for our products from engineering, EPC and industrial companies, stockists, in and outside of India. Any reduction in the activity and expenditure levels in such customers may adversely affect our business, prospects, results of operations and financial condition. Our business is heavily dependent on the demand for stainless-steel tubes and pipes from stockists, engineering, EPC and industrial companies engaged in Oil and Gas, Chemicals, Fertilisers, Power, Pharmaceuticals, Automotive, Railways and Transportation sectors in and outside of India, which are our major end-users of stainless-steel tubes and pipes. Our revenue from operations is concentrated with, and we are dependent on, such customers. The following table sets out our revenue from operations, broken down by end-user sector (including exports), for the periods indicated: Category December 31, 2024 Fiscal 2024 Fiscal 2023 Fiscal 2022 Revenu e (in ₹ million ) % of total revenue from operatio ns Revenue (in ₹ million) % of total revenue from operati ons Revenue (in ₹ million) % of total reven ue from opera tions Revenu e (in ₹ million) % of tot",
+      "note": "source=rhp page=39"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information contained in this section is derived from a",
+      "drhp_value": "manufacturing of a range of steel products",
+      "note": "source=rhp page=63"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "0bf94f6ab7490eac7182e7e5c110179a4837b51854b35964dfdd9650c9e74182",
+  "valid": true,
+  "validation_errors": []
+}

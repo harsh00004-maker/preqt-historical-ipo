@@ -1,0 +1,538 @@
+{
+  "ipo_id": "hist-2025-1ce7344206",
+  "company_name": "CHATTEBOX TECHNOLOGIES LIMITED",
+  "slug": "chattebox-technologies-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7335",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-09-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-09-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-09-30",
+    "source": "sebi",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-10-01",
+    "source": "rhp",
+    "source_page": 247,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-10-01",
+    "source": "rhp",
+    "source_page": 247,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 110.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 115.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "QYOU MEDIA INC"
+    ],
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "is mainly attributed to our customers and/ or influencers scheduling their marketing and advertising spends for this",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2018,
+    "source": "rhp",
+    "source_page": 169,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Unit No. 101 VIP Plaza Cooperative Premises Society Ltd, Andheri New Link Road, Opp Infinity Mall Behind Crystal Plaza, Andheri, Mumbai - 400053, Maharashtra, India",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.chtrbox.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "producing",
+    "source": "rhp",
+    "source_page": 162,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 594495000.0,
+        "raw": "5,944.95"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 553697000.0,
+        "raw": "5,536.97"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 401999000.0,
+        "raw": "4,019.99"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "EBITDA",
+        "value": 121624000.0,
+        "raw": "1,216.24"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "EBITDA",
+        "value": 120683000.0,
+        "raw": "1,206.83"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "EBITDA",
+        "value": 13831000.0,
+        "raw": "138.31"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 88556000.0,
+        "raw": "885.56"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 85262000.0,
+        "raw": "852.62"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 12784000.0,
+        "raw": "127.84"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 104166000.0,
+        "raw": "1,041.66"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 1286000.0,
+        "raw": "12.86"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 1286000.0,
+        "raw": "12.86"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Expert Global Consultants Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 115.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 135.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 14.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 129.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_240920252326.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisement_240920252326.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1B4801017",
+  "exchange_symbol": "4188",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7335",
+      "source_identifier": "4188",
+      "raw_payload_path": "data/raw/bse/2025/4188.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "chatterbox-technologies-limited",
+      "raw_payload_path": "data/raw/bse/2025/chatterbox-technologies-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Expert Global Consultants Private Limited",
+      "normalized_name": "Expert Global Consultants Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012874",
+      "website": "https://www.expertglobal.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7335",
+      "source_identifier": "4188",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012874",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.expertglobal.in",
+    "merchant_banker_headquarters": "New Delhi",
+    "revenue_in_cr": "59.45",
+    "ebitda_in_cr": "12.16",
+    "pat_in_cr": "8.86",
+    "net_worth_in_cr": "10.42",
+    "pat_margin": "14.9",
+    "roe": "85.01",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "31.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "110.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "115.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['QYOU MEDIA INC']",
+      "drhp_value": "['pledged']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Expert Global Consultants Private Limited']",
+      "drhp_value": "['EXPERT GLOBAL CONSULTANTS PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-10-03",
+      "drhp_value": "2017-03-31",
+      "note": "source=rhp page=162"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Unit No. 101 VIP Plaza Cooperative Premises Society Ltd, Andheri New Link Road, Opp Infinity Mall Behind Crystal Plaza, Andheri, Mumbai - 400053, Maharashtra, India",
+      "drhp_value": "and other details, please refer “History and Certain Other",
+      "note": "source=rhp page=63"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.chtrbox.com",
+      "drhp_value": "https://www.chtrbox.com",
+      "note": "source=rhp page=63"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "110.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "115.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['QYOU MEDIA INC']",
+      "drhp_value": "['pledged']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Expert Global Consultants Private Limited']",
+      "drhp_value": "['EXPERT GLOBAL CONSULTANTS PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-10-03",
+      "drhp_value": "2017-03-31",
+      "note": "source=rhp page=162"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Unit No. 101 VIP Plaza Cooperative Premises Society Ltd, Andheri New Link Road, Opp Infinity Mall Behind Crystal Plaza, Andheri, Mumbai - 400053, Maharashtra, India",
+      "drhp_value": "and other details, please refer “History and Certain Other",
+      "note": "source=rhp page=63"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.chtrbox.com",
+      "drhp_value": "https://www.chtrbox.com",
+      "note": "source=rhp page=63"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "c274886b045828101c735ac6c739f764e9231f18c3687529dd4cbbcd01a3bca5",
+  "valid": true,
+  "validation_errors": []
+}

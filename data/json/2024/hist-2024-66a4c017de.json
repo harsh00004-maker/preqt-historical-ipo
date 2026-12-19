@@ -1,0 +1,581 @@
+{
+  "ipo_id": "hist-2024-66a4c017de",
+  "company_name": "International Gemmological Institute (India) Limited",
+  "slug": "international-gemmological-institute-india-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/international-gemmological-institute-india-limited-rhp_90049.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-12-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-12-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-12-18",
+    "source": "rhp",
+    "source_page": 566,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-12-19",
+    "source": "rhp",
+    "source_page": 566,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-12-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 397.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 417.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 35,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 14750000000.0,
+      "raw": "₹1475.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 14750000000.0,
+      "raw": "₹1475.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 27500000000.0,
+      "raw": "₹2750.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "BCP ASIA II TOPCO PTE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence in interest rates,",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1975,
+    "source": "rhp",
+    "source_page": 153,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located) each with wide circulation, at least two Working Days prior",
+    "source": "rhp",
+    "source_page": 81,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.axiscapital.co.in",
+    "source": "rhp",
+    "source_page": 76,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing certification",
+    "source": "rhp",
+    "source_page": 177,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2023",
+        "metric": "Revenue",
+        "value": 45378800000.0,
+        "raw": "4,537.88"
+      },
+      {
+        "period": "December 31, 2023",
+        "metric": "Revenue",
+        "value": 63852800000.0,
+        "raw": "6,385.28"
+      },
+      {
+        "period": "December 31, 2022",
+        "metric": "Revenue",
+        "value": 49099400000.0,
+        "raw": "4,909.94"
+      },
+      {
+        "period": "December 31, 2021",
+        "metric": "Revenue",
+        "value": 36469100000.0,
+        "raw": "3,646.91"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "PAT",
+        "value": 23869400000.0,
+        "raw": "2,386.94"
+      },
+      {
+        "period": "December 31, 2023",
+        "metric": "PAT",
+        "value": 32473800000.0,
+        "raw": "3,247.38"
+      },
+      {
+        "period": "December 31, 2022",
+        "metric": "PAT",
+        "value": 24175800000.0,
+        "raw": "2,417.58"
+      },
+      {
+        "period": "December 31, 2021",
+        "metric": "PAT",
+        "value": 17153000000.0,
+        "raw": "1,715.30"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Net Worth",
+        "value": 44998900000.0,
+        "raw": "4,499.89"
+      },
+      {
+        "period": "December 31, 2023",
+        "metric": "Net Worth",
+        "value": 50900900000.0,
+        "raw": "5,090.09"
+      },
+      {
+        "period": "December 31, 2022",
+        "metric": "Net Worth",
+        "value": 33907300000.0,
+        "raw": "3,390.73"
+      },
+      {
+        "period": "December 31, 2021",
+        "metric": "Net Worth",
+        "value": 24258900000.0,
+        "raw": "2,425.89"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Axis Capital Limited",
+      "Kotak Mahindra Capital Company Limited",
+      "Morgan Stanley India Company Private Limited",
+      "SBI Capital Markets Limited",
+      "REGISTRAR TO THE OFFER KFin Technologies Limited",
+      "ak Mahindra Capital Company Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 76,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 417.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 504.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 53.15,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 470.15,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1734587813274.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/IGI Limited  - RHP & GID_111220242116.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PB_20241211160754.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0Q9301021",
+  "exchange_symbol": "544311",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/international-gemmological-institute-india-limited-rhp_90049.html",
+      "source_identifier": "international-gemmological-institute-india-limited-rhp-90049",
+      "raw_payload_path": "data/raw/sebi/2024/international-gemmological-institute-india-limited-rhp-90049.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6881",
+      "source_identifier": "3737",
+      "raw_payload_path": "data/raw/bse/2024/3737.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544311",
+      "raw_payload_path": "data/raw/bse/2024/544311.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "international-gemmological-institute-india-limited",
+      "raw_payload_path": "data/raw/bse/2024/international-gemmological-institute-india-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/international-gemmological-institute-india-limited-rhp_90049.html",
+      "source_identifier": "international-gemmological-institute-india-limited-rhp-90049",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/international-gemmological-institute-india-limited-rhp_90049.html",
+      "source_identifier": "international-gemmological-institute-india-limited-rhp-90049",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/international-gemmological-institute-india-limited-rhp_90049.html",
+      "source_identifier": "international-gemmological-institute-india-limited-rhp-90049",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/international-gemmological-institute-india-limited-rhp_90049.html",
+      "source_identifier": "international-gemmological-institute-india-limited-rhp-90049",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "REGISTRAR TO THE OFFER KFin Technologies Limited",
+      "normalized_name": "REGISTRAR TO THE OFFER KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/international-gemmological-institute-india-limited-rhp_90049.html",
+      "source_identifier": "international-gemmological-institute-india-limited-rhp-90049",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6881",
+      "source_identifier": "3737",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ak Mahindra Capital Company Limited",
+      "normalized_name": "ak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6881",
+      "source_identifier": "3737",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6881",
+      "source_identifier": "3737",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6881",
+      "source_identifier": "3737",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-12-09",
+    "sale_type": "fresh_and_ofs",
+    "roe": "56.59",
+    "roce": "100.0",
+    "merchant_banker_sebi_reg": "INM000012029",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axiscapital.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "6385.28",
+    "pat_in_cr": "3247.38",
+    "net_worth_in_cr": "5090.09",
+    "pat_margin": "50.86"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'Kotak Mahindra Capital Company Limited', 'Morgan Stanley India Company Private Limited', 'SBI Capital Markets Limited', 'REGISTRAR TO THE OFFER KFin Technologies Limited', 'ak Mahindra Capital Company Limited']",
+      "drhp_value": "['Axis Capital Limited', 'Kotak Mahindra Capital Company Limited', 'Morgan Stanley India Company Private Limited', 'SBI Capital Markets Limited', 'REGISTRAR TO THE OFFER KFin Technologies Limited', 'INTERNATIONAL GEMMOLOGICAL INSTITUTE (INDIA) LIMITED', 'PROMOTER OF OUR COMPANY: BCP ASIA II TOPCO PTE. LTD.']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "face_value",
+      "detail_page_value": "2.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=22"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "5306122c790b57e810e599b2b02098020de834991902832271798a0e8425e158",
+  "valid": true,
+  "validation_errors": []
+}

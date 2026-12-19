@@ -1,0 +1,493 @@
+{
+  "ipo_id": "hist-2025-c4407e35f7",
+  "company_name": "Sambhv Steel Tubes Limited",
+  "slug": "sambhv-steel-tubes-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/sambhv-steel-tubes-limited-rhp_94680.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-06-25",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-06-27",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-06-30",
+    "source": "rhp",
+    "source_page": 521,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-07-01",
+    "source": "rhp",
+    "source_page": 521,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 77.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 82.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4400000000.0,
+      "raw": "₹440.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 4400000000.0,
+      "raw": "₹440.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 100000000.0,
+      "raw": "₹10.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "in dematerialized form as on the date of this Red Herring Prospectus"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2017,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": ", see “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 127,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 128,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "the manufacturing of steel products like Sponge Iron",
+    "source": "rhp",
+    "source_page": 364,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2024",
+        "metric": "Net Worth",
+        "value": 141181900000.0,
+        "raw": "14,118.19"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 94013400000.0,
+        "raw": "9,401.34"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 55213600000.0,
+        "raw": "5,521.36"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 45850900000.0,
+        "raw": "4,585.09"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Nuvama Wealth Management Limited",
+      "Motilal Oswal Investment Advisors Limited",
+      "KFin Technologies Limited",
+      "Nuvama Wealth Management Limited^",
+      "sambhv.ipo@nuvama.com",
+      "Pari Vaya/ Soumavo Sarkar#Motilal Oswal Investment Advisors Limited^",
+      "sambhv@motilaloswal.com",
+      "Ritu Sharma/Sankita Ajinkya"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 129,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 82.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 110.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 15.58,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 97.58,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2025/1750410261709.PDF"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/SambhavSteelTubesLimitedPriceBand_20250623112811.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE12NJ01018",
+  "exchange_symbol": "544430",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/sambhv-steel-tubes-limited-rhp_94680.html",
+      "source_identifier": "sambhv-steel-tubes-limited-rhp-94680-html",
+      "raw_payload_path": "data/raw/sebi/2025/sambhv-steel-tubes-limited-rhp-94680-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544430",
+      "raw_payload_path": "data/raw/bse/2025/544430.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "sambhv-steel-tubes-limited",
+      "raw_payload_path": "data/raw/bse/2025/sambhv-steel-tubes-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7136",
+      "source_identifier": "3990",
+      "raw_payload_path": "data/raw/bse/2025/3990.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7136",
+      "source_identifier": "3990",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7136",
+      "source_identifier": "3990",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/sambhv-steel-tubes-limited-rhp_94680.html",
+      "source_identifier": "sambhv-steel-tubes-limited-rhp-94680-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/sambhv-steel-tubes-limited-rhp_94680.html",
+      "source_identifier": "sambhv-steel-tubes-limited-rhp-94680-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/sambhv-steel-tubes-limited-rhp_94680.html",
+      "source_identifier": "sambhv-steel-tubes-limited-rhp-94680-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-06-20",
+    "pe_ratio": "68.52",
+    "roe": "8.88",
+    "roce": "7.67",
+    "merchant_banker_sebi_reg": "INM000013004",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.mca.gov.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "9401.34"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Nuvama Wealth Management Limited', 'Motilal Oswal Investment Advisors Limited', 'KFin Technologies Limited', 'Nuvama Wealth Management Limited^', 'sambhv.ipo@nuvama.com', 'Pari Vaya/ Soumavo Sarkar#Motilal Oswal Investment Advisors Limited^', 'sambhv@motilaloswal.com', 'Ritu Sharma/Sankita Ajinkya']",
+      "drhp_value": "['Nuvama Wealth Management Limited', 'Motilal Oswal Investment Advisors Limited', 'KFin Technologies Limited', 'SAMBHV STEEL TUBES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "82.0",
+      "drhp_value": "629.0",
+      "note": "source=rhp page=514"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['in dematerialized form as on the date of this Red Herring Prospectus']",
+      "drhp_value": "['BRIJLAL GOYAL', 'SURESH KUMAR GOYAL', 'VIKAS KUMAR GOYAL', 'SHEETAL GOYAL']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+      "drhp_value": "69 Our ability to arrange financing and the costs of capital of such financing are dependent on numerous factors, including general economic and capital market conditions, credit availability from banks, investor confidence, the continued success of our operations and other laws that are conducive to our raising capital in this manner. We cannot assure you that we will be able to raise adequate additional capital in the future on terms favorable to us or at all. If adequate capital is not available to us as required for our business and growth, our ability to fund our operations, take advantage of opportunities, implement any expansion or acquisition plans, or respond to competitive pressures could be significantly limited. If we are unable to raise adequate capital in a timely manner and on acceptable terms, or at all, our business, results of operations, profitability and margins, cash flows and financial condition could be adversely affected. While we have not faced any significant challenge in availing debt at commercially acceptable terms in the nine-month period ended December 31, 2024 and in Fiscal 2024, 2023 and 2022, we cannot assure you that additional capital will be ava",
+      "note": "source=rhp page=75"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:41:04.580878+00:00",
+  "content_hash": "53722cce9aaf60b7f1e890d0ad97ee59ef96d37401182df06f0b5917b05ee8b1",
+  "valid": true,
+  "validation_errors": []
+}

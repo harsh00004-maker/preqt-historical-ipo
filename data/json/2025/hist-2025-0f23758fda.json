@@ -1,0 +1,446 @@
+{
+  "ipo_id": "hist-2025-0f23758fda",
+  "company_name": "ESSEX MARINE LIMITED",
+  "slug": "essex-marine-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7222",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-08-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-08-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-08-07",
+    "source": "rhp",
+    "source_page": 71,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-08-08",
+    "source": "rhp",
+    "source_page": 71,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-08-08",
+    "source": "rhp",
+    "source_page": 71,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-08-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 54.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 230148000.0,
+      "raw": "₹23.0148 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "DEBASHISH SEN AND KAJARI SEN"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "28 of business and/or negotiate and execute long term contracts on terms that are commercially viable with our significant customers or that we will be able to significantly reduce customer concentration in the future. In the absence of formal agreements, if our customers arbitrarily terminate their orders or fail to make payment towards the products offered by us, we may not be in a position to claim compensation. We cannot assure you that such customers shall fulfil their obligations under such agreements entirely, or at all, shall not breach certain terms of their arrangements with us, including with respect to payment obligations or shall not choose to terminate their arrangements with our Company. While there have been no instances in the past, wherein our Company had to initiate legal proceedings against such customers, however we cannot assure you that such instances will not occur in the future and will not adversely affect our business, results of operations and financial condition. 5. We derive a significant portion of our revenues from repeat orders which we identify as orders placed by key customers that have placed orders with our Company previously. Any loss of, or a ",
+    "source": "rhp",
+    "source_page": 29,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2009,
+    "source": "rhp",
+    "source_page": 78,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to “History and Certain",
+    "source": "rhp",
+    "source_page": 66,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.essexmpl.com",
+    "source": "rhp",
+    "source_page": 66,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 37224700000.0,
+        "raw": "3,722.47"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 19150200000.0,
+        "raw": "1,915.02"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 21897600000.0,
+        "raw": "2,189.76"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "EBITDA",
+        "value": 9435100000.0,
+        "raw": "943.51"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 4986700000.0,
+        "raw": "498.67"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 6013400000.0,
+        "raw": "601.34"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 4665000000.0,
+        "raw": "466.50"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 1822900000.0,
+        "raw": "182.29"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 2026500000.0,
+        "raw": "202.65"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "KHANDWALA SECURITIES LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Skyline Financial Services Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 54.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 43.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -12.96,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 41.04,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Essex Marine Limited - Prospectus & GID_010820251841.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1IBY01019",
+  "exchange_symbol": "4072",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7222",
+      "source_identifier": "4072",
+      "raw_payload_path": "data/raw/bse/2025/4072.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "essex-marine-limited",
+      "raw_payload_path": "data/raw/bse/2025/essex-marine-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "KHANDWALA SECURITIES LIMITED",
+      "normalized_name": "Khandwala Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000001899",
+      "website": "https://www.kslindia.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7222",
+      "source_identifier": "4072",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "roe": "30.4",
+    "roce": "18.87",
+    "merchant_banker_sebi_reg": "INM000001899",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.kslindia.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "3722.47",
+    "ebitda_in_cr": "943.51",
+    "pat_in_cr": "466.5",
+    "pat_margin": "12.53",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "54.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['KHANDWALA SECURITIES LIMITED']",
+      "drhp_value": "['Khandwala Securities Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['KHANDWALA SECURITIES LIMITED']",
+      "drhp_value": "['Khandwala Securities Limited']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "500c4171e92e97a9c628d3a110b9075dcc4be3b6dbdddb625aac9b935c9e9a5d",
+  "valid": true,
+  "validation_errors": []
+}

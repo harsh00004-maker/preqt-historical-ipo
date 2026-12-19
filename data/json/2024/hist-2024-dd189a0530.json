@@ -1,0 +1,440 @@
+{
+  "ipo_id": "hist-2024-dd189a0530",
+  "company_name": "Arkade Developers Limited",
+  "slug": "arkade-developers-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6767",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-09-16",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-20",
+    "source": "rhp",
+    "source_page": 436,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-09-23",
+    "source": "rhp",
+    "source_page": 436,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 121.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 128.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 110,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 3043300000.0,
+      "raw": "₹304.33 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 4100000000.0,
+      "raw": "₹410.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 444,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Company to the extent: (a) that he has promoted our Company; (b) of his shareholding in our"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and the market price of the Equity Shares.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1986,
+    "source": "rhp",
+    "source_page": 295,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located), at least 2 Working Days prior to the Issue Opening",
+    "source": "rhp",
+    "source_page": 13,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "industry": {
+    "value": "Report",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 38400000.0,
+        "raw": "3.84"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 22893400000.0,
+        "raw": "2,289.34"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 12284000000.0,
+        "raw": "1,228.40"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 340000000.0,
+        "raw": "34.00"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Unistone Capital Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 128.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 175.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 37.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 165.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Arkade Developers - RHP & GID_130920242151.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PBEnglish_20240912153608.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Consolidated_20240912154223.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0QRL01017",
+  "exchange_symbol": "544261",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6767",
+      "source_identifier": "3624",
+      "raw_payload_path": "data/raw/bse/2024/3624.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544261",
+      "raw_payload_path": "data/raw/bse/2024/544261.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "arkade-developers-limited",
+      "raw_payload_path": "data/raw/bse/2024/arkade-developers-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Unistone Capital Private Limited",
+      "normalized_name": "Unistone Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012449",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6767",
+      "source_identifier": "3624",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "111.53",
+    "roe": "46.9",
+    "roce": "47.34",
+    "revenue_in_cr": "2289.34",
+    "pat_in_cr": "34.0",
+    "pat_margin": "1.49"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=3043300000.0 raw='₹304.33 Cr'",
+      "drhp_value": "amount=4100000000.0 raw='₹410.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and the market price of the Equity Shares.",
+      "drhp_value": "Some of the information in this section, including information with respect to our plans and strategies, contain forward-looking",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2023', metric='Revenue', value=38400000.0, raw='3.84'), FinancialRow(period='March 31, 2024', metric='Revenue', value=22893400000.0, raw='2,289.34'), FinancialRow(period='March 31, 2023', metric='PAT', value=12284000000.0, raw='1,228.40'), FinancialRow(period='March 31, 2024', metric='PAT', value=340000000.0, raw='34.00')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2024', metric='Revenue', value=579900000.0, raw='57.99'), FinancialRow(period='Fiscal 2024', metric='PAT', value=103600000.0, raw='10.36'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=205500000.0, raw='20.55'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=625300000.0, raw='62.53'), FinancialRow(period='Fiscal 2023', metric='PAT', value=94400000.0, raw='9.44'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=211300000.0, raw='21.13'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=636000000.0, raw='63.60'), FinancialRow(period='Fiscal 2022', metric='PAT', value=69500000.0, raw='6.95'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=169600000.0, raw='16.96')]",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "128.0",
+      "drhp_value": "123.0",
+      "note": "source=rhp page=25"
+    },
+    {
+      "field": "fresh_issue_size",
+      "detail_page_value": "amount=4100000000.0 raw='₹410.0 Cr'",
+      "drhp_value": "amount=4300000000.0 raw='₹430.0 Cr'",
+      "note": "source=rhp page=25"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "c8e81cfe28ec5afc0ed72e8add9f01bcfb71266f61e858f3da397df183a2b7d1",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,518 @@
+{
+  "ipo_id": "hist-2024-2e457930be",
+  "company_name": "DAM Capital Advisors Limited",
+  "slug": "dam-capital-advisors-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/dam-capital-advisors-limited-rhp_90015.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-12-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-12-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-12-24",
+    "source": "rhp",
+    "source_page": 334,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-12-26",
+    "source": "rhp",
+    "source_page": 334,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-12-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 269.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 283.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 53,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 5887700000.0,
+      "raw": "₹588.77 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": 342,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "as follows:"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1993,
+    "source": "rhp",
+    "source_page": 43,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate Matters –",
+    "source": "rhp",
+    "source_page": 77,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 78,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related statistical information of similar nomenclature computed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2024",
+        "metric": "Revenue",
+        "value": 10958200000.0,
+        "raw": "1,095.82"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 18200000000.0,
+        "raw": "1,820.00"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 8504100000.0,
+        "raw": "850.41"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 9450800000.0,
+        "raw": "945.08"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "PAT",
+        "value": 4378000000.0,
+        "raw": "437.80"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 7052300000.0,
+        "raw": "705.23"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 867400000.0,
+        "raw": "86.74"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 2189800000.0,
+        "raw": "218.98"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Nuvama Wealth Management Limited",
+      "DAM CAPITAL ADVISORS LIMITED",
+      "OUR PROMOTERS: DHARMESH ANIL MEHTA",
+      "SONALI DHARMESH MEHTA AND BOOMBUCKET ADVISORS PRIVATE LIMITED"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 283.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 392.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 132.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 415.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1734502212270.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/DAM CAPITAL ADVISORS LIMITED - RHP & GID_181220242222.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PriceBandAdvt_20241217125332.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE284H01025",
+  "exchange_symbol": "544316",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/dam-capital-advisors-limited-rhp_90015.html",
+      "source_identifier": "dam-capital-advisors-limited-rhp-90015-html",
+      "raw_payload_path": "data/raw/sebi/2024/dam-capital-advisors-limited-rhp-90015-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6894",
+      "source_identifier": "3750",
+      "raw_payload_path": "data/raw/bse/2024/3750.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544316",
+      "raw_payload_path": "data/raw/bse/2024/544316.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "dam-capital-advisors-limited",
+      "raw_payload_path": "data/raw/bse/2024/dam-capital-advisors-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/dam-capital-advisors-limited-rhp_90015.html",
+      "source_identifier": "dam-capital-advisors-limited-rhp-90015-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "DAM CAPITAL ADVISORS LIMITED",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/dam-capital-advisors-limited-rhp_90015.html",
+      "source_identifier": "dam-capital-advisors-limited-rhp-90015-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "OUR PROMOTERS: DHARMESH ANIL MEHTA",
+      "normalized_name": "OUR PROMOTERS: DHARMESH ANIL MEHTA",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/dam-capital-advisors-limited-rhp_90015.html",
+      "source_identifier": "dam-capital-advisors-limited-rhp-90015-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "SONALI DHARMESH MEHTA AND BOOMBUCKET ADVISORS PRIVATE LIMITED",
+      "normalized_name": "SONALI DHARMESH MEHTA AND BOOMBUCKET ADVISORS PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/dam-capital-advisors-limited-rhp_90015.html",
+      "source_identifier": "dam-capital-advisors-limited-rhp-90015-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6894",
+      "source_identifier": "3750",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-12-18",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "32.66",
+    "roce": "1.0",
+    "merchant_banker_sebi_reg": "INM000013004",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.nuvama.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "1820.0",
+    "pat_in_cr": "705.23",
+    "pat_margin": "38.75"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['as follows:']",
+      "drhp_value": "['in dematerialised form']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+      "drhp_value": "from time to time. Any failure or delay in obtaining or renewing licences or permits or non-compliance",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Nuvama Wealth Management Limited', 'DAM CAPITAL ADVISORS LIMITED', 'OUR PROMOTERS: DHARMESH ANIL MEHTA', 'SONALI DHARMESH MEHTA AND BOOMBUCKET ADVISORS PRIVATE LIMITED']",
+      "drhp_value": "['Nuvama Wealth Management Limited', 'DAM CAPITAL ADVISORS LIMITED', 'OUR PROMOTERS: DHARMESH ANIL MEHTA, SONALI DHARMESH MEHTA AND BOOMBUCKET ADVISORS PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "283.0",
+      "drhp_value": "108.0",
+      "note": "source=rhp page=327"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=5887700000.0 raw='₹588.77 Cr'",
+      "drhp_value": "amount=10000000.0 raw='₹1.0 Cr'",
+      "note": "source=rhp page=24"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "1ecefdc74615cbefae158109472cc8b80a3fc4ea745c49bf19e05b59ef37f0c8",
+  "valid": true,
+  "validation_errors": []
+}

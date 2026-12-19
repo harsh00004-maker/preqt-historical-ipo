@@ -1,0 +1,577 @@
+{
+  "ipo_id": "hist-2025-f45ff8b26b",
+  "company_name": "Vikram Solar Limited",
+  "slug": "vikram-solar-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/vikram-solar-limited-rhp_96054.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-08-19",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-08-21",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-08-22",
+    "source": "rhp",
+    "source_page": 521,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2025-08-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 315.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 332.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 15000000000.0,
+      "raw": "₹1500.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 15000000000.0,
+      "raw": "₹1500.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Gyanesh Chaudhary",
+      "Gyanesh Chaudhary Family Trust",
+      "and Vikram Capital Management"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Certain information in this section, especially information with respect to our plans and strategies, contain certain",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2017,
+    "source": "rhp",
+    "source_page": 340,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": ", please see the section titled “History and Certain",
+    "source": "rhp",
+    "source_page": 116,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 117,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "solar PV module manufacturing industry",
+    "source": "rhp",
+    "source_page": 30,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 79900000.0,
+        "raw": "7.99"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "Nuvama Wealth Management Limited",
+      "UBS Securities India Private Limited",
+      "Equirus Capital Private Limited",
+      "JM Financial Limited^7th Floor",
+      "Cnergy Appasaheb Marathe Marg Prabhadevi",
+      "Mumbai- 400 025Maharashtra",
+      "India",
+      "vsl.ipo@jmfl.com",
+      "Prachee Dhuri#Nuvama Wealth Management Limited^801 -804",
+      "Wing A",
+      "Building No 3Inspire BKC",
+      "G Block Bandra Kurla ComplexBandra (East)",
+      "Mumbai- 400 051 Maharashtra",
+      "projectorion@nuvama.com",
+      "Lokesh Shah#UBS Securities India Private Limited^Level 2",
+      "3",
+      "North Avenue",
+      "Maker MaxityBandra Kurla Complex Bandra East Mumbai - 400 051Maharashtra",
+      "ol-vikramsolaripo@ubs.com",
+      "Abhishek Joshi#Equirus Capital Private Limited^12th Floor",
+      "C Wing",
+      "Marathon Futurex",
+      "N.M. Joshi Marg",
+      "Lower Parel",
+      "Mumbai – 400013",
+      "Maharashtra",
+      "vsl.ipo@equirus.com",
+      "Mrunal Jadhav#PhillipCapital (India) Private Limited^No.1",
+      "18th Floor",
+      "Urmi Estate 95",
+      "Ganpatrao Kadam Marg Lower Parel West",
+      "Mumbai - 400 013 Maharashtra",
+      "projectorion-pc@phillipcapital.in",
+      "Kavit Vora"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 332.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 340.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 24.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 356.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2025/1755059573481.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Addendum to RHP Vikram Solar Limited_180820252145.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/VSLPB_20250813203703.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE078V01014",
+  "exchange_symbol": "544488",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/vikram-solar-limited-rhp_96054.html",
+      "source_identifier": "vikram-solar-limited-rhp-96054-html",
+      "raw_payload_path": "data/raw/sebi/2025/vikram-solar-limited-rhp-96054-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544488",
+      "raw_payload_path": "data/raw/bse/2025/544488.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "vikram-solar-limited",
+      "raw_payload_path": "data/raw/bse/2025/vikram-solar-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7242",
+      "source_identifier": "4097",
+      "raw_payload_path": "data/raw/bse/2025/4097.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7242",
+      "source_identifier": "4097",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7242",
+      "source_identifier": "4097",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "UBS Securities India Private Limited",
+      "normalized_name": "UBS Securities India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7242",
+      "source_identifier": "4097",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Equirus Capital Private Limited",
+      "normalized_name": "Equirus Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7242",
+      "source_identifier": "4097",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "PhillipCapital (India) Private Limited",
+      "normalized_name": "PhillipCapital (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7242",
+      "source_identifier": "4097",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/vikram-solar-limited-rhp_96054.html",
+      "source_identifier": "vikram-solar-limited-rhp-96054-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/vikram-solar-limited-rhp_96054.html",
+      "source_identifier": "vikram-solar-limited-rhp-96054-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "UBS Securities India Private Limited",
+      "normalized_name": "UBS Securities India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/vikram-solar-limited-rhp_96054.html",
+      "source_identifier": "vikram-solar-limited-rhp-96054-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Equirus Capital Private Limited",
+      "normalized_name": "Equirus Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/vikram-solar-limited-rhp_96054.html",
+      "source_identifier": "vikram-solar-limited-rhp-96054-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-08-13",
+    "pe_ratio": "47.01",
+    "roe": "11.26",
+    "roce": "24.49",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "7.99"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "332.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'Nuvama Wealth Management Limited', 'UBS Securities India Private Limited', 'Equirus Capital Private Limited', 'JM Financial Limited^7th Floor', 'Cnergy Appasaheb Marathe Marg Prabhadevi', 'Mumbai- 400 025Maharashtra', 'India', 'vsl.ipo@jmfl.com', 'Prachee Dhuri#Nuvama Wealth Management Limited^801 -804', 'Wing A', 'Building No 3Inspire BKC', 'G Block Bandra Kurla ComplexBandra (East)', 'Mumbai- 400 051 Maharashtra', 'projectorion@nuvama.com', 'Lokesh Shah#UBS Securities India Private Limited^Level 2', '3', 'North Avenue', 'Maker MaxityBandra Kurla Complex Bandra East Mumbai - 400 051Maharashtra', 'ol-vikramsolaripo@ubs.com', 'Abhishek Joshi#Equirus Capital Private Limited^12th Floor', 'C Wing', 'Marathon Futurex', 'N.M. Joshi Marg', 'Lower Parel', 'Mumbai – 400013', 'Maharashtra', 'vsl.ipo@equirus.com', 'Mrunal Jadhav#PhillipCapital (India) Private Limited^No.1', '18th Floor', 'Urmi Estate 95', 'Ganpatrao Kadam Marg Lower Parel West', 'Mumbai - 400 013 Maharashtra', 'projectorion-pc@phillipcapital.in', 'Kavit Vora']",
+      "drhp_value": "['JM Financial Limited', 'Nuvama Wealth Management Limited', 'UBS Securities India Private Limited', 'Equirus Capital Private Limited', 'VIKRAM SOLAR LIMITED', 'INM000010361 Nuvama Wealth Management Limited', 'INM000013004 UBS Securities India Private Limited', '(India) Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Gyanesh Chaudhary', 'Gyanesh Chaudhary Family Trust', 'and Vikram Capital Management']",
+      "drhp_value": "['GYANESH CHAUDHARY', 'GYANESH CHAUDHARY FAMILY TRUST AND VIKRAM CAPITAL']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Certain information in this section, especially information with respect to our plans and strategies, contain certain",
+      "drhp_value": "24 FORWARD-LOOKING STATEMENTS This Red Herring Prospectus contains certain “forward-looking statements”. All statements contained in this Red Herring Prospectus that are not statements of historical or present fact constitute “forward-looking statements”. These forward-looking statements generally can be identified by words or phrases such as “aim”, “anticipate”, “believe”, “continue”, “can”, “could”, “expect”, “estimate”, “intend”, “likely to”, “objective”, “plan”, “propose”, “project”, “seek”, “shall”, “will”, “will continue”, “will pursue” or other words or phrases of similar import. Similarly, statements that describe our strategies, objectives, plans or goals of our Company are also forward- looking statements. All statements regarding our expected financial conditions, results of operations, business plans and prospects are forward-looking statements. These forward-looking statements include statements as to our business strategy, plans, revenue, and profitability (including, without limitation, any financial or operating projections or forecasts) and other matters discussed in this Red Herring Prospectus that are not historical facts. However, these are not the exclusive mea",
+      "note": "source=rhp page=28"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "332.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'Nuvama Wealth Management Limited', 'UBS Securities India Private Limited', 'Equirus Capital Private Limited', 'JM Financial Limited^7th Floor', 'Cnergy Appasaheb Marathe Marg Prabhadevi', 'Mumbai- 400 025Maharashtra', 'India', 'vsl.ipo@jmfl.com', 'Prachee Dhuri#Nuvama Wealth Management Limited^801 -804', 'Wing A', 'Building No 3Inspire BKC', 'G Block Bandra Kurla ComplexBandra (East)', 'Mumbai- 400 051 Maharashtra', 'projectorion@nuvama.com', 'Lokesh Shah#UBS Securities India Private Limited^Level 2', '3', 'North Avenue', 'Maker MaxityBandra Kurla Complex Bandra East Mumbai - 400 051Maharashtra', 'ol-vikramsolaripo@ubs.com', 'Abhishek Joshi#Equirus Capital Private Limited^12th Floor', 'C Wing', 'Marathon Futurex', 'N.M. Joshi Marg', 'Lower Parel', 'Mumbai – 400013', 'Maharashtra', 'vsl.ipo@equirus.com', 'Mrunal Jadhav#PhillipCapital (India) Private Limited^No.1', '18th Floor', 'Urmi Estate 95', 'Ganpatrao Kadam Marg Lower Parel West', 'Mumbai - 400 013 Maharashtra', 'projectorion-pc@phillipcapital.in', 'Kavit Vora']",
+      "drhp_value": "['JM Financial Limited', 'Nuvama Wealth Management Limited', 'UBS Securities India Private Limited', 'Equirus Capital Private Limited', 'VIKRAM SOLAR LIMITED', 'INM000010361 Nuvama Wealth Management Limited', 'INM000013004 UBS Securities India Private Limited', '(India) Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Gyanesh Chaudhary', 'Gyanesh Chaudhary Family Trust', 'and Vikram Capital Management']",
+      "drhp_value": "['GYANESH CHAUDHARY', 'GYANESH CHAUDHARY FAMILY TRUST AND VIKRAM CAPITAL']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Certain information in this section, especially information with respect to our plans and strategies, contain certain",
+      "drhp_value": "24 FORWARD-LOOKING STATEMENTS This Red Herring Prospectus contains certain “forward-looking statements”. All statements contained in this Red Herring Prospectus that are not statements of historical or present fact constitute “forward-looking statements”. These forward-looking statements generally can be identified by words or phrases such as “aim”, “anticipate”, “believe”, “continue”, “can”, “could”, “expect”, “estimate”, “intend”, “likely to”, “objective”, “plan”, “propose”, “project”, “seek”, “shall”, “will”, “will continue”, “will pursue” or other words or phrases of similar import. Similarly, statements that describe our strategies, objectives, plans or goals of our Company are also forward- looking statements. All statements regarding our expected financial conditions, results of operations, business plans and prospects are forward-looking statements. These forward-looking statements include statements as to our business strategy, plans, revenue, and profitability (including, without limitation, any financial or operating projections or forecasts) and other matters discussed in this Red Herring Prospectus that are not historical facts. However, these are not the exclusive mea",
+      "note": "source=rhp page=28"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "cfadcab52405cf9e22c01c10ccd91eb785fc266b7abf3b06dc905acc182fce94",
+  "valid": true,
+  "validation_errors": []
+}

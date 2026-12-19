@@ -1,0 +1,412 @@
+{
+  "ipo_id": "hist-INE0ZHT01012",
+  "company_name": "Technichem Organics",
+  "slug": "technichem-organics",
+  "detail_url": "https://www.chittorgarh.com/ipo/technichem-organics-ipo/1948/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-12-31",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-01-02",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-01-03",
+    "source": "rhp",
+    "source_page": 286,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-01-06",
+    "source": "rhp",
+    "source_page": 286,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-01-06",
+    "source": "rhp",
+    "source_page": 286,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-01-07",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 52.0,
+    "source": "rhp",
+    "source_page": 104,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 55.0,
+    "source": "rhp",
+    "source_page": 104,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 252500000.0,
+      "raw": "₹25.25 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 252450000.0,
+      "raw": "₹25.245 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 92.86,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategies, please refer the section titled “Risk Factors” on page 29 of this Prospectus.",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1996,
+    "source": "rhp",
+    "source_page": 272,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our company, please refer to the chapter titled “History",
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.technichemorganics.com",
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "india",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2024",
+        "metric": "Net Worth",
+        "value": 210250000.0,
+        "raw": "2,102.50"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "Net Worth",
+        "value": 196204000.0,
+        "raw": "1,962.04"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Revenue",
+        "value": 148789000.0,
+        "raw": "1,487.89"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "Revenue",
+        "value": 469684000.0,
+        "raw": "4,696.84"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "PAT",
+        "value": 14046000.0,
+        "raw": "140.46"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "PAT",
+        "value": 47268000.0,
+        "raw": "472.68"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Total Borrowings",
+        "value": 165831000.0,
+        "raw": "1,658.31"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "Total Borrowings",
+        "value": 176394000.0,
+        "raw": "1,763.94"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Shreni Shares"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PVT LTD",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 55.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 57.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": 60.11,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/310659/SME_IPO%20BasisOfAllotment/Prospectus_Technichem_20250103143909.pdf"
+      },
+      {
+        "doc_type": "DRHP",
+        "url": "https://www.bsesme.com/download/310659/DRHP_Technichem%20Organics%20Limited_20240823204949.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0ZHT01012",
+  "exchange_symbol": "544327",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/technichem-organics-ipo/1948/",
+      "source_identifier": "ch-INE0ZHT01012",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0ZHT01012.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Shreni Shares",
+      "normalized_name": "Shreni Shares Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012759",
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/technichem-organics-ipo/1948/",
+      "source_identifier": "ch-INE0ZHT01012",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "52.0",
+    "roe": "6.68",
+    "roce": "30.0",
+    "merchant_banker_sebi_reg": "INM000012759",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.technichemorganics.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "19.62",
+    "revenue_in_cr": "46.97",
+    "pat_in_cr": "4.73",
+    "pat_margin": "10.06"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:32:27.613541+00:00",
+  "content_hash": "fb546b3f3dff474eb0dfeedd9edbaa04f50e255daf5d49581a9d180c37043331",
+  "valid": true,
+  "validation_errors": []
+}

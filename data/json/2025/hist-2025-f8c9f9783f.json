@@ -1,0 +1,482 @@
+{
+  "ipo_id": "hist-2025-f8c9f9783f",
+  "company_name": "GOEL CONSTRUCTION COMPANY LTD",
+  "slug": "goel-construction-company-ltd",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7268",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-09-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-09-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-09-08",
+    "source": "rhp",
+    "source_page": 300,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-09-09",
+    "source": "rhp",
+    "source_page": 300,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 250.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 263.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 400,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 6800000.0,
+      "raw": "₹0.68 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 500000000.0,
+      "raw": "₹50.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 111,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set out below:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "plans and executing our business strategies, please see the section titled “Risk Factors” beginning on page 32 of this Red Herring",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1997,
+    "source": "rhp",
+    "source_page": 285,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "8, Vashisth Marg, Gom Defence,Vaishali Nagar, Jaipur-302021, Rajasthan.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.goelconstruction.co.in",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "construction equipment rental business",
+    "source": "rhp",
+    "source_page": 158,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 10000000.0,
+        "raw": "1"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 40000000.0,
+        "raw": "4"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "SRUJAN ALPHA CAPITAL ADVISORS LLP"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 263.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 302.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 54.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 317.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_010920251550.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum_01.09.2025_010920251923.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0ZOM01013",
+  "exchange_symbol": "4123",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7268",
+      "source_identifier": "4123",
+      "raw_payload_path": "data/raw/bse/2025/4123.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "goel-construction-company-limited",
+      "raw_payload_path": "data/raw/bse/2025/goel-construction-company-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SRUJAN ALPHA CAPITAL ADVISORS LLP",
+      "normalized_name": "SRUJAN ALPHA CAPITAL ADVISORS LLP",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012829",
+      "website": "https://www.srujanalpha.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7268",
+      "source_identifier": "4123",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "merchant_banker_sebi_reg": "INM000012829",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.srujanalpha.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "roe": "34.09",
+    "roce": "33.69",
+    "revenue_in_cr": "1.0",
+    "pat_in_cr": "4.0",
+    "pat_margin": "400.0",
+    "sale_type": "fresh_only",
+    "pe_ratio": "33.03"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SRUJAN ALPHA CAPITAL ADVISORS LLP']",
+      "drhp_value": "['Srujan Alpha Capital Advisors LLP', 'GOEL CONSTRUCTION COMPANY LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-09-09",
+      "drhp_value": "2025-09-10",
+      "note": "source=rhp page=300"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "8, Vashisth Marg, Gom Defence,Vaishali Nagar, Jaipur-302021, Rajasthan.",
+      "drhp_value": ", see “History and Certain Corporate Matters” on page no 178 of this RHP.",
+      "note": "source=rhp page=66"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.goelconstruction.co.in",
+      "drhp_value": "https://www.goelconstruction.co.in",
+      "note": "source=rhp page=66"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "250.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=333"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "263.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=333"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SRUJAN ALPHA CAPITAL ADVISORS LLP']",
+      "drhp_value": "['Srujan Alpha Capital Advisors LLP', 'GOEL CONSTRUCTION COMPANY LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-09-09",
+      "drhp_value": "2025-09-10",
+      "note": "source=rhp page=300"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "8, Vashisth Marg, Gom Defence,Vaishali Nagar, Jaipur-302021, Rajasthan.",
+      "drhp_value": ", see “History and Certain Corporate Matters” on page no 178 of this RHP.",
+      "note": "source=rhp page=66"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.goelconstruction.co.in",
+      "drhp_value": "https://www.goelconstruction.co.in",
+      "note": "source=rhp page=66"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "250.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=333"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "263.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=333"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "220e346382369baaa078e9fe20e49a1bd77cfd69b90f49d5c7a14bfe0ea7c22b",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,546 @@
+{
+  "ipo_id": "hist-2025-0e1680066d",
+  "company_name": "TruAlt Bioenergy Limited",
+  "slug": "trualt-bioenergy-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/trualt-bioenergy-limited-rhp_96954.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-25",
+    "source": "rhp",
+    "source_page": 599,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-29",
+    "source": "rhp",
+    "source_page": 599,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-09-30",
+    "source": "rhp",
+    "source_page": 600,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-10-01",
+    "source": "rhp",
+    "source_page": 600,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 472.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 496.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 7500000000.0,
+      "raw": "₹750.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 7500000000.0,
+      "raw": "₹750.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 155,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "VIJAYKUMAR MURUGESH NIRANI",
+      "VISHAL NIRANI AND SUSHMITHA VIJAYKUMAR NIRANI"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2020,
+    "source": "rhp",
+    "source_page": 17,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "are as follows:",
+    "source": "rhp",
+    "source_page": 106,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.damcapital.in",
+    "source": "rhp",
+    "source_page": 107,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "same industry as us",
+    "source": "rhp",
+    "source_page": 170,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 35459900000.0,
+        "raw": "3,545.99"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 31807900000.0,
+        "raw": "3,180.79"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 146638500000.0,
+        "raw": "14,663.85"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 105046500000.0,
+        "raw": "10,504.65"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 188085100000.0,
+        "raw": "18,808.51"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "EBITDA",
+        "value": 309143700000.0,
+        "raw": "30,914.37"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 762380300000.0,
+        "raw": "76,238.03"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 1223404700000.0,
+        "raw": "1,22,340.47"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 1907724000000.0,
+        "raw": "1,90,772.40"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "DAM Capital Advisors Limited",
+      "SBI Capital Markets Limited",
+      "TRUALT BIOENERGY LIMITED",
+      "DAM Capital Advisors Limited^Altimus 2202",
+      "Level 22 Pandurang Budhkar Marg Worli",
+      "Mumbai 400 018Maharashtra",
+      "India",
+      "trualt.ipo@damcapital.in",
+      "Chandresh Sharma / Puneet Agnihotri#SBI Capital Markets Limited^1501",
+      "15th Floor A & B Wing",
+      "Parinee Crescenzo Building G Block",
+      "Bandra Kurla Complex",
+      "Bandra East Mumbai 400 051 Maharashtra",
+      "trualt.ipo@sbicaps.com",
+      "Raghavendra Bhat /Aditya Deshpande"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 496.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 550.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 34.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 530.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1759213197626.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/RHP_20250922154011.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PB_20250922154011.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/SM_20250922154011.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Bank_20250922154011.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0MWH01014",
+  "exchange_symbol": "544545",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/trualt-bioenergy-limited-rhp_96954.html",
+      "source_identifier": "trualt-bioenergy-limited-rhp-96954-html",
+      "raw_payload_path": "data/raw/sebi/2025/trualt-bioenergy-limited-rhp-96954-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544545",
+      "raw_payload_path": "data/raw/bse/2025/544545.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "trualt-bioenergy-limited",
+      "raw_payload_path": "data/raw/bse/2025/trualt-bioenergy-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7326",
+      "source_identifier": "4180",
+      "raw_payload_path": "data/raw/bse/2025/4180.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7326",
+      "source_identifier": "4180",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7326",
+      "source_identifier": "4180",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/trualt-bioenergy-limited-rhp_96954.html",
+      "source_identifier": "trualt-bioenergy-limited-rhp-96954-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/trualt-bioenergy-limited-rhp_96954.html",
+      "source_identifier": "trualt-bioenergy-limited-rhp-96954-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "TRUALT BIOENERGY LIMITED",
+      "normalized_name": "TRUALT BIOENERGY LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/trualt-bioenergy-limited-rhp_96954.html",
+      "source_identifier": "trualt-bioenergy-limited-rhp-96954-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-22",
+    "roe": "14.74",
+    "roce": "10.88",
+    "merchant_banker_sebi_reg": "INM000011336",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.damcapital.in",
+    "merchant_banker_headquarters": "Bengaluru",
+    "pat_in_cr": "14663.85",
+    "ebitda_in_cr": "30914.37",
+    "revenue_in_cr": "190772.4",
+    "pat_margin": "7.69",
+    "pe_ratio": "33.07"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['DAM Capital Advisors Limited', 'SBI Capital Markets Limited', 'TRUALT BIOENERGY LIMITED', 'DAM Capital Advisors Limited^Altimus 2202', 'Level 22 Pandurang Budhkar Marg Worli', 'Mumbai 400 018Maharashtra', 'India', 'trualt.ipo@damcapital.in', 'Chandresh Sharma / Puneet Agnihotri#SBI Capital Markets Limited^1501', '15th Floor A & B Wing', 'Parinee Crescenzo Building G Block', 'Bandra Kurla Complex', 'Bandra East Mumbai 400 051 Maharashtra', 'trualt.ipo@sbicaps.com', 'Raghavendra Bhat /Aditya Deshpande']",
+      "drhp_value": "['DAM Capital Advisors Limited', 'SBI Capital Markets Limited', 'TRUALT BIOENERGY LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "496.0",
+      "drhp_value": "491.0",
+      "note": "source=rhp page=420"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+      "drhp_value": "82 our business. High fluctuations in inflation rates may make it more difficult for us to accurately estimate or control our costs. Any increase in inflation in India can increase our expenses, which we may not be able to adequately pass on to our customers, whether entirely or in part, and may adversely affect our business and financial condition. In particular, we might not be able to reduce our costs or entirely offset any increases in costs with increases in prices for our products. In such case, our business, results of operations, cash flows and financial condition may be adversely affected. Further, the GoI has previously initiated economic measures to combat high inflation rates, and it is unclear whether these measures will remain in effect. There can be no assurance that Indian inflation levels will not worsen in the future. 74. We may be affected by competition laws, the adverse application or interpretation of which could adversely affect our business. The Competition Act, 2002, of India, as amended (“Competition Act”), regulates practices having an appreciable adverse effect on competition in the relevant market in India (“AAEC”). Under the Competition Act, any formal",
+      "note": "source=rhp page=82"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2023', metric='PAT', value=35459900000.0, raw='3,545.99'), FinancialRow(period='March 31, 2024', metric='PAT', value=31807900000.0, raw='3,180.79'), FinancialRow(period='March 31, 2025', metric='PAT', value=146638500000.0, raw='14,663.85'), FinancialRow(period='March 31, 2023', metric='EBITDA', value=105046500000.0, raw='10,504.65'), FinancialRow(period='March 31, 2024', metric='EBITDA', value=188085100000.0, raw='18,808.51'), FinancialRow(period='March 31, 2025', metric='EBITDA', value=309143700000.0, raw='30,914.37'), FinancialRow(period='March 31, 2023', metric='Revenue', value=762380300000.0, raw='76,238.03'), FinancialRow(period='March 31, 2024', metric='Revenue', value=1223404700000.0, raw='1,22,340.47'), FinancialRow(period='March 31, 2025', metric='Revenue', value=1907724000000.0, raw='1,90,772.40')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2023', metric='Revenue', value=762380300000.0, raw='76,238.03'), FinancialRow(period='March 31, 2024', metric='Revenue', value=1223404700000.0, raw='1,22,340.47'), FinancialRow(period='March 31, 2023', metric='EBITDA', value=105046500000.0, raw='10,504.65'), FinancialRow(period='March 31, 2024', metric='EBITDA', value=188085100000.0, raw='18,808.51'), FinancialRow(period='March 31, 2023', metric='PAT', value=35459900000.0, raw='3,545.99'), FinancialRow(period='March 31, 2024', metric='PAT', value=31807900000.0, raw='3,180.79')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:41:04.580878+00:00",
+  "content_hash": "4af9e6e0afc79ee72f3025543d9fb1db12a6a6620018e4484f2dcc57a595756d",
+  "valid": true,
+  "validation_errors": []
+}

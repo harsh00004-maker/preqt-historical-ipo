@@ -1,0 +1,453 @@
+{
+  "ipo_id": "hist-2024-325d5068a9",
+  "company_name": "PUNE E STOCK BROKING LIMITED",
+  "slug": "pune-e-stock-broking-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6484",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-03-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-03-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-03-13",
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-03-14",
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-03-14",
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-03-15",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 78.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 83.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 285000000.0,
+      "raw": "₹28.5 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 2000000.0,
+      "raw": "₹0.2 Cr"
+    },
+    "source": "rhp",
+    "source_page": 94,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table below:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Company primarily offers platform to its clients for execution of trades (Equity, Futures & Options, Currency, and Commodity)",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2022,
+    "source": "rhp",
+    "source_page": 34,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Pune E - Stock Broking Limited",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.pesb.co.in",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific developments, mergers and acquisitions, financial and securities",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 5091500000.0,
+        "raw": "509.15"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 4710200000.0,
+        "raw": "4,71.02"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 1556000000.0,
+        "raw": "1,55.60"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 3294400000.0,
+        "raw": "329.44"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 4110900000.0,
+        "raw": "4,11.09"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 999500000.0,
+        "raw": "99.95"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 21313000000.0,
+        "raw": "2,131.30"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 18018600000.0,
+        "raw": "18,01.86"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 13901900000.0,
+        "raw": "13,90.19"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 83.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 130.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 50.18,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 133.18,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Pune E - Stock Broking Limited_060320241828.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Mumbai-February-27--2024-page-21_060320241856.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE510U01018",
+  "exchange_symbol": "544141",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6484",
+      "source_identifier": "3352",
+      "raw_payload_path": "data/raw/bse/2024/3352.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "pune-e---stock-broking-limited",
+      "raw_payload_path": "data/raw/bse/2024/pune-e---stock-broking-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED",
+      "normalized_name": "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012537",
+      "website": "https://www.shareindia.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6484",
+      "source_identifier": "3352",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "78.0",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012537",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.shareindia.com",
+    "merchant_banker_headquarters": "Noida",
+    "revenue_in_cr": "509.15",
+    "pat_in_cr": "329.44",
+    "net_worth_in_cr": "2131.3",
+    "pat_margin": "64.7",
+    "roe": "15.46"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['set forth in the table below:']",
+      "drhp_value": "['as under:']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=285000000.0 raw='₹28.5 Cr'",
+      "drhp_value": "amount=2000000.0 raw='₹0.2 Cr'",
+      "note": "source=rhp page=94"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Company primarily offers platform to its clients for execution of trades (Equity, Futures & Options, Currency, and Commodity)",
+      "drhp_value": "Pune E – Stock Broking Limited 119 BUSINESS OVERVIEW The following information is qualified in its entirety by, and should be read together with, the more detailed financial and other information included in this Prospectus, including the information contained in the section titled “Risk Factors” and the chapters titled “Restated Financial Information” and “Management Discussion and Analysis of Financial Position and Results of Operations” beginning on pages 25, 178 and 184 respectively of this Prospectus. Unless the context otherwise requires, in relation to business operations, in this section of this Prospectus, all references to \"we\", \"us\", \"our\" and \"our Company\" are to “Pune E - Stock Broking Limited”. Overview In the field of financial services, Pune E - Stock Broking Limited (PESB) is a company known for its significant presence and achievements. Founded in 2007, Pune E - Stock Broking Limited (PESB) embarked on a remarkable journey that has been characterized by a series of strategic amalgamations, pioneering IT initiatives, and an unwavering commitment to expanding its reach and influence within the financial services sector. This comprehensive profile provides a detailed",
+      "note": "source=rhp page=122"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "6f49eb50363c000432560162f16b0d89a0a23a9d07549af49eab5b15cb97db89",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,507 @@
+{
+  "ipo_id": "hist-2025-e6cad1bec4",
+  "company_name": "Seshaasai Technologies Limited RHP",
+  "slug": "seshaasai-technologies-limited-rhp",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/seshaasai-technologies-limited-rhp_96761.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-23",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-25",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-09-26",
+    "source": "rhp",
+    "source_page": 467,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-09-29",
+    "source": "rhp",
+    "source_page": 467,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 402.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 423.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4800030000.0,
+      "raw": "₹480.003 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 4800030000.0,
+      "raw": "₹480.003 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "PRAGNYAT PRAVIN LALWANI AND GAUTAM SAMPATRAJ JAIN"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2023,
+    "source": "rhp",
+    "source_page": 295,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": ", see “History and Certain Corporate Matters – Change in registered office",
+    "source": "rhp",
+    "source_page": 78,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.iiflcap.com",
+    "source": "rhp",
+    "source_page": 79,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "wise breakdown of our revenues from customers for the Fiscals indicated",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 146315100000.0,
+        "raw": "14,631.51"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 63813900000.0,
+        "raw": "6,381.39"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "IIFL Capital Services Limited",
+      "ICICI Securities Limited",
+      "SBI Capital Markets Limited",
+      "IIFL Capital Services Limited^24th Floor",
+      "One Lodha PlaceSenapati Bapat Marg",
+      "Lower Parel (West)Mumbai – 400 013",
+      "Maharashtra",
+      "India",
+      "seshaasai.ipo@iiflcap.com",
+      "Mansi Sampat / Pawan Kumar Jain#ICICI Securities Limited^ICICI Venture House",
+      "Appasaheb Marathe Marg",
+      "Prabhadevi",
+      "Mumbai – 400 025 Maharashtra",
+      "seshaasai.ipo@icicisecurities.com",
+      "Kishan Rastogi / Nikita Chirania#SBI Capital Markets Limited^1501",
+      "15th floor",
+      "A & B Wing Parinee Crescenzo",
+      "G Block Bandra Kurla Complex",
+      "Bandra (East)Mumbai – 400 051",
+      "seshaasai.ipo@sbicaps.com",
+      "Sylvia Mendonca / Krithika Shetty"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 423.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 436.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -11.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 411.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1758538882282.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Seshaasai_Technologies_Limited_RHP_20250918130521.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Seshaasai_Price_Band_Ad_20250918153223.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE04VU01023",
+  "exchange_symbol": "544533",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/seshaasai-technologies-limited-rhp_96761.html",
+      "source_identifier": "seshaasai-technologies-limited-rhp-96761-html",
+      "raw_payload_path": "data/raw/sebi/2025/seshaasai-technologies-limited-rhp-96761-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544533",
+      "raw_payload_path": "data/raw/bse/2025/544533.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "seshaasai-technologies-limited",
+      "raw_payload_path": "data/raw/bse/2025/seshaasai-technologies-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7313",
+      "source_identifier": "4169",
+      "raw_payload_path": "data/raw/bse/2025/4169.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7313",
+      "source_identifier": "4169",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7313",
+      "source_identifier": "4169",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7313",
+      "source_identifier": "4169",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/seshaasai-technologies-limited-rhp_96761.html",
+      "source_identifier": "seshaasai-technologies-limited-rhp-96761-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/seshaasai-technologies-limited-rhp_96761.html",
+      "source_identifier": "seshaasai-technologies-limited-rhp-96761-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/seshaasai-technologies-limited-rhp_96761.html",
+      "source_identifier": "seshaasai-technologies-limited-rhp-96761-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-16",
+    "roe": "34.84",
+    "roce": "31.87",
+    "merchant_banker_sebi_reg": "INM000010940",
+    "revenue_in_cr": "14631.51",
+    "net_worth_in_cr": "6381.39",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.iiflcap.com",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['IIFL Capital Services Limited', 'ICICI Securities Limited', 'SBI Capital Markets Limited', 'IIFL Capital Services Limited^24th Floor', 'One Lodha PlaceSenapati Bapat Marg', 'Lower Parel (West)Mumbai – 400 013', 'Maharashtra', 'India', 'seshaasai.ipo@iiflcap.com', 'Mansi Sampat / Pawan Kumar Jain#ICICI Securities Limited^ICICI Venture House', 'Appasaheb Marathe Marg', 'Prabhadevi', 'Mumbai – 400 025 Maharashtra', 'seshaasai.ipo@icicisecurities.com', 'Kishan Rastogi / Nikita Chirania#SBI Capital Markets Limited^1501', '15th floor', 'A & B Wing Parinee Crescenzo', 'G Block Bandra Kurla Complex', 'Bandra (East)Mumbai – 400 051', 'seshaasai.ipo@sbicaps.com', 'Sylvia Mendonca / Krithika Shetty']",
+      "drhp_value": "['IIFL Capital Services Limited', 'ICICI Securities Limited', 'SBI Capital Markets Limited', 'SESHAASAI TECHNOLOGIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2025', metric='Revenue', value=146315100000.0, raw='14,631.51'), FinancialRow(period='March 31, 2025', metric='Net Worth', value=63813900000.0, raw='6,381.39')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2025', metric='Revenue', value=146315100000.0, raw='14,631.51')]",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+      "drhp_value": "60 or earnings estimates by research publications, and changes in economic, legal and other regulatory factors. As a result, we cannot assure you that an active market will develop, or sustained trading will take place in the Equity Shares or provide any assurance regarding the price at which the Equity Shares will be traded after listing. Further, the market price of the Equity Shares may decline below the Offer Price. We cannot assure you that you will be able to sell your Equity Shares at or above the Offer Price. 60. Changing laws, rules and regulations in India could lead to new compliance requirements that are uncertain. Our business, financial performance, cash flow and results of operations could be adversely affected by unfavourable changes in or interpretations of existing, or the promulgation of new, laws, rules and regulations applicable to us and our business. Our business, cash flows, results of operations and prospects may be adversely impacted, to the extent that we are unable to suitably respond to and comply with any such changes in applicable law and policy. The regulatory and policy environment in which we operate are evolving and are subject to change. The GoI ",
+      "note": "source=rhp page=64"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "wise breakdown of our revenues from customers for the Fiscals indicated",
+      "drhp_value": "offering logistic services such as mail management system",
+      "note": "source=rhp page=61"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "969e0834cab9e676f07ee4fe10b68832f72be50dbc93262e8319597c73b75ece",
+  "valid": true,
+  "validation_errors": []
+}

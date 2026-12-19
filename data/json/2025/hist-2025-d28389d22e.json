@@ -1,0 +1,647 @@
+{
+  "ipo_id": "hist-2025-d28389d22e",
+  "company_name": "Hexaware Technologies",
+  "slug": "hexaware-technologies",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/hexaware-technologies-red-herring-prospectus_92993.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-02-12",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-02-14",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-02-17",
+    "source": "rhp",
+    "source_page": 565,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2022-04-20",
+    "source": "rhp",
+    "source_page": 561,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-02-18",
+    "source": "rhp",
+    "source_page": 565,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-02-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 674.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 708.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 21,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 87500000000.0,
+      "raw": "₹8750.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 87500000000.0,
+      "raw": "₹8750.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 575,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "CA Magnum Holdings"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, especially information with respect to our plans and strategies, contain",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1992,
+    "source": "rhp",
+    "source_page": 233,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "152, Millennium Business Park, Sector III",
+    "source": "rhp",
+    "source_page": 85,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.online.citibank.co",
+    "source": "rhp",
+    "source_page": 86,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "software development and other IT enabled services",
+    "source": "rhp",
+    "source_page": 368,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "lead_managers": {
+    "value": [
+      "Kotak Mahindra Capital Company Limited",
+      "Citigroup Global Markets India Private Limited",
+      "J.P. Morgan India Private Limited",
+      "HSBC Securities and Capital Markets (India) Private Limited",
+      "IIFL Capital Services Limited",
+      "KFin Technologies Limited",
+      "Kotak Mahindra Capital Company Limited^1st Floor",
+      "27 BKC",
+      "Plot No. C-27 ‘G’ Block",
+      "Bandra Kurla Complex Bandra (East)",
+      "Mumbai 400 051 Maharashtra",
+      "India",
+      "hexaware.ipo@kotak.com",
+      "Ganesh Rane#Citigroup Global Markets India Private Limited^1202",
+      "12th Floor",
+      "First International Financial Centre G Block Bandra Kurla Complex Bandra (East) Mumbai - 400 098 Maharashtra",
+      "hexaware.ipo@citi.com",
+      "Karan Singh Hundal#J.P. Morgan India Private Limited^J.P. Morgan Tower",
+      "Off C.S.T Road",
+      "Kalina Santacruz (East) Mumbai 400 098 Maharashtra",
+      "Hexaware_IPO@jpmorgan.com",
+      "Himanshi Arora / Rishank Chheda#HSBC Securities and Capital Markets (India) Private Limited^52/60",
+      "Mahatma Gandhi Road Fort",
+      "Mumbai 400 001 Maharashtra",
+      "hexawareipo@hsbc.co.in",
+      "Harsh Thakkar / Harshit Tayal#IIFL Capital Services Limited^24th Floor",
+      "One Lodha Place Senapati Bapat Marg Lower Parel (West) Mumbai 400013 Maharashtra",
+      "hexaware.ipo@iiflcap.com",
+      "Mukesh Garg/ Pawan Jain"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 89,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 708.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 731.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 55.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 763.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Hexaware Technologies Ltd -  RHP & GID_110220251907.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1742984113228.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/HexawarePriceBandAdv_20250207170139.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/HEXASM_20250207_20250207182918.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/HEXABanks_20250207_20250207182918.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE093A01041",
+  "exchange_symbol": "544362",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/hexaware-technologies-red-herring-prospectus_92993.html",
+      "source_identifier": "hexaware-technologies-red-herring-prospectus-92993-html",
+      "raw_payload_path": "data/raw/sebi/2025/hexaware-technologies-red-herring-prospectus-92993-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544362",
+      "raw_payload_path": "data/raw/bse/2025/544362.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "hexaware-technologies-limited",
+      "raw_payload_path": "data/raw/bse/2025/hexaware-technologies-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6969",
+      "source_identifier": "3825",
+      "raw_payload_path": "data/raw/bse/2025/3825.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6969",
+      "source_identifier": "3825",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6969",
+      "source_identifier": "3825",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6969",
+      "source_identifier": "3825",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "normalized_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010353",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6969",
+      "source_identifier": "3825",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6969",
+      "source_identifier": "3825",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/hexaware-technologies-red-herring-prospectus_92993.html",
+      "source_identifier": "hexaware-technologies-red-herring-prospectus-92993-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/hexaware-technologies-red-herring-prospectus_92993.html",
+      "source_identifier": "hexaware-technologies-red-herring-prospectus-92993-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/hexaware-technologies-red-herring-prospectus_92993.html",
+      "source_identifier": "hexaware-technologies-red-herring-prospectus-92993-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "normalized_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010353",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/hexaware-technologies-red-herring-prospectus_92993.html",
+      "source_identifier": "hexaware-technologies-red-herring-prospectus-92993-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/hexaware-technologies-red-herring-prospectus_92993.html",
+      "source_identifier": "hexaware-technologies-red-herring-prospectus-92993-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2025/hexaware-technologies-red-herring-prospectus_92993.html",
+      "source_identifier": "hexaware-technologies-red-herring-prospectus-92993-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-02-06",
+    "pe_ratio": "84.0",
+    "roe": "17.6",
+    "roce": "1.0",
+    "merchant_banker_sebi_reg": "INM000008704",
+    "sale_type": "ofs_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.online.citibank.co",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['CA Magnum Holdings']",
+      "drhp_value": "['provided below:']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, especially information with respect to our plans and strategies, contain",
+      "drhp_value": "and our results of operations and financial condition.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'IIFL Capital Services Limited', 'KFin Technologies Limited', 'Kotak Mahindra Capital Company Limited^1st Floor', '27 BKC', 'Plot No. C-27 ‘G’ Block', 'Bandra Kurla Complex Bandra (East)', 'Mumbai 400 051 Maharashtra', 'India', 'hexaware.ipo@kotak.com', 'Ganesh Rane#Citigroup Global Markets India Private Limited^1202', '12th Floor', 'First International Financial Centre G Block Bandra Kurla Complex Bandra (East) Mumbai - 400 098 Maharashtra', 'hexaware.ipo@citi.com', 'Karan Singh Hundal#J.P. Morgan India Private Limited^J.P. Morgan Tower', 'Off C.S.T Road', 'Kalina Santacruz (East) Mumbai 400 098 Maharashtra', 'Hexaware_IPO@jpmorgan.com', 'Himanshi Arora / Rishank Chheda#HSBC Securities and Capital Markets (India) Private Limited^52/60', 'Mahatma Gandhi Road Fort', 'Mumbai 400 001 Maharashtra', 'hexawareipo@hsbc.co.in', 'Harsh Thakkar / Harshit Tayal#IIFL Capital Services Limited^24th Floor', 'One Lodha Place Senapati Bapat Marg Lower Parel (West) Mumbai 400013 Maharashtra', 'hexaware.ipo@iiflcap.com', 'Mukesh Garg/ Pawan Jain']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'IIFL Capital Services Limited', 'KFin Technologies Limited', 'HEXAWARE TECHNOLOGIES LIMITED', 'INM000008704 Citigroup Global Markets India Private Limited', 'INM000010940 KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "708.0",
+      "drhp_value": "381.5",
+      "note": "source=rhp page=484"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['CA Magnum Holdings']",
+      "drhp_value": "['provided below:']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, especially information with respect to our plans and strategies, contain",
+      "drhp_value": "and our results of operations and financial condition.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'IIFL Capital Services Limited', 'KFin Technologies Limited', 'Kotak Mahindra Capital Company Limited^1st Floor', '27 BKC', 'Plot No. C-27 ‘G’ Block', 'Bandra Kurla Complex Bandra (East)', 'Mumbai 400 051 Maharashtra', 'India', 'hexaware.ipo@kotak.com', 'Ganesh Rane#Citigroup Global Markets India Private Limited^1202', '12th Floor', 'First International Financial Centre G Block Bandra Kurla Complex Bandra (East) Mumbai - 400 098 Maharashtra', 'hexaware.ipo@citi.com', 'Karan Singh Hundal#J.P. Morgan India Private Limited^J.P. Morgan Tower', 'Off C.S.T Road', 'Kalina Santacruz (East) Mumbai 400 098 Maharashtra', 'Hexaware_IPO@jpmorgan.com', 'Himanshi Arora / Rishank Chheda#HSBC Securities and Capital Markets (India) Private Limited^52/60', 'Mahatma Gandhi Road Fort', 'Mumbai 400 001 Maharashtra', 'hexawareipo@hsbc.co.in', 'Harsh Thakkar / Harshit Tayal#IIFL Capital Services Limited^24th Floor', 'One Lodha Place Senapati Bapat Marg Lower Parel (West) Mumbai 400013 Maharashtra', 'hexaware.ipo@iiflcap.com', 'Mukesh Garg/ Pawan Jain']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'IIFL Capital Services Limited', 'KFin Technologies Limited', 'HEXAWARE TECHNOLOGIES LIMITED', 'INM000008704 Citigroup Global Markets India Private Limited', 'INM000010940 KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "708.0",
+      "drhp_value": "381.5",
+      "note": "source=rhp page=484"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['CA Magnum Holdings']",
+      "drhp_value": "['provided below:']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, especially information with respect to our plans and strategies, contain",
+      "drhp_value": "and our results of operations and financial condition.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'IIFL Capital Services Limited', 'KFin Technologies Limited', 'Kotak Mahindra Capital Company Limited^1st Floor', '27 BKC', 'Plot No. C-27 ‘G’ Block', 'Bandra Kurla Complex Bandra (East)', 'Mumbai 400 051 Maharashtra', 'India', 'hexaware.ipo@kotak.com', 'Ganesh Rane#Citigroup Global Markets India Private Limited^1202', '12th Floor', 'First International Financial Centre G Block Bandra Kurla Complex Bandra (East) Mumbai - 400 098 Maharashtra', 'hexaware.ipo@citi.com', 'Karan Singh Hundal#J.P. Morgan India Private Limited^J.P. Morgan Tower', 'Off C.S.T Road', 'Kalina Santacruz (East) Mumbai 400 098 Maharashtra', 'Hexaware_IPO@jpmorgan.com', 'Himanshi Arora / Rishank Chheda#HSBC Securities and Capital Markets (India) Private Limited^52/60', 'Mahatma Gandhi Road Fort', 'Mumbai 400 001 Maharashtra', 'hexawareipo@hsbc.co.in', 'Harsh Thakkar / Harshit Tayal#IIFL Capital Services Limited^24th Floor', 'One Lodha Place Senapati Bapat Marg Lower Parel (West) Mumbai 400013 Maharashtra', 'hexaware.ipo@iiflcap.com', 'Mukesh Garg/ Pawan Jain']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'IIFL Capital Services Limited', 'KFin Technologies Limited', 'HEXAWARE TECHNOLOGIES LIMITED', 'INM000008704 Citigroup Global Markets India Private Limited', 'INM000010940 KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "708.0",
+      "drhp_value": "381.5",
+      "note": "source=rhp page=484"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['CA Magnum Holdings']",
+      "drhp_value": "['provided below:']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, especially information with respect to our plans and strategies, contain",
+      "drhp_value": "and our results of operations and financial condition.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'IIFL Capital Services Limited', 'KFin Technologies Limited', 'Kotak Mahindra Capital Company Limited^1st Floor', '27 BKC', 'Plot No. C-27 ‘G’ Block', 'Bandra Kurla Complex Bandra (East)', 'Mumbai 400 051 Maharashtra', 'India', 'hexaware.ipo@kotak.com', 'Ganesh Rane#Citigroup Global Markets India Private Limited^1202', '12th Floor', 'First International Financial Centre G Block Bandra Kurla Complex Bandra (East) Mumbai - 400 098 Maharashtra', 'hexaware.ipo@citi.com', 'Karan Singh Hundal#J.P. Morgan India Private Limited^J.P. Morgan Tower', 'Off C.S.T Road', 'Kalina Santacruz (East) Mumbai 400 098 Maharashtra', 'Hexaware_IPO@jpmorgan.com', 'Himanshi Arora / Rishank Chheda#HSBC Securities and Capital Markets (India) Private Limited^52/60', 'Mahatma Gandhi Road Fort', 'Mumbai 400 001 Maharashtra', 'hexawareipo@hsbc.co.in', 'Harsh Thakkar / Harshit Tayal#IIFL Capital Services Limited^24th Floor', 'One Lodha Place Senapati Bapat Marg Lower Parel (West) Mumbai 400013 Maharashtra', 'hexaware.ipo@iiflcap.com', 'Mukesh Garg/ Pawan Jain']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'Citigroup Global Markets India Private Limited', 'J.P. Morgan India Private Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'IIFL Capital Services Limited', 'KFin Technologies Limited', 'HEXAWARE TECHNOLOGIES LIMITED', 'INM000008704 Citigroup Global Markets India Private Limited', 'INM000010940 KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "708.0",
+      "drhp_value": "381.5",
+      "note": "source=rhp page=484"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "software development and other IT enabled services",
+      "drhp_value": "areas where human expertise remains crucial",
+      "note": "source=rhp page=309"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "dce860cdf1bce41f24239433a0b181cf8d304b5b40970fbb06270bd2aad75fb1",
+  "valid": true,
+  "validation_errors": []
+}

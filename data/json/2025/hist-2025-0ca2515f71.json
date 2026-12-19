@@ -1,0 +1,514 @@
+{
+  "ipo_id": "hist-2025-0ca2515f71",
+  "company_name": "JAY AMBE SUPERMARKETS LIMITED",
+  "slug": "jay-ambe-supermarkets-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7282",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-09-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-09-12",
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-09-15",
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-09-15",
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 74.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 78.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 100000000.0,
+      "raw": "₹10.00 Cr"
+    },
+    "source": "derived",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 100000000.0,
+      "raw": "₹10.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 26,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "JIGNESH AMRATBHAI PATEL",
+      "HARSHAL DAXESHKUMAR PATEL",
+      "BHIKHABHAI SHIVDAS PATEL AND"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Page | 67 disturbances in recent years, and it is possible that future civil unrest as well as other adverse social, economic or political events in India could have an adverse effect on our business. Such incidents could also create a greater perception that investment in Indian companies involves a higher degree of risk and could have an adverse effect on our business and the market price of the Equity Shares. Risks in relation to the Issue 52. Our Equity Shares have never been publicly traded, and after the Issue, the Equity Shares may experience price and volume fluctuations, and an active trading market for the Equity Shares may not develop. Further, the Issue Price may not be indicative of the market price of the Equity Shares after the Issue. Prior to the Issue, there has been no public market for the Equity Shares, and an active trading market on the Stock Exchanges may not develop or be sustained after the Issue. Listing and quotation does not guarantee that a market for the Equity Shares will develop, or if developed, the liquidity of such market for the Equity Shares. The Issue Price of the Equity Shares was determined through a book-building process and may not be indic",
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2020,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to chapter titled “History and Corporate Structure” beginning on page no.",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.citysquaremart.co",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "trading of FMCG material",
+    "source": "rhp",
+    "source_page": 25,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 473528000.0,
+        "raw": "4,735.28"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 333868000.0,
+        "raw": "3,338.68"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 326896000.0,
+        "raw": "3,268.96"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 27537000.0,
+        "raw": "275.37"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 15489000.0,
+        "raw": "154.89"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 3530000.0,
+        "raw": "35.30"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "EBITDA",
+        "value": 49860000.0,
+        "raw": "498.60"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 31608000.0,
+        "raw": "316.08"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 12433000.0,
+        "raw": "124.33"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "BEELINE CAPITAL ADVISORS PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "NAME AND LOGO CONTACT PERSON EMAIL & TELEPHONE MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": "The SME platform of BSE Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_price_final": {
+    "value": 78.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 79.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 4.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 82.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum to RHP_090920251353.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_090920251353.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1DRH01011",
+  "exchange_symbol": "4137",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7282",
+      "source_identifier": "4137",
+      "raw_payload_path": "data/raw/bse/2025/4137.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "jay-ambe-supermarkets-limited",
+      "raw_payload_path": "data/raw/bse/2025/jay-ambe-supermarkets-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "BEELINE CAPITAL ADVISORS PRIVATE LIMITED",
+      "normalized_name": "Beeline Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012917",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7282",
+      "source_identifier": "4137",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "roe": "26.07",
+    "roce": "24.12",
+    "merchant_banker_sebi_reg": "INM000012917",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "sale_type": "fresh_only",
+    "revenue_in_cr": "47.35",
+    "pat_in_cr": "2.75",
+    "ebitda_in_cr": "4.99",
+    "pat_margin": "5.82",
+    "pe_ratio": "17.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['BEELINE CAPITAL ADVISORS PRIVATE LIMITED']",
+      "drhp_value": "['Beeline Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "open_date",
+      "detail_page_value": "2025-09-10",
+      "drhp_value": "2025-09-09",
+      "note": "source=rhp page=83"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2025-09-12",
+      "drhp_value": "2025-09-11",
+      "note": "source=rhp page=83"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-09-17",
+      "drhp_value": "2025-09-16",
+      "note": "source=rhp page=90"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "74.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=89"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "78.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=89"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['BEELINE CAPITAL ADVISORS PRIVATE LIMITED']",
+      "drhp_value": "['Beeline Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "open_date",
+      "detail_page_value": "2025-09-10",
+      "drhp_value": "2025-09-09",
+      "note": "source=rhp page=83"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2025-09-12",
+      "drhp_value": "2025-09-11",
+      "note": "source=rhp page=83"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-09-17",
+      "drhp_value": "2025-09-16",
+      "note": "source=rhp page=90"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "74.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=89"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "78.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=89"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "057c0962656094baf8350feca08888cd774554db69f077ea29563df9e9c72371",
+  "valid": true,
+  "validation_errors": []
+}

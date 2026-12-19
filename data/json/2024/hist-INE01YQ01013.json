@@ -1,0 +1,457 @@
+{
+  "ipo_id": "hist-INE01YQ01013",
+  "company_name": "Aditya Ultra Steel",
+  "slug": "aditya-ultra-steel",
+  "detail_url": "https://www.chittorgarh.com/ipo/aditya-ultra-steel-ipo/1838/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-09-09",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-11",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-12",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-09-13",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-13",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-16",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 48,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 458800000.0,
+      "raw": "₹45.88 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "SUNNY SUNIL SINGHI",
+      "VARUN MANOJKUMAR JAIN AND VARUNA JAIN"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": [
+      {
+        "purpose": "Capital Expenditure",
+        "amount": null
+      },
+      {
+        "purpose": "To meet Working Capital requirements",
+        "amount": null
+      },
+      {
+        "purpose": "General Corporate Purpose",
+        "amount": null
+      },
+      {
+        "purpose": "Mr. Varun Manojkumar Jain",
+        "amount": null
+      },
+      {
+        "purpose": "Mr. Sunny Sunil Singhi",
+        "amount": null
+      },
+      {
+        "purpose": "Mrs. Varuna Jain",
+        "amount": null
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "company_about": {
+    "value": "Some of the following information contained in the following discussions, including information with respect to our plans",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2011,
+    "source": "rhp",
+    "source_page": 66,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": ", see “History and Certain Corporate Matters -",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.aditya-ultra-steel.com",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific market",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 375821000.0,
+        "raw": "3,758.21"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 286586000.0,
+        "raw": "2,865.86"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 258820000.0,
+        "raw": "2,588.20"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 5878008000.0,
+        "raw": "58,780.08"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 5304478000.0,
+        "raw": "53,044.78"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 5153553000.0,
+        "raw": "51,535.53"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 79234000.0,
+        "raw": "792.34"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 27766000.0,
+        "raw": "277.66"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 48890000.0,
+        "raw": "488.90"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 542707000.0,
+        "raw": "5,427.07"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 498414000.0,
+        "raw": "4,984.14"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 469512000.0,
+        "raw": "4,695.12"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Swastika Investmart"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "CAMEO CORPORATE SERVICES LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 62.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/AdityaUltraSteelLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE01YQ01013",
+  "exchange_symbol": "AUSL",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/aditya-ultra-steel-ipo/1838/",
+      "source_identifier": "ch-INE01YQ01013",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE01YQ01013.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Swastika Investmart",
+      "normalized_name": "Swastika Investmart",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/aditya-ultra-steel-ipo/1838/",
+      "source_identifier": "ch-INE01YQ01013",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "62.0",
+    "roe": "21.08",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012102",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.swastika.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "37.58",
+    "revenue_in_cr": "587.8",
+    "pat_in_cr": "7.92",
+    "pat_margin": "1.35"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "f60392ff86b456055b600208ae34b2f55d2f31856c9b146da8f3a47b68fb11df",
+  "valid": true,
+  "validation_errors": []
+}

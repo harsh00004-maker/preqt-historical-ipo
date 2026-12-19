@@ -1,0 +1,501 @@
+{
+  "ipo_id": "hist-2025-c04e2655fc",
+  "company_name": "KARBONSTEEL ENGINEERING LIMITED",
+  "slug": "karbonsteel-engineering-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7274",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-09-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-09-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-09-11",
+    "source": "rhp",
+    "source_page": 71,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-09-12",
+    "source": "rhp",
+    "source_page": 71,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-09-12",
+    "source": "rhp",
+    "source_page": 71,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-16",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 151.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 159.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 800,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 18800000000.0,
+      "raw": "₹1880.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 22,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Shrenik Kirit Shah",
+      "Mittal Shrenik Shah"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "30 our key clients, delays in project execution, or postponement in the release of new contracts may materially and adversely affect our revenues, cash flows and overall financial performance. For further details regarding our industry, please refer to the chapter titled “Industry Overview” on page 114 of this RHP. 4. Failure to comply with stringent quality standards, inspection requirements and technical specifications may result in rework, delayed payments or termination of contracts, which could adversely affect our business, financial condition and results of operations. Our business involves the fabrication of steel bridge structures, pre-engineered buildings, heavy steel fabricated structures and precision technological steel structures, which must comply with strict technical specifications and quality standards prescribed by our customers. Our customers mandate compliance with highly specific parameters related to material quality, design tolerances, welding procedures, structural integrity, surface treatment (blasting, painting) and third-party inspection protocols. We are required to subject our fabricated structures to multiple stage-wise inspections and testing protoco",
+    "source": "rhp",
+    "source_page": 33,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2011,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "B-8; Ratnadeep Cosmopolitan CHS Ltd, 140-141 S.V. Road, Nr. Shoppers Stop, Andheri (W),",
+    "source": "rhp",
+    "source_page": 65,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.karbonsteel.com/",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information that is derived from the industry report titled",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 2739081000.0,
+        "raw": "27,390.81"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 2187730000.0,
+        "raw": "21,877.30"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 1558879000.0,
+        "raw": "15,588.79"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 141593000.0,
+        "raw": "1415.93"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 94249000.0,
+        "raw": "942.49"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 51070000.0,
+        "raw": "510.70"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Total Borrowings",
+        "value": 785519000.0,
+        "raw": "7855.19"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 598345000.0,
+        "raw": "5983.45"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 485188000.0,
+        "raw": "4851.88"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Seren Capital Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Statutory Auditors Maashitla Securities Private Limited",
+    "source": "rhp",
+    "source_page": 66,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 159.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 185.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 35.35,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 194.35,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_030920251951.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_030920251956.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Karbonsteel Engineering Ltd-Issue Corrigendum Ad_050920251549.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0V8A01016",
+  "exchange_symbol": "4129",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7274",
+      "source_identifier": "4129",
+      "raw_payload_path": "data/raw/bse/2025/4129.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "karbonsteel-engineering-limited",
+      "raw_payload_path": "data/raw/bse/2025/karbonsteel-engineering-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Seren Capital Private Limited",
+      "normalized_name": "Seren Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013156",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7274",
+      "source_identifier": "4129",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "31.28",
+    "roe": "23.45",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000013156",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "273.91",
+    "pat_in_cr": "14.16",
+    "pat_margin": "5.17",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "151.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "159.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "open_date",
+      "detail_page_value": "2025-09-09",
+      "drhp_value": "2025-09-08",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2025-09-11",
+      "drhp_value": "2025-09-10",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-09-16",
+      "drhp_value": "2025-09-15",
+      "note": "source=rhp page=71"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "151.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "159.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "open_date",
+      "detail_page_value": "2025-09-09",
+      "drhp_value": "2025-09-08",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2025-09-11",
+      "drhp_value": "2025-09-10",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-09-16",
+      "drhp_value": "2025-09-15",
+      "note": "source=rhp page=71"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "c6a285be2f08f4a0d4f509df3a6f997b191e362b4385b61f51aef182a3bd46e2",
+  "valid": true,
+  "validation_errors": []
+}

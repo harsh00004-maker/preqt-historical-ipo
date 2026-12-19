@@ -1,0 +1,402 @@
+{
+  "ipo_id": "hist-INE0SA001017",
+  "company_name": "RNFI Services",
+  "slug": "rnfi-services",
+  "detail_url": "https://www.chittorgarh.com/ipo/rnfi-services-ipo/1780/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:57:13.821844+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-07-22",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-07-24",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-03-04",
+    "source": "rhp",
+    "source_page": 10,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-07-26",
+    "source": "rhp",
+    "source_page": 327,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-07-29",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 98.0,
+    "source": "rhp",
+    "source_page": 105,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 105.0,
+    "source": "rhp",
+    "source_page": 105,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 5,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 708100000.0,
+      "raw": "₹70.81 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 708100000.0,
+      "raw": "₹70.81 Cr"
+    },
+    "source": "rhp",
+    "source_page": 26,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "RANVEER KHYALIYA",
+      "NITESH KUMAR SHARMA",
+      "DEEPANKAR AGGARWAL",
+      "RAJAN KUMAR",
+      "KRISHNA KUMAR DAGA",
+      "CHARANJEET"
+    ],
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "47 financial condition and results of operations One of our Group Company, Microkred Technologies Private Limited have objects similar to that of our business. Accordingly, such Group Companies may compete with us or our Subsidiaries, like any other third-party competitor. While necessary procedures and practices may be adopted as permitted by law to address any instances of conflict of interest, if and when they may arise, we cannot assure you that these or other conflicts of interest will be resolved in an impartial manner. There can be no assurance that our Promoters or our Group Companies or members of the Promoter Group will not compete with our existing business or any future business that we may undertake or that their interests will not conflict with ours. Any such present and future conflicts could have a material adverse effect on our reputation, business, results of operations and financial condition. Thus, in future conflicts of interests may arise in allocating business opportunities amongst our Company and our Group Companies and member of Promoter Group. In cases of conflict, our Promoters may favour other companies or ventures in which our Promoters have interest. F",
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 182,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": ", see “History and Certain Corporate Matters” on page 168.",
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.rnfiservices.com",
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "EMI collection services",
+    "source": "rhp",
+    "source_page": 47,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 935423800000.0,
+        "raw": "93,542.38"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 31599000000.0,
+        "raw": "3,159.90"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "Choice Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Skyline Financial Services Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 105.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/RNFIServicesLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0SA001017",
+  "exchange_symbol": "RNFI",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/rnfi-services-ipo/1780/",
+      "source_identifier": "ch-INE0SA001017",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0SA001017.json",
+      "fetched_at": "2026-12-17T10:57:13.821844+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Choice Capital",
+      "normalized_name": "Choice Capital",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011872",
+      "website": "https://www.choiceindia.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/rnfi-services-ipo/1780/",
+      "source_identifier": "ch-INE0SA001017",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "98.0",
+    "roe": "40.92",
+    "roce": "29.74",
+    "merchant_banker_sebi_reg": "INM000011872",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.choiceindia.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "93542.38",
+    "net_worth_in_cr": "3159.9"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=708100000.0 raw='₹70.81 Cr'",
+      "drhp_value": "amount=708120000.0 raw='₹70.812 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Choice Capital']",
+      "drhp_value": "['Choice Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2024-07-29",
+      "drhp_value": "2012-01-20",
+      "note": "source=rhp page=75"
+    }
+  ],
+  "first_seen_at": "2026-12-17T10:57:13.821844+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "abf83ea4a5cd195e3aee6da9c048c107ed68ae256be7f7e74fcb983e87bdf6f3",
+  "valid": true,
+  "validation_errors": []
+}

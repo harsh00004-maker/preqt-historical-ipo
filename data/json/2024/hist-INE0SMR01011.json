@@ -1,0 +1,431 @@
+{
+  "ipo_id": "hist-INE0SMR01011",
+  "company_name": "United Heat Transfer",
+  "slug": "united-heat-transfer",
+  "detail_url": "https://www.chittorgarh.com/ipo/united-heat-transfer-ipo/1893/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-10-22",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-10-24",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-10-25",
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-10-28",
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-10-28",
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-10-29",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "rhp",
+    "source_page": 6,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 300000000.0,
+      "raw": "₹30.0 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 39,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "As on the date of this Prospectus",
+      "our Promoters hold 80"
+    ],
+    "source": "rhp",
+    "source_page": 71,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Our Company was originally incorporated on January 27th, 1995 as a private limited company in the name of “UNITED",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1995,
+    "source": "rhp",
+    "source_page": 110,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Plot No F-131, MIDC Area, Ambad, Nashik, Maharashtra, India, 422010;",
+    "source": "rhp",
+    "source_page": 44,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.unitedheat.net",
+    "source": "rhp",
+    "source_page": 44,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing of Heat Exchangers",
+    "source": "rhp",
+    "source_page": 22,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 286524000.0,
+        "raw": "2,865.24"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 203771000.0,
+        "raw": "2,037.71"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 141386000.0,
+        "raw": "1,413.86"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 211940000.0,
+        "raw": "2,119.40"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 601931000.0,
+        "raw": "6,019.31"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 699509000.0,
+        "raw": "6,995.09"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 24253000.0,
+        "raw": "242.53"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 62385000.0,
+        "raw": "623.85"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 21154000.0,
+        "raw": "211.54"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 320213000.0,
+        "raw": "3,202.13"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 369218000.0,
+        "raw": "3692.18"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 329518000.0,
+        "raw": "3,295.18"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Swastika Investmart"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "LINK INTIME INDIA PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 59.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/UnitedHeatTransferLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0SMR01011",
+  "exchange_symbol": "UHTL",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/united-heat-transfer-ipo/1893/",
+      "source_identifier": "ch-INE0SMR01011",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0SMR01011.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Swastika Investmart",
+      "normalized_name": "Swastika Investmart",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/united-heat-transfer-ipo/1893/",
+      "source_identifier": "ch-INE0SMR01011",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "59.0",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012102",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "28.65",
+    "revenue_in_cr": "21.19",
+    "pat_in_cr": "2.43",
+    "pat_margin": "11.44",
+    "roe": "8.46"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "655aab8976b417bd35687c38d80ca1d4ab2b2f7c7605548313de340cfdd79876",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,527 @@
+{
+  "ipo_id": "hist-2024-3cbb0c0309",
+  "company_name": "Sanstar Limited",
+  "slug": "sanstar-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jul-2024/sanstar-limited-rhp_84750.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-07-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-07-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-07-24",
+    "source": "rhp",
+    "source_page": 424,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-07-25",
+    "source": "rhp",
+    "source_page": 424,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-07-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 90.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 95.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 150,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 3571100000.0,
+      "raw": "₹357.11 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Gouthamchand Sohanlal Chowdhary",
+      "Sambhav"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our plans and strategies, contains",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1982,
+    "source": "rhp",
+    "source_page": 99,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Sanstar Limited",
+    "source": "rhp",
+    "source_page": 88,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.pantomathgroup.com",
+    "source": "rhp",
+    "source_page": 89,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "wide competition for market",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 98926700000.0,
+        "raw": "9,892.67"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 12083800000.000002,
+        "raw": "1,208.38"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 111010400000.00002,
+        "raw": "11,101.04"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 107947200000.0,
+        "raw": "10,794.72"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 18107200000.0,
+        "raw": "1,810.72"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 126054400000.0,
+        "raw": "12,605.44"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 45233700000.0,
+        "raw": "4,523.37"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 6270599999.999999,
+        "raw": "627.06"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 51504300000.0,
+        "raw": "5,150.43"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "REGISTRAR TO THE OFFER Pantomath Capital Advisors Private Limited",
+      "SANSTAR LIMITED",
+      "and NSE Limited. Our Company has received ‘in-principle’ approval from BSE Limited",
+      "Pantomath Capital Advisors Private Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Linkintime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 95.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 106.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 20.09,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 115.09,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2024/1721020818790.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Sanstar Limited_180720241434.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PricebandEnglishSanstar_20240716124553.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE08NE01025",
+  "exchange_symbol": "544217",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2024/sanstar-limited-rhp_84750.html",
+      "source_identifier": "sanstar-limited-rhp-84750-html",
+      "raw_payload_path": "data/raw/sebi/2024/sanstar-limited-rhp-84750-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6649",
+      "source_identifier": "3513",
+      "raw_payload_path": "data/raw/bse/2024/3513.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544217",
+      "raw_payload_path": "data/raw/bse/2024/544217.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "sanstar-limited",
+      "raw_payload_path": "data/raw/bse/2024/sanstar-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "REGISTRAR TO THE OFFER Pantomath Capital Advisors Private Limited",
+      "normalized_name": "REGISTRAR TO THE OFFER Pantomath Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2024/sanstar-limited-rhp_84750.html",
+      "source_identifier": "sanstar-limited-rhp-84750-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "SANSTAR LIMITED",
+      "normalized_name": "SANSTAR LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2024/sanstar-limited-rhp_84750.html",
+      "source_identifier": "sanstar-limited-rhp-84750-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "and NSE Limited. Our Company has received ‘in-principle’ approval from BSE Limited",
+      "normalized_name": "and NSE Limited. Our Company has received ‘in-principle’ approval from BSE Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2024/sanstar-limited-rhp_84750.html",
+      "source_identifier": "sanstar-limited-rhp-84750-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Pantomath Capital Advisors Private Limited",
+      "normalized_name": "Pantomath Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012110",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jul-2024/sanstar-limited-rhp_84750.html",
+      "source_identifier": "sanstar-limited-rhp-84750-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Pantomath Capital Advisors Private Limited",
+      "normalized_name": "Pantomath Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012110",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6649",
+      "source_identifier": "3513",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-07-15",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "90.0",
+    "roce": "14.0",
+    "merchant_banker_sebi_reg": "INM000012110",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.pantomathgroup.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "9892.67",
+    "pat_in_cr": "1208.38",
+    "net_worth_in_cr": "11101.04",
+    "pat_margin": "12.21",
+    "roe": "10.89"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=3571100000.0 raw='₹357.11 Cr'",
+      "drhp_value": "amount=4650000.0 raw='₹0.465 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our plans and strategies, contains",
+      "drhp_value": "operations and adversely affect our results of operations. Such an outbreak or epidemic may significantly interrupt",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "face_value",
+      "detail_page_value": "2.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=85"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Gouthamchand Sohanlal Chowdhary', 'Sambhav']",
+      "drhp_value": "['Gouthamchand Sohanlal Chowdhary', 'Sambhav Gautam Chowdhary', 'Shreyans Gautam']",
+      "note": "source=rhp page=70"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "wide competition for market",
+      "drhp_value": "unorganized segment using our trade name or brand names",
+      "note": "source=rhp page=65"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "2ee83117f9fe5e0293802347add4db8a5dc45b53b6b294f803e3789fe5edeb58",
+  "valid": true,
+  "validation_errors": []
+}

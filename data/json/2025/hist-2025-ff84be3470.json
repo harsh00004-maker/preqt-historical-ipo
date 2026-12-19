@@ -1,0 +1,421 @@
+{
+  "ipo_id": "hist-2025-ff84be3470",
+  "company_name": "M P K STEELS LIMITED",
+  "slug": "m-p-k-steels-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7349",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-09-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-10-01",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-10-03",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-10-03",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 75.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 79.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1500,
+    "source": "rhp",
+    "source_page": 8,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 500000000.0,
+      "raw": "₹50.00 Cr"
+    },
+    "source": "derived",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 500000000.0,
+      "raw": "₹50.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 106,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 324,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Company to the extent (i) that they have promoted our Company",
+      "and (ii) to the extent"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "13. The performance of the financial markets in India and globally;",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2005,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and other details, please refer to the chapter titled “Our",
+    "source": "rhp",
+    "source_page": 66,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mpksteels.com",
+    "source": "rhp",
+    "source_page": 66,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "same line of business as ours",
+    "source": "rhp",
+    "source_page": 226,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 6053500000.0,
+        "raw": "605.35"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Gretex Corporate Services Pvt Ltd"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "GRETEX CORPORATE SERVICES LIMITED",
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 79.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 80.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 4.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 83.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum to RHP and Price Band Ad_250920252108.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_250920252108.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1PJP01015",
+  "exchange_symbol": "4203",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7349",
+      "source_identifier": "4203",
+      "raw_payload_path": "data/raw/bse/2025/4203.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "m-p-k-steels-(i)-limited",
+      "raw_payload_path": "data/raw/bse/2025/m-p-k-steels-_i_-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Gretex Corporate Services Pvt Ltd",
+      "normalized_name": "Gretex Corporate Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012177",
+      "website": "https://www.gretexcorporate.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7349",
+      "source_identifier": "4203",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "24.98",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012177",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.gretexcorporate.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "pat_in_cr": "605.35",
+    "sale_type": "fresh_only",
+    "pe_ratio": "75.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "75.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "79.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "79.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=80"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "13. The performance of the financial markets in India and globally;",
+      "drhp_value": "37 3. We rely heavily on the availability of key raw materials to procure them. As we have not established long-term arrangement with these suppliers, any inability to secure sufficient raw materials at competitive prices could adversely impact our business, financial condition, and operational results. Any fluctuations in prices, availability of raw material or storage in supply of raw material for manufacturing of our products would adversely impact our business. We do not have long term arrangements with our vendors/suppliers, and we operate on a verbal purchase order/ order to order basis. There is no long-term supply arrangement for our raw material and consumables. The availability of key raw materials, including Billets and Ingots, is essential for our operations, particularly in the production and other customized solutions. Disruptions in the supply chain, price fluctuations, and regulatory requirements related to environmental compliance present significant challenges in maintaining a stable and cost-efficient supply of these materials. Although there is seldom any delay in procurement and delivery due to good relationship with the vendors and dealers. Our inability to ob",
+      "note": "source=rhp page=38"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "same line of business as ours",
+      "drhp_value": "the manufacturing of structural steel products",
+      "note": "source=rhp page=223"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2024', metric='PAT', value=6053500000.0, raw='605.35')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2023', metric='Revenue', value=1375467000.0, raw='13,754.67'), FinancialRow(period='March 31, 2023', metric='EBITDA', value=19071000.0, raw='190.71'), FinancialRow(period='March 31, 2023', metric='PAT', value=18075000.0, raw='180.75'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=150680000.0, raw='1,506.80')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "a600b6d12119e2cbb92652345008b3f4e37a45cf135d349955c060792792e04a",
+  "valid": true,
+  "validation_errors": []
+}

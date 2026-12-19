@@ -1,0 +1,514 @@
+{
+  "ipo_id": "hist-2024-62bfee2d34",
+  "company_name": "Gala Precision Engineering Ltd",
+  "slug": "gala-precision-engineering-ltd",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/gala-precision-engineering-ltd-rhp_86199.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-09-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-03-31",
+    "source": "rhp",
+    "source_page": 41,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2024-09-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 503.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 529.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 28,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1176400000.0,
+      "raw": "₹117.64 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "KIRIT VISHANJI GALA AND SMEET KIRIT GALA"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1989,
+    "source": "rhp",
+    "source_page": 214,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Gala Precision Engineering Limited",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.plindia.com",
+    "source": "rhp",
+    "source_page": 81,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Strip Springs designed for high fatigue applications in two-wheelers",
+    "source": "rhp",
+    "source_page": 169,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 10444800000.0,
+        "raw": "1044.48"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 8365400000.0,
+        "raw": "836.54"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 5931600000.0,
+        "raw": "593.16"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 5502700000.0,
+        "raw": "550.27"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 5859800000.0,
+        "raw": "585.98"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 5689200000.0,
+        "raw": "568.92"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 20437700000.0,
+        "raw": "2043.77"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 16708200000.0,
+        "raw": "1,670.82"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 14796300000.0,
+        "raw": "1,479.63"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 4058900000.0,
+        "raw": "405.89"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 2894100000.0,
+        "raw": "289.41"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 2235100000.0,
+        "raw": "223.51"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 2430200000.0,
+        "raw": "243.02"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 1445300000.0,
+        "raw": "144.53"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 663100000.0,
+        "raw": "66.31"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "PL Capital Markets Private Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 529.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 750.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 258.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 787.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2024/1724823382668.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_300820241450.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Advertisement_20240829142745.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Addendum_20240829142745.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0RE001014",
+  "exchange_symbol": "544244",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/gala-precision-engineering-ltd-rhp_86199.html",
+      "source_identifier": "gala-precision-engineering-ltd-rhp-86199-html",
+      "raw_payload_path": "data/raw/sebi/2024/gala-precision-engineering-ltd-rhp-86199-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6727",
+      "source_identifier": "3587",
+      "raw_payload_path": "data/raw/bse/2024/3587.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544244",
+      "raw_payload_path": "data/raw/bse/2024/544244.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "gala-precision-engineering-limited",
+      "raw_payload_path": "data/raw/bse/2024/gala-precision-engineering-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "PL Capital Markets Private Limited",
+      "normalized_name": "PL Capital Markets Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2024/gala-precision-engineering-ltd-rhp_86199.html",
+      "source_identifier": "gala-precision-engineering-ltd-rhp-86199-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "PL Capital Markets Private Limited",
+      "normalized_name": "PL Capital Markets Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6727",
+      "source_identifier": "3587",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-08-28",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_sebi_reg": "INM000011237",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.plindia.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "1044.48",
+    "revenue_in_cr": "2043.77",
+    "ebitda_in_cr": "405.89",
+    "pat_in_cr": "243.02",
+    "pat_margin": "11.89",
+    "roe": "23.27"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['PL Capital Markets Private Limited']",
+      "drhp_value": "['PL Capital Markets Private Limited', 'GALA PRECISION ENGINEERING LIMITED', 'Our Company was incorporated as ‘Gala Precision Engineering Private Limited’ a private limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=1176400000.0 raw='₹117.64 Cr'",
+      "drhp_value": "amount=274700000.0 raw='₹27.47 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+      "drhp_value": "53 34. Any shortfall in the supply of our raw materials or an increase in our raw material costs, or other input costs for any of our segments, may adversely affect the pricing and supply of our products and have an adverse effect on our business, results of operations and financial condition. We are dependent on third party suppliers for our raw materials. Discontinuation of production by these suppliers or a failure of these suppliers to adhere to any delivery schedule or the required quality or quantity could hamper our production schedule and therefore affect our business and results of operations. This dependence may also adversely affect the availability of key materials at reasonable prices thus affecting our margins and may have an adverse effect on our business, results of operations and financial condition. There can be no assurance that strong demand, capacity limitations or other problems experienced by our suppliers will not result in shortages or delays in their supply of raw materials to us. If we were to experience a significant or prolonged shortage of raw materials from any of our suppliers, and we cannot procure similar raw materials from other sources at compara",
+      "note": "source=rhp page=58"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "3ca8ab24d6fcd9bca3670387c7868e1130ca26547504488053e00adebcb7ddb7",
+  "valid": true,
+  "validation_errors": []
+}

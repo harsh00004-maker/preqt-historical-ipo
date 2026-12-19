@@ -1,0 +1,471 @@
+{
+  "ipo_id": "hist-2025-4bdf74a2e0",
+  "company_name": "Solarworld Energy Solutions Limited",
+  "slug": "solarworld-energy-solutions-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/solarworld-energy-solutions-limited-rhp_97095.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-23",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-25",
+    "source": "rhp",
+    "source_page": 427,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2024-09-25",
+    "source": "rhp",
+    "source_page": 23,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2025-09-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 333.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 351.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4400000000.0,
+      "raw": "₹440.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 4400000000.0,
+      "raw": "₹440.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 500000000.0,
+      "raw": "₹50.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "in dematerialised form as on the date of this Red Herring Prospectus"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategy, plans, revenue, and profitability (including, without limitation, any financial or operating projections or forecasts) and",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2007,
+    "source": "rhp",
+    "source_page": 259,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located at least two Working Days prior to the Bid/Offer",
+    "source": "rhp",
+    "source_page": 11,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "industry": {
+    "value": "reports/",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 10000000.0,
+        "raw": "1"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "Nuvama Wealth Management Limited",
+      "SBI Capital Markets Limited",
+      "Nuvama Wealth Management Limited^801-804",
+      "Wing A",
+      "Building No. 3",
+      "Inspire BKC",
+      "G Block",
+      "Bandra Kurla Complex",
+      "Bandra East",
+      "Mumbai - 400 051",
+      "solarworld.ipo@nuvama.com",
+      "lokesh/Suovamo",
+      "SBI Capital Markets Limited^1501",
+      "15th Floor",
+      "A & B Wing",
+      "Parinee Crescenzo Bandra Kurla Complex",
+      "Bandra (E)",
+      "Mumbai 400 051",
+      "solarworld.ipo@sbicaps.com"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 351.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 389.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -27.8,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 323.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1759827896999.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Solarworldrhp_20250919191316.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/priceband_20250919170825.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0TY101024",
+  "exchange_symbol": "544532",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/solarworld-energy-solutions-limited-rhp_97095.html",
+      "source_identifier": "solarworld-energy-solutions-limited-rhp-97095-html",
+      "raw_payload_path": "data/raw/sebi/2025/solarworld-energy-solutions-limited-rhp-97095-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544532",
+      "raw_payload_path": "data/raw/bse/2025/544532.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "solarworld-energy-solutions-limited",
+      "raw_payload_path": "data/raw/bse/2025/solarworld-energy-solutions-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7321",
+      "source_identifier": "4175",
+      "raw_payload_path": "data/raw/bse/2025/4175.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7321",
+      "source_identifier": "4175",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/solarworld-energy-solutions-limited-rhp_97095.html",
+      "source_identifier": "solarworld-energy-solutions-limited-rhp-97095-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/solarworld-energy-solutions-limited-rhp_97095.html",
+      "source_identifier": "solarworld-energy-solutions-limited-rhp-97095-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-10-07",
+    "pe_ratio": "76.48",
+    "roe": "40.27",
+    "roce": "24.0",
+    "sale_type": "fresh_and_ofs",
+    "revenue_in_cr": "2023.0",
+    "pat_in_cr": "2022.0",
+    "net_worth_in_cr": "1.0",
+    "pat_margin": "99.95"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['in dematerialised form as on the date of this Red Herring Prospectus']",
+      "drhp_value": "['pledged or are']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Nuvama Wealth Management Limited', 'SBI Capital Markets Limited', 'Nuvama Wealth Management Limited^801-804', 'Wing A', 'Building No. 3', 'Inspire BKC', 'G Block', 'Bandra Kurla Complex', 'Bandra East', 'Mumbai - 400 051', 'solarworld.ipo@nuvama.com', 'lokesh/Suovamo', 'SBI Capital Markets Limited^1501', '15th Floor', 'A & B Wing', 'Parinee Crescenzo Bandra Kurla Complex', 'Bandra (E)', 'Mumbai 400 051', 'solarworld.ipo@sbicaps.com']",
+      "drhp_value": "['Nuvama Wealth Management Limited', 'SBI Capital Markets Limited', 'SOLARWORLD ENERGY SOLUTIONS LIMITED', 'AND PIONEER FINCAP PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "351.0",
+      "drhp_value": "352.05",
+      "note": "source=rhp page=11"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "strategy, plans, revenue, and profitability (including, without limitation, any financial or operating projections or forecasts) and",
+      "drhp_value": "37 suppliers and could result in increased material and component costs, materially and adversely affecting our business, financial condition and results of operations. 8. We operate in a competitive industry and as such we may not be successful in bidding for and winning bids for solar power projects to grow our business, which may have a material adverse effect our business, financial condition, results of operations and prospects. Our business depends on our ability to continually win bids for solar power projects and our current business strategy focuses on increasing the EPC projects and expanding our operations into new geographies. We bid for such EPC projects and compete with other EPC solutions providers based on, among other things, pricing, technical and design and engineering expertise, financing capabilities, past experience, land bank availability and track-record. The bidding and selection process is also affected by a number of factors, including factors which may be beyond our control, such as market conditions or government incentive programs. Our market position therefore depends on our financing, development and operation capabilities, reputation, experience and",
+      "note": "source=rhp page=42"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "reports/",
+      "drhp_value": "solar EPC Industry",
+      "note": "source=rhp page=66"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "f042423d45841f10fe6bc9591fa3a4ad35e8be0968fdd0705a6ef7bfe7e13366",
+  "valid": true,
+  "validation_errors": []
+}

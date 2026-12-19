@@ -1,0 +1,573 @@
+{
+  "ipo_id": "hist-2025-4d9e7ed695",
+  "company_name": "Jain Resource Recycling Limited",
+  "slug": "jain-resource-recycling-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jain-resource-recycling-limited-rhp_96687.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-24",
+    "source": "rhp",
+    "source_page": 484,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-26",
+    "source": "rhp",
+    "source_page": 484,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-09-29",
+    "source": "rhp",
+    "source_page": 485,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-09-30",
+    "source": "rhp",
+    "source_page": 485,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 220.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 232.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 5000000000.0,
+      "raw": "₹500.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 7500000000.0,
+      "raw": "₹750.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 7500000000.0,
+      "raw": "₹750.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "KAMLESH JAIN"
+    ],
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "prospects and financial performance will be materially and adversely affected. There have been instances in the",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2022,
+    "source": "rhp",
+    "source_page": 27,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": ", see “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 103,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 104,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "processing scraps of ferrous metals",
+    "source": "rhp",
+    "source_page": 268,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "EBITDA",
+        "value": 36858200000.0,
+        "raw": "3,685.82"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 22721800000.0,
+        "raw": "2,272.18"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 12417600000.0,
+        "raw": "1,241.76"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 22328700000.0,
+        "raw": "2,232.87"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 16382700000.0,
+        "raw": "1,638.27"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 9181000000.0,
+        "raw": "918.10"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 70745800000.0,
+        "raw": "7,074.58"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 36718100000.0,
+        "raw": "3,671.81"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 19697300000.0,
+        "raw": "1,969.73"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "CONTACT DETAILS DAM Capital Advisors Limited",
+      "ICICI Securities Limited",
+      "Motilal Oswal Investment Advisors Limited",
+      "PL Capital Markets Private Limited",
+      "KFin Technologies Limited",
+      "DAM Capital Advisors Limited^Mumbai",
+      "ipo.jainresource@damcapital.in",
+      "Arpi Cheda and Jay Shah#ICICI Securities Limited^Mumbai",
+      "jainresource.ipo@icicisecurities.com",
+      "Kishan Rastogi and Ashik Joisar#Motilal Oswal Investment Advisors Limited^Mumbai",
+      "ipo.jainresource@motilaloswal.com",
+      "Ronak Shah and Sukant Goel#PL Capital Markets Private Limited^Mumbai",
+      "jainmetalsipo@plindia.com",
+      "Akanksha Prakash and Tanmay Jagetiya"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 106,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 232.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 265.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 86.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 318.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1758262501785.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBand_20250919175523.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0YD401026",
+  "exchange_symbol": "544537",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jain-resource-recycling-limited-rhp_96687.html",
+      "source_identifier": "jain-resource-recycling-limited-rhp-96687-html",
+      "raw_payload_path": "data/raw/sebi/2025/jain-resource-recycling-limited-rhp-96687-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544537",
+      "raw_payload_path": "data/raw/bse/2025/544537.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "jain-resource-recycling-limited",
+      "raw_payload_path": "data/raw/bse/2025/jain-resource-recycling-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7318",
+      "source_identifier": "4172",
+      "raw_payload_path": "data/raw/bse/2025/4172.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7318",
+      "source_identifier": "4172",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7318",
+      "source_identifier": "4172",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7318",
+      "source_identifier": "4172",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "PL Capital Markets Private Limited",
+      "normalized_name": "PL Capital Markets Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7318",
+      "source_identifier": "4172",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "CONTACT DETAILS DAM Capital Advisors Limited",
+      "normalized_name": "CONTACT DETAILS DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jain-resource-recycling-limited-rhp_96687.html",
+      "source_identifier": "jain-resource-recycling-limited-rhp-96687-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jain-resource-recycling-limited-rhp_96687.html",
+      "source_identifier": "jain-resource-recycling-limited-rhp-96687-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jain-resource-recycling-limited-rhp_96687.html",
+      "source_identifier": "jain-resource-recycling-limited-rhp-96687-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "PL Capital Markets Private Limited",
+      "normalized_name": "PL Capital Markets Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jain-resource-recycling-limited-rhp_96687.html",
+      "source_identifier": "jain-resource-recycling-limited-rhp-96687-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/jain-resource-recycling-limited-rhp_96687.html",
+      "source_identifier": "jain-resource-recycling-limited-rhp-96687-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-18",
+    "pe_ratio": "55.24",
+    "roe": "40.77",
+    "roce": "24.22",
+    "merchant_banker_sebi_reg": "INM000011336",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.mca.gov.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "ebitda_in_cr": "3685.82",
+    "pat_in_cr": "2232.87",
+    "net_worth_in_cr": "7074.58"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "company_about",
+      "detail_page_value": "prospects and financial performance will be materially and adversely affected. There have been instances in the",
+      "drhp_value": "and all matters requiring shareholders' approval, including the composition of our Board of Directors, the approval",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['CONTACT DETAILS DAM Capital Advisors Limited', 'ICICI Securities Limited', 'Motilal Oswal Investment Advisors Limited', 'PL Capital Markets Private Limited', 'KFin Technologies Limited', 'DAM Capital Advisors Limited^Mumbai', 'ipo.jainresource@damcapital.in', 'Arpi Cheda and Jay Shah#ICICI Securities Limited^Mumbai', 'jainresource.ipo@icicisecurities.com', 'Kishan Rastogi and Ashik Joisar#Motilal Oswal Investment Advisors Limited^Mumbai', 'ipo.jainresource@motilaloswal.com', 'Ronak Shah and Sukant Goel#PL Capital Markets Private Limited^Mumbai', 'jainmetalsipo@plindia.com', 'Akanksha Prakash and Tanmay Jagetiya']",
+      "drhp_value": "['CONTACT DETAILS DAM Capital Advisors Limited', 'ICICI Securities Limited', 'Motilal Oswal Investment Advisors Limited', 'PL Capital Markets Private Limited', 'KFin Technologies Limited', 'DAM Capital Advisors Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "232.0",
+      "drhp_value": "78.0",
+      "note": "source=rhp page=376"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:41:04.580878+00:00",
+  "content_hash": "7ecb2ecdfc2afb6d2d86ac5021da05709594d80122f2edc20bef25312445573e",
+  "valid": true,
+  "validation_errors": []
+}

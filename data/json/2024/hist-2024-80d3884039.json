@@ -1,0 +1,529 @@
+{
+  "ipo_id": "hist-2024-80d3884039",
+  "company_name": "Nova Agritech Limited",
+  "slug": "nova-agritech-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/nova-agritech-limited-rhp_80635.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-01-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-01-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-01-25",
+    "source": "rhp",
+    "source_page": 400,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-01-29",
+    "source": "rhp",
+    "source_page": 400,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2024-01-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 39.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 41.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 365,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1120000000.0,
+      "raw": "₹112.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1120000000.0,
+      "raw": "₹112.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 409,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 409,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "SURAKSHA AGRI RETAILS (INDIA) PRIVATE LIMITED",
+      "YELURI FAMILY TRUST",
+      "MALATHI"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "depends on R&D based on which we manufacture our products. We have invested towards our R&D and have achieved",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1996,
+    "source": "rhp",
+    "source_page": 177,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Nova Agritech Limited Sy.No.251/A/1, Singannaguda Village, Mulugu Mandal,",
+    "source": "rhp",
+    "source_page": 77,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.novaagri.in",
+    "source": "rhp",
+    "source_page": 78,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "future",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 210555400000.0,
+        "raw": "21,055.54"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 185567700000.0,
+        "raw": "18,556.77"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 160577400000.0,
+        "raw": "16,057.74"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 38718800000.0,
+        "raw": "3,871.88"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 27777300000.0,
+        "raw": "2,777.73"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "EBITDA",
+        "value": 17799700000.0,
+        "raw": "1,779.97"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Keynote Financial Services Limited",
+      "Bajaj Capital Limited",
+      "(Formerly known as Nova Agritech Private Limited) NOVA AGRITECH LIMITED",
+      "Bigshare Services Private Limited",
+      "Keynote Financial Services Ltd",
+      "Bajaj Capital Ltd"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Pvt. Ltd.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 41.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 56.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 17.79,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 58.79,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2024/1705387305358.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Nova Agritech Limited-RHP & GID_190120241726.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Issue Closure Date Ad_230120241234.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE02H701025",
+  "exchange_symbol": "544100",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/nova-agritech-limited-rhp_80635.html",
+      "source_identifier": "nova-agritech-limited-rhp-80635-html",
+      "raw_payload_path": "data/raw/sebi/2024/nova-agritech-limited-rhp-80635-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6413",
+      "source_identifier": "3280",
+      "raw_payload_path": "data/raw/bse/2024/3280.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544100",
+      "raw_payload_path": "data/raw/bse/2024/544100.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "nova-agritech-limited",
+      "raw_payload_path": "data/raw/bse/2024/nova-agritech-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Keynote Financial Services Limited",
+      "normalized_name": "Keynote Financial Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/nova-agritech-limited-rhp_80635.html",
+      "source_identifier": "nova-agritech-limited-rhp-80635-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Bajaj Capital Limited",
+      "normalized_name": "Bajaj Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/nova-agritech-limited-rhp_80635.html",
+      "source_identifier": "nova-agritech-limited-rhp-80635-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "(Formerly known as Nova Agritech Private Limited) NOVA AGRITECH LIMITED",
+      "normalized_name": "(Formerly known as Nova Agritech Private Limited) NOVA AGRITECH LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/nova-agritech-limited-rhp_80635.html",
+      "source_identifier": "nova-agritech-limited-rhp-80635-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Bigshare Services Private Limited",
+      "normalized_name": "Bigshare Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/nova-agritech-limited-rhp_80635.html",
+      "source_identifier": "nova-agritech-limited-rhp-80635-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Keynote Financial Services Ltd",
+      "normalized_name": "Keynote Financial Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6413",
+      "source_identifier": "3280",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Bajaj Capital Ltd",
+      "normalized_name": "Bajaj Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6413",
+      "source_identifier": "3280",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-01-16",
+    "sale_type": "ofs_only",
+    "pe_ratio": "41.93",
+    "merchant_banker_sebi_reg": "INM000003606",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.keynoteindia.net",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "21055.54",
+    "ebitda_in_cr": "3871.88"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "41.0",
+      "drhp_value": "2.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "depends on R&D based on which we manufacture our products. We have invested towards our R&D and have achieved",
+      "drhp_value": "Unless otherwise stated, all financial information of our Company used in this section has been derived from our",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Keynote Financial Services Limited', 'Bajaj Capital Limited', '(Formerly known as Nova Agritech Private Limited) NOVA AGRITECH LIMITED', 'Bigshare Services Private Limited', 'Keynote Financial Services Ltd', 'Bajaj Capital Ltd']",
+      "drhp_value": "['Keynote Financial Services Limited', 'Bajaj Capital Limited', '(Formerly known as Nova Agritech Private Limited) NOVA AGRITECH LIMITED', 'Bigshare Services Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "open_date",
+      "detail_page_value": "2024-01-23",
+      "drhp_value": "2024-01-22",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2024-01-25",
+      "drhp_value": "2024-01-24",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2024-01-31",
+      "drhp_value": "2024-01-30",
+      "note": "source=rhp page=400"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "4ebb9c9acd783b6390c369a01ae8634def576fd13c52a7c8693362bde487fbdf",
+  "valid": true,
+  "validation_errors": []
+}

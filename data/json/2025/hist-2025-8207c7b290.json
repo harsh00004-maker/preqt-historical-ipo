@@ -1,0 +1,453 @@
+{
+  "ipo_id": "hist-2025-8207c7b290",
+  "company_name": "AJC JEWEL MANUFACTURERS LIMITED",
+  "slug": "ajc-jewel-manufacturers-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7128",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-06-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-06-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-06-27",
+    "source": "rhp",
+    "source_page": 318,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-06-30",
+    "source": "rhp",
+    "source_page": 318,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-06-30",
+    "source": "rhp",
+    "source_page": 318,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 90.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 95.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1620000000.0,
+      "raw": "₹162.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 500000000.0,
+      "raw": "₹50.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 121,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 331,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "limited in manufacturing of Gold"
+    ],
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 69.95,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategies, please refer the section titled see Risk Factor no. 13 “We intend to utilise a portion of the Net Proceeds for",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2018,
+    "source": "rhp",
+    "source_page": 241,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is situated at Malappuram Kerela. For more details, please refer chapter titled “Our Business” beginning on page 153 of the Red Herring",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 86,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "same line of Gold Jewellery Industry",
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2024",
+        "metric": "Net Worth",
+        "value": 138974000.0,
+        "raw": "1,389.74"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "Net Worth",
+        "value": 120442000.0,
+        "raw": "1,204.42"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "Revenue",
+        "value": 1755273000.0,
+        "raw": "17,552.73"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "Revenue",
+        "value": 2468414000.0,
+        "raw": "24,684.14"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "PAT",
+        "value": 18532000.0,
+        "raw": "185.32"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "PAT",
+        "value": 33194000.0,
+        "raw": "331.94"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 184140000.0,
+        "raw": "1,841.40"
+      },
+      {
+        "period": "March 31 2024",
+        "metric": "Total Borrowings",
+        "value": 224830000.0,
+        "raw": "2,248.30"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "SMART HORIZON CAPITAL ADVISORS PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PVT LTD",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 95.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 99.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 0.39,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 95.39,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP &GID_190620252002.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisement_190620252002.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0XRR01010",
+  "exchange_symbol": "3982",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7128",
+      "source_identifier": "3982",
+      "raw_payload_path": "data/raw/bse/2025/3982.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "ajc-jewel-manufacturers-limited",
+      "raw_payload_path": "data/raw/bse/2025/ajc-jewel-manufacturers-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SMART HORIZON CAPITAL ADVISORS PRIVATE LIMITED",
+      "normalized_name": "SMART HORIZON CAPITAL ADVISORS PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013183",
+      "website": "https://www.shcapl.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7128",
+      "source_identifier": "3982",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "26.43",
+    "roe": "14.29",
+    "roce": "11.94",
+    "merchant_banker_sebi_reg": "INM000013183",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.shcapl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "12.04",
+    "revenue_in_cr": "246.84",
+    "pat_in_cr": "3.32",
+    "pat_margin": "1.34",
+    "sale_type": "fresh_only"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "95.0",
+      "drhp_value": "100.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "is situated at Malappuram Kerela. For more details, please refer chapter titled “Our Business” beginning on page 153 of the Red Herring",
+      "drhp_value": "of our company, please refer to the chapter titled “History",
+      "note": "source=rhp page=86"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "6de0eca29110f3a1a8a1e0db08f375f4113b02347f3cac7b950c0a92d1c57e47",
+  "valid": true,
+  "validation_errors": []
+}

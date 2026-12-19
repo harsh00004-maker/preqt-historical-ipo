@@ -1,0 +1,516 @@
+{
+  "ipo_id": "hist-2025-0d400b4e97",
+  "company_name": "Studds Accessories Limited",
+  "slug": "studds-accessories-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7417",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-10-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-11-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-11-04",
+    "source": "rhp",
+    "source_page": 397,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-11-06",
+    "source": "rhp",
+    "source_page": 397,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-11-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 557.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 585.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 23900000.0,
+      "raw": "₹2.39 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": 407,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "as follows:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "segments. In addition, other than to carry out the routine stock taking of up to three days at the beginning",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 239,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 81,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "unorganized segment using our trade name or brand names",
+    "source": "rhp",
+    "source_page": 42,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2025",
+        "metric": "Net Worth",
+        "value": 4697680000.0,
+        "raw": "4,697.68"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 4494750000.0,
+        "raw": "4,494.75"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 3874050000.0,
+        "raw": "3,874.05"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 3380210000.0,
+        "raw": "3,380.21"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "Revenue",
+        "value": 1491830000.0,
+        "raw": "1,491.83"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 5838160000.0,
+        "raw": "5,838.16"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 5290230000.0,
+        "raw": "5,290.23"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 4991690000.0,
+        "raw": "4,991.69"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "PAT",
+        "value": 202460000.0,
+        "raw": "202.46"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 696410000.0,
+        "raw": "696.41"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 572260000.0,
+        "raw": "572.26"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 331480000.0,
+        "raw": "331.48"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "Total Borrowings",
+        "value": 29070000.0,
+        "raw": "29.07"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Total Borrowings",
+        "value": 29080000.0,
+        "raw": "29.08"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Total Borrowings",
+        "value": 6130000.0,
+        "raw": "6.13"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Total Borrowings",
+        "value": 305780000.0,
+        "raw": "305.78"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "IFL Capital Services Limited(formerly known as IIFL Securities Limited)",
+      "ICICI Securities Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 585.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 570.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -24.55,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 560.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/RHP_20251028173547.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Advertisement_20251028161420.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE00Q601028",
+  "exchange_symbol": "4271",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7417",
+      "source_identifier": "4271",
+      "raw_payload_path": "data/raw/bse/2025/4271.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544599",
+      "raw_payload_path": "data/raw/bse/2025/544599.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "studds-accessories-limited",
+      "raw_payload_path": "data/raw/bse/2025/studds-accessories-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "IFL Capital Services Limited(formerly known as IIFL Securities Limited)",
+      "normalized_name": "IFL Capital Services Limited(formerly known as IIFL Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7417",
+      "source_identifier": "4271",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7417",
+      "source_identifier": "4271",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "roce": "2.0",
+    "merchant_banker_sebi_reg": "INM000010940",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.iiflcapital.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "449.48",
+    "revenue_in_cr": "583.82",
+    "pat_in_cr": "69.64",
+    "pat_margin": "11.93",
+    "roe": "15.49",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "segments. In addition, other than to carry out the routine stock taking of up to three days at the beginning",
+      "drhp_value": "team and other key managerial personnel. The inputs and experience of our Promoters are valuable for",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['IFL Capital Services Limited(formerly known as IIFL Securities Limited)', 'ICICI Securities Limited']",
+      "drhp_value": "['IIFL Capital Services Limited', 'ICICI Securities Limited', 'STUDDS ACCESSORIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "585.0",
+      "drhp_value": "414.0",
+      "note": "source=rhp page=391"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='June 30, 2025', metric='Net Worth', value=4697680000.0, raw='4,697.68'), FinancialRow(period='Fiscal 2025', metric='Net Worth', value=4494750000.0, raw='4,494.75'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=3874050000.0, raw='3,874.05'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=3380210000.0, raw='3,380.21'), FinancialRow(period='June 30, 2025', metric='Revenue', value=1491830000.0, raw='1,491.83'), FinancialRow(period='Fiscal 2025', metric='Revenue', value=5838160000.0, raw='5,838.16'), FinancialRow(period='Fiscal 2024', metric='Revenue', value=5290230000.0, raw='5,290.23'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=4991690000.0, raw='4,991.69'), FinancialRow(period='June 30, 2025', metric='PAT', value=202460000.0, raw='202.46'), FinancialRow(period='Fiscal 2025', metric='PAT', value=696410000.0, raw='696.41'), FinancialRow(period='Fiscal 2024', metric='PAT', value=572260000.0, raw='572.26'), FinancialRow(period='Fiscal 2023', metric='PAT', value=331480000.0, raw='331.48'), FinancialRow(period='June 30, 2025', metric='Total Borrowings', value=29070000.0, raw='29.07'), FinancialRow(period='Fiscal 2025', metric='Total Borrowings', value=29080000.0, raw='29.08'), FinancialRow(period='Fiscal 2024', metric='Total Borrowings', value=6130000.0, raw='6.13'), FinancialRow(period='Fiscal 2023', metric='Total Borrowings', value=305780000.0, raw='305.78')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2025', metric='Net Worth', value=4494750000.0, raw='4,494.75'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=3874050000.0, raw='3,874.05'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=3380210000.0, raw='3,380.21'), FinancialRow(period='Fiscal 2025', metric='Revenue', value=5838160000.0, raw='5,838.16'), FinancialRow(period='Fiscal 2024', metric='Revenue', value=5290230000.0, raw='5,290.23'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=4991690000.0, raw='4,991.69'), FinancialRow(period='Fiscal 2025', metric='PAT', value=696410000.0, raw='696.41'), FinancialRow(period='Fiscal 2024', metric='PAT', value=572260000.0, raw='572.26'), FinancialRow(period='Fiscal 2023', metric='PAT', value=331480000.0, raw='331.48'), FinancialRow(period='Fiscal 2025', metric='Total Borrowings', value=29080000.0, raw='29.08'), FinancialRow(period='Fiscal 2024', metric='Total Borrowings', value=6130000.0, raw='6.13'), FinancialRow(period='Fiscal 2023', metric='Total Borrowings', value=305780000.0, raw='305.78')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "6b662d636659a6e8ff4646c8df58c101be34d2b38211a33dd6c043edc0b4a70f",
+  "valid": true,
+  "validation_errors": []
+}

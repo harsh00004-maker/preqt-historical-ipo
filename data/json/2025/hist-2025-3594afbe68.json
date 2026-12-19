@@ -1,0 +1,561 @@
+{
+  "ipo_id": "hist-2025-3594afbe68",
+  "company_name": "MIDWEST LIMITED",
+  "slug": "midwest-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7390",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-10-15",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-10-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-10-20",
+    "source": "rhp",
+    "source_page": 499,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-10-23",
+    "source": "rhp",
+    "source_page": 499,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 1014.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 1065.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 2500000000.0,
+      "raw": "₹250.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 2010000000.0,
+      "raw": "₹201.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 2010000000.0,
+      "raw": "₹201.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "BSE",
+      "NSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "not a promoter of any other Company which is debarred from accessing capital markets by the SEBI"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "In this Red Herring Prospectus, unless the context otherwise indicates, requires or implies, any reference to “the Company” or",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1981,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": ", see “History and Certain Corporate Matters”",
+    "source": "rhp",
+    "source_page": 89,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information included herein includes excerpts from the CRISIL",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 62618200000.0,
+        "raw": "6,261.82"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 58562400000.0,
+        "raw": "5,856.24"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 50251700000.0,
+        "raw": "5,025.17"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "EBITDA",
+        "value": 17178000000.0,
+        "raw": "1,717.80"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "EBITDA",
+        "value": 15144300000.0,
+        "raw": "1,514.43"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "EBITDA",
+        "value": 8958700000.0,
+        "raw": "895.87"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 13329900000.0,
+        "raw": "1,332.99"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 10032400000.0,
+        "raw": "1,003.24"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 5443600000.0,
+        "raw": "544.36"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "DAM Capital Advisors Limited",
+      "Intensive Fiscal Services Private Limited",
+      "Motilal Oswal Investment Advisors Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 91,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 1065.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 1165.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 76.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 1141.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/RHP_20251010175659.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBandAdvt_20251010172004.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1760069393890.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0XAD01024",
+  "exchange_symbol": "4243",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7390",
+      "source_identifier": "4243",
+      "raw_payload_path": "data/raw/bse/2025/4243.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544587",
+      "raw_payload_path": "data/raw/bse/2025/544587.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "midwest-limited",
+      "raw_payload_path": "data/raw/bse/2025/midwest-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/midwest-limited-rhp_97222.html",
+      "source_identifier": "midwest-limited-rhp-97222-html",
+      "raw_payload_path": "data/raw/sebi/2025/midwest-limited-rhp-97222-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7390",
+      "source_identifier": "4243",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Intensive Fiscal Services Private Limited",
+      "normalized_name": "Intensive Fiscal Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7390",
+      "source_identifier": "4243",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7390",
+      "source_identifier": "4243",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/midwest-limited-rhp_97222.html",
+      "source_identifier": "midwest-limited-rhp-97222-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Intensive Fiscal Services Private Limited",
+      "normalized_name": "Intensive Fiscal Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/midwest-limited-rhp_97222.html",
+      "source_identifier": "midwest-limited-rhp-97222-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/midwest-limited-rhp_97222.html",
+      "source_identifier": "midwest-limited-rhp-97222-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/midwest-limited-rhp_97222.html",
+      "source_identifier": "midwest-limited-rhp-97222-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "23.78",
+    "roce": "14.39",
+    "merchant_banker_sebi_reg": "INM000011336",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.mca.gov.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "sale_type": "fresh_and_ofs",
+    "sebi_filing_date": "2025-10-10",
+    "revenue_in_cr": "6261.82",
+    "ebitda_in_cr": "1717.8",
+    "pat_in_cr": "1332.99",
+    "pat_margin": "21.29",
+    "pe_ratio": "1.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['DAM Capital Advisors Limited', 'Intensive Fiscal Services Private Limited', 'Motilal Oswal Investment Advisors Limited']",
+      "drhp_value": "['DAM Capital Advisors Limited', 'Intensive Fiscal Services Private Limited', 'Motilal Oswal Investment Advisors Limited', 'KFin Technologies Limited', 'MIDWEST LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "In this Red Herring Prospectus, unless the context otherwise indicates, requires or implies, any reference to “the Company” or",
+      "drhp_value": "67 Our business is capital intensive, and there could be situations where the total funds available to us may not be sufficient to fulfil our commitments, and hence we may need to incur additional indebtedness in the future, or utilize internal accruals to satisfy our working capital needs. Our total outstanding borrowings as of June 30, 2025 were ₹2,701.10 million. If our cash resources are insufficient to satisfy our cash requirements, we may seek to issue additional equity or debt securities or obtain new or expanded credit facilities. As we pursue our growth plan, we expect that we will have to raise additional funds by incurring further indebtedness or issuing additional equity to meet our capital expenditures in the future. Our future success depends on our ability to continue to secure and successfully manage sufficient amounts of capital. However, our ability to arrange financing and the cost of capital of such financing is dependent on numerous factors, including general economic and capital market conditions, credit availability from banks, investor confidence, the continued success of our operations and other laws that are conducive to our raising capital in this manner.",
+      "note": "source=rhp page=71"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information included herein includes excerpts from the CRISIL",
+      "drhp_value": "exploration",
+      "note": "source=rhp page=20"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['DAM Capital Advisors Limited', 'Intensive Fiscal Services Private Limited', 'Motilal Oswal Investment Advisors Limited']",
+      "drhp_value": "['DAM Capital Advisors Limited', 'Intensive Fiscal Services Private Limited', 'Motilal Oswal Investment Advisors Limited', 'KFin Technologies Limited', 'MIDWEST LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "In this Red Herring Prospectus, unless the context otherwise indicates, requires or implies, any reference to “the Company” or",
+      "drhp_value": "67 Our business is capital intensive, and there could be situations where the total funds available to us may not be sufficient to fulfil our commitments, and hence we may need to incur additional indebtedness in the future, or utilize internal accruals to satisfy our working capital needs. Our total outstanding borrowings as of June 30, 2025 were ₹2,701.10 million. If our cash resources are insufficient to satisfy our cash requirements, we may seek to issue additional equity or debt securities or obtain new or expanded credit facilities. As we pursue our growth plan, we expect that we will have to raise additional funds by incurring further indebtedness or issuing additional equity to meet our capital expenditures in the future. Our future success depends on our ability to continue to secure and successfully manage sufficient amounts of capital. However, our ability to arrange financing and the cost of capital of such financing is dependent on numerous factors, including general economic and capital market conditions, credit availability from banks, investor confidence, the continued success of our operations and other laws that are conducive to our raising capital in this manner.",
+      "note": "source=rhp page=71"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information included herein includes excerpts from the CRISIL",
+      "drhp_value": "exploration",
+      "note": "source=rhp page=20"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "65acb13319bc125f6a12bc4075fa861204fbd79b74b91f2617999950eb527545",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,472 @@
+{
+  "ipo_id": "hist-2025-0e9c27d2e8",
+  "company_name": "SHINING TOOLS LIMITED",
+  "slug": "shining-tools-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7430",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-11-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-11-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-11-12",
+    "source": "rhp",
+    "source_page": 328,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-11-13",
+    "source": "rhp",
+    "source_page": 328,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-11-13",
+    "source": "rhp",
+    "source_page": 328,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-11-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 114.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 171000000.0,
+      "raw": "₹17.1 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "58 | Page availability, consumer debt levels, unemployment trends, terrorist threats and activities, worldwide military and domestic disturbances and conflicts, and other matters that influence consumer confidence, spending, and tourism. 72. Political, Economic and Social changes in India could adversely affect our business. Our business, and the market price and liquidity of our Company’s shares, may be affected by changes in Government policies, including taxation, social, political, economic, or other developments in or affecting India could also adversely affect our business. Since 1991, successive governments have pursued policies of economic liberalization and financial sector reforms including significantly relaxing restrictions on the private sector. In addition, any political instability in India may adversely affect the Indian economy and the Indian securities markets in general, which could also affect the trading price of our Equity Shares. 73. Our business is dependent on economic growth in India. Our performance is dependent on the health of the overall Indian economy. There have been periods of slowdown in the economic growth of India. India economic growth is affect",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2013,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Survey no. 63/2, Plot No. 2, Rajkot, Gondal Highway, Pipaliya, Gondal, Rajkot-360 311, Gujarat, India.;",
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.tixnatools.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "solid carbide cutting tools segment",
+    "source": "rhp",
+    "source_page": 124,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 94725000.0,
+        "raw": "947.25"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 80054000.0,
+        "raw": "800.54"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 35965000.0,
+        "raw": "359.65"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 54160000.0,
+        "raw": "541.60"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 147690000.0,
+        "raw": "1,476.90"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 106042000.0,
+        "raw": "1,060.42"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 14672000.0,
+        "raw": "146.72"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 29301000.0,
+        "raw": "293.01"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 15753000.0,
+        "raw": "157.53"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Total Borrowings",
+        "value": 88676000.0,
+        "raw": "886.76"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 81827000.0,
+        "raw": "818.27"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 75384000.0,
+        "raw": "753.84"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Sobhagya Capital Options Ltd"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MAASHITLA SECURITIES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 114.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 104.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -15.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 98.8,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/PROSPECTUS & GID_071120250841.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum_071120251057.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0D8001018",
+  "exchange_symbol": "4284",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7430",
+      "source_identifier": "4284",
+      "raw_payload_path": "data/raw/bse/2025/4284.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "shining-tools-limited",
+      "raw_payload_path": "data/raw/bse/2025/shining-tools-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Sobhagya Capital Options Ltd",
+      "normalized_name": "Sobhagya Capital Options Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008571",
+      "website": "https://www.sobhagyacapital.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7430",
+      "source_identifier": "4284",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "60.0",
+    "roce": "95.0",
+    "merchant_banker_sebi_reg": "INM000008571",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.sobhagyacapital.com",
+    "merchant_banker_headquarters": "Noida",
+    "net_worth_in_cr": "9.47",
+    "revenue_in_cr": "5.42",
+    "pat_in_cr": "1.47",
+    "pat_margin": "27.09",
+    "roe": "15.49",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Sobhagya Capital Options Ltd']",
+      "drhp_value": "['SOBHAGYA CAPITAL OPTIONS PVT LTD.']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Sobhagya Capital Options Ltd']",
+      "drhp_value": "['SOBHAGYA CAPITAL OPTIONS PVT LTD.']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "solid carbide cutting tools segment",
+      "drhp_value": "producing a wide range of high-performance cutting tools",
+      "note": "source=rhp page=24"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "8fd73aae50d7cdf19e58b3c2ccc0ee75452d6b34ef7c1b252e0fd2388e382cb0",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,469 @@
+{
+  "ipo_id": "hist-2025-541a8f2054",
+  "company_name": "Gujarat Kidney and Super Speciality Limited",
+  "slug": "gujarat-kidney-and-super-speciality-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7509",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-12-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-12-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-12-26",
+    "source": "rhp",
+    "source_page": 516,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-12-29",
+    "source": "rhp",
+    "source_page": 517,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 108.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 114.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 770000000.0,
+      "raw": "₹77.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 146,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "as follows:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "condition or may result in challenges to integration. Also, the delay in receipt of approval, or non-receipt of required",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1996,
+    "source": "rhp",
+    "source_page": 204,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located), each with wide circulation, at least two working",
+    "source": "rhp",
+    "source_page": 104,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.gujaratsuperspecialityhospital.com",
+    "source": "rhp",
+    "source_page": 97,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "same region as us",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2025",
+        "metric": "Revenue",
+        "value": 15260200000.0,
+        "raw": "1,526.02"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 40242100000.0,
+        "raw": "4,024.21"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 4774300000.0,
+        "raw": "477.43"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "Net Worth",
+        "value": 30562800000.0,
+        "raw": "3,056.28"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 25709600000.0,
+        "raw": "2,570.96"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 10804300000.0,
+        "raw": "1,080.43"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 370200000.0,
+        "raw": "37.02"
+      },
+      {
+        "period": "June 30, 2025",
+        "metric": "Total Borrowings",
+        "value": 4028200000.0,
+        "raw": "402.82"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Total Borrowings",
+        "value": 3880100000.0,
+        "raw": "388.01"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Total Borrowings",
+        "value": 1943800000.0,
+        "raw": "194.38"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Total Borrowings",
+        "value": 0.0,
+        "raw": "0.00"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Nirbhay Capital Services Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 99,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 114.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 120.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -9.35,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 104.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/1GKSL_RHP_F_20251217191614.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/8Price_Band_Advertisment_20251217185423.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0V0W01025",
+  "exchange_symbol": "4367",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7509",
+      "source_identifier": "4367",
+      "raw_payload_path": "data/raw/bse/2025/4367.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544666",
+      "raw_payload_path": "data/raw/bse/2025/544666.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "gujarat-kidney-and-super-speciality-limited",
+      "raw_payload_path": "data/raw/bse/2025/gujarat-kidney-and-super-speciality-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Nirbhay Capital Services Private Limited",
+      "normalized_name": "Nirbhay Capital Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011393",
+      "website": "https://www.nirbhaycapital.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7509",
+      "source_identifier": "4367",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "55.84",
+    "roe": "23.9",
+    "roce": "25.3",
+    "merchant_banker_sebi_reg": "INM000011393",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.nirbhaycapital.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "sale_type": "fresh_only",
+    "revenue_in_cr": "4024.21",
+    "net_worth_in_cr": "2570.96"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['as follows:']",
+      "drhp_value": "['in dematerialized form as on the date of this Red Herring Prospectus']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "114.0",
+      "drhp_value": "1000.0",
+      "note": "source=rhp page=327"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='June 30, 2025', metric='Revenue', value=15260200000.0, raw='1,526.02'), FinancialRow(period='Fiscal 2025', metric='Revenue', value=40242100000.0, raw='4,024.21'), FinancialRow(period='Fiscal 2024', metric='Revenue', value=4774300000.0, raw='477.43'), FinancialRow(period='June 30, 2025', metric='Net Worth', value=30562800000.0, raw='3,056.28'), FinancialRow(period='Fiscal 2025', metric='Net Worth', value=25709600000.0, raw='2,570.96'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=10804300000.0, raw='1,080.43'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=370200000.0, raw='37.02'), FinancialRow(period='June 30, 2025', metric='Total Borrowings', value=4028200000.0, raw='402.82'), FinancialRow(period='Fiscal 2025', metric='Total Borrowings', value=3880100000.0, raw='388.01'), FinancialRow(period='Fiscal 2024', metric='Total Borrowings', value=1943800000.0, raw='194.38'), FinancialRow(period='Fiscal 2023', metric='Total Borrowings', value=0.0, raw='0.00')]",
+      "drhp_value": "[FinancialRow(period='June 30, 2025', metric='Net Worth', value=30562800000.0, raw='3,056.28'), FinancialRow(period='June 30, 2025', metric='Revenue', value=15260200000.0, raw='1,526.02'), FinancialRow(period='June 30, 2025', metric='PAT', value=5403200000.0, raw='540.32'), FinancialRow(period='June 30, 2025', metric='Total Borrowings', value=4028200000.0, raw='402.82')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:41:04.580878+00:00",
+  "content_hash": "2c6996224fdc1d2d1e6c371125bfcfc7455da860ff1b0c4205e6b2c5790bb35e",
+  "valid": true,
+  "validation_errors": []
+}

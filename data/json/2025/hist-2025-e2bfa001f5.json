@@ -1,0 +1,748 @@
+{
+  "ipo_id": "hist-2025-e2bfa001f5",
+  "company_name": "HDB Financial Services Limited",
+  "slug": "hdb-financial-services-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/hdb-financial-services-limited-rhp_94689.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-06-25",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-06-27",
+    "source": "rhp",
+    "source_page": 533,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-06-30",
+    "source": "rhp",
+    "source_page": 533,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-07-01",
+    "source": "rhp",
+    "source_page": 533,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 700.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 740.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 25000000000.0,
+      "raw": "₹2500.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 100000000000.0,
+      "raw": "₹10000.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 100000000000.0,
+      "raw": "₹10000.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "HDFC Bank Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "in the future, including into new regions or with the introduction of new products, at a similar rate or profitability to what we",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2007,
+    "source": "rhp",
+    "source_page": 132,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "address, see “History and Certain Corporate Matters”",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.jmfl.com",
+    "source": "rhp",
+    "source_page": 81,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "detecting",
+    "source": "rhp",
+    "source_page": 269,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 1630028000000.0,
+        "raw": "163,002.8"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "BNP Paribas",
+      "BofA Securities India Limited",
+      "Goldman Sachs (India) Securities Private Limited",
+      "HSBC Securities and Capital Markets (India) Private Limited",
+      "Jefferies India Private Limited",
+      "Morgan Stanley India Company Private Limited",
+      "Motilal Oswal Investment Advisors Limited",
+      "Nomura Financial Advisory and Securities (India) Private Limited",
+      "Nuvama Wealth Management Limited",
+      "UBS Securities India Private Limited",
+      "JM Financial Limited^7th Floor",
+      "Cnergy Appasaheb Marathe Marg Prabhadevi Mumbai 400 025 Maharashtra",
+      "India",
+      "hdbfs.ipo@jmfl.com",
+      "Prachee Dhuri#BNP Paribas^1 North Avenue",
+      "Maker Maxity Bandra-Kurla Complex Bandra (E)",
+      "Mumbai 400 051 Maharashtra",
+      "DL.HDBFS.IPO@bnpparibas.com",
+      "Abhirav Patodia#BofA Securities India Limited^Ground Floor",
+      "“A” Wing",
+      "One BKC “G” Block",
+      "Bandra Kurla Complex Bandra (East)",
+      "Mumbai 400 051",
+      "dg.hdb_financial_services_ipo@bofa.com",
+      "Raj Balakrishnan#Goldman Sachs (India) Securities Private Limited^951-A",
+      "Rational House Appasaheb Marathe Marg",
+      "Prabhadevi Mumbai 400 025 Maharashtra",
+      "hdbipo@gs.com",
+      "S Saurav#HSBC Securities and Capital Markets (India) Private Limited^52/60",
+      "Mahatma Gandhi Road",
+      "Fort Mumbai 400 001 Maharashtra",
+      "hdbfsipo@hsbc.co.in",
+      "Harsh Thakkar / Harshit Tayal#IIFL Capital Services Limited (Formerly known as IIFL Securities Limited)^24th Floor",
+      "One Lodha Place Senapati Bapat Marg Lower Parel (West)",
+      "Mumbai 400 013 Maharashtra",
+      "hdbfs.ipo@iiflcap.com",
+      "Dhruv Bhavsar / Pawan Kumar Jain#Jefferies India Private Limited^Level 16",
+      "Express Towers Nariman Point",
+      "Mumbai 400 021 Maharashtra",
+      "HDB.FinancialServices.IPO@jefferies.com",
+      "Suhani Bhareja#Morgan Stanley India Company Private Limited^Altimus",
+      "Level 39 & 40 Pandurang Budhkar Marg Worli",
+      "Mumbai 400 018 Maharashtra",
+      "hdb_ipo@morganstanley.com",
+      "Rahil Shah#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower",
+      "Rahimtullah",
+      "Sayani Road",
+      "Opposite Parel ST Depot",
+      "Prabhadevi Mumbai – 400 025",
+      "Maharashtra",
+      "hdb.ipo@motilaloswal.com",
+      "Ronak Shah#Nomura Financial Advisory and Securities (India) Private Limited^Ceejay House",
+      "Level 11 Plot F",
+      "Shivsagar Estate",
+      "Dr.Annie Besant Road",
+      "Worli",
+      "Mumbai 400 018",
+      "hdbfsipo@nomura.com",
+      "Vishal Kanjani / Pradeep Tewani#Nuvama Wealth Management Limited^801-804",
+      "Wing A",
+      "Building No 3Inspire BKC",
+      "G Block",
+      "Bandra Kurla Complex",
+      "Bandra East",
+      "hdbfs.ipo@nuvama.com",
+      "Pari Vaya#UBS Securities India Private Limited^Level 2",
+      "3",
+      "North Avenue",
+      "Maker Maxity",
+      "ol-hdbfsipo@ubs.com",
+      "Abhishek Joshi"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 740.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 835.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 100.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 840.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2025/1750416234954.PDF"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PriceBandAdvt_20250620163931.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE756I01012",
+  "exchange_symbol": "544429",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/hdb-financial-services-limited-rhp_94689.html",
+      "source_identifier": "hdb-financial-services-limited-rhp-94689-html",
+      "raw_payload_path": "data/raw/sebi/2025/hdb-financial-services-limited-rhp-94689-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544429",
+      "raw_payload_path": "data/raw/bse/2025/544429.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "hdb-financial-services-limited",
+      "raw_payload_path": "data/raw/bse/2025/hdb-financial-services-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7132",
+      "source_identifier": "3986",
+      "raw_payload_path": "data/raw/bse/2025/3986.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7132",
+      "source_identifier": "3986",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BNP Paribas",
+      "normalized_name": "BNP Paribas",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7132",
+      "source_identifier": "3986",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "BofA Securities India Limited",
+      "normalized_name": "BofA Securities India Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011625",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7132",
+      "source_identifier": "3986",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Goldman Sachs (India) Securities Private Limited",
+      "normalized_name": "Goldman Sachs (India) Securities Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011054",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7132",
+      "source_identifier": "3986",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "normalized_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010353",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7132",
+      "source_identifier": "3986",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited (Formerly known as IIFL Securities Limited)",
+      "normalized_name": "IIFL Capital Services Limited (Formerly known as IIFL Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7132",
+      "source_identifier": "3986",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7132",
+      "source_identifier": "3986",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7132",
+      "source_identifier": "3986",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7132",
+      "source_identifier": "3986",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7132",
+      "source_identifier": "3986",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7132",
+      "source_identifier": "3986",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "UBS Securities India Private Limited",
+      "normalized_name": "UBS Securities India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7132",
+      "source_identifier": "3986",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/hdb-financial-services-limited-rhp_94689.html",
+      "source_identifier": "hdb-financial-services-limited-rhp-94689-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BNP Paribas",
+      "normalized_name": "BNP Paribas",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/hdb-financial-services-limited-rhp_94689.html",
+      "source_identifier": "hdb-financial-services-limited-rhp-94689-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "BofA Securities India Limited",
+      "normalized_name": "BofA Securities India Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011625",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/hdb-financial-services-limited-rhp_94689.html",
+      "source_identifier": "hdb-financial-services-limited-rhp-94689-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Goldman Sachs (India) Securities Private Limited",
+      "normalized_name": "Goldman Sachs (India) Securities Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011054",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/hdb-financial-services-limited-rhp_94689.html",
+      "source_identifier": "hdb-financial-services-limited-rhp-94689-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "normalized_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010353",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/hdb-financial-services-limited-rhp_94689.html",
+      "source_identifier": "hdb-financial-services-limited-rhp-94689-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/hdb-financial-services-limited-rhp_94689.html",
+      "source_identifier": "hdb-financial-services-limited-rhp-94689-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/hdb-financial-services-limited-rhp_94689.html",
+      "source_identifier": "hdb-financial-services-limited-rhp-94689-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/hdb-financial-services-limited-rhp_94689.html",
+      "source_identifier": "hdb-financial-services-limited-rhp-94689-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/hdb-financial-services-limited-rhp_94689.html",
+      "source_identifier": "hdb-financial-services-limited-rhp-94689-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/hdb-financial-services-limited-rhp_94689.html",
+      "source_identifier": "hdb-financial-services-limited-rhp-94689-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "UBS Securities India Private Limited",
+      "normalized_name": "UBS Securities India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/hdb-financial-services-limited-rhp_94689.html",
+      "source_identifier": "hdb-financial-services-limited-rhp-94689-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-06-20",
+    "pe_ratio": "34.3",
+    "roe": "28.0",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "revenue_in_cr": "163002.8",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['HDFC Bank Limited']",
+      "drhp_value": "['expected to sell a portion of its stake']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'BNP Paribas', 'BofA Securities India Limited', 'Goldman Sachs (India) Securities Private Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'Jefferies India Private Limited', 'Morgan Stanley India Company Private Limited', 'Motilal Oswal Investment Advisors Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'Nuvama Wealth Management Limited', 'UBS Securities India Private Limited', 'JM Financial Limited^7th Floor', 'Cnergy Appasaheb Marathe Marg Prabhadevi Mumbai 400 025 Maharashtra', 'India', 'hdbfs.ipo@jmfl.com', 'Prachee Dhuri#BNP Paribas^1 North Avenue', 'Maker Maxity Bandra-Kurla Complex Bandra (E)', 'Mumbai 400 051 Maharashtra', 'DL.HDBFS.IPO@bnpparibas.com', 'Abhirav Patodia#BofA Securities India Limited^Ground Floor', '“A” Wing', 'One BKC “G” Block', 'Bandra Kurla Complex Bandra (East)', 'Mumbai 400 051', 'dg.hdb_financial_services_ipo@bofa.com', 'Raj Balakrishnan#Goldman Sachs (India) Securities Private Limited^951-A', 'Rational House Appasaheb Marathe Marg', 'Prabhadevi Mumbai 400 025 Maharashtra', 'hdbipo@gs.com', 'S Saurav#HSBC Securities and Capital Markets (India) Private Limited^52/60', 'Mahatma Gandhi Road', 'Fort Mumbai 400 001 Maharashtra', 'hdbfsipo@hsbc.co.in', 'Harsh Thakkar / Harshit Tayal#IIFL Capital Services Limited (Formerly known as IIFL Securities Limited)^24th Floor', 'One Lodha Place Senapati Bapat Marg Lower Parel (West)', 'Mumbai 400 013 Maharashtra', 'hdbfs.ipo@iiflcap.com', 'Dhruv Bhavsar / Pawan Kumar Jain#Jefferies India Private Limited^Level 16', 'Express Towers Nariman Point', 'Mumbai 400 021 Maharashtra', 'HDB.FinancialServices.IPO@jefferies.com', 'Suhani Bhareja#Morgan Stanley India Company Private Limited^Altimus', 'Level 39 & 40 Pandurang Budhkar Marg Worli', 'Mumbai 400 018 Maharashtra', 'hdb_ipo@morganstanley.com', 'Rahil Shah#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower', 'Rahimtullah', 'Sayani Road', 'Opposite Parel ST Depot', 'Prabhadevi Mumbai – 400 025', 'Maharashtra', 'hdb.ipo@motilaloswal.com', 'Ronak Shah#Nomura Financial Advisory and Securities (India) Private Limited^Ceejay House', 'Level 11 Plot F', 'Shivsagar Estate', 'Dr.Annie Besant Road', 'Worli', 'Mumbai 400 018', 'hdbfsipo@nomura.com', 'Vishal Kanjani / Pradeep Tewani#Nuvama Wealth Management Limited^801-804', 'Wing A', 'Building No 3Inspire BKC', 'G Block', 'Bandra Kurla Complex', 'Bandra East', 'hdbfs.ipo@nuvama.com', 'Pari Vaya#UBS Securities India Private Limited^Level 2', '3', 'North Avenue', 'Maker Maxity', 'ol-hdbfsipo@ubs.com', 'Abhishek Joshi']",
+      "drhp_value": "['JM Financial Limited', 'BNP Paribas', 'BofA Securities India Limited', 'Goldman Sachs (India) Securities Private Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'Jefferies India Private Limited', 'Morgan Stanley India Company Private Limited', 'Motilal Oswal Investment Advisors Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'Nuvama Wealth Management Limited', 'UBS Securities India Private Limited', 'HDB FINANCIAL SERVICES LIMITED', 'OUR PROMOTER: HDFC BANK LIMITED', 'REGISTRAR TO THE OFFER Nuvama Wealth Management Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2024', metric='Revenue', value=1630028000000.0, raw='163,002.8')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2025', metric='Revenue', value=163002800000.0, raw='163,002.8'), FinancialRow(period='March 31, 2024', metric='Revenue', value=141711200000.0, raw='141,711.2'), FinancialRow(period='March 31, 2023', metric='Revenue', value=124028800000.0, raw='124,028.8'), FinancialRow(period='March 31, 2025', metric='PAT', value=21759200000.0, raw='21,759.2'), FinancialRow(period='March 31, 2024', metric='PAT', value=24608400000.0, raw='24,608.4'), FinancialRow(period='March 31, 2023', metric='PAT', value=19593500000.0, raw='19,593.5')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "3945f14d6d056f941ac8260a85eef7c0e630ccfb1174b7e955249cc71629fa7b",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,538 @@
+{
+  "ipo_id": "hist-2025-2b642d4b0a",
+  "company_name": "MALPANI PIPES AND FITTINGS LIMITED",
+  "slug": "malpani-pipes-and-fittings-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6956",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-01-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-01-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-02-03",
+    "source": "rhp",
+    "source_page": 241,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-02-04",
+    "source": "rhp",
+    "source_page": 241,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-02-04",
+    "source": "rhp",
+    "source_page": 241,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-02-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 85.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 90.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Rohit Malpani",
+      "Harsh Malpani",
+      "Mohit Malpani"
+    ],
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "by any disruption of operations at our manufacturing facilities, including due to any of the factors mentioned above. 2. We have not yet placed orders in relation to the capital expenditure to be incurred for the proposed purchase of equipment / machineries. In the event of any delay in placing the orders, or in the event the vendors are not able to provide the equipment / machineries in a timely manner, or at all, the same may result in time and cost over-runs. Our Company propose to utilize ₹350.00 lakhs towards purchasing capital equipment, based on our current estimates. The specific number and nature of such equipment to be purchased by our Company will depend on our business requirements and the details of our capital equipment to be purchased from the Net Proceeds which will be suitably updated at the time of filing of the Red Herring Prospectus with the RoC. The orders for the machinery have not been placed and all the machines are new one. The orders for the machinery have not been placed and all the machines are new one. and the validity quotations are for six months. We have not identified any alternate source of funding and hence any failure or delay on our part to rais",
+    "source": "rhp",
+    "source_page": 25,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2017,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "registered_office": {
+    "value": "ISLOCATED),ATLEASTTWOWORKINGDAYSPRIORTOTHEBID/ISSUEOPENINGDATE ANDSHALLBEMADEAVAILABLETOTHESMEPLATFORMOFBSELIMITED(“BSESME”)FORTHEPURPOSESOFUPLOADINGONTHEIRWEBSITE.",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "www.malpanipipes.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "treading of plastic items such as HDPE Pipes",
+    "source": "rhp",
+    "source_page": 31,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "2023-24",
+        "metric": "Revenue",
+        "value": 136011000.0,
+        "raw": "1360.11"
+      },
+      {
+        "period": "2022-23",
+        "metric": "Revenue",
+        "value": 265000.0,
+        "raw": "2.65"
+      },
+      {
+        "period": "2021-22",
+        "metric": "Revenue",
+        "value": 19000.0,
+        "raw": "0.19"
+      },
+      {
+        "period": "2023-24",
+        "metric": "PAT",
+        "value": 2670000.0,
+        "raw": "26.70"
+      },
+      {
+        "period": "2022-23",
+        "metric": "PAT",
+        "value": 170000.0,
+        "raw": "1.70"
+      },
+      {
+        "period": "2021-22",
+        "metric": "PAT",
+        "value": 5000.0,
+        "raw": "0.05"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "INTERACTIVE FINANCIAL SERVICES LTD"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "GLASSLTD",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 90.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 85.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -5.96,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 84.04,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_240120251531.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_240120251531.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0YON01014",
+  "exchange_symbol": "3814",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6956",
+      "source_identifier": "3814",
+      "raw_payload_path": "data/raw/bse/2025/3814.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "malpani-pipes-and-fittings-limited",
+      "raw_payload_path": "data/raw/bse/2025/malpani-pipes-and-fittings-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "INTERACTIVE FINANCIAL SERVICES LTD",
+      "normalized_name": "INTERACTIVE FINANCIAL SERVICES Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012856",
+      "website": "https://www.ifinservices.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6956",
+      "source_identifier": "3814",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "merchant_banker_sebi_reg": "INM000012856",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.malpanipipes.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "pe_ratio": "9.0",
+    "roe": "25.81",
+    "roce": "50.0",
+    "revenue_in_cr": "13.6",
+    "pat_in_cr": "0.27",
+    "pat_margin": "1.96",
+    "sale_type": "fresh_only"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['INTERACTIVE FINANCIAL SERVICES LTD']",
+      "drhp_value": "['Hariom Patidar MALPANI PIPES AND FITTINGS LIMITED']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['INTERACTIVE FINANCIAL SERVICES LTD']",
+      "drhp_value": "['Hariom Patidar MALPANI PIPES AND FITTINGS LIMITED']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Rohit Malpani', 'Harsh Malpani', 'Mohit Malpani']",
+      "drhp_value": "['ROHIT MALPANI', 'HARSH MALPANI AND MOHIT MALPANI']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-02-04",
+      "drhp_value": "2025-02-05",
+      "note": "source=rhp page=241"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "15.0",
+      "drhp_value": "35.0",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "ISLOCATED),ATLEASTTWOWORKINGDAYSPRIORTOTHEBID/ISSUEOPENINGDATE ANDSHALLBEMADEAVAILABLETOTHESMEPLATFORMOFBSELIMITED(“BSESME”)FORTHEPURPOSESOFUPLOADINGONTHEIRWEBSITE.",
+      "drhp_value": ", please refer the chapter “History and Certain Corporate Matters” on page 125 of this Red",
+      "note": "source=rhp page=45"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.malpanipipes.com",
+      "drhp_value": "https://www.malpanipipes.com",
+      "note": "source=rhp page=45"
+    },
+    {
+      "field": "registrar",
+      "detail_page_value": "GLASSLTD",
+      "drhp_value": "Interactive Financial Services Limited",
+      "note": "source=rhp page=46"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "85.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=51"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "90.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=51"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Rohit Malpani', 'Harsh Malpani', 'Mohit Malpani']",
+      "drhp_value": "['ROHIT MALPANI', 'HARSH MALPANI AND MOHIT MALPANI']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-02-04",
+      "drhp_value": "2025-02-05",
+      "note": "source=rhp page=241"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "15.0",
+      "drhp_value": "35.0",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "ISLOCATED),ATLEASTTWOWORKINGDAYSPRIORTOTHEBID/ISSUEOPENINGDATE ANDSHALLBEMADEAVAILABLETOTHESMEPLATFORMOFBSELIMITED(“BSESME”)FORTHEPURPOSESOFUPLOADINGONTHEIRWEBSITE.",
+      "drhp_value": ", please refer the chapter “History and Certain Corporate Matters” on page 125 of this Red",
+      "note": "source=rhp page=45"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.malpanipipes.com",
+      "drhp_value": "https://www.malpanipipes.com",
+      "note": "source=rhp page=45"
+    },
+    {
+      "field": "registrar",
+      "detail_page_value": "GLASSLTD",
+      "drhp_value": "Interactive Financial Services Limited",
+      "note": "source=rhp page=46"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "85.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=51"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "90.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=51"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "c356d5edf781f880fa62e2a23154fdf2a46ad8cf2b35efa85f92b5e241bb7257",
+  "valid": true,
+  "validation_errors": []
+}

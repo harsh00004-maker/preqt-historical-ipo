@@ -1,0 +1,458 @@
+{
+  "ipo_id": "hist-INE0TG801013",
+  "company_name": "Paramount Dye Tec",
+  "slug": "paramount-dye-tec",
+  "detail_url": "https://www.chittorgarh.com/ipo/paramount-dye-tec-ipo/1877/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-09-30",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-10-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-10-04",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-10-07",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-10-07",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-10-08",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 284300000.0,
+      "raw": "₹28.43 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 87,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 272,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table below:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "The following information is qualified in its entirety by, and should be read together with, the detailed financial and other",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2024,
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and other details, please refer to the chapter titled “Our History and Certain",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.paramountdyetec.com",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "reports/global-spinning-",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 303206000.0,
+        "raw": "3,032.06"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 55377000.0,
+        "raw": "553.77"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 25878000.0,
+        "raw": "258.78"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 23748000.0,
+        "raw": "237.48"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 236790000.0,
+        "raw": "2,367.90"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 460023000.0,
+        "raw": "4,600.23"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 236731000.0,
+        "raw": "2,367.31"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 169050000.0,
+        "raw": "1,690.50"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 35409000.0,
+        "raw": "354.09"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 31614000.0,
+        "raw": "316.14"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 1594000.0,
+        "raw": "15.94"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 1594000.0,
+        "raw": "15.94"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 162737000.0,
+        "raw": "1,627.37"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 96918000.0,
+        "raw": "969.18"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 89817000.0,
+        "raw": "898.17"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 55150000.0,
+        "raw": "551.50"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Gretex Corporate"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 117.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/ParamountDyeTecLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0TG801013",
+  "exchange_symbol": "PARAMOUNT",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/paramount-dye-tec-ipo/1877/",
+      "source_identifier": "ch-INE0TG801013",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0TG801013.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Gretex Corporate",
+      "normalized_name": "Gretex Corporate",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/paramount-dye-tec-ipo/1877/",
+      "source_identifier": "ch-INE0TG801013",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "111.0",
+    "roe": "11.68",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012177",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.gretexcorporate.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "30.32",
+    "revenue_in_cr": "23.68",
+    "pat_in_cr": "3.54",
+    "pat_margin": "14.95"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "65babfff4a5f2ccf775ff810786780ce78898aea014492646be7d81bf27534cb",
+  "valid": true,
+  "validation_errors": []
+}

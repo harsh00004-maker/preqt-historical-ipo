@@ -1,0 +1,522 @@
+{
+  "ipo_id": "hist-2024-00db534048",
+  "company_name": "Gopal Snacks Limited",
+  "slug": "gopal-snacks-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/gopal-snacks-limited-rhp_81842.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-03-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-03-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-03-12",
+    "source": "rhp",
+    "source_page": 424,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-03-13",
+    "source": "rhp",
+    "source_page": 425,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-03-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 381.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 401.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 37,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 6500000000.0,
+      "raw": "₹650.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 6500000000.0,
+      "raw": "₹650.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "BIPINBHAI VITHALBHAI HADVANI",
+      "DAKSHABEN BIPINBHAI HADVANI AND GOPAL"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2022,
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "are as follows:",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.intensivefiscal.com",
+    "source": "rhp",
+    "source_page": 97,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "trading of agricultural commodities",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2022",
+        "metric": "Net Worth",
+        "value": 13573800000.0,
+        "raw": "1,357.38"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Net Worth",
+        "value": 17766100000.0,
+        "raw": "1,776.61"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "Revenue",
+        "value": 112886100000.0,
+        "raw": "11,288.61"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Revenue",
+        "value": 135216100000.0,
+        "raw": "13,521.61"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "PAT",
+        "value": 2112200000.0,
+        "raw": "211.22"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "PAT",
+        "value": 4153800000.0,
+        "raw": "415.38"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "Total Borrowings",
+        "value": 13899100000.0,
+        "raw": "1,389.91"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Total Borrowings",
+        "value": 16412000000.0,
+        "raw": "1,641.20"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Intensive Fiscal Services Private Limited",
+      "Axis Capital Limited",
+      "JM Financial Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 401.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 350.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -40.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 360.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2024/1709205066977.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_200320241243.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/GOPAL_Price Band Ad_050320241444.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0L9R01028",
+  "exchange_symbol": "544140",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/gopal-snacks-limited-rhp_81842.html",
+      "source_identifier": "gopal-snacks-limited-rhp-81842-html",
+      "raw_payload_path": "data/raw/sebi/2024/gopal-snacks-limited-rhp-81842-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6480",
+      "source_identifier": "3348",
+      "raw_payload_path": "data/raw/bse/2024/3348.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544140",
+      "raw_payload_path": "data/raw/bse/2024/544140.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "gopal-snacks-limited",
+      "raw_payload_path": "data/raw/bse/2024/gopal-snacks-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Intensive Fiscal Services Private Limited",
+      "normalized_name": "Intensive Fiscal Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/gopal-snacks-limited-rhp_81842.html",
+      "source_identifier": "gopal-snacks-limited-rhp-81842-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/gopal-snacks-limited-rhp_81842.html",
+      "source_identifier": "gopal-snacks-limited-rhp-81842-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/gopal-snacks-limited-rhp_81842.html",
+      "source_identifier": "gopal-snacks-limited-rhp-81842-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "INTENSIVE FISCAL SERVICES PRIVATE LIMITED",
+      "normalized_name": "INTENSIVE FISCAL SERVICES PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6480",
+      "source_identifier": "3348",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "AXIS CAPITAL LIMITED",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6480",
+      "source_identifier": "3348",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6480",
+      "source_identifier": "3348",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-02-29",
+    "sale_type": "ofs_only",
+    "pe_ratio": "137.87",
+    "roe": "15.56",
+    "roce": "13.48",
+    "merchant_banker_sebi_reg": "INM000011112",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.intensivefiscal.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "1776.61",
+    "revenue_in_cr": "13521.61",
+    "pat_in_cr": "415.38",
+    "pat_margin": "3.07"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "registrar",
+      "detail_page_value": "Link Intime India Private Limited",
+      "drhp_value": "[bse] REGISTRAR TO THE OFFER Link Intime India Private Limited",
+      "note": "Cross-source disagreement on registrar"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Intensive Fiscal Services Private Limited', 'Axis Capital Limited', 'JM Financial Limited']",
+      "drhp_value": "['Intensive Fiscal Services Private Limited', 'Axis Capital Limited', 'JM Financial Limited', 'GOPAL SNACKS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+      "drhp_value": "36 SECTION II: RISK FACTORS An investment in equity shares involves a high degree of risk. Prospective investors should carefully consider all the information in this Red Herring Prospectus, including the risks and uncertainties described below, before making an investment in our Equity Shares. The risks described below are not the only ones relevant to us or our Equity Shares, the industry in which we operate or to India and other jurisdictions we operate in. Additional risks and uncertainties, not currently known to us or that we currently do not deem material may also adversely affect our business, results of operations, financial condition and cash flows. If any or a combination of the following risks, or other risks that are not currently known or are not currently deemed material, actually occur, our business, results of operations, financial condition and cash flows could be adversely affected, the price of our Equity Shares could decline, and investors may lose all or part of their investment. In order to obtain a more detailed understanding of our Company and our business, prospective investors should read this section in conjunction with “Our Business”, “Industry Overview",
+      "note": "source=rhp page=36"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "5b87d7e309f3cb256451c6367b3292802de02cd9d7794ebb579a98f3ae398caf",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,489 @@
+{
+  "ipo_id": "hist-2025-cdf6756f9b",
+  "company_name": "Physicswallah Limited",
+  "slug": "physicswallah-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7433",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2025-11-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-11-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-11-14",
+    "source": "rhp",
+    "source_page": 577,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-11-17",
+    "source": "rhp",
+    "source_page": 577,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-11-17",
+    "source": "rhp",
+    "source_page": 577,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-11-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 103.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 109.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 137,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 31000000000.0,
+      "raw": "₹3100.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 31000000000.0,
+      "raw": "₹3100.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 3800000000.0,
+      "raw": "₹380.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "ALAKH PANDEY AND PRATEEK BOOB"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, including information with respect to our business plans and",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 316,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located), at least two Working Days prior to the Bid/ Offer Opening",
+    "source": "rhp",
+    "source_page": 134,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.goldmansachs.com",
+    "source": "rhp",
+    "source_page": 126,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "preparing students for entrance",
+    "source": "rhp",
+    "source_page": 176,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "Kotak Mahindra Capital Company Limited",
+      "J.P. Morgan India Private Limited",
+      "Goldman Sachs (India) Securities Private Limited",
+      "Axis Capital Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 128,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 109.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 143.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 46.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 155.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/RHP_20251107120137.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Advertisement_20251106195159.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0LP301011",
+  "exchange_symbol": "4287",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7433",
+      "source_identifier": "4287",
+      "raw_payload_path": "data/raw/bse/2025/4287.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544609",
+      "raw_payload_path": "data/raw/bse/2025/544609.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "physicswallah-limited",
+      "raw_payload_path": "data/raw/bse/2025/physicswallah-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7433",
+      "source_identifier": "4287",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7433",
+      "source_identifier": "4287",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Goldman Sachs (India) Securities Private Limited",
+      "normalized_name": "Goldman Sachs (India) Securities Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011054",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7433",
+      "source_identifier": "4287",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7433",
+      "source_identifier": "4287",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "roce": "100.0",
+    "merchant_banker_sebi_reg": "INM000008704",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.goldmansachs.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "sale_type": "fresh_and_ofs",
+    "roe": "100.05"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "109.0",
+      "drhp_value": "2498.0",
+      "note": "source=rhp page=472"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, including information with respect to our business plans and",
+      "drhp_value": "57 4. Our business depends substantially on the continued leadership of our founders (also our Promoters), Alakh Pandey and Prateek Boob, members of our management and our employees. Any discontinuation of their services with us could adversely impact our business. Our success and reputation depend on continued leadership of our founders, Alakh Pandey and Prateek Boob with our Company. Alakh Pandey is responsible for overall business health of our Company; and Prateek Boob is responsible for directing strategies and innovation planning in our Company. For more details on their biographies, see “Our Management – Board of Directors” on page 327. If our founders discontinue their services, or join competitors or start new test preparation centers, our brand, reputation, student enrolments and business could be adversely affected. Our success also depends on the continued efforts of our management and our other employees with expertise in various areas. For details of our Directors, Key Managerial Personnel and Senior Management, see “Our Management – Board of Directors” and “Our Management – Key Managerial Personnel” on pages 327 and 342, respectively. The industry in which we operate",
+      "note": "source=rhp page=62"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "109.0",
+      "drhp_value": "2498.0",
+      "note": "source=rhp page=472"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, including information with respect to our business plans and",
+      "drhp_value": "57 4. Our business depends substantially on the continued leadership of our founders (also our Promoters), Alakh Pandey and Prateek Boob, members of our management and our employees. Any discontinuation of their services with us could adversely impact our business. Our success and reputation depend on continued leadership of our founders, Alakh Pandey and Prateek Boob with our Company. Alakh Pandey is responsible for overall business health of our Company; and Prateek Boob is responsible for directing strategies and innovation planning in our Company. For more details on their biographies, see “Our Management – Board of Directors” on page 327. If our founders discontinue their services, or join competitors or start new test preparation centers, our brand, reputation, student enrolments and business could be adversely affected. Our success also depends on the continued efforts of our management and our other employees with expertise in various areas. For details of our Directors, Key Managerial Personnel and Senior Management, see “Our Management – Board of Directors” and “Our Management – Key Managerial Personnel” on pages 327 and 342, respectively. The industry in which we operate",
+      "note": "source=rhp page=62"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "109.0",
+      "drhp_value": "2498.0",
+      "note": "source=rhp page=472"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, including information with respect to our business plans and",
+      "drhp_value": "57 4. Our business depends substantially on the continued leadership of our founders (also our Promoters), Alakh Pandey and Prateek Boob, members of our management and our employees. Any discontinuation of their services with us could adversely impact our business. Our success and reputation depend on continued leadership of our founders, Alakh Pandey and Prateek Boob with our Company. Alakh Pandey is responsible for overall business health of our Company; and Prateek Boob is responsible for directing strategies and innovation planning in our Company. For more details on their biographies, see “Our Management – Board of Directors” on page 327. If our founders discontinue their services, or join competitors or start new test preparation centers, our brand, reputation, student enrolments and business could be adversely affected. Our success also depends on the continued efforts of our management and our other employees with expertise in various areas. For details of our Directors, Key Managerial Personnel and Senior Management, see “Our Management – Board of Directors” and “Our Management – Key Managerial Personnel” on pages 327 and 342, respectively. The industry in which we operate",
+      "note": "source=rhp page=62"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "109.0",
+      "drhp_value": "2498.0",
+      "note": "source=rhp page=472"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, including information with respect to our business plans and",
+      "drhp_value": "57 4. Our business depends substantially on the continued leadership of our founders (also our Promoters), Alakh Pandey and Prateek Boob, members of our management and our employees. Any discontinuation of their services with us could adversely impact our business. Our success and reputation depend on continued leadership of our founders, Alakh Pandey and Prateek Boob with our Company. Alakh Pandey is responsible for overall business health of our Company; and Prateek Boob is responsible for directing strategies and innovation planning in our Company. For more details on their biographies, see “Our Management – Board of Directors” on page 327. If our founders discontinue their services, or join competitors or start new test preparation centers, our brand, reputation, student enrolments and business could be adversely affected. Our success also depends on the continued efforts of our management and our other employees with expertise in various areas. For details of our Directors, Key Managerial Personnel and Senior Management, see “Our Management – Board of Directors” and “Our Management – Key Managerial Personnel” on pages 327 and 342, respectively. The industry in which we operate",
+      "note": "source=rhp page=62"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "0ca1c419a756f84a2f79295315e583433a4a7bb3b4431bf447a3d5acf6d96a47",
+  "valid": true,
+  "validation_errors": []
+}

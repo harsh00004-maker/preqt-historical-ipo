@@ -1,0 +1,537 @@
+{
+  "ipo_id": "hist-2025-2322318d5f",
+  "company_name": "Belrise Industries Limited",
+  "slug": "belrise-industries-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/may-2025/belrise-industries-limited-rhp_94094.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-05-21",
+    "source": "rhp",
+    "source_page": 527,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-05-23",
+    "source": "rhp",
+    "source_page": 527,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-05-26",
+    "source": "rhp",
+    "source_page": 528,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-05-27",
+    "source": "rhp",
+    "source_page": 528,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-05-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 85.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 90.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 21500000000.0,
+      "raw": "₹2150.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 21500000000.0,
+      "raw": "₹2150.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 510,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Shrikant Shankar Badve",
+      "Supriya Shrikant Badve",
+      "Sumedh Shrikant Badve"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, especially information with respect to our plans and strategies,",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2017,
+    "source": "rhp",
+    "source_page": 333,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Belrise Industries Limited (Erstwhile known as Badve Engineering Limited)",
+    "source": "rhp",
+    "source_page": 110,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.axiscapital.co.in",
+    "source": "rhp",
+    "source_page": 111,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information contained in this Red Herring Prospectus is derived",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2024",
+        "metric": "Revenue",
+        "value": 601342600000.0,
+        "raw": "60,134.26"
+      },
+      {
+        "period": "December 31, 2023",
+        "metric": "Revenue",
+        "value": 595787600000.0,
+        "raw": "59,578.76"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "PAT",
+        "value": 24546700000.0,
+        "raw": "2,454.67"
+      },
+      {
+        "period": "December 31, 2023",
+        "metric": "PAT",
+        "value": 29750000000.0,
+        "raw": "2,975.00"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 259980100000.0,
+        "raw": "25,998.01"
+      },
+      {
+        "period": "December 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 240336300000.0,
+        "raw": "24,033.63"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Axis Capital Limited",
+      "HSBC Securities and Capital Markets (India) Private Limited",
+      "Jefferies India Private Limited",
+      "SBI Capital Markets Limited",
+      "Axis Capital Limited^1st Floor",
+      "Axis House Pandurang Budhkar Marg",
+      "Worli Mumbai – 400 025 Maharashtra",
+      "India",
+      "belrise.ipo@axiscap.in",
+      "Harish Patel#HSBC Securities and Capital Markets (India) Private Limited^52/60",
+      "Mahatma Gandhi Road Fort",
+      "Mumbai 400 001 Maharashtra",
+      "belriseipo@hsbc.co.in",
+      "Harsh Thakkar/ Harshit Tayal#Jefferies India Private Limited^Level 16",
+      "Express Towers Nariman Point Mumbai – 400 021 Maharashtra",
+      "Belrise.IPO@jefferies.com",
+      "Suhani Bhareja#SBI Capital Markets Limited^1501",
+      "15th Floor",
+      "A & B Wing",
+      "G Block Parinee Crescenzo",
+      "Bandra Kurla Complex Bandra (East)",
+      "Mumbai 400051",
+      "Maharashtra",
+      "belrise.ipo@sbicaps.com",
+      "Raghavendra Bhat/Aditya Deshpande"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 90.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 98.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 7.37,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 97.37,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/may-2025/1747993709745.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PB_20250516171041.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/SM_20250516171041.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE894V01022",
+  "exchange_symbol": "544405",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2025/belrise-industries-limited-rhp_94094.html",
+      "source_identifier": "belrise-industries-limited-rhp-94094-html",
+      "raw_payload_path": "data/raw/sebi/2025/belrise-industries-limited-rhp-94094-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544405",
+      "raw_payload_path": "data/raw/bse/2025/544405.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "belrise-industries-limited",
+      "raw_payload_path": "data/raw/bse/2025/belrise-industries-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7078",
+      "source_identifier": "3933",
+      "raw_payload_path": "data/raw/bse/2025/3933.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7078",
+      "source_identifier": "3933",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "normalized_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010353",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7078",
+      "source_identifier": "3933",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7078",
+      "source_identifier": "3933",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7078",
+      "source_identifier": "3933",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2025/belrise-industries-limited-rhp_94094.html",
+      "source_identifier": "belrise-industries-limited-rhp-94094-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "normalized_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010353",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2025/belrise-industries-limited-rhp_94094.html",
+      "source_identifier": "belrise-industries-limited-rhp-94094-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2025/belrise-industries-limited-rhp_94094.html",
+      "source_identifier": "belrise-industries-limited-rhp-94094-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2025/belrise-industries-limited-rhp_94094.html",
+      "source_identifier": "belrise-industries-limited-rhp-94094-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-05-15",
+    "pe_ratio": "62.19",
+    "merchant_banker_sebi_reg": "INM000012029",
+    "sale_type": "fresh_only",
+    "roce": "50.0",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axiscapital.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "60134.26",
+    "pat_in_cr": "2454.67",
+    "pat_margin": "4.08"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "a20c7ab9684ad8101c31c8c18370a1ae8b8f9ec69636310e52a278c457bedae1",
+  "valid": true,
+  "validation_errors": []
+}

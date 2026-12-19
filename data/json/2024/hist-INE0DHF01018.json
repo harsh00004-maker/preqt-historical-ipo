@@ -1,0 +1,416 @@
+{
+  "ipo_id": "hist-INE0DHF01018",
+  "company_name": "Indian Phosphate",
+  "slug": "indian-phosphate",
+  "detail_url": "https://www.chittorgarh.com/ipo/indian-phosphate-ipo/1815/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-08-26",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-08-29",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-08-30",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-09-02",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-02",
+    "source": "rhp",
+    "source_page": 72,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 71,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 71,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "rhp",
+    "source_page": 7,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 673600000.0,
+      "raw": "₹67.36 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 673600000.0,
+      "raw": "₹67.36 Cr"
+    },
+    "source": "rhp",
+    "source_page": 10,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "lower than the Issue price"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Page | 31 4. We have certain outstanding litigation against our Company, an adverse outcome of which may adversely affect our business, reputation and results of operations. We have certain outstanding litigation against our Company, an adverse outcome of which may adversely affect our business, reputation, and results of operations. A summary of outstanding matters set out below includes details of civil proceedings, tax proceedings, statutory and regulatory actions and other material pending litigation involving us, Directors, Promoter and Group Company, as at the date of this Prospectus. Cases by our Company: Nature of Cases No of Outstanding Cases Amount involved (In Lakhs) Criminal Complaints 3# amount unascertainable Statutory/ Regulatory Authorities Nil Nil Taxation Matters Nil Nil Other Litigation 1 amount unascertainable #Summary: All the 3 complaints filed by the company are against some former employees and unknown persons for theft of various chemicals from the factory premises and transportation vehicles. Cases against our Company: Nature of Cases No of Outstanding Cases Amount involved (In Lakhs) Criminal Complaints 5* amount unascertainable Statutory/ Regulatory Auth",
+    "source": "rhp",
+    "source_page": 34,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1998,
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "& CORPORATE OFFICE",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.indianphosphate.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "wide cost",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 7041794000.0,
+        "raw": "70,417.94"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 7686936000.0,
+        "raw": "76,869.36"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 5571520000.0,
+        "raw": "55,715.20"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 230342000.0,
+        "raw": "2303.42"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 247639000.0,
+        "raw": "2476.39"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 236215000.0,
+        "raw": "2362.15"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 134732000.0,
+        "raw": "1,347.32"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 165953000.0,
+        "raw": "1659.53"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 161661000.0,
+        "raw": "1616.61"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Beeline Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 99.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/IndianPhosphateLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0DHF01018",
+  "exchange_symbol": "IPHL",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/indian-phosphate-ipo/1815/",
+      "source_identifier": "ch-INE0DHF01018",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0DHF01018.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Beeline Capital",
+      "normalized_name": "Beeline Capital",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/indian-phosphate-ipo/1815/",
+      "source_identifier": "ch-INE0DHF01018",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "94.0",
+    "roe": "18.14",
+    "roce": "20.93",
+    "merchant_banker_sebi_reg": "INM000012917",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.beelinemb.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "revenue_in_cr": "704.18",
+    "ebitda_in_cr": "23.03",
+    "pat_in_cr": "13.47",
+    "pat_margin": "1.91"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "266e455f288cbeb251133826b45a19b768744ca9f82e031a6c10bf7a4a6e1873",
+  "valid": true,
+  "validation_errors": []
+}

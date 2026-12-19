@@ -1,0 +1,454 @@
+{
+  "ipo_id": "hist-2025-d54e2559f3",
+  "company_name": "BLT LOGISTICS LIMITED",
+  "slug": "blt-logistics-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7216",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-08-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-08-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-08-07",
+    "source": "rhp",
+    "source_page": 77,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-08-08",
+    "source": "rhp",
+    "source_page": 78,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-08-08",
+    "source": "rhp",
+    "source_page": 78,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-08-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 71.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 75.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "KRISHAN KUMAR AND RAKESH KUMAR"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Page | 35 parties. Such related party transactions in the future or any other future transactions may potentially involve conflicts of interest which may be detrimental to the interest of our Company and we cannot assure you that such transactions, individually or in the aggregate, will always be in the best interests of our minority shareholders and will not have an adverse effect on our business, financial condition and results of operations. 8. We have incurred substantial indebtedness which exposes us to various risks which may have an adverse effect on our business and results of operations. Our ability to borrow and the terms of our borrowings will depend on our financial condition, the stability of our cash flows, general market conditions, economic and political conditions in the markets where we operate and our capacity to service debt. As on March 31, 2025 our total outstanding indebtedness was ₹1,208.54 lakhs on a Restated Standalone basis and ₹1,364.85 lakhs on a Restated Consolidated basis. Details of the Debt to equity ratio of the Company as at March 31, 2025 on Restated Standalone basis and Restated Consolidated basis is as follows: Based on Restated Standalone Fina",
+    "source": "rhp",
+    "source_page": 40,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2011,
+    "source": "rhp",
+    "source_page": 190,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Plot No 304 A/2 Kh 14/20/1 F/F, Patel Garden, Kakrola, South West Delhi, New Delhi, Delhi, India, 110078",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.bltlogistics.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "electronics",
+    "source": "rhp",
+    "source_page": 131,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "lead_managers": {
+    "value": [
+      "BEELINE CAPITAL ADVISORS PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Skyline Financial Services Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 75.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 90.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 20.49,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 95.49,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_310720251953.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_310720251953.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0W4K01013",
+  "exchange_symbol": "4071",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7216",
+      "source_identifier": "4071",
+      "raw_payload_path": "data/raw/bse/2025/4071.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "blt-logistics-limited",
+      "raw_payload_path": "data/raw/bse/2025/blt-logistics-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "BEELINE CAPITAL ADVISORS PRIVATE LIMITED",
+      "normalized_name": "Beeline Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012917",
+      "website": "https://www.beelinemb.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7216",
+      "source_identifier": "4071",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "pe_ratio": "2.0",
+    "roe": "49.07",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012917",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.beelinemb.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['BEELINE CAPITAL ADVISORS PRIVATE LIMITED']",
+      "drhp_value": "['Beeline Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "35.0",
+      "note": "source=rhp page=291"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Plot No 304 A/2 Kh 14/20/1 F/F, Patel Garden, Kakrola, South West Delhi, New Delhi, Delhi, India, 110078",
+      "drhp_value": "of our Company, please refer to the chapter titled",
+      "note": "source=rhp page=3"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.bltlogistics.com",
+      "drhp_value": "https://www.bltlogistics.co",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "71.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=77"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "75.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=77"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['BEELINE CAPITAL ADVISORS PRIVATE LIMITED']",
+      "drhp_value": "['Beeline Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "35.0",
+      "note": "source=rhp page=291"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Plot No 304 A/2 Kh 14/20/1 F/F, Patel Garden, Kakrola, South West Delhi, New Delhi, Delhi, India, 110078",
+      "drhp_value": "of our Company, please refer to the chapter titled",
+      "note": "source=rhp page=3"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.bltlogistics.com",
+      "drhp_value": "https://www.bltlogistics.co",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "electronics",
+      "drhp_value": "providing surface transportation of goods in containerized trucks",
+      "note": "source=rhp page=44"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "71.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=77"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "75.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=77"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "9172d07959a2de8cbff3d39b7ddbe83402f67dfdc2d5d86c08cafbc786a09d6c",
+  "valid": true,
+  "validation_errors": []
+}

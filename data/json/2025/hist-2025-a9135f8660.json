@@ -1,0 +1,552 @@
+{
+  "ipo_id": "hist-2025-a9135f8660",
+  "company_name": "Prostarm Info Systems Limited",
+  "slug": "prostarm-info-systems-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/may-2025/prostarm-info-systems-limited-rhp_94084.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-05-27",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-05-29",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2024-09-20",
+    "source": "rhp",
+    "source_page": 11,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-06-02",
+    "source": "rhp",
+    "source_page": 471,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-06-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 95.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 105.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 11,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.00 Cr"
+    },
+    "source": "derived",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 107,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 482,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "pledged"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "growth, financial condition and results of operations.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 268,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located) each",
+    "source": "rhp",
+    "source_page": 108,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.prostarm.com",
+    "source": "rhp",
+    "source_page": 102,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "event of a power outage",
+    "source": "rhp",
+    "source_page": 185,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2024",
+        "metric": "Net Worth",
+        "value": 107243900000.0,
+        "raw": "10,724.39"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 84295900000.0,
+        "raw": "8,429.59"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 61000000000.0,
+        "raw": "6,100.00"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 40951000000.0,
+        "raw": "4,095.10"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "Revenue",
+        "value": 268626600000.0,
+        "raw": "26,862.66"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 257870400000.0,
+        "raw": "25,787.04"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 230363200000.0,
+        "raw": "23,036.32"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 171307300000.0,
+        "raw": "17,130.73"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "EBITDA",
+        "value": 35889900000.0,
+        "raw": "3,588.99"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "EBITDA",
+        "value": 36623500000.0,
+        "raw": "3,662.35"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "EBITDA",
+        "value": 29147900000.0,
+        "raw": "2,914.79"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "EBITDA",
+        "value": 16568000000.0,
+        "raw": "1,656.80"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "PAT",
+        "value": 22107600000.0,
+        "raw": "2,210.76"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 22798000000.0,
+        "raw": "2,279.80"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 19345500000.0,
+        "raw": "1,934.55"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 10870500000.0,
+        "raw": "1,087.05"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 43469600000.0,
+        "raw": "4,346.96"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Total Borrowings",
+        "value": 24851500000.0,
+        "raw": "2,485.15"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Total Borrowings",
+        "value": 3209400000.0,
+        "raw": "320.94"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Choice Capital Advisors Private Limited",
+      "Choice Capital Advisors Private Limited^Sunil Patodia Tower",
+      "Plot No.156-158",
+      "J.B. Nagar",
+      "Andheri (East)",
+      "Mumbai – 400 099Maharashtra",
+      "India",
+      "ipo.pisl@choiceindia.com",
+      "Nimisha Joshi / Shreya Poddar"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 105.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 125.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 21.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 126.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/may-2025/1747975333141.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/1_RHP_20250522201104.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/8_PriceBandAdvertisement_20250522201104.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0BX301013",
+  "exchange_symbol": "544410",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2025/prostarm-info-systems-limited-rhp_94084.html",
+      "source_identifier": "prostarm-info-systems-limited-rhp-94084-html",
+      "raw_payload_path": "data/raw/sebi/2025/prostarm-info-systems-limited-rhp-94084-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544410",
+      "raw_payload_path": "data/raw/bse/2025/544410.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "prostarm-info-systems-limited",
+      "raw_payload_path": "data/raw/bse/2025/prostarm-info-systems-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7087",
+      "source_identifier": "3944",
+      "raw_payload_path": "data/raw/bse/2025/3944.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Choice Capital Advisors Private Limited",
+      "normalized_name": "Choice Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7087",
+      "source_identifier": "3944",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Choice Capital Advisors Private Limited",
+      "normalized_name": "Choice Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/may-2025/prostarm-info-systems-limited-rhp_94084.html",
+      "source_identifier": "prostarm-info-systems-limited-rhp-94084-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-05-20",
+    "roe": "23.95",
+    "merchant_banker_sebi_reg": "INM000011872",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.choiceindia.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "8429.59",
+    "revenue_in_cr": "25787.04",
+    "ebitda_in_cr": "3662.35",
+    "pat_in_cr": "2279.8",
+    "pat_margin": "8.84",
+    "pe_ratio": "243.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Choice Capital Advisors Private Limited', 'Choice Capital Advisors Private Limited^Sunil Patodia Tower', 'Plot No.156-158', 'J.B. Nagar', 'Andheri (East)', 'Mumbai – 400 099Maharashtra', 'India', 'ipo.pisl@choiceindia.com', 'Nimisha Joshi / Shreya Poddar']",
+      "drhp_value": "['Choice Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['pledged']",
+      "drhp_value": "['RAM AGARWAL', 'SONU RAM AGARWAL AND VIKAS SHYAMSUNDER AGARWAL']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "growth, financial condition and results of operations.",
+      "drhp_value": "60 24. We have significant working capital requirements and our inability to meet such working capital requirements may have an adverse effect on our results of operations Our business requires substantial working capital to finance material purchases and manufacture products before we sell and deliver them to our customers and receive payments. Additionally, our working capital needs may increase if our contractual or sales terms do not include advance payments, or if payment is required upon delivery of the final product. Increased working capital demands may also arise as we take on a larger volume of orders due to business growth. Specifically, some of our contracts stipulate that significant portions of payments are made after the supply and installation of our products, with certain portions to be released upon the expiry of maintenance term. We are also customarily required to provide performance guarantees to certain customers, especially government institutions, to fulfill contractual obligations. If we cannot provide sufficient collateral for availing facilities from banks for these performance guarantees, our ability to secure contracts, particularly with government enti",
+      "note": "source=rhp page=63"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "event of a power outage",
+      "drhp_value": "specific product verticals",
+      "note": "source=rhp page=61"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "3cb857778d19f39720ca82e3e2bd312c2d8a2e3e2e1a99da949c28913c099bb0",
+  "valid": true,
+  "validation_errors": []
+}

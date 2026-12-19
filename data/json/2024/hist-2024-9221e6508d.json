@@ -1,0 +1,414 @@
+{
+  "ipo_id": "hist-2024-9221e6508d",
+  "company_name": "BRISK TECHNOVISION LIMITED",
+  "slug": "brisk-technovision-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6414",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-01-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-01-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-01-25",
+    "source": "rhp",
+    "source_page": 197,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-01-29",
+    "source": "rhp",
+    "source_page": 197,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-01-29",
+    "source": "rhp",
+    "source_page": 197,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-01-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 156.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 800,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 124800000.0,
+      "raw": "₹12.48 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 124800000.0,
+      "raw": "₹12.48 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "SANKARNARAYANAN RAMASUBRAMANIAN AND GANAPATI CHITTARANJAN KENKARE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 99.98,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2007,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "135, Damji Shamji Industrial Premises CHS Limited, LBS Marg, Vikhroli (West), Mumbai 400083, Maharashtra, India.",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.brisk-india.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing information technology solutions",
+    "source": "rhp",
+    "source_page": 20,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 6310200000.0,
+        "raw": "631.02"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "SUN CAPITAL ADVISORY SERVICES PVT. LTD"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "NAME AND LOGO CONTACT PERSON EMAIL & TELEPHONE KFIN TECHNOLOGIES LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 156.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 175.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 27.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 183.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_190120241714.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/BRISK TECHNOVISION IPO CORRIGENDUM AD_230120241225.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0Q6L01014",
+  "exchange_symbol": "544101",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6414",
+      "source_identifier": "3281",
+      "raw_payload_path": "data/raw/bse/2024/3281.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "brisk-technovision-limited",
+      "raw_payload_path": "data/raw/bse/2024/brisk-technovision-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SUN CAPITAL ADVISORY SERVICES PVT. LTD",
+      "normalized_name": "SUN CAPITAL ADVISORY SERVICES Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012591",
+      "website": "https://www.suncapitalservices.co.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6414",
+      "source_identifier": "3281",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "156.0",
+    "roe": "24.16",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012591",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.suncapitalservices.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "631.02"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "open_date",
+      "detail_page_value": "2024-01-23",
+      "drhp_value": "2024-01-22",
+      "note": "source=rhp page=44"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2024-01-25",
+      "drhp_value": "2024-01-24",
+      "note": "source=rhp page=44"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2024-01-31",
+      "drhp_value": "2012-01-20",
+      "note": "source=rhp page=57"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+      "drhp_value": "29 transactions that we may enter into, individually or in the aggregate, will not have an adverse effect on our business, financial condition, results of operations and prospects. 20. We require to comply with certain restrictive covenants under our working capital financing agreements. Any non-compliance may lead to, amongst others, suspension of further drawdowns, which may adversely affect our business, results of operations and financial conditions. The working capital financing arrangements entered into by us include conditions that require us to obtain the lender’s consent prior to carrying out certain activities and entering into certain transactions. Failure to meet these conditions or obtain these consents may have adverse consequences on our business and operations. Any such future financing requirements and their financing agreements may have covenants which vary depending on the requirements of the financial institution extending such loan and the conditions negotiated under each financing agreement. Further, these working capital loans can be recalled at any time by the lenders. A failure to observe the covenants under our financing arrangements or to obtain necessary",
+      "note": "source=rhp page=33"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2023', metric='Net Worth', value=6310200000.0, raw='631.02')]",
+      "drhp_value": "[FinancialRow(period='September 30, 2023', metric='Net Worth', value=63102000.0, raw='631.02'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=47854000.0, raw='478.54'), FinancialRow(period='March 31, 2022', metric='Net Worth', value=30764000.0, raw='307.64'), FinancialRow(period='March 31, 2021', metric='Net Worth', value=19807000.0, raw='198.07'), FinancialRow(period='September 30, 2023', metric='Revenue', value=156688000.0, raw='1,566.88'), FinancialRow(period='March 31, 2023', metric='Revenue', value=183103000.0, raw='1,831.03'), FinancialRow(period='March 31, 2022', metric='Revenue', value=220453000.0, raw='2,204.53'), FinancialRow(period='March 31, 2021', metric='Revenue', value=168557000.0, raw='1,685.57'), FinancialRow(period='September 30, 2023', metric='PAT', value=15248000.0, raw='152.48'), FinancialRow(period='March 31, 2023', metric='PAT', value=19890000.0, raw='198.90'), FinancialRow(period='March 31, 2022', metric='PAT', value=10954000.0, raw='109.54'), FinancialRow(period='March 31, 2021', metric='PAT', value=1451000.0, raw='14.51')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "f4a100001aa1e236d5929b32bf458087c7d76c89606e252c89797144f65f547e",
+  "valid": true,
+  "validation_errors": []
+}

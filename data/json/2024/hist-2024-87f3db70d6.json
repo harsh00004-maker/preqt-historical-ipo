@@ -1,0 +1,510 @@
+{
+  "ipo_id": "hist-2024-87f3db70d6",
+  "company_name": "Concord Enviro Systems Limited",
+  "slug": "concord-enviro-systems-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/concord-enviro-systems-limited-rhp_89957.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-12-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-12-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-12-24",
+    "source": "rhp",
+    "source_page": 496,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-12-26",
+    "source": "rhp",
+    "source_page": 496,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-12-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 665.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 701.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 21,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1750000000.0,
+      "raw": "₹175.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1750000000.0,
+      "raw": "₹175.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 505,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 505,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Prayas Goel",
+      "Prerak Goel holding 27"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence in interest",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1999,
+    "source": "rhp",
+    "source_page": 120,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 109,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.motilaloswalgroup.com",
+    "source": "rhp",
+    "source_page": 110,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "report",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 34735500000.0,
+        "raw": "3,473.55"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 30456700000.0,
+        "raw": "3,045.67"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 28321200000.0,
+        "raw": "2,832.12"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 1142400000.0,
+        "raw": "114.24"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 791600000.0,
+        "raw": "79.16"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 761900000.0,
+        "raw": "76.19"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Motilal Oswal Investment Advisors Limited",
+      "Equirus Capital Private Limited",
+      "CONCORD ENVIRO SYSTEMS LIMITED"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 701.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 832.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 127.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 828.45,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1734328148389.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Concord Enviro_ RHP & GID_181220242220.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/CESPriceBand_20241216154523.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Issueparameter_20241216154523.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/BSE_20241216154523.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/BiddingCenters_20241216154523.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE037Z01029",
+  "exchange_symbol": "544315",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/concord-enviro-systems-limited-rhp_89957.html",
+      "source_identifier": "concord-enviro-systems-limited-rhp-89957-html",
+      "raw_payload_path": "data/raw/sebi/2024/concord-enviro-systems-limited-rhp-89957-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6891",
+      "source_identifier": "3747",
+      "raw_payload_path": "data/raw/bse/2024/3747.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544315",
+      "raw_payload_path": "data/raw/bse/2024/544315.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "concord-enviro-systems-limited",
+      "raw_payload_path": "data/raw/bse/2024/concord-enviro-systems-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/concord-enviro-systems-limited-rhp_89957.html",
+      "source_identifier": "concord-enviro-systems-limited-rhp-89957-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Equirus Capital Private Limited",
+      "normalized_name": "Equirus Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/concord-enviro-systems-limited-rhp_89957.html",
+      "source_identifier": "concord-enviro-systems-limited-rhp-89957-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "CONCORD ENVIRO SYSTEMS LIMITED",
+      "normalized_name": "CONCORD ENVIRO SYSTEMS LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/concord-enviro-systems-limited-rhp_89957.html",
+      "source_identifier": "concord-enviro-systems-limited-rhp-89957-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6891",
+      "source_identifier": "3747",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Equirus Capital Private Limited",
+      "normalized_name": "Equirus Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6891",
+      "source_identifier": "3747",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-12-16",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "81.3",
+    "roe": "13.73",
+    "roce": "14.07",
+    "merchant_banker_sebi_reg": "INM000011005",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.motilaloswalgroup.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "3473.55",
+    "pat_in_cr": "114.24",
+    "pat_margin": "3.29"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['Prayas Goel', 'Prerak Goel holding 27']",
+      "drhp_value": "['pledged or otherwise encumbered']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence in interest",
+      "drhp_value": "32 Internal Risks 1. Our business is dependent and will continue to depend on our manufacturing facilities. For Fiscal 2024 and the five-months ended August 31, 2024, for our manufacturing facilities at Vasai and Sharjah, our total operating costs were ₹ 1,312.26 million and ₹ 861.68 million, respectively. We are subject to certain risks in our manufacturing process which are outside our control. Any such risks if materialised, could have an adverse effect on our business, results of operations, financial condition and cash flows. We have manufacturing facilities in Vasai, Maharashtra and Sharjah, U.A.E. Our business is dependent upon our ability to manage our manufacturing facilities, which are subject to various operating risks, including those beyond our control, such as the breakdown or failure of equipment, industrial accidents, severe weather conditions and natural disasters. Any significant malfunction or breakdown of our machinery, our equipment, our automation systems, our IT systems or any other part of our manufacturing processes or systems (together, our “Manufacturing Assets”) may entail significant repair and maintenance costs and cause delays in our operations. If we",
+      "note": "source=rhp page=35"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "report",
+      "drhp_value": "water treatment related activities",
+      "note": "source=rhp page=64"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "bbd816298ae3379f420eae9e9cdf8bafe3c73138ff06f9a811ffc62044a9330e",
+  "valid": true,
+  "validation_errors": []
+}

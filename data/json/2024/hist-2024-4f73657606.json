@@ -1,0 +1,473 @@
+{
+  "ipo_id": "hist-2024-4f73657606",
+  "company_name": "GCONNECT LOGITECH AND SUPPLY CHAIN LIMITED",
+  "slug": "gconnect-logitech-and-supply-chain-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6506",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-03-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-03-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "refund_date": {
+    "value": "2024-04-02",
+    "source": "rhp",
+    "source_page": 253,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-04-02",
+    "source": "rhp",
+    "source_page": 253,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-04-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 40.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 3000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 56000000.0,
+      "raw": "₹5.6 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 56040000.0,
+      "raw": "₹5.604 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "directly or indirectly interested",
+      "and no payments have been made to them in respect"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and financial condition, we cannot assure you that these proceedings will be decided in favour of our Directors and",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2022,
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "from 11.00 a.m. to 5.00 p.m. on working days.",
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.gconnectlogitech.com",
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing surface logistics services viz",
+    "source": "rhp",
+    "source_page": 119,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2023",
+        "metric": "EBITDA",
+        "value": 334500000.0,
+        "raw": "33.45"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 145000000.0,
+        "raw": "14.50"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 204100000.0,
+        "raw": "20.41"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "EBITDA",
+        "value": 110100000.0,
+        "raw": "11.01"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "PAT",
+        "value": 112200000.0,
+        "raw": "11.22"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 107500000.0,
+        "raw": "10.75"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 39400000.0,
+        "raw": "3.94"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 22600000.0,
+        "raw": "2.26"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Net Worth",
+        "value": 3981500000.0,
+        "raw": "398.15"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 775100000.0,
+        "raw": "77.51"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 619000000.0,
+        "raw": "61.90"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 723700000.0,
+        "raw": "72.37"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Fedex Securities Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Kfin Technologies Limited",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": "Aftertrade Broking Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "issue_price_final": {
+    "value": 40.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 42.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 4.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 44.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/gconnect_220320241113.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0QHY01011",
+  "exchange_symbol": "544156",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6506",
+      "source_identifier": "3374",
+      "raw_payload_path": "data/raw/bse/2024/3374.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "gconnect-logitech-and-supply-chain-limited",
+      "raw_payload_path": "data/raw/bse/2024/gconnect-logitech-and-supply-chain-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Fedex Securities Private Limited",
+      "normalized_name": "Fedex Securities Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010163",
+      "website": "https://www.gconnectlogitech.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6506",
+      "source_identifier": "3374",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "40.0",
+    "roe": "5.73",
+    "roce": "7.68",
+    "merchant_banker_sebi_reg": "INM000010163",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.gconnectlogitech.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "ebitda_in_cr": "14.5",
+    "pat_in_cr": "10.75",
+    "net_worth_in_cr": "77.51"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=56000000.0 raw='₹5.6 Cr'",
+      "drhp_value": "amount=56040000.0 raw='₹5.604 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and financial condition, we cannot assure you that these proceedings will be decided in favour of our Directors and",
+      "drhp_value": "and we may have to revise our estimates from time to time on account of various factors, such as financial and",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Fedex Securities Private Limited']",
+      "drhp_value": "['FEDEX SECURITIES PRIVATE LIMITED', 'KFIN TECHNOLOGIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2024-04-03",
+      "drhp_value": "2023-10-24",
+      "note": "source=rhp page=147"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "1058beb7f6a79ee7b29cdac678394d7513bd43c07e5ec3fb345f22fdcb00a5c2",
+  "valid": true,
+  "validation_errors": []
+}

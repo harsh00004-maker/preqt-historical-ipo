@@ -1,0 +1,446 @@
+{
+  "ipo_id": "hist-2024-d29183abdf",
+  "company_name": "Quadrant Future Tek Limited",
+  "slug": "quadrant-future-tek-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/quadrant-future-tek-limited-rhp_90707.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-01-07",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-01-09",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-01-10",
+    "source": "rhp",
+    "source_page": 460,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-01-13",
+    "source": "rhp",
+    "source_page": 460,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-01-14",
+    "source": "rhp",
+    "source_page": 460,
+    "confidence": 0.75
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 2900000000.0,
+      "raw": "₹290.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "held in"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "prospects and we may experience greater pricing pressures. If our customers’ introduce new technologies, the",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 98,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.quadrantfuturetek.com",
+    "source": "rhp",
+    "source_page": 98,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information contained in this section is derived from the CareEdge Repor",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2024",
+        "metric": "Revenue",
+        "value": 651370000.0,
+        "raw": "651.37"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 1517560000.0,
+        "raw": "1,517.56"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 1528040000.0,
+        "raw": "1,528.04"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 1042580000.0,
+        "raw": "1,042.58"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "EBITDA",
+        "value": 8170000.0,
+        "raw": "8.17"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 366680000.0,
+        "raw": "366.68"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 265490000.0,
+        "raw": "265.49"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 95080000.0,
+        "raw": "95.08"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "PAT",
+        "value": -120050000.0,
+        "raw": "(120.05)"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 146920000.0,
+        "raw": "146.92"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 138160000.0,
+        "raw": "138.16"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 18940000.0,
+        "raw": "18.94"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Sundae Capital Advisors Private Limited"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2025/1736743968825.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": null,
+  "exchange_symbol": null,
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/quadrant-future-tek-limited-rhp_90707.html",
+      "source_identifier": "quadrant-future-tek-limited-rhp-90707-html",
+      "raw_payload_path": "data/raw/sebi/2024/quadrant-future-tek-limited-rhp-90707-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Sundae Capital Advisors Private Limited",
+      "normalized_name": "Sundae Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012494",
+      "website": "https://www.sundaecapital.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2024/quadrant-future-tek-limited-rhp_90707.html",
+      "source_identifier": "quadrant-future-tek-limited-rhp-90707-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-12-30",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "64.85",
+    "roe": "37.45",
+    "roce": "10.34",
+    "merchant_banker_sebi_reg": "INM000012494",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.sundaecapital.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "151.76",
+    "ebitda_in_cr": "36.67",
+    "pat_in_cr": "14.69",
+    "pat_margin": "9.68"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['held in']",
+      "drhp_value": "['interested in our Company to the extent that they have promoted our Company', 'to the extent']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "prospects and we may experience greater pricing pressures. If our customers’ introduce new technologies, the",
+      "drhp_value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "f067ce7d55b9c9189456ce455f294db03681609444e19c4df07a3120dba3ff51",
+  "valid": true,
+  "validation_errors": []
+}

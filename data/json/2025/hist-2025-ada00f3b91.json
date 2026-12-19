@@ -1,0 +1,487 @@
+{
+  "ipo_id": "hist-2025-ada00f3b91",
+  "company_name": "SRI LOTUS DEVELOPERS AND REALTY LIMITED",
+  "slug": "sri-lotus-developers-and-realty-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7203",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-07-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-08-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-08-04",
+    "source": "sebi",
+    "source_page": 4,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-08-05",
+    "source": "sebi",
+    "source_page": 4,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-08-05",
+    "source": "sebi",
+    "source_page": 4,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-08-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 140.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 150.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 100,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 7920000000.0,
+      "raw": "₹792.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "ANAND KAMALNAYAN PANDIT",
+      "ROOPA ANAND PANDIT AND ASHKA ANAND PANDIT"
+    ],
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2015,
+    "source": "rhp",
+    "source_page": 110,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "5th & 6th Floor, Lotus Tower, 1 Jai Hind Society, N S Road No. 12/A, JVPD Scheme, Juhu, Mumbai-400049, Maharashtra, India. Contact Person: Ankit Kumar Tater, Company Secretary and Compliance Officer; Tel: +91 7506283400; E-mail: investors@lotusdevelopers.com; Website: www.lotusdevelopers.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.lotusdevelopers.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "ordinary course of our business",
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "Monarch Networth Capital Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "sebi",
+    "source_page": 5,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 150.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 179.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 46.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 196.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/SRI LOTUS DEVELOPERS AND REALITY LIMITED - RHP &GID_280720251905.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/SriLotusPreIssuePriceBandAdvertisement_20250725171118.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0V9Q01010",
+  "exchange_symbol": "4058",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7203",
+      "source_identifier": "4058",
+      "raw_payload_path": "data/raw/bse/2025/4058.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544469",
+      "raw_payload_path": "data/raw/bse/2025/544469.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "sri-lotus-developers-and-realty-limited",
+      "raw_payload_path": "data/raw/bse/2025/sri-lotus-developers-and-realty-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Monarch Networth Capital Limited",
+      "normalized_name": "Monarch Networth Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011013",
+      "website": "https://www.kfintech.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7203",
+      "source_identifier": "4058",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "24.39",
+    "roce": "27.22",
+    "merchant_banker_sebi_reg": "INM000011013",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.lotusdevelopers.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "15.0",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['ANAND KAMALNAYAN PANDIT', 'ROOPA ANAND PANDIT AND ASHKA ANAND PANDIT']",
+      "drhp_value": "['ANAND KAMALNAYAN PANDIT', 'ROOPA ANAND PANDIT AND ASHKA']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "registrar",
+      "detail_page_value": "KFin Technologies Limited",
+      "drhp_value": "KFIN TECHNOLOGIES LIMITED",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Monarch Networth Capital Limited']",
+      "drhp_value": "['MONARCH NETWORTH CAPITAL LIMITED', 'MOTILAL OSWAL INVESTMENT ADVISORS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "qib_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "5.0",
+      "note": "source=rhp page=438"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "5th & 6th Floor, Lotus Tower, 1 Jai Hind Society, N S Road No. 12/A, JVPD Scheme, Juhu, Mumbai-400049, Maharashtra, India. Contact Person: Ankit Kumar Tater, Company Secretary and Compliance Officer; Tel: +91 7506283400; E-mail: investors@lotusdevelopers.com; Website: www.lotusdevelopers.com",
+      "drhp_value": "5th & 6th Floor, Lotus Tower,",
+      "note": "source=rhp page=94"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.lotusdevelopers.com",
+      "drhp_value": "https://www.mnclgroup.com",
+      "note": "source=rhp page=95"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "15.0",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['ANAND KAMALNAYAN PANDIT', 'ROOPA ANAND PANDIT AND ASHKA ANAND PANDIT']",
+      "drhp_value": "['ANAND KAMALNAYAN PANDIT', 'ROOPA ANAND PANDIT AND ASHKA']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "registrar",
+      "detail_page_value": "KFin Technologies Limited",
+      "drhp_value": "KFIN TECHNOLOGIES LIMITED",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Monarch Networth Capital Limited']",
+      "drhp_value": "['MONARCH NETWORTH CAPITAL LIMITED', 'MOTILAL OSWAL INVESTMENT ADVISORS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "qib_reservation",
+      "detail_page_value": "50.0",
+      "drhp_value": "5.0",
+      "note": "source=rhp page=438"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "5th & 6th Floor, Lotus Tower, 1 Jai Hind Society, N S Road No. 12/A, JVPD Scheme, Juhu, Mumbai-400049, Maharashtra, India. Contact Person: Ankit Kumar Tater, Company Secretary and Compliance Officer; Tel: +91 7506283400; E-mail: investors@lotusdevelopers.com; Website: www.lotusdevelopers.com",
+      "drhp_value": "5th & 6th Floor, Lotus Tower,",
+      "note": "source=rhp page=94"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.lotusdevelopers.com",
+      "drhp_value": "https://www.mnclgroup.com",
+      "note": "source=rhp page=95"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "ordinary course of our business",
+      "drhp_value": "film production",
+      "note": "source=rhp page=52"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "678ce4aa945be61270079669ddda546eaa6349f1556fedbe1324f79eeaf4be81",
+  "valid": true,
+  "validation_errors": []
+}

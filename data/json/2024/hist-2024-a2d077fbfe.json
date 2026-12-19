@@ -1,0 +1,481 @@
+{
+  "ipo_id": "hist-2024-a2d077fbfe",
+  "company_name": "POPULAR FOUNDATIONS LIMITED",
+  "slug": "popular-foundations-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6761",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-09-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-19",
+    "source": "rhp",
+    "source_page": 217,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-09-20",
+    "source": "rhp",
+    "source_page": 217,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-20",
+    "source": "rhp",
+    "source_page": 217,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 37.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 3000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 198700000.0,
+      "raw": "₹19.87 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 198690000.0,
+      "raw": "₹19.869 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "provided below:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "42 operations, financial condition and cash flows. Also, a change in the government or a change in the economic and deregulation policies could adversely affect economic conditions prevalent in the areas in which we operate in general and our business in particular and high rates of inflation in India could increase our costs without proportionately increasing our revenues, and as such decrease our operating margin. 50. Changing laws, rules and regulations and legal uncertainties, including adverse application of tax laws, may adversely affect our business and financial performance. Our business and financial performance could be adversely affected by unfavorable changes in or interpretations of existing, or the promulgation of new laws, rules and regulations applicable to us and our business. Please refer to “Key Industry Regulations and Policies” on page 115 of this Prospectus for details of the laws currently applicable to us. There can be no assurance that the Government of India may not implement new regulations and policies which will require us to obtain approvals and licenses from the Government of India and other regulatory bodies or impose onerous requirements and conditi",
+    "source": "rhp",
+    "source_page": 42,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1998,
+    "source": "rhp",
+    "source_page": 99,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "112A, 1st Floor, Arun Bazar,",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.grouppopular.com",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific Challenges",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 231311000.0,
+        "raw": "2,313.11"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 148369000.0,
+        "raw": "1,483.69"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 138408000.0,
+        "raw": "1384.08"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 518190000.0,
+        "raw": "5,181.90"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 470955000.0,
+        "raw": "4,709.55"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 258940000.0,
+        "raw": "2589.40"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 157840000.0,
+        "raw": "1,578.40"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 175399000.0,
+        "raw": "1,753.99"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 183537000.0,
+        "raw": "1,835.37"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "SRUJAN ALPHA CAPITAL ADVISORS LLP",
+      "Srujan Alpha Capital"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 37.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 37.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 0.07,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 37.07,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/PFL_ RHP & GID_110920241625.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/371101/SME_IPO%20Open/Prospectus_pfl_20240910155959.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0PZB01013",
+  "exchange_symbol": "544259",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6761",
+      "source_identifier": "3619",
+      "raw_payload_path": "data/raw/bse/2024/3619.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "popular-foundations-limited",
+      "raw_payload_path": "data/raw/bse/2024/popular-foundations-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/popular-foundations-ipo/1852/",
+      "source_identifier": "ch-INE0PZB01013",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0PZB01013.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SRUJAN ALPHA CAPITAL ADVISORS LLP",
+      "normalized_name": "SRUJAN ALPHA CAPITAL ADVISORS LLP",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012829",
+      "website": "https://www.srujanalpha.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6761",
+      "source_identifier": "3619",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Srujan Alpha Capital",
+      "normalized_name": "Srujan Alpha Capital",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/popular-foundations-ipo/1852/",
+      "source_identifier": "ch-INE0PZB01013",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "37.0",
+    "merchant_banker_sebi_reg": "INM000012829",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.srujanalpha.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "23.13",
+    "revenue_in_cr": "51.82"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2024-09-19",
+      "drhp_value": "2024-09-18",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=198700000.0 raw='₹19.87 Cr'",
+      "drhp_value": "amount=198690000.0 raw='₹19.869 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2024-09-24",
+      "drhp_value": "2024-09-23",
+      "note": "source=rhp page=217"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['provided below:']",
+      "drhp_value": "[': ANANTHANARAYANAN SANKARALINGAM VENKATESH', 'VINITA VENKATESH']",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "specific Challenges",
+      "drhp_value": "Engineering",
+      "note": "source=rhp page=20"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "429f4b8a263e1a17e56af1e9f12df181948f524c335ac257e055749b28ada2d8",
+  "valid": true,
+  "validation_errors": []
+}

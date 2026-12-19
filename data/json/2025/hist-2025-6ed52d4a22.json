@@ -1,0 +1,490 @@
+{
+  "ipo_id": "hist-2025-6ed52d4a22",
+  "company_name": "Mangal Electrical Industries Limited",
+  "slug": "mangal-electrical-industries-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/mangal-electrical-industries-limited-rhp_96149.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-08-20",
+    "source": "rhp",
+    "source_page": 389,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-08-22",
+    "source": "rhp",
+    "source_page": 389,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-08-25",
+    "source": "rhp",
+    "source_page": 390,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-08-26",
+    "source": "rhp",
+    "source_page": 390,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-08-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 533.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 561.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4000000000.0,
+      "raw": "₹400.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 4000000000.0,
+      "raw": "₹400.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 396,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "as follows:"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations and future financial performance. As a result of the time and management effort might be required",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2008,
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate Matters –",
+    "source": "rhp",
+    "source_page": 81,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "report",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 6600000000.0,
+        "raw": "660"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 7490000000.0,
+        "raw": "749"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 3530000000.0,
+        "raw": "353"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 5320000000.0,
+        "raw": "532"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 6600000000.0,
+        "raw": "660"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 3520000000.0,
+        "raw": "352"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 4680000000.0,
+        "raw": "468"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 5320000000.0,
+        "raw": "532"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 2670000000.0,
+        "raw": "267"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Systematix Corporate Services Limited",
+      "Systematix Corporate Services Limited^The Capital",
+      "A-wing",
+      "No. 603–606",
+      "6th Floor",
+      "Plot No. C-70",
+      "G Block",
+      "Bandra Kurla Complex Bandra (East)",
+      "Mumbai – 400 051",
+      "India",
+      "mangal@systematixgroup.in",
+      "Jinal Sanghvi"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 561.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 558.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -27.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 533.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2025/1755684239451.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PriceBandAdvertisementMangalElectricalIndustriesLimited_20250814172619.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0PKD01011",
+  "exchange_symbol": "544492",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/mangal-electrical-industries-limited-rhp_96149.html",
+      "source_identifier": "mangal-electrical-industries-limited-rhp-96149-html",
+      "raw_payload_path": "data/raw/sebi/2025/mangal-electrical-industries-limited-rhp-96149-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544492",
+      "raw_payload_path": "data/raw/bse/2025/544492.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "mangal-electrical-industries-limited",
+      "raw_payload_path": "data/raw/bse/2025/mangal-electrical-industries-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7246",
+      "source_identifier": "4099",
+      "raw_payload_path": "data/raw/bse/2025/4099.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Systematix Corporate Services Limited",
+      "normalized_name": "Systematix Corporate Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000004224",
+      "website": "https://www.systematixgroup.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7246",
+      "source_identifier": "4099",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Systematix Corporate Services Limited",
+      "normalized_name": "Systematix Corporate Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000004224",
+      "website": "https://www.systematixgroup.in",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/mangal-electrical-industries-limited-rhp_96149.html",
+      "source_identifier": "mangal-electrical-industries-limited-rhp-96149-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-08-20",
+    "roe": "34.14",
+    "roce": "25.0",
+    "merchant_banker_sebi_reg": "INM000004224",
+    "revenue_in_cr": "660.0",
+    "pat_in_cr": "749.0",
+    "net_worth_in_cr": "353.0",
+    "pat_margin": "113.48",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.systematixgroup.in",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['as follows:']",
+      "drhp_value": "['in dematerialised form']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Systematix Corporate Services Limited', 'Systematix Corporate Services Limited^The Capital', 'A-wing', 'No. 603–606', '6th Floor', 'Plot No. C-70', 'G Block', 'Bandra Kurla Complex Bandra (East)', 'Mumbai – 400 051', 'India', 'mangal@systematixgroup.in', 'Jinal Sanghvi']",
+      "drhp_value": "['Systematix Corporate Services Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "operations and future financial performance. As a result of the time and management effort might be required",
+      "drhp_value": "55 operations and develop new products, we will need to continue to attract and retain experienced management personnel. If we are unable to attract and retain qualified personnel, our results of operations may be adversely affected. 44. If we are unable to manage attrition and attract and retain skilled professionals, it may adversely affect our business prospects, reputation and future financial performance. Our business depends upon our ability to attract, develop, motivate, retain and effectively utilize skilled professionals. We believe that there is significant competition in our industry for such professionals who possess the technical skills and experience necessary to execute and manage infrastructure projects, and that such competition is likely to continue for the foreseeable future. We seek to hire and train a significant number of additional professionals each year in order to meet anticipated turnover and increased staffing needs. Our ability to execute existing projects and to win new contract awards depends, in large part, on our ability to hire and retain qualified personnel. The following table sets forth the attrition rates and certain other details for our full-",
+      "note": "source=rhp page=59"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "report",
+      "drhp_value": "processing transformer components",
+      "note": "source=rhp page=23"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "0231f8f42eaa0ac390f721da7d379a85ce9b91d022271549f845841ca4efbc3d",
+  "valid": true,
+  "validation_errors": []
+}

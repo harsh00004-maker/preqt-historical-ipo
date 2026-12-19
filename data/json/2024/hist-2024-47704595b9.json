@@ -1,0 +1,424 @@
+{
+  "ipo_id": "hist-2024-47704595b9",
+  "company_name": "STORAGE TECHNOLOGIES AND AUTOMATION LIMITED",
+  "slug": "storage-technologies-and-automation-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6552",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-04-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-05-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-05-06",
+    "source": "rhp",
+    "source_page": 250,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-05-07",
+    "source": "rhp",
+    "source_page": 250,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-05-07",
+    "source": "rhp",
+    "source_page": 250,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-05-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 73.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 78.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 214500000.0,
+      "raw": "₹21.45 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table below:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information contained in the following discussion, including information with respect to our business plans and",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2020,
+    "source": "rhp",
+    "source_page": 131,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to chapter titled “History and Corporate Matters” beginning on Page No. 127",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.oneviewadvisors.com",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific market conditions or stock performance or domestic or international mac",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 53170900000.0,
+        "raw": "5,317.09"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 3589100000.0000005,
+        "raw": "358.91"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Oneview Corporate Advisors Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Integrated Registry Management Services Private limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 78.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 148.2,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 75.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 153.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_290420241038.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_290420241038.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0RGM01016",
+  "exchange_symbol": "544171",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6552",
+      "source_identifier": "3417",
+      "raw_payload_path": "data/raw/bse/2024/3417.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "storage-technologies-and-automation-limited",
+      "raw_payload_path": "data/raw/bse/2024/storage-technologies-and-automation-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Oneview Corporate Advisors Private Limited",
+      "normalized_name": "Oneview Corporate Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011930",
+      "website": "https://www.oneviewadvisors.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6552",
+      "source_identifier": "3417",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "1.0",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000011930",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.oneviewadvisors.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "5317.09",
+    "pat_in_cr": "358.91",
+    "pat_margin": "6.75"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "open_date",
+      "detail_page_value": "2024-04-30",
+      "drhp_value": "2024-04-29",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['set forth in the table below:']",
+      "drhp_value": "['subject to any pledge']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "78.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=70"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2022', metric='Revenue', value=53170900000.0, raw='5,317.09'), FinancialRow(period='March 31, 2022', metric='PAT', value=3589100000.0000005, raw='358.91')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2023', metric='Net Worth', value=95352000.0, raw='953.52'), FinancialRow(period='March 31, 2022', metric='Net Worth', value=59461000.0, raw='594.61'), FinancialRow(period='March 31, 2021', metric='Net Worth', value=54631000.0, raw='546.31'), FinancialRow(period='March 31, 2023', metric='Revenue', value=531709000.0, raw='5,317.09'), FinancialRow(period='March 31, 2022', metric='Revenue', value=813712000.0, raw='8,137.12'), FinancialRow(period='March 31, 2021', metric='Revenue', value=698972000.0, raw='6,989.72'), FinancialRow(period='March 31, 2023', metric='PAT', value=35891000.0, raw='358.91'), FinancialRow(period='March 31, 2022', metric='PAT', value=4830000.0, raw='48.30'), FinancialRow(period='March 31, 2021', metric='PAT', value=-2049000.0, raw='(20.49)')]",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "73.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=278"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "78.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=278"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "a5317b339d1d42cdfaea40c101e63ea127e92538554fba6b7ef8fbb9dcdc35c9",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,512 @@
+{
+  "ipo_id": "hist-2025-ae7b02a86c",
+  "company_name": "Kalpataru Limited",
+  "slug": "kalpataru-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/kalpataru-limited-rhp_94679.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-06-24",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-06-26",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-06-27",
+    "source": "rhp",
+    "source_page": 683,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-06-30",
+    "source": "rhp",
+    "source_page": 683,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 387.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 414.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 15900000000.0,
+      "raw": "₹1590.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 15900000000.0,
+      "raw": "₹1590.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "pledged"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategy, plans, revenue and profitability (including, without limitation, any financial or operating projections or",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2022,
+    "source": "rhp",
+    "source_page": 44,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Kalpataru Limited",
+    "source": "rhp",
+    "source_page": 100,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.icicisecurities.com",
+    "source": "rhp",
+    "source_page": 101,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related disclosure in",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 5670700000000.0,
+        "raw": "5,670,70"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI Securities Limited",
+      "JM Financial Limited",
+      "Nomura Financial Advisory and Securities (India) Private Limited",
+      "ICICI Securities Limited^ICICI Venture House Appasaheb Marathe MargPrabhadevi",
+      "Mumbai – 400025",
+      "Mumbai",
+      "Maharashtra",
+      "400025",
+      "+91 6807 7801",
+      "(91 22) 6807 7100",
+      "kalpataru.ipo@icicisecurities.com",
+      "Wincy Nadar/ Tanya Tiwari#JM Financial Limited^7th Floor",
+      "Cnergy",
+      "Appasaheb Marathe Marg",
+      "Prabhadevi",
+      "400 025",
+      "91 22 6630 3330",
+      "91 22 6630 3030",
+      "kalpataru.ipo@jmfl.com",
+      "Prachee Dhuri#Nomura Financial Advisory and Securities (India) Private Limited^Ceejay House",
+      "Level 11Plot F Shivsagar EstateWorli",
+      "400 018",
+      "91 22 4037 4111",
+      "91 22 4037 4037",
+      "kalpataruipo@nomura.com",
+      "Vishal Kanjani/ Shreyas Goel"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 1000.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 414.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 19.8,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 433.8,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2025/1750397109250.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/KALPATARU LIMITED Price Band Advertisment_220620251707.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE227J01012",
+  "exchange_symbol": "544423",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/kalpataru-limited-rhp_94679.html",
+      "source_identifier": "kalpataru-limited-rhp-94679-html",
+      "raw_payload_path": "data/raw/sebi/2025/kalpataru-limited-rhp-94679-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544423",
+      "raw_payload_path": "data/raw/bse/2025/544423.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "kalpataru-limited",
+      "raw_payload_path": "data/raw/bse/2025/kalpataru-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7131",
+      "source_identifier": "3985",
+      "raw_payload_path": "data/raw/bse/2025/3985.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7131",
+      "source_identifier": "3985",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7131",
+      "source_identifier": "3985",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7131",
+      "source_identifier": "3985",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/kalpataru-limited-rhp_94679.html",
+      "source_identifier": "kalpataru-limited-rhp-94679-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/kalpataru-limited-rhp_94679.html",
+      "source_identifier": "kalpataru-limited-rhp-94679-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jun-2025/kalpataru-limited-rhp_94679.html",
+      "source_identifier": "kalpataru-limited-rhp-94679-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-06-19",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "567070.0",
+    "pe_ratio": "92.1"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1000.0",
+      "drhp_value": "[bse] 414.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1000.0",
+      "drhp_value": "[bse] 414.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'JM Financial Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'ICICI Securities Limited^ICICI Venture House Appasaheb Marathe MargPrabhadevi', 'Mumbai – 400025', 'Mumbai', 'Maharashtra', '400025', '+91 6807 7801', '(91 22) 6807 7100', 'kalpataru.ipo@icicisecurities.com', 'Wincy Nadar/ Tanya Tiwari#JM Financial Limited^7th Floor', 'Cnergy', 'Appasaheb Marathe Marg', 'Prabhadevi', '400 025', '91 22 6630 3330', '91 22 6630 3030', 'kalpataru.ipo@jmfl.com', 'Prachee Dhuri#Nomura Financial Advisory and Securities (India) Private Limited^Ceejay House', 'Level 11Plot F Shivsagar EstateWorli', '400 018', '91 22 4037 4111', '91 22 4037 4037', 'kalpataruipo@nomura.com', 'Vishal Kanjani/ Shreyas Goel']",
+      "drhp_value": "['ICICI Securities Limited', 'JM Financial Limited', 'Nomura Financial Advisory and Securities (India) Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['pledged']",
+      "drhp_value": "['MOFATRAJ P']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "strategy, plans, revenue and profitability (including, without limitation, any financial or operating projections or",
+      "drhp_value": "51 not had any past instances of strikes or labour unrest during the nine months ended December 31, 2024 and the Financial Years 2024, 2023 and 2022, we cannot assure that such disruptions will not arise in the future due to disputes or unrest among our workforce. Any of the foregoing could adversely affect our business, results of operations and financial condition. 17. Redevelopment projects are subject to risks involving existing tenants, occupants and applicable Government regulations which may affect our project completion times and costs, and adversely affect our business, results of operations and cash flows. As of December 31, 2024, three of our Ongoing Projects and two of our Forthcoming Projects are redevelopment projects. The tables below provide the Developable Area of our redevelopment projects as of December 31, 2024 and as of March 31, 2024, 2023 and 2022, and the Sales generated from such projects during the nine months ended December 31, 2024 and the Financial Years 2024, 2023 and 2022, respectively. Particulars As of December 31, 2024 As of March 31, 2024 2023 2022 Develop able Area (in msf) % of Total Developa ble Area Developa ble Area (in msf) % of Total Develo",
+      "note": "source=rhp page=55"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2024', metric='Revenue', value=5670700000000.0, raw='5,670,70')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2024', metric='Net Worth', value=101886400000.0, raw='10,188.64'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=121523200000.0, raw='12,152.32'), FinancialRow(period='March 31, 2022', metric='Net Worth', value=142499600000.0, raw='14,249.96'), FinancialRow(period='March 31, 2024', metric='Revenue', value=192998400000.0, raw='19,299.84'), FinancialRow(period='March 31, 2023', metric='Revenue', value=363318200000.0, raw='36,331.82'), FinancialRow(period='March 31, 2022', metric='Revenue', value=100067300000.0, raw='10,006.73'), FinancialRow(period='March 31, 2024', metric='PAT', value=-10344500000.0, raw='(1,034.45)'), FinancialRow(period='March 31, 2023', metric='PAT', value=-20337600000.0, raw='(2,033.76)'), FinancialRow(period='March 31, 2022', metric='PAT', value=-12455600000.0, raw='(1,245.56)'), FinancialRow(period='March 31, 2024', metric='Total Borrowings', value=1068830900000.0, raw='106,883.09'), FinancialRow(period='March 31, 2023', metric='Total Borrowings', value=967964300000.0, raw='96,796.43'), FinancialRow(period='March 31, 2022', metric='Total Borrowings', value=1036596500000.0, raw='103,659.65')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "bb52a4f2af2d66abc54510453972fb0c16153646f2d77e8d85a355d6ea072280",
+  "valid": true,
+  "validation_errors": []
+}

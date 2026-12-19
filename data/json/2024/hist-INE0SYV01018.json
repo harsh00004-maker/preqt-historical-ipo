@@ -1,0 +1,423 @@
+{
+  "ipo_id": "hist-INE0SYV01018",
+  "company_name": "Trom Industries",
+  "slug": "trom-industries",
+  "detail_url": "https://www.chittorgarh.com/ipo/trom-industries-ipo/1789/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:57:13.821844+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-07-25",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-07-29",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-07-18",
+    "source": "rhp",
+    "source_page": 14,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-07-30",
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-07-31",
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-08-01",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 30,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "rhp",
+    "source_page": 10,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 313700000.0,
+      "raw": "₹31.37 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 257,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "JIGNESH PATEL AND PANKAJ PAWAR"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "34 we can effectively contend with our rivals in the future, and any failure to do so could substantially undermine our business, financial well-being, and operational results. 12. Our operations may cause injury to people or property and therefore could subject us to significant disruptions in our business, legal and regulatory actions, costs and liabilities which could materially and adversely affect our business, financial condition and results of operations. Our operations could cause injury to people or property and therefore, could subject us to significant business disruptions. The same could expose us to legal and regulatory actions and we could be held liable for costs and/or damages if the same were to be decided against us. The same can adversely affect our business, financial condition and impact our operations. 13. We have experienced negative cash flows from investing and financing activities in the past. We have in the past, and may in the future, experience negative cash flows from investing and financing activities. The following table sets forth our net cash inflow/(outflow) from operating, investing and financing activities for the periods/years indicated: (₹ in ",
+    "source": "rhp",
+    "source_page": 39,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2019,
+    "source": "rhp",
+    "source_page": 202,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and other details, please refer to the chapter titled “Our",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.tromindustries.com",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Related Terms",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 543488000.0,
+        "raw": "5,434.88"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 303085000.0,
+        "raw": "3,030.85"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 83011000.0,
+        "raw": "830.11"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 9344000.0,
+        "raw": "93.44"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 1054000.0,
+        "raw": "10.54"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 119000.0,
+        "raw": "1.19"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Expert Global"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Kfin Technologies Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 115.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/TromIndustriesLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0SYV01018",
+  "exchange_symbol": "TROM",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/trom-industries-ipo/1789/",
+      "source_identifier": "ch-INE0SYV01018",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0SYV01018.json",
+      "fetched_at": "2026-12-17T10:57:13.821844+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Expert Global",
+      "normalized_name": "Expert Global",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012874",
+      "website": "https://www.expertglobal.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/trom-industries-ipo/1789/",
+      "source_identifier": "ch-INE0SYV01018",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "110.0",
+    "roe": "77.82",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012874",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.expertglobal.in",
+    "merchant_banker_headquarters": "New Delhi",
+    "revenue_in_cr": "54.35",
+    "ebitda_in_cr": "8.3",
+    "pat_in_cr": "0.11",
+    "pat_margin": "0.19"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=313700000.0 raw='₹31.37 Cr'",
+      "drhp_value": "amount=313674000.0 raw='₹31.3674 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Expert Global']",
+      "drhp_value": "['Expert Global Consultants Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2024-07-29",
+      "drhp_value": "2024-07-24",
+      "note": "source=rhp page=60"
+    }
+  ],
+  "first_seen_at": "2026-12-17T10:57:13.821844+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "db51742e2341f45b5b5f250590ebecb11d2edd70e6832f2c109ef6528b7dda0f",
+  "valid": true,
+  "validation_errors": []
+}

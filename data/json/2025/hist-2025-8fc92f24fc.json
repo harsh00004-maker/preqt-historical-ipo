@@ -1,0 +1,557 @@
+{
+  "ipo_id": "hist-2025-8fc92f24fc",
+  "company_name": "Canara HSBC Life Insurance Company Limited",
+  "slug": "canara-hsbc-life-insurance-company-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/canara-hsbc-life-insurance-company-limited-rhp_97113.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-10-10",
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-10-14",
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-10-15",
+    "source": "rhp",
+    "source_page": 550,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-10-16",
+    "source": "rhp",
+    "source_page": 550,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 100.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 106.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 100000000.0,
+      "raw": "₹10.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Canara Bank",
+      "HSBC Insurance (Asia-Pacific) Holdings Limited",
+      "identified in accordance with"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "growth, financial condition and results of operations.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2007,
+    "source": "rhp",
+    "source_page": 4,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Canara HSBC Life Insurance Company Limited",
+    "source": "rhp",
+    "source_page": 104,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 105,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2025",
+        "metric": "Net Worth",
+        "value": 95000000000.0,
+        "raw": "9,500.00"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "Net Worth",
+        "value": 95000000000.0,
+        "raw": "9,500.00"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 95000000000.0,
+        "raw": "9,500.00"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 95000000000.0,
+        "raw": "9,500.00"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "SBI Capital Markets Limited",
+      "BNP Paribas",
+      "JM Financial Limited",
+      "Motilal Oswal Investment Advisors Limited",
+      "SBI Capital Markets Limited^1501",
+      "15th floor A& B Wing",
+      "Parinee Crescenzo Building G Block Bandra Kurla Complex Bandra (East)",
+      "Mumbai 400 051 Maharashtra",
+      "India",
+      "chl.ipo@sbicaps.com",
+      "Raghavendra Bhat/Aditya Deshpande",
+      "BNP Paribas^1 North Avenue",
+      "Maker Maxity Bandra Kurla Complex Bandra (East)",
+      "dl.canarahsbclifeipo@bnpparibas.com#HSBC Securities and Capital Markets (India) Private Limited^52/60",
+      "Mahatma Gandhi Road",
+      "Fort Mumbai 400 001 Maharashtra",
+      "chlicipo@hsbc.co.in#JM Financial Limited^7th Floor",
+      "Cnergy Appasaheb Marathe Marg Prabhadevi Mumbai 400 025 Maharashtra",
+      "CHL.ipo@jmfl.com#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower",
+      "Rahimtullah",
+      "SayaniRoad",
+      "Opposite Parel ST Depot",
+      "Prabhadevi Mumbai 400 025",
+      "Maharashtra",
+      "chl.ipo@motilaloswal.com"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 110,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 106.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 106.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 5.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 111.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1759895874584.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/RHP_20251008134403.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBand_20251008134403.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE01TY01017",
+  "exchange_symbol": "544583",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/canara-hsbc-life-insurance-company-limited-rhp_97113.html",
+      "source_identifier": "canara-hsbc-life-insurance-company-limited-rhp-97113-html",
+      "raw_payload_path": "data/raw/sebi/2025/canara-hsbc-life-insurance-company-limited-rhp-97113-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544583",
+      "raw_payload_path": "data/raw/bse/2025/544583.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "canara-hsbc-life-insurance-company-limited",
+      "raw_payload_path": "data/raw/bse/2025/canara-hsbc-life-insurance-company-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7380",
+      "source_identifier": "4234",
+      "raw_payload_path": "data/raw/bse/2025/4234.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7380",
+      "source_identifier": "4234",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "normalized_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010353",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7380",
+      "source_identifier": "4234",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7380",
+      "source_identifier": "4234",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7380",
+      "source_identifier": "4234",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/canara-hsbc-life-insurance-company-limited-rhp_97113.html",
+      "source_identifier": "canara-hsbc-life-insurance-company-limited-rhp-97113-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BNP Paribas",
+      "normalized_name": "BNP Paribas",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/canara-hsbc-life-insurance-company-limited-rhp_97113.html",
+      "source_identifier": "canara-hsbc-life-insurance-company-limited-rhp-97113-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/canara-hsbc-life-insurance-company-limited-rhp_97113.html",
+      "source_identifier": "canara-hsbc-life-insurance-company-limited-rhp-97113-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/canara-hsbc-life-insurance-company-limited-rhp_97113.html",
+      "source_identifier": "canara-hsbc-life-insurance-company-limited-rhp-97113-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-10-08",
+    "pe_ratio": "90.27",
+    "roe": "3.0",
+    "merchant_banker_sebi_reg": "INM000003531",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.mca.gov.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "9500.0",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['Canara Bank', 'HSBC Insurance (Asia-Pacific) Holdings Limited', 'identified in accordance with']",
+      "drhp_value": "['in dematerialized form as at the date of this Red Herring']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "growth, financial condition and results of operations.",
+      "drhp_value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SBI Capital Markets Limited', 'BNP Paribas', 'JM Financial Limited', 'Motilal Oswal Investment Advisors Limited', 'SBI Capital Markets Limited^1501', '15th floor A& B Wing', 'Parinee Crescenzo Building G Block Bandra Kurla Complex Bandra (East)', 'Mumbai 400 051 Maharashtra', 'India', 'chl.ipo@sbicaps.com', 'Raghavendra Bhat/Aditya Deshpande', 'BNP Paribas^1 North Avenue', 'Maker Maxity Bandra Kurla Complex Bandra (East)', 'dl.canarahsbclifeipo@bnpparibas.com#HSBC Securities and Capital Markets (India) Private Limited^52/60', 'Mahatma Gandhi Road', 'Fort Mumbai 400 001 Maharashtra', 'chlicipo@hsbc.co.in#JM Financial Limited^7th Floor', 'Cnergy Appasaheb Marathe Marg Prabhadevi Mumbai 400 025 Maharashtra', 'CHL.ipo@jmfl.com#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower', 'Rahimtullah', 'SayaniRoad', 'Opposite Parel ST Depot', 'Prabhadevi Mumbai 400 025', 'Maharashtra', 'chl.ipo@motilaloswal.com']",
+      "drhp_value": "['SBI Capital Markets Limited', 'BNP Paribas', 'JM Financial Limited', 'Motilal Oswal Investment Advisors Limited', 'KFin Technologies Limited', 'CANARA HSBC LIFE INSURANCE COMPANY LIMITED', 'INM000010361 Motilal Oswal Investment Advisors Limited', 'INM000011005 KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Canara Bank', 'HSBC Insurance (Asia-Pacific) Holdings Limited', 'identified in accordance with']",
+      "drhp_value": "['in dematerialized form as at the date of this Red Herring']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "growth, financial condition and results of operations.",
+      "drhp_value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SBI Capital Markets Limited', 'BNP Paribas', 'JM Financial Limited', 'Motilal Oswal Investment Advisors Limited', 'SBI Capital Markets Limited^1501', '15th floor A& B Wing', 'Parinee Crescenzo Building G Block Bandra Kurla Complex Bandra (East)', 'Mumbai 400 051 Maharashtra', 'India', 'chl.ipo@sbicaps.com', 'Raghavendra Bhat/Aditya Deshpande', 'BNP Paribas^1 North Avenue', 'Maker Maxity Bandra Kurla Complex Bandra (East)', 'dl.canarahsbclifeipo@bnpparibas.com#HSBC Securities and Capital Markets (India) Private Limited^52/60', 'Mahatma Gandhi Road', 'Fort Mumbai 400 001 Maharashtra', 'chlicipo@hsbc.co.in#JM Financial Limited^7th Floor', 'Cnergy Appasaheb Marathe Marg Prabhadevi Mumbai 400 025 Maharashtra', 'CHL.ipo@jmfl.com#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower', 'Rahimtullah', 'SayaniRoad', 'Opposite Parel ST Depot', 'Prabhadevi Mumbai 400 025', 'Maharashtra', 'chl.ipo@motilaloswal.com']",
+      "drhp_value": "['SBI Capital Markets Limited', 'BNP Paribas', 'JM Financial Limited', 'Motilal Oswal Investment Advisors Limited', 'KFin Technologies Limited', 'CANARA HSBC LIFE INSURANCE COMPANY LIMITED', 'INM000010361 Motilal Oswal Investment Advisors Limited', 'INM000011005 KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "26d33f270cebe7b3fba504ddc09f53fdf605ec0a27826001d1a4a5c36ad80e6d",
+  "valid": true,
+  "validation_errors": []
+}

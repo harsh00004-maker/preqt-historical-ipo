@@ -1,0 +1,416 @@
+{
+  "ipo_id": "hist-INE0TSF01011",
+  "company_name": "Aesthetik Engineers",
+  "slug": "aesthetik-engineers",
+  "detail_url": "https://www.chittorgarh.com/ipo/aesthetik-engineers-ipo/1803/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-08-08",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-08-12",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-08-13",
+    "source": "rhp",
+    "source_page": 327,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-08-14",
+    "source": "rhp",
+    "source_page": 327,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-08-14",
+    "source": "rhp",
+    "source_page": 327,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-08-16",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 354,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 354,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 48,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "rhp",
+    "source_page": 10,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 264700000.0,
+      "raw": "₹26.47 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "under pledged"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Page 16 of 427 independently verified. Further, the extent to which the industry and market data presented in the Red Herring Prospectus is meaningful depends on the reader's familiarity with and understanding of, the methodologies used in compiling such data. There are no standard data gathering methodologies in the industry in which we conduct our business, and methodologies and assumptions may vary widely among different industry sources. This space has been left blank intentionally.",
+    "source": "rhp",
+    "source_page": 20,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2024,
+    "source": "rhp",
+    "source_page": 195,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "1858/1, 5th Floor, Unit 503-505, Acropolis Mall, Rajdanga Main Road, Kasba,",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.aesthetik.in",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "designing",
+    "source": "rhp",
+    "source_page": 23,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2023",
+        "metric": "Revenue",
+        "value": 2648860.0,
+        "raw": "2,648.86"
+      },
+      {
+        "period": "FY 2022",
+        "metric": "Revenue",
+        "value": 2526830.0,
+        "raw": "2,526.83"
+      },
+      {
+        "period": "FY 2021",
+        "metric": "Revenue",
+        "value": 881070.0,
+        "raw": "881.07"
+      },
+      {
+        "period": "FY 2023",
+        "metric": "PAT",
+        "value": 2599680.0,
+        "raw": "2,599.68"
+      },
+      {
+        "period": "FY 2022",
+        "metric": "PAT",
+        "value": 753310.0,
+        "raw": "753.31"
+      },
+      {
+        "period": "FY 2021",
+        "metric": "PAT",
+        "value": -1100560.0,
+        "raw": "(1100.56)"
+      },
+      {
+        "period": "FY 2023",
+        "metric": "Net Worth",
+        "value": 12620090.0,
+        "raw": "12,620.09"
+      },
+      {
+        "period": "FY 2022",
+        "metric": "Net Worth",
+        "value": 10020410.0,
+        "raw": "10,020.41"
+      },
+      {
+        "period": "FY 2021",
+        "metric": "Net Worth",
+        "value": 9267090.0,
+        "raw": "9,267.09"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Narnolia Financial"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SKYLINE FINANCIAL SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 58.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.com/emerge/corporates/content/AesthetikEngineersLimited_RHP.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/AesthetikEngineersLimited_RHP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0TSF01011",
+  "exchange_symbol": "AESTHETIK",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/aesthetik-engineers-ipo/1803/",
+      "source_identifier": "ch-INE0TSF01011",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0TSF01011.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Narnolia Financial",
+      "normalized_name": "Narnolia Financial",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/aesthetik-engineers-ipo/1803/",
+      "source_identifier": "ch-INE0TSF01011",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "28.0",
+    "merchant_banker_sebi_reg": "INM000010791",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.narnolia.com",
+    "merchant_banker_headquarters": "Kolkata",
+    "revenue_in_cr": "0.26",
+    "pat_in_cr": "0.26",
+    "net_worth_in_cr": "1.26",
+    "pat_margin": "98.14",
+    "roe": "20.6"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "cd99320ac8093ffb2ae27703d74dcbff26de74f907f0884efcebcd388a6cc540",
+  "valid": true,
+  "validation_errors": []
+}

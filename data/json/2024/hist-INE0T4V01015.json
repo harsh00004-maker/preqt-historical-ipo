@@ -1,0 +1,431 @@
+{
+  "ipo_id": "hist-INE0T4V01015",
+  "company_name": "Apex Ecotech",
+  "slug": "apex-ecotech",
+  "detail_url": "https://www.chittorgarh.com/ipo/apex-ecotech-ipo/1913/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-11-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-11-29",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-12-02",
+    "source": "rhp",
+    "source_page": 279,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-12-03",
+    "source": "rhp",
+    "source_page": 279,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-12-03",
+    "source": "rhp",
+    "source_page": 279,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-12-04",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 308,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 308,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 255400000.0,
+      "raw": "₹25.54 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in the transactions entered into our Company"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "plans and/or may have an adverse bearing on our expected revenues and earnings.",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2009,
+    "source": "rhp",
+    "source_page": 261,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Corporate Office",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.apexecotech.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "designing complex projects like water",
+    "source": "rhp",
+    "source_page": 142,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2024",
+        "metric": "Revenue",
+        "value": 21700900000.0,
+        "raw": "2,170.09"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 53080900000.0,
+        "raw": "5,308.09"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 34573800000.0,
+        "raw": "3,457.38"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 19511800000.0,
+        "raw": "1,951.18"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "EBITDA",
+        "value": 2078900000.0,
+        "raw": "207.89"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 8880700000.0,
+        "raw": "888.07"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 4185600000.0,
+        "raw": "418.56"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": -431400000.0,
+        "raw": "-43.14"
+      },
+      {
+        "period": "September 30, 2024",
+        "metric": "PAT",
+        "value": 1552600000.0,
+        "raw": "155.26"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 6630400000.0,
+        "raw": "663.04"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 3521000000.0,
+        "raw": "352.10"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": -658600000.0,
+        "raw": "(65.86)"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Share India Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFinTechnologies Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 73.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/ApexEcotechLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0T4V01015",
+  "exchange_symbol": "APEXECO",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/apex-ecotech-ipo/1913/",
+      "source_identifier": "ch-INE0T4V01015",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0T4V01015.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Share India Capital",
+      "normalized_name": "Share India Capital",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/apex-ecotech-ipo/1913/",
+      "source_identifier": "ch-INE0T4V01015",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "73.0",
+    "roe": "10.01",
+    "roce": "12.02",
+    "merchant_banker_sebi_reg": "INM000012537",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.shareindia.com",
+    "merchant_banker_headquarters": "Noida",
+    "revenue_in_cr": "5308.09",
+    "ebitda_in_cr": "888.07",
+    "pat_in_cr": "663.04",
+    "pat_margin": "12.49"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "5a04eec5499d0aaaee9f1a036f4212a62ef006042cc874cf2fc427af3a49ce40",
+  "valid": true,
+  "validation_errors": []
+}

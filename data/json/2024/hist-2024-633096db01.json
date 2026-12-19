@@ -1,0 +1,628 @@
+{
+  "ipo_id": "hist-2024-633096db01",
+  "company_name": "J.G.Chemicals Limited",
+  "slug": "j-g-chemicals-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/j-g-chemicals-limited-red-herring-prospectus_81836.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-03-05",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-03-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-03-11",
+    "source": "rhp",
+    "source_page": 360,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-03-12",
+    "source": "rhp",
+    "source_page": 360,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-03-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 210.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 221.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 67,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1650000000.0,
+      "raw": "₹165.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1650000000.0,
+      "raw": "₹165.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 10,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Company to the extent (a) that they are the promoters of our Company; (b) of"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "growth and expansion. Additionally, we believe that the leverage capacity of our Company and BDJ Oxides",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "The address and certain other details of our Registered Office are as follows:",
+    "source": "rhp",
+    "source_page": 79,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 79,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing Zinc Oxide",
+    "source": "rhp",
+    "source_page": 209,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 78457600000.0,
+        "raw": "7,845.76"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 61283000000.0,
+        "raw": "6,128.30"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 43529800000.0,
+        "raw": "4,352.98"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "EBITDA",
+        "value": 8511700000.0,
+        "raw": "851.17"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "EBITDA",
+        "value": 6637800000.0,
+        "raw": "663.78"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "EBITDA",
+        "value": 4860700000.0,
+        "raw": "486.07"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 5679300000.0,
+        "raw": "567.93"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 4312600000.0,
+        "raw": "431.26"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 2879900000.0,
+        "raw": "287.99"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 19988600000.0,
+        "raw": "1,998.86"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 14765800000.0,
+        "raw": "1,476.58"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Net Worth",
+        "value": 10847700000.0,
+        "raw": "1,084.77"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "CENTRUM CAPTAL LIMITED",
+      "EMKAY GLOBAL FINANCIAL SERVICES LIMITED",
+      "KEYNOTE FINANCIAL SERVICES LIMITED",
+      "KFIN TECHNOLOGIES LIMITED",
+      "J.G.CHEMICALS LIMITED",
+      "and the National Stock Exchange of India Limited",
+      "Emkay Global Financial Services Limited",
+      "Keynote Financial Services Limited",
+      "KFin Technologies Limited",
+      "Centrum Capital Limited",
+      "Emkay Global Financial Services Ltd",
+      "Keynote Financial Services Ltd"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 221.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 211.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -36.35,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 184.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2024/1709189258206.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_040320241803.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/J.G.Chemicals Limited - Price Band Advertisement_040320241803.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0MB501011",
+  "exchange_symbol": "544138",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/j-g-chemicals-limited-red-herring-prospectus_81836.html",
+      "source_identifier": "j-g-chemicals-limited-red-herring-prospectus-81836-html",
+      "raw_payload_path": "data/raw/sebi/2024/j-g-chemicals-limited-red-herring-prospectus-81836-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6478",
+      "source_identifier": "3346",
+      "raw_payload_path": "data/raw/bse/2024/3346.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544138",
+      "raw_payload_path": "data/raw/bse/2024/544138.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "j.g.chemicals-limited",
+      "raw_payload_path": "data/raw/bse/2024/j.g.chemicals-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "CENTRUM CAPTAL LIMITED",
+      "normalized_name": "CENTRUM CAPTAL LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/j-g-chemicals-limited-red-herring-prospectus_81836.html",
+      "source_identifier": "j-g-chemicals-limited-red-herring-prospectus-81836-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "EMKAY GLOBAL FINANCIAL SERVICES LIMITED",
+      "normalized_name": "EMKAY GLOBAL FINANCIAL SERVICES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/j-g-chemicals-limited-red-herring-prospectus_81836.html",
+      "source_identifier": "j-g-chemicals-limited-red-herring-prospectus-81836-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "KEYNOTE FINANCIAL SERVICES LIMITED",
+      "normalized_name": "KEYNOTE FINANCIAL SERVICES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/j-g-chemicals-limited-red-herring-prospectus_81836.html",
+      "source_identifier": "j-g-chemicals-limited-red-herring-prospectus-81836-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "KFIN TECHNOLOGIES LIMITED",
+      "normalized_name": "KFIN TECHNOLOGIES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/j-g-chemicals-limited-red-herring-prospectus_81836.html",
+      "source_identifier": "j-g-chemicals-limited-red-herring-prospectus-81836-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "J.G.CHEMICALS LIMITED",
+      "normalized_name": "J.G.CHEMICALS LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/j-g-chemicals-limited-red-herring-prospectus_81836.html",
+      "source_identifier": "j-g-chemicals-limited-red-herring-prospectus-81836-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "and the National Stock Exchange of India Limited",
+      "normalized_name": "and the National Stock Exchange of India Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/j-g-chemicals-limited-red-herring-prospectus_81836.html",
+      "source_identifier": "j-g-chemicals-limited-red-herring-prospectus-81836-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Emkay Global Financial Services Limited",
+      "normalized_name": "Emkay Global Financial Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/j-g-chemicals-limited-red-herring-prospectus_81836.html",
+      "source_identifier": "j-g-chemicals-limited-red-herring-prospectus-81836-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Keynote Financial Services Limited",
+      "normalized_name": "Keynote Financial Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/j-g-chemicals-limited-red-herring-prospectus_81836.html",
+      "source_identifier": "j-g-chemicals-limited-red-herring-prospectus-81836-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/j-g-chemicals-limited-red-herring-prospectus_81836.html",
+      "source_identifier": "j-g-chemicals-limited-red-herring-prospectus-81836-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Centrum Capital Limited",
+      "normalized_name": "Centrum Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010445",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6478",
+      "source_identifier": "3346",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Emkay Global Financial Services Ltd",
+      "normalized_name": "Emkay Global Financial Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6478",
+      "source_identifier": "3346",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Keynote Financial Services Ltd",
+      "normalized_name": "Keynote Financial Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6478",
+      "source_identifier": "3346",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-02-29",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "33.43",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000010445",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.centrum.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "7845.76",
+    "ebitda_in_cr": "851.17",
+    "pat_in_cr": "567.93",
+    "net_worth_in_cr": "1998.86",
+    "pat_margin": "7.24",
+    "roe": "28.41"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['interested in our Company to the extent (a) that they are the promoters of our Company; (b) of']",
+      "drhp_value": "['pledged or otherwise encumbered as']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['CENTRUM CAPTAL LIMITED', 'EMKAY GLOBAL FINANCIAL SERVICES LIMITED', 'KEYNOTE FINANCIAL SERVICES LIMITED', 'KFIN TECHNOLOGIES LIMITED', 'J.G.CHEMICALS LIMITED', 'and the National Stock Exchange of India Limited', 'Emkay Global Financial Services Limited', 'Keynote Financial Services Limited', 'KFin Technologies Limited', 'Centrum Capital Limited', 'Emkay Global Financial Services Ltd', 'Keynote Financial Services Ltd']",
+      "drhp_value": "['CENTRUM CAPTAL LIMITED', 'EMKAY GLOBAL FINANCIAL SERVICES LIMITED', 'KEYNOTE FINANCIAL SERVICES LIMITED', 'KFIN TECHNOLOGIES LIMITED', 'J.G.CHEMICALS LIMITED', 'and the National Stock Exchange of India Limited', 'Emkay Global Financial Services Limited', 'Keynote Financial Services Limited', 'KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "growth and expansion. Additionally, we believe that the leverage capacity of our Company and BDJ Oxides",
+      "drhp_value": "33 SECTION III: RISK FACTORS An investment in equity shares involves a high degree of risk. You should carefully consider each of the following risk factors together with all other information set forth in this Red Herring Prospectus, including the risks and uncertainties described below, before making an investment in the Equity Shares. The risks and uncertainties described below are not the only risks that we currently face or are relevant to us, our Equity Shares, the industry in which we operate or to India or the other geographies in which we sell our products. Additional risks and uncertainties not presently known to us or that we currently believe to be immaterial may also adversely affect our business, prospects, results of operations, cashflows and financial condition. In order to obtain a complete understanding about us, investors should read this section in conjunction with “Industry Overview”, “Our Business” and “Management’s Discussion and Analysis of Financial Conditions and Results of Operations” on pages 133, 179 and 296, respectively, as well as the financial statements, including the notes thereto, and other financial, statistical and other information included el",
+      "note": "source=rhp page=35"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "c1283de77327e6fac0675fe060b72603c293b9626e14207102fac7817c5b6014",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,519 @@
+{
+  "ipo_id": "hist-2024-48ed2a75e4",
+  "company_name": "Medi Assist Healthcare Services Limited",
+  "slug": "medi-assist-healthcare-services-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/medi-assist-healthcare-services-limited-rhp_80543.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-01-15",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-01-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "refund_date": {
+    "value": "2022-04-20",
+    "source": "rhp",
+    "source_page": 382,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-01-19",
+    "source": "rhp",
+    "source_page": 386,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-01-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 397.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 418.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 35,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 8201000000.0,
+      "raw": "₹820.1 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "held in dematerialized form as on the date of this Red"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "1. For the Financial Years 2021, 2022 and 2023, and the six months ended September 30, 2023, our five",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2000,
+    "source": "rhp",
+    "source_page": 83,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Tower D, 4th floor",
+    "source": "rhp",
+    "source_page": 83,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.axiscapital.co.in",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information contained in this section is derived from the F&S Report",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "lead_managers": {
+    "value": [
+      "Axis Capital Limited",
+      "IIFL Securities Limited",
+      "Nuvama Wealth Management Limited",
+      "SBI Capital Markets Limited",
+      "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "REGISTRAR TO THE OFFER Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 418.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 465.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 46.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 464.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2024/1704862351774.PDF"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_120120241831.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/MEDI ASSIST HEALTHCARE Price Band ad_120120241831.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/MEDI ASSIST Public Announcement and Addendum_120120241831.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE456Z01021",
+  "exchange_symbol": "544088",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/medi-assist-healthcare-services-limited-rhp_80543.html",
+      "source_identifier": "medi-assist-healthcare-services-limited-rhp-80543-html",
+      "raw_payload_path": "data/raw/sebi/2024/medi-assist-healthcare-services-limited-rhp-80543-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6398",
+      "source_identifier": "3265",
+      "raw_payload_path": "data/raw/bse/2024/3265.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544088",
+      "raw_payload_path": "data/raw/bse/2024/544088.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "medi-assist-healthcare-services-limited",
+      "raw_payload_path": "data/raw/bse/2024/medi-assist-healthcare-services-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/medi-assist-healthcare-services-limited-rhp_80543.html",
+      "source_identifier": "medi-assist-healthcare-services-limited-rhp-80543-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Securities Limited",
+      "normalized_name": "IIFL Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/medi-assist-healthcare-services-limited-rhp_80543.html",
+      "source_identifier": "medi-assist-healthcare-services-limited-rhp-80543-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/medi-assist-healthcare-services-limited-rhp_80543.html",
+      "source_identifier": "medi-assist-healthcare-services-limited-rhp-80543-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2024/medi-assist-healthcare-services-limited-rhp_80543.html",
+      "source_identifier": "medi-assist-healthcare-services-limited-rhp-80543-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "normalized_name": "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6398",
+      "source_identifier": "3265",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "AXIS CAPITAL LIMITED",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6398",
+      "source_identifier": "3265",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Securities Limited",
+      "normalized_name": "IIFL Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6398",
+      "source_identifier": "3265",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6398",
+      "source_identifier": "3265",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-01-09",
+    "sale_type": "ofs_only",
+    "roe": "19.63",
+    "roce": "21.67",
+    "merchant_banker_sebi_reg": "INM000012029",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axiscapital.co.in",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['held in dematerialized form as on the date of this Red']",
+      "drhp_value": "['provided below:']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'IIFL Securities Limited', 'Nuvama Wealth Management Limited', 'SBI Capital Markets Limited', 'Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)']",
+      "drhp_value": "['Axis Capital Limited', 'IIFL Securities Limited', 'Nuvama Wealth Management Limited', 'SBI Capital Markets Limited', 'MEDI ASSIST HEALTHCARE SERVICES LIMITED', 'OUR PROMOTERS: DR. VIKRAM JIT SINGH CHHATWAL, MEDIMATTER HEALTH MANAGEMENT PRIVATE LIMITED', 'AND BESSEMER INDIA CAPITAL HOLDINGS II LTD.']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2024-01-23",
+      "drhp_value": "2024-01-22",
+      "note": "source=rhp page=386"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "418.0",
+      "drhp_value": "60.0",
+      "note": "source=rhp page=379"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=8201000000.0 raw='₹820.1 Cr'",
+      "drhp_value": "amount=2000000.0 raw='₹0.2 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "1. For the Financial Years 2021, 2022 and 2023, and the six months ended September 30, 2023, our five",
+      "drhp_value": "64 our ability to remain competitive, spending capacity of our customers, maintaining and growing our hospital network, providing preferential tariffs and discounted rates, our ability to improve cost efficiencies and enhance scalability, and ability to qualify for public healthcare programs and the government funding for public healthcare programs. If we fail to achieve further growth or manage our growth, we may experience operating inefficiencies or witness a stagnancy or decline in our profit margins, which may adversely affect our business, results of operations and financial condition. 44. The inability to identify, obtain and retain intellectual property rights or technology could harm our business. Further, we may infringe upon the intellectual property rights of others, any misappropriation of which could adversely affect our business and reputation. Our success depends in part upon the development of technology platforms and applications to conduct our business. Accordingly, it is important that we identify, obtain and retain intellectual property rights to such technology platforms, both for internal use as well as for use in providing services to our clients and other c",
+      "note": "source=rhp page=68"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information contained in this section is derived from the F&S Report",
+      "drhp_value": "providing administration services focussed on health",
+      "note": "source=rhp page=33"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "5a7f8a32414d8a3d67bfc515fe865493f721ce75b8e2054a138720cefb1b877b",
+  "valid": true,
+  "validation_errors": []
+}

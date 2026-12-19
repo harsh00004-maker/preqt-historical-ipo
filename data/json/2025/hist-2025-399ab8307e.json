@@ -1,0 +1,497 @@
+{
+  "ipo_id": "hist-2025-399ab8307e",
+  "company_name": "Laxmi Dental Limited",
+  "slug": "laxmi-dental-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/laxmi-dental-limited-rhp_90604.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-01-13",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-01-15",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-01-16",
+    "source": "rhp",
+    "source_page": 541,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2025-01-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 407.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 428.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1380000000.0,
+      "raw": "₹138.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1380000000.0,
+      "raw": "₹138.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "RAJESH VRAJLAL KHAKHAR",
+      "SAMEER KAMLESH MERCHANT AND DHARMESH BHUPENDRA DATTANI"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Unless the context otherwise requires, “we”, “us”, “our”, and “our Group” refer to our Company, our",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 43,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and corporate office addresses of our Company, see ‘History",
+    "source": "rhp",
+    "source_page": 133,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.nuvama.com",
+    "source": "rhp",
+    "source_page": 136,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "purchasing",
+    "source": "rhp",
+    "source_page": 343,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 75100000.0,
+        "raw": "7.51"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "NUVAMA WEALTH MANAGEMENT LIMITED",
+      "MOTILAL OSWAL INVESTMENT ADVISORS LIMITED",
+      "SBI CAPITAL MARKETS LIMITED",
+      "Nuvama Wealth Management Limited^",
+      "laxmidental.ipo@nuvama.com",
+      "Manish Tejwani#Motilal Oswal Investment Advisors Limited^",
+      "laxmidental.ipo@motilaloswal.com",
+      "Sankita Ajinkya/Subodh Mallya#SBI Capital Markets Limited^",
+      "laxmidental.ipo@sbicaps.com",
+      "Sylvia Mendonca"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 138,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 428.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 528.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 122.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 550.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2025/1736311955438.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/RHP_20250109153908.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PRICEBAND_20250109153908.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0WO601020",
+  "exchange_symbol": "544339",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/laxmi-dental-limited-rhp_90604.html",
+      "source_identifier": "laxmi-dental-limited-rhp-90604-html",
+      "raw_payload_path": "data/raw/sebi/2025/laxmi-dental-limited-rhp-90604-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544339",
+      "raw_payload_path": "data/raw/bse/2025/544339.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "laxmi-dental-limited",
+      "raw_payload_path": "data/raw/bse/2025/laxmi-dental-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6936",
+      "source_identifier": "3792",
+      "raw_payload_path": "data/raw/bse/2025/3792.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6936",
+      "source_identifier": "3792",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6936",
+      "source_identifier": "3792",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6936",
+      "source_identifier": "3792",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "NUVAMA WEALTH MANAGEMENT LIMITED",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000013004",
+      "website": "https://www.nuvama.com",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/laxmi-dental-limited-rhp_90604.html",
+      "source_identifier": "laxmi-dental-limited-rhp-90604-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "MOTILAL OSWAL INVESTMENT ADVISORS LIMITED",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/laxmi-dental-limited-rhp_90604.html",
+      "source_identifier": "laxmi-dental-limited-rhp-90604-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI CAPITAL MARKETS LIMITED",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/jan-2025/laxmi-dental-limited-rhp_90604.html",
+      "source_identifier": "laxmi-dental-limited-rhp-90604-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-01-07",
+    "pe_ratio": "94.02",
+    "roe": "40.73",
+    "roce": "24.63",
+    "merchant_banker_sebi_reg": "INM000013004",
+    "revenue_in_cr": "7.51",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.nuvama.com",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['NUVAMA WEALTH MANAGEMENT LIMITED', 'MOTILAL OSWAL INVESTMENT ADVISORS LIMITED', 'SBI CAPITAL MARKETS LIMITED', 'Nuvama Wealth Management Limited^', 'laxmidental.ipo@nuvama.com', 'Manish Tejwani#Motilal Oswal Investment Advisors Limited^', 'laxmidental.ipo@motilaloswal.com', 'Sankita Ajinkya/Subodh Mallya#SBI Capital Markets Limited^', 'laxmidental.ipo@sbicaps.com', 'Sylvia Mendonca']",
+      "drhp_value": "['NUVAMA WEALTH MANAGEMENT LIMITED', 'MOTILAL OSWAL INVESTMENT ADVISORS LIMITED', 'SBI CAPITAL MARKETS LIMITED', 'LAXMI DENTAL LIMITED', 'PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "428.0",
+      "drhp_value": "108.0",
+      "note": "source=rhp page=532"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Unless the context otherwise requires, “we”, “us”, “our”, and “our Group” refer to our Company, our",
+      "drhp_value": "44 our Dental Network makes an error in handling our dental products, or in the procedure or operation of our dental equipment, causing bodily harm, it may adversely affect our brand and reputation. 4. Our business is concentrated in certain jurisdictions, globally and domestically, and any loss of business in such regions could have an adverse effect on our business, results of operations and financial condition. Our business is spread across various cities and towns in multiple states in India, while our international business is concentrated in the U.S. and the UK. However, a significant portion of our revenue is generated within India and from U.S. and the UK. This regional concentration exposes us to risks such as economic slowdowns, social or political unrest, natural calamities, or adverse government policies in these regions. Any negative developments in these regions could have an adverse effect on our business, operations and financial performance. The following table sets forth financial details of our revenue from sales of goods and services across major geographies for six month period ended September 30, 2024, Fiscal 2024, Fiscal 2023 and Fiscal 2022, respectively, on",
+      "note": "source=rhp page=48"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "purchasing",
+      "drhp_value": "consumables segment",
+      "note": "source=rhp page=239"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2024', metric='Revenue', value=75100000.0, raw='7.51')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2023', metric='Net Worth', value=194820000.0, raw='194.82'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=229440000.0, raw='229.44'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=1616310000.0, raw='1,616.31'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=1368430000.0, raw='1,368.43'), FinancialRow(period='Fiscal 2023', metric='PAT', value=-41630000.0, raw='(41.63)'), FinancialRow(period='Fiscal 2022', metric='PAT', value=-186790000.0, raw='(186.79)'), FinancialRow(period='Fiscal 2023', metric='Total Borrowings', value=314390000.0, raw='314.39'), FinancialRow(period='Fiscal 2022', metric='Total Borrowings', value=296340000.0, raw='296.34')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "f9e140d1020305dc2eef400458d9720011a88c4fe7d678a3c104eaa7604bc982",
+  "valid": true,
+  "validation_errors": []
+}

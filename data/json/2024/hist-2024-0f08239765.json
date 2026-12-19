@@ -1,0 +1,496 @@
+{
+  "ipo_id": "hist-2024-0f08239765",
+  "company_name": "SUBAM PAPERS LIMITED",
+  "slug": "subam-papers-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6792",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-09-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-10-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-10-04",
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-10-07",
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-10-07",
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-10-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 144.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 152.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 800,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 670000000.0,
+      "raw": "₹67.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 108,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 408,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "person in control of our Company are or have ever been a promoters",
+      "director or person in"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "The following information is qualified in its entirety by, and should be read together with, the detailed financial and other",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2004,
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and other details, please refer to the chapter titled “Our History",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.subampapers.com",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing paper",
+    "source": "rhp",
+    "source_page": 47,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 1990412000.0,
+        "raw": "19,904.12"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 1656232000.0,
+        "raw": "16,562.32"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 1658911000.0,
+        "raw": "16,589.11"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 4969731000.0,
+        "raw": "49,697.31"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 5106236000.0,
+        "raw": "51,062.36"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 3325987000.0,
+        "raw": "33,259.87"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 334180000.0,
+        "raw": "3,341.80"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": -2679000.0,
+        "raw": "(26.79)"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 260023000.0,
+        "raw": "2,600.23"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 1834077000.0,
+        "raw": "18,340.77"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 1628261000.0,
+        "raw": "16,282.61"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 1557337000.0,
+        "raw": "15,573.37"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Gretex Corporate Services Pvt Ltd",
+      "Gretex Corporate"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 152.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 142.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -2.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 149.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_270920241038.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisement_270920241038.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/316876/SME_IPO%20Open/01.%20RHP_Subam_20240925215410.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0U6201010",
+  "exchange_symbol": "544267",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6792",
+      "source_identifier": "3647",
+      "raw_payload_path": "data/raw/bse/2024/3647.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "subam-papers-limited",
+      "raw_payload_path": "data/raw/bse/2024/subam-papers-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/subam-papers-ipo/1878/",
+      "source_identifier": "ch-INE0U6201010",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0U6201010.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Gretex Corporate Services Pvt Ltd",
+      "normalized_name": "Gretex Corporate Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012177",
+      "website": "https://www.gretexcorporate.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6792",
+      "source_identifier": "3647",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Gretex Corporate",
+      "normalized_name": "Gretex Corporate",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012177",
+      "website": "https://www.gretexcorporate.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/subam-papers-ipo/1878/",
+      "source_identifier": "ch-INE0U6201010",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "144.0",
+    "roe": "16.79",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012177",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.gretexcorporate.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "199.04",
+    "revenue_in_cr": "496.97",
+    "pat_in_cr": "33.42",
+    "pat_margin": "6.72"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Gretex Corporate Services Pvt Ltd']",
+      "drhp_value": "['GRETEX CORPORATE SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=670000000.0 raw='₹67.0 Cr'",
+      "drhp_value": "amount=10000000.0 raw='₹1.0 Cr'",
+      "note": "source=rhp page=106"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "The following information is qualified in its entirety by, and should be read together with, the detailed financial and other",
+      "drhp_value": "45 | P a g e Our business involves usage of manpower and we are dependent on the availability of our permanent employees and the supply of a sufficient pool of labourers. Unavailability or shortage of such a pool of workmen or any strikes, work stoppages, increased wage demands by workmen or changes in regulations governing contractual labour may have an adverse impact on our cash flows and results of operations. We may not be able to secure the required number of labourers required for the timely execution of our functions for a variety of reasons including, but not limited to, possibility of disputes with sub- contractors, strikes, less competitive rates. We are subject to laws and regulations relating to employee welfare and benefits such as minimum wage, working conditions, employee insurance, and other such employee benefits and any changes to existing labour legislations, including upward revision of wages required by such state governments to be paid to such contract labourers, limitations on the number of hours of work or provision of improved facilities. Further, there can be no assurance that disruptions in our business will not be experienced if there are strikes, work s",
+      "note": "source=rhp page=45"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T10:01:55.061705+00:00",
+  "content_hash": "0afb4c40e4dbb26493be60a3c6166e0a0f363ce1de585e11894c07a88e16596c",
+  "valid": true,
+  "validation_errors": []
+}

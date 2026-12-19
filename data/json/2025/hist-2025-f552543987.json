@@ -1,0 +1,519 @@
+{
+  "ipo_id": "hist-2025-f552543987",
+  "company_name": "GLEN INDUSTRIES LIMITED",
+  "slug": "glen-industries-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7159",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-07-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-07-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-07-11",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-07-11",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-07-14",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-15",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 92.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 97.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 100000000.0,
+      "raw": "₹10.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 23,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 100000000.0,
+      "raw": "₹10.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 49,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": 5.01,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Date of"
+    ],
+    "source": "rhp",
+    "source_page": 74,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, especially information with respect to our plans and strategies, contain certain",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2020,
+    "source": "rhp",
+    "source_page": 157,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Rajveena, 2nd Floor, 50A, Block-C, New Alipore, Kolkata, West Bengal, India, 700053",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.glen-india.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "manufacturing",
+    "source": "rhp",
+    "source_page": 31,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 402090000.0,
+        "raw": "4,020.90"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 266531000.0,
+        "raw": "2,665.31"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 180742000.0,
+        "raw": "1,807.42"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 1706609000.0,
+        "raw": "17,066.09"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 1445002000.0,
+        "raw": "14,450.02"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 1188507000.0,
+        "raw": "11,885.07"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 182657000.0,
+        "raw": "1,826.57"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 85789000.0,
+        "raw": "857.89"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 14855000.0,
+        "raw": "148.55"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Total Borrowings",
+        "value": 1328274000.0,
+        "raw": "13,282.74"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 888275000.0,
+        "raw": "8,882.75"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 816532000.0,
+        "raw": "8,165.32"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "GYR CAPITAL ADVISORS PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "GYR Capital Advisors Private Limited",
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 97.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 157.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 55.37,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 152.37,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_070720251655.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Adveertisment_070720251655.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0UMC01019",
+  "exchange_symbol": "4014",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7159",
+      "source_identifier": "4014",
+      "raw_payload_path": "data/raw/bse/2025/4014.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "glen-industries-limited",
+      "raw_payload_path": "data/raw/bse/2025/glen-industries-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "GYR CAPITAL ADVISORS PRIVATE LIMITED",
+      "normalized_name": "GYR Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012810",
+      "website": "https://www.gyrcapitaladvisors.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7159",
+      "source_identifier": "4014",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "roe": "45.43",
+    "roce": "16.94",
+    "merchant_banker_sebi_reg": "INM000012810",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.gyrcapitaladvisors.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "net_worth_in_cr": "40.21",
+    "revenue_in_cr": "170.66",
+    "pat_in_cr": "18.27",
+    "pat_margin": "10.7",
+    "sale_type": "fresh_only",
+    "pe_ratio": "31.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "92.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "97.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['GYR CAPITAL ADVISORS PRIVATE LIMITED']",
+      "drhp_value": "['GYR Capital Advisors Private Limited', 'KFIN TECHNOLOGIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Rajveena, 2nd Floor, 50A, Block-C, New Alipore, Kolkata, West Bengal, India, 700053",
+      "drhp_value": "Rajveena, 2nd Floor, 50A, Block-C, New Alipore, West Bengal-700053, India.",
+      "note": "source=rhp page=57"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.glen-india.com",
+      "drhp_value": "https://www.glen-india.com",
+      "note": "source=rhp page=57"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "92.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "97.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['GYR CAPITAL ADVISORS PRIVATE LIMITED']",
+      "drhp_value": "['GYR Capital Advisors Private Limited', 'KFIN TECHNOLOGIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Rajveena, 2nd Floor, 50A, Block-C, New Alipore, Kolkata, West Bengal, India, 700053",
+      "drhp_value": "Rajveena, 2nd Floor, 50A, Block-C, New Alipore, West Bengal-700053, India.",
+      "note": "source=rhp page=57"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.glen-india.com",
+      "drhp_value": "https://www.glen-india.com",
+      "note": "source=rhp page=57"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "c6e2ec3220ef4bc4ea173227e9e41c6e8f954c31f1b81e2f0f5407c70a3866ff",
+  "valid": true,
+  "validation_errors": []
+}

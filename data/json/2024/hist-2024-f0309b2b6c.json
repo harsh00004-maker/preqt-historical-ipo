@@ -1,0 +1,472 @@
+{
+  "ipo_id": "hist-2024-f0309b2b6c",
+  "company_name": "SHIV TEXCHEM LIMITED",
+  "slug": "shiv-texchem-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6800",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-10-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-10-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-10-11",
+    "source": "rhp",
+    "source_page": 244,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-10-14",
+    "source": "rhp",
+    "source_page": 244,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-10-14",
+    "source": "rhp",
+    "source_page": 244,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-10-15",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 158.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 166.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 800,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 724800000.0,
+      "raw": "₹72.48 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "VIKAS PAVANKUMAR",
+      "HEMANSHU S"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "arrangements with such customers poses a challenge on our ability to continue to supply our products to",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2005,
+    "source": "rhp",
+    "source_page": 126,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Kamla Space, Unit no. 216,",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.shivtexchem.com",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related statistical information of similar",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2024",
+        "metric": "Net Worth",
+        "value": 2029358000.0,
+        "raw": "20,293.58"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 1928769000.0,
+        "raw": "19,287.69"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 1227639000.0,
+        "raw": "12,276.39"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 1067368000.0,
+        "raw": "10,673.68"
+      },
+      {
+        "period": "June 30, 2024",
+        "metric": "PAT",
+        "value": 100589000.0,
+        "raw": "1,005.89"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 301130000.0,
+        "raw": "3,011.30"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 160272000.0,
+        "raw": "1,602.72"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 138648000.0,
+        "raw": "1,386.48"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "VIVRO FINANCIAL SERVICES PRIVATE LIMITED",
+      "Vivro Financial"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 166.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 239.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 84.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 250.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_041020241918.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisement_041020241924.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/350905/SME_IPO%20Open/Annexure%20I%20Shiv%20Texchem%20Limited_Red%20Herring%20Prospectus_20241003110019.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0YRO01015",
+  "exchange_symbol": "544272",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6800",
+      "source_identifier": "3654",
+      "raw_payload_path": "data/raw/bse/2024/3654.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "shiv-texchem-limited",
+      "raw_payload_path": "data/raw/bse/2024/shiv-texchem-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/shiv-texchem-ipo/1884/",
+      "source_identifier": "ch-INE0YRO01015",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0YRO01015.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "VIVRO FINANCIAL SERVICES PRIVATE LIMITED",
+      "normalized_name": "VIVRO FINANCIAL SERVICES PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010122",
+      "website": "https://www.vivro.net",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6800",
+      "source_identifier": "3654",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Vivro Financial",
+      "normalized_name": "Vivro Financial",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010122",
+      "website": "https://www.vivro.net",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/shiv-texchem-ipo/1884/",
+      "source_identifier": "ch-INE0YRO01015",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "roe": "5.08",
+    "roce": "7.16",
+    "merchant_banker_sebi_reg": "INM000010122",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.vivro.net",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "192.88",
+    "pat_in_cr": "30.11"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "arrangements with such customers poses a challenge on our ability to continue to supply our products to",
+      "drhp_value": "plan and/ or management estimates from time to time and consequently our funding requirements may",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['VIVRO FINANCIAL SERVICES PRIVATE LIMITED']",
+      "drhp_value": "['Vivro Financial Services Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "158.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=72"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "166.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=72"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T10:01:55.061705+00:00",
+  "content_hash": "5a7e07f960ea23c04865e2b6f807e255ade196fb6b8783e29c939e866a84715c",
+  "valid": true,
+  "validation_errors": []
+}

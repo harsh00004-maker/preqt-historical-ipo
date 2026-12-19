@@ -1,0 +1,479 @@
+{
+  "ipo_id": "hist-2025-071d03018e",
+  "company_name": "ADCOUNTY MEDIA INDIA LIMITED",
+  "slug": "adcounty-media-india-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7144",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-06-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-07-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-07-02",
+    "source": "rhp",
+    "source_page": 319,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-07-03",
+    "source": "rhp",
+    "source_page": 319,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-07-04",
+    "source": "rhp",
+    "source_page": 319,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 80.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 85.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1900000.0,
+      "raw": "₹0.19 Cr"
+    },
+    "source": "rhp",
+    "source_page": 113,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 324,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "under"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "either through referrals from advertising agencies or through the efforts of our sales team. Our company may face",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 228,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "First Floor, D-41, Patrakar Colony, Near Jawahar Nagar Moti Dungri Vistar Yojna, Raja Park, Jaipur, Rajasthan, India - 302004",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.adcountymedia.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "digital marketing and advertising",
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2024-25",
+        "metric": "Revenue",
+        "value": 68895100000.0,
+        "raw": "6,889.51"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "Revenue",
+        "value": 42659500000.0,
+        "raw": "4,265.95"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Revenue",
+        "value": 53565200000.0,
+        "raw": "5,356.52"
+      },
+      {
+        "period": "FY 2024-25",
+        "metric": "EBITDA",
+        "value": 18251600000.0,
+        "raw": "1,825.16"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "EBITDA",
+        "value": 10801500000.0,
+        "raw": "1080.15"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "EBITDA",
+        "value": 10404300000.0,
+        "raw": "1040.43"
+      },
+      {
+        "period": "FY 2024-25",
+        "metric": "PAT",
+        "value": 13750100000.0,
+        "raw": "1,375.01"
+      },
+      {
+        "period": "FY 2023-24",
+        "metric": "PAT",
+        "value": 8282300000.0,
+        "raw": "828.23"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "PAT",
+        "value": 7635000000.0,
+        "raw": "763.50"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Narnolia Financial Services Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SKYLINE FINANCIAL SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 85.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 130.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 51.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 136.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_260620251032.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_260620251032.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0W1601012",
+  "exchange_symbol": "3998",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7144",
+      "source_identifier": "3998",
+      "raw_payload_path": "data/raw/bse/2025/3998.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "adcounty-media-india-limited",
+      "raw_payload_path": "data/raw/bse/2025/adcounty-media-india-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Narnolia Financial Services Limited",
+      "normalized_name": "Narnolia Financial Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010791",
+      "website": "https://www.narnolia.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7144",
+      "source_identifier": "3998",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "3.0",
+    "roce": "47.27",
+    "merchant_banker_sebi_reg": "INM000010791",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.skylinerta.com",
+    "merchant_banker_headquarters": "Kolkata",
+    "revenue_in_cr": "6889.51",
+    "ebitda_in_cr": "1825.16",
+    "pat_in_cr": "1375.01",
+    "pat_margin": "19.96",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Narnolia Financial Services Limited']",
+      "drhp_value": "['NARNOLIA FINANCIAL SERVICES LIMITED', 'Please read Section 26 and 32 of Companies Act, 2013 ADCOUNTY MEDIA INDIA LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "First Floor, D-41, Patrakar Colony, Near Jawahar Nagar Moti Dungri Vistar Yojna, Raja Park, Jaipur, Rajasthan, India - 302004",
+      "drhp_value": "First Floor, D-41, Patrakar Colony, Near Jawahar Nagar Moti Dungri Vistar",
+      "note": "source=rhp page=63"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.adcountymedia.com",
+      "drhp_value": "https://www.adcountymedia.com",
+      "note": "source=rhp page=63"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Narnolia Financial Services Limited']",
+      "drhp_value": "['NARNOLIA FINANCIAL SERVICES LIMITED', 'Please read Section 26 and 32 of Companies Act, 2013 ADCOUNTY MEDIA INDIA LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "First Floor, D-41, Patrakar Colony, Near Jawahar Nagar Moti Dungri Vistar Yojna, Raja Park, Jaipur, Rajasthan, India - 302004",
+      "drhp_value": "First Floor, D-41, Patrakar Colony, Near Jawahar Nagar Moti Dungri Vistar",
+      "note": "source=rhp page=63"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.adcountymedia.com",
+      "drhp_value": "https://www.adcountymedia.com",
+      "note": "source=rhp page=63"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "digital marketing and advertising",
+      "drhp_value": "digital marketing",
+      "note": "source=rhp page=90"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "173c6fe3c738ca14975782a8797919dd5c318d91075090cb15098853dd84e0b7",
+  "valid": true,
+  "validation_errors": []
+}

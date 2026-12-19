@@ -1,0 +1,469 @@
+{
+  "ipo_id": "hist-2025-3f3c16b304",
+  "company_name": "VALENCIA INDIA LIMITED",
+  "slug": "valencia-india-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7138",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2025-06-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-06-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-07-01",
+    "source": "rhp",
+    "source_page": 208,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-07-02",
+    "source": "rhp",
+    "source_page": 208,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-07-02",
+    "source": "rhp",
+    "source_page": 209,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-07-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 95.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 110.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 27.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 40,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "pledged"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "eee Re pee emt |Current Ratio _| lt tells management how business can madmize the current assets on its balance sheet to satisfy its current debt and other payables.)",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2017,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "registered_office": {
+    "value": "Unit No. 927, Gala Empire, Opp. Doordarshan Tower, Drive In road, Thaltej Road, Anmedabad, Gujarat, India, 380054",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "www.valenciaindia.in",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "Luxurious Resort",
+    "source": "rhp",
+    "source_page": 166,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2024",
+        "metric": "Revenue",
+        "value": 55582000.0,
+        "raw": "555.82"
+      },
+      {
+        "period": "2023-24",
+        "metric": "Revenue",
+        "value": 71149000.0,
+        "raw": "711.49"
+      },
+      {
+        "period": "2022-23",
+        "metric": "Revenue",
+        "value": 52270000.0,
+        "raw": "522.70"
+      },
+      {
+        "period": "December 31, 2024",
+        "metric": "PAT",
+        "value": 15402000.0,
+        "raw": "154.02"
+      },
+      {
+        "period": "2023-24",
+        "metric": "PAT",
+        "value": 19406000.0,
+        "raw": "194.06"
+      },
+      {
+        "period": "2022-23",
+        "metric": "PAT",
+        "value": 5585000.0,
+        "raw": "55.85"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "INTERACTIVE FINANCIAL SERVICES LTD"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Interactive Financial Services Limited",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 110.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 88.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -26.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 83.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Valencia - RHP & GID_250620251223.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_250620251223.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE130701019",
+  "exchange_symbol": "3992",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7138",
+      "source_identifier": "3992",
+      "raw_payload_path": "data/raw/bse/2025/3992.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "valencia-india-limited",
+      "raw_payload_path": "data/raw/bse/2025/valencia-india-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "INTERACTIVE FINANCIAL SERVICES LTD",
+      "normalized_name": "INTERACTIVE FINANCIAL SERVICES Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012856",
+      "website": "https://www.ifinservices.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7138",
+      "source_identifier": "3992",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012856",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.ifinservices.in",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "revenue_in_cr": "5.56",
+    "pat_in_cr": "1.54",
+    "pat_margin": "27.71",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "31.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "eee Re pee emt |Current Ratio _| lt tells management how business can madmize the current assets on its balance sheet to satisfy its current debt and other payables.)",
+      "drhp_value": "strategies, please see the section titled “Risk Factors” beginning on page. 23 of this Red Herring Prospectus.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['INTERACTIVE FINANCIAL SERVICES LTD']",
+      "drhp_value": "['INTERACTIVE FINANCIAL SERVICES LIMITED', 'KFIN TECHNOLOGIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Unit No. 927, Gala Empire, Opp. Doordarshan Tower, Drive In road, Thaltej Road, Anmedabad, Gujarat, India, 380054",
+      "drhp_value": ", please refer the chapter “History and",
+      "note": "source=rhp page=44"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.valenciaindia.in",
+      "drhp_value": "https://www.valenciaindia.in",
+      "note": "source=rhp page=44"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "eee Re pee emt |Current Ratio _| lt tells management how business can madmize the current assets on its balance sheet to satisfy its current debt and other payables.)",
+      "drhp_value": "strategies, please see the section titled “Risk Factors” beginning on page. 23 of this Red Herring Prospectus.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['INTERACTIVE FINANCIAL SERVICES LTD']",
+      "drhp_value": "['INTERACTIVE FINANCIAL SERVICES LIMITED', 'KFIN TECHNOLOGIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Unit No. 927, Gala Empire, Opp. Doordarshan Tower, Drive In road, Thaltej Road, Anmedabad, Gujarat, India, 380054",
+      "drhp_value": ", please refer the chapter “History and",
+      "note": "source=rhp page=44"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.valenciaindia.in",
+      "drhp_value": "https://www.valenciaindia.in",
+      "note": "source=rhp page=44"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "Luxurious Resort",
+      "drhp_value": "providing premium hospitality services",
+      "note": "source=rhp page=138"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "2110fbdf602275410d6672b9c91820223da3bf92255be4fd72168ae204c03875",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,648 @@
+{
+  "ipo_id": "hist-2025-f929b2e18f",
+  "company_name": "LG Electronics India Limited",
+  "slug": "lg-electronics-india-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/lg-electronics-india-limited-rhp_97030.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-10-07",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-10-09",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-10-10",
+    "source": "rhp",
+    "source_page": 440,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-10-13",
+    "source": "rhp",
+    "source_page": 440,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 1080.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 1140.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 13,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 3153000000.0,
+      "raw": "₹315.3 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "LG Electronics Inc"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, including information with respect to our business plans and",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1997,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "The address of our Registered Office is as follows:",
+    "source": "rhp",
+    "source_page": 113,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.lg.com",
+    "source": "rhp",
+    "source_page": 113,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing",
+    "source": "rhp",
+    "source_page": 267,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "Axis Capital Limited",
+      "Morgan Stanley India Company Private Limited",
+      "J.P. Morgan India Private Limited",
+      "BofA Securities India Limited",
+      "KFin Technologies Limited",
+      "Axis Capital Limited^1st Floor",
+      "Axis House Pandurang Budhkar Marg",
+      "Worli Mumbai 400 025",
+      "Maharashtra",
+      "India",
+      "lgindia.ipo@axiscap.in",
+      "Jigar Jain#Citigroup Global Markets India Private Limited^1202",
+      "12th Floor First International Financial Center Plot Nos. C-54 & C-55",
+      "G – Block Bandra Kurla Complex Bandra (East)",
+      "Mumbai 400 098 Maharashtra",
+      "lgeindiaipo@citi.com",
+      "Sreejesh Pillai / Abhishek Mawandiya#Morgan Stanley India Company Private Limited^Altimus",
+      "Level 39 & 40 Pandurang Budhkar Marg",
+      "Worli Mumbai 400 018 Maharashtra",
+      "lgindiaipo@morganstanley.com",
+      "Dhruv Lowe#J.P. Morgan India Private Limited^J.P. Morgan Tower Off CST Road",
+      "Kalina Santacruz East Mumbai 400 098 Maharashtra",
+      "LGEIL_IPO@jpmorgan.com",
+      "Meet Panchal / Rishank Chheda#BofA Securities India Limited^Ground Floor",
+      "“A” Wing One BKC",
+      "“G” Block Bandra Kurla Complex Bandra (East)",
+      "Mumbai 400 051 Maharashtra",
+      "dg.gcib_in_lgeil_ipo@bofa.com",
+      "Devyani Yadav / Raj Bedmutha"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 117,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 1140.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 1715.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 549.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 1689.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/LG Electronics India Limited - RHP & GID_031020251800.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1759464583235.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/LG_Electronics_India_Limited_Price_Band_Advertisement_20251003125207.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE324D01010",
+  "exchange_symbol": "544576",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/lg-electronics-india-limited-rhp_97030.html",
+      "source_identifier": "lg-electronics-india-limited-rhp-97030-html",
+      "raw_payload_path": "data/raw/sebi/2025/lg-electronics-india-limited-rhp-97030-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544576",
+      "raw_payload_path": "data/raw/bse/2025/544576.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "lg-electronics-india-limited",
+      "raw_payload_path": "data/raw/bse/2025/lg-electronics-india-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7370",
+      "source_identifier": "4224",
+      "raw_payload_path": "data/raw/bse/2025/4224.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7370",
+      "source_identifier": "4224",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7370",
+      "source_identifier": "4224",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7370",
+      "source_identifier": "4224",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7370",
+      "source_identifier": "4224",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BofA Securities India Limited",
+      "normalized_name": "BofA Securities India Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011625",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7370",
+      "source_identifier": "4224",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/lg-electronics-india-limited-rhp_97030.html",
+      "source_identifier": "lg-electronics-india-limited-rhp-97030-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley India Company Private Limited",
+      "normalized_name": "Morgan Stanley India Company Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011203",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/lg-electronics-india-limited-rhp_97030.html",
+      "source_identifier": "lg-electronics-india-limited-rhp-97030-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/lg-electronics-india-limited-rhp_97030.html",
+      "source_identifier": "lg-electronics-india-limited-rhp-97030-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BofA Securities India Limited",
+      "normalized_name": "BofA Securities India Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011625",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/lg-electronics-india-limited-rhp_97030.html",
+      "source_identifier": "lg-electronics-india-limited-rhp-97030-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/lg-electronics-india-limited-rhp_97030.html",
+      "source_identifier": "lg-electronics-india-limited-rhp-97030-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-30",
+    "pe_ratio": "65.59",
+    "roe": "7.96",
+    "roce": "45.31",
+    "merchant_banker_sebi_reg": "INM000012029",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axiscapital.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['LG Electronics Inc']",
+      "drhp_value": "['pledged or otherwise']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'Morgan Stanley India Company Private Limited', 'J.P. Morgan India Private Limited', 'BofA Securities India Limited', 'KFin Technologies Limited', 'Axis Capital Limited^1st Floor', 'Axis House Pandurang Budhkar Marg', 'Worli Mumbai 400 025', 'Maharashtra', 'India', 'lgindia.ipo@axiscap.in', 'Jigar Jain#Citigroup Global Markets India Private Limited^1202', '12th Floor First International Financial Center Plot Nos. C-54 & C-55', 'G – Block Bandra Kurla Complex Bandra (East)', 'Mumbai 400 098 Maharashtra', 'lgeindiaipo@citi.com', 'Sreejesh Pillai / Abhishek Mawandiya#Morgan Stanley India Company Private Limited^Altimus', 'Level 39 & 40 Pandurang Budhkar Marg', 'Worli Mumbai 400 018 Maharashtra', 'lgindiaipo@morganstanley.com', 'Dhruv Lowe#J.P. Morgan India Private Limited^J.P. Morgan Tower Off CST Road', 'Kalina Santacruz East Mumbai 400 098 Maharashtra', 'LGEIL_IPO@jpmorgan.com', 'Meet Panchal / Rishank Chheda#BofA Securities India Limited^Ground Floor', '“A” Wing One BKC', '“G” Block Bandra Kurla Complex Bandra (East)', 'Mumbai 400 051 Maharashtra', 'dg.gcib_in_lgeil_ipo@bofa.com', 'Devyani Yadav / Raj Bedmutha']",
+      "drhp_value": "['Axis Capital Limited', 'Morgan Stanley India Company Private Limited', 'J.P. Morgan India Private Limited', 'BofA Securities India Limited', 'KFin Technologies Limited', 'LG ELECTRONICS INDIA LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1140.0",
+      "drhp_value": "570.0",
+      "note": "source=rhp page=432"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=3153000000.0 raw='₹315.3 Cr'",
+      "drhp_value": "amount=50000000.0 raw='₹5.0 Cr'",
+      "note": "source=rhp page=124"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, including information with respect to our business plans and",
+      "drhp_value": "73 our agreements with such suppliers. See also “– We or LG Electronics may be unable to adequately protect our intellectual property rights, trade secrets and unpatented proprietary know-how, which may substantially harm our business” on page 82. Any of these occurrences could materially and adversely affect our business, financial condition and results of operations. We may also experience operational difficulties with other companies of the LG Group or third-party manufacturing partners, including reductions in the availability of production capacity, failure to comply with product specifications, insufficient quality control, failure to meet production deadlines, increases in manufacturing costs and longer lead time. Our manufacturing partners may experience disruptions in their manufacturing operations due to equipment breakdowns, labor strikes or shortages, natural disasters, component or material shortages, cost increases, violation of environmental, health or safety laws and regulations, or other problems. We may also have disputes with our manufacturing partners, which may result in litigation expenses, divert our management’s attention and cause supply shortages to us. In",
+      "note": "source=rhp page=78"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['LG Electronics Inc']",
+      "drhp_value": "['pledged or otherwise']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'Morgan Stanley India Company Private Limited', 'J.P. Morgan India Private Limited', 'BofA Securities India Limited', 'KFin Technologies Limited', 'Axis Capital Limited^1st Floor', 'Axis House Pandurang Budhkar Marg', 'Worli Mumbai 400 025', 'Maharashtra', 'India', 'lgindia.ipo@axiscap.in', 'Jigar Jain#Citigroup Global Markets India Private Limited^1202', '12th Floor First International Financial Center Plot Nos. C-54 & C-55', 'G – Block Bandra Kurla Complex Bandra (East)', 'Mumbai 400 098 Maharashtra', 'lgeindiaipo@citi.com', 'Sreejesh Pillai / Abhishek Mawandiya#Morgan Stanley India Company Private Limited^Altimus', 'Level 39 & 40 Pandurang Budhkar Marg', 'Worli Mumbai 400 018 Maharashtra', 'lgindiaipo@morganstanley.com', 'Dhruv Lowe#J.P. Morgan India Private Limited^J.P. Morgan Tower Off CST Road', 'Kalina Santacruz East Mumbai 400 098 Maharashtra', 'LGEIL_IPO@jpmorgan.com', 'Meet Panchal / Rishank Chheda#BofA Securities India Limited^Ground Floor', '“A” Wing One BKC', '“G” Block Bandra Kurla Complex Bandra (East)', 'Mumbai 400 051 Maharashtra', 'dg.gcib_in_lgeil_ipo@bofa.com', 'Devyani Yadav / Raj Bedmutha']",
+      "drhp_value": "['Axis Capital Limited', 'Morgan Stanley India Company Private Limited', 'J.P. Morgan India Private Limited', 'BofA Securities India Limited', 'KFin Technologies Limited', 'LG ELECTRONICS INDIA LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1140.0",
+      "drhp_value": "570.0",
+      "note": "source=rhp page=432"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=3153000000.0 raw='₹315.3 Cr'",
+      "drhp_value": "amount=50000000.0 raw='₹5.0 Cr'",
+      "note": "source=rhp page=124"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, including information with respect to our business plans and",
+      "drhp_value": "73 our agreements with such suppliers. See also “– We or LG Electronics may be unable to adequately protect our intellectual property rights, trade secrets and unpatented proprietary know-how, which may substantially harm our business” on page 82. Any of these occurrences could materially and adversely affect our business, financial condition and results of operations. We may also experience operational difficulties with other companies of the LG Group or third-party manufacturing partners, including reductions in the availability of production capacity, failure to comply with product specifications, insufficient quality control, failure to meet production deadlines, increases in manufacturing costs and longer lead time. Our manufacturing partners may experience disruptions in their manufacturing operations due to equipment breakdowns, labor strikes or shortages, natural disasters, component or material shortages, cost increases, violation of environmental, health or safety laws and regulations, or other problems. We may also have disputes with our manufacturing partners, which may result in litigation expenses, divert our management’s attention and cause supply shortages to us. In",
+      "note": "source=rhp page=78"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['LG Electronics Inc']",
+      "drhp_value": "['pledged or otherwise']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'Morgan Stanley India Company Private Limited', 'J.P. Morgan India Private Limited', 'BofA Securities India Limited', 'KFin Technologies Limited', 'Axis Capital Limited^1st Floor', 'Axis House Pandurang Budhkar Marg', 'Worli Mumbai 400 025', 'Maharashtra', 'India', 'lgindia.ipo@axiscap.in', 'Jigar Jain#Citigroup Global Markets India Private Limited^1202', '12th Floor First International Financial Center Plot Nos. C-54 & C-55', 'G – Block Bandra Kurla Complex Bandra (East)', 'Mumbai 400 098 Maharashtra', 'lgeindiaipo@citi.com', 'Sreejesh Pillai / Abhishek Mawandiya#Morgan Stanley India Company Private Limited^Altimus', 'Level 39 & 40 Pandurang Budhkar Marg', 'Worli Mumbai 400 018 Maharashtra', 'lgindiaipo@morganstanley.com', 'Dhruv Lowe#J.P. Morgan India Private Limited^J.P. Morgan Tower Off CST Road', 'Kalina Santacruz East Mumbai 400 098 Maharashtra', 'LGEIL_IPO@jpmorgan.com', 'Meet Panchal / Rishank Chheda#BofA Securities India Limited^Ground Floor', '“A” Wing One BKC', '“G” Block Bandra Kurla Complex Bandra (East)', 'Mumbai 400 051 Maharashtra', 'dg.gcib_in_lgeil_ipo@bofa.com', 'Devyani Yadav / Raj Bedmutha']",
+      "drhp_value": "['Axis Capital Limited', 'Morgan Stanley India Company Private Limited', 'J.P. Morgan India Private Limited', 'BofA Securities India Limited', 'KFin Technologies Limited', 'LG ELECTRONICS INDIA LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1140.0",
+      "drhp_value": "570.0",
+      "note": "source=rhp page=432"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=3153000000.0 raw='₹315.3 Cr'",
+      "drhp_value": "amount=50000000.0 raw='₹5.0 Cr'",
+      "note": "source=rhp page=124"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, including information with respect to our business plans and",
+      "drhp_value": "73 our agreements with such suppliers. See also “– We or LG Electronics may be unable to adequately protect our intellectual property rights, trade secrets and unpatented proprietary know-how, which may substantially harm our business” on page 82. Any of these occurrences could materially and adversely affect our business, financial condition and results of operations. We may also experience operational difficulties with other companies of the LG Group or third-party manufacturing partners, including reductions in the availability of production capacity, failure to comply with product specifications, insufficient quality control, failure to meet production deadlines, increases in manufacturing costs and longer lead time. Our manufacturing partners may experience disruptions in their manufacturing operations due to equipment breakdowns, labor strikes or shortages, natural disasters, component or material shortages, cost increases, violation of environmental, health or safety laws and regulations, or other problems. We may also have disputes with our manufacturing partners, which may result in litigation expenses, divert our management’s attention and cause supply shortages to us. In",
+      "note": "source=rhp page=78"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['LG Electronics Inc']",
+      "drhp_value": "['pledged or otherwise']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Axis Capital Limited', 'Morgan Stanley India Company Private Limited', 'J.P. Morgan India Private Limited', 'BofA Securities India Limited', 'KFin Technologies Limited', 'Axis Capital Limited^1st Floor', 'Axis House Pandurang Budhkar Marg', 'Worli Mumbai 400 025', 'Maharashtra', 'India', 'lgindia.ipo@axiscap.in', 'Jigar Jain#Citigroup Global Markets India Private Limited^1202', '12th Floor First International Financial Center Plot Nos. C-54 & C-55', 'G – Block Bandra Kurla Complex Bandra (East)', 'Mumbai 400 098 Maharashtra', 'lgeindiaipo@citi.com', 'Sreejesh Pillai / Abhishek Mawandiya#Morgan Stanley India Company Private Limited^Altimus', 'Level 39 & 40 Pandurang Budhkar Marg', 'Worli Mumbai 400 018 Maharashtra', 'lgindiaipo@morganstanley.com', 'Dhruv Lowe#J.P. Morgan India Private Limited^J.P. Morgan Tower Off CST Road', 'Kalina Santacruz East Mumbai 400 098 Maharashtra', 'LGEIL_IPO@jpmorgan.com', 'Meet Panchal / Rishank Chheda#BofA Securities India Limited^Ground Floor', '“A” Wing One BKC', '“G” Block Bandra Kurla Complex Bandra (East)', 'Mumbai 400 051 Maharashtra', 'dg.gcib_in_lgeil_ipo@bofa.com', 'Devyani Yadav / Raj Bedmutha']",
+      "drhp_value": "['Axis Capital Limited', 'Morgan Stanley India Company Private Limited', 'J.P. Morgan India Private Limited', 'BofA Securities India Limited', 'KFin Technologies Limited', 'LG ELECTRONICS INDIA LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "1140.0",
+      "drhp_value": "570.0",
+      "note": "source=rhp page=432"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=3153000000.0 raw='₹315.3 Cr'",
+      "drhp_value": "amount=50000000.0 raw='₹5.0 Cr'",
+      "note": "source=rhp page=124"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, including information with respect to our business plans and",
+      "drhp_value": "73 our agreements with such suppliers. See also “– We or LG Electronics may be unable to adequately protect our intellectual property rights, trade secrets and unpatented proprietary know-how, which may substantially harm our business” on page 82. Any of these occurrences could materially and adversely affect our business, financial condition and results of operations. We may also experience operational difficulties with other companies of the LG Group or third-party manufacturing partners, including reductions in the availability of production capacity, failure to comply with product specifications, insufficient quality control, failure to meet production deadlines, increases in manufacturing costs and longer lead time. Our manufacturing partners may experience disruptions in their manufacturing operations due to equipment breakdowns, labor strikes or shortages, natural disasters, component or material shortages, cost increases, violation of environmental, health or safety laws and regulations, or other problems. We may also have disputes with our manufacturing partners, which may result in litigation expenses, divert our management’s attention and cause supply shortages to us. In",
+      "note": "source=rhp page=78"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "manufacturing",
+      "drhp_value": "LG commercial air conditioner service",
+      "note": "source=rhp page=45"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "8b85d92982b5baed618bf1d09e025598b70902e7a5ac74f3a8c2da99274aa88f",
+  "valid": true,
+  "validation_errors": []
+}

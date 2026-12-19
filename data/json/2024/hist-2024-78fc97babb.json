@@ -1,0 +1,454 @@
+{
+  "ipo_id": "hist-2024-78fc97babb",
+  "company_name": "GEM ENVIRO MANAGEMENT LIMITED",
+  "slug": "gem-enviro-management-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6611",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-06-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-06-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-06-24",
+    "source": "rhp",
+    "source_page": 289,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-06-25",
+    "source": "rhp",
+    "source_page": 289,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-06-25",
+    "source": "rhp",
+    "source_page": 289,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-06-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 71.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 75.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 322299999.99999994,
+      "raw": "₹32.23 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in the transactions entered into our"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations, escalate costs, and negatively impact our stock valuation.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2017,
+    "source": "rhp",
+    "source_page": 189,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Unit No.203, Plaza- P 3, Central Square, Bara Hindu Rao, Delhi 110006, India",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.gemrecycling.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing comprehensive solutions",
+    "source": "rhp",
+    "source_page": 131,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2023",
+        "metric": "Revenue",
+        "value": 26209400000.0,
+        "raw": "2,620.94"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 42530200000.0,
+        "raw": "4,253.02"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 32800000000.0,
+        "raw": "3,280.00"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 25514200000.0,
+        "raw": "2,551.42"
+      },
+      {
+        "period": "December 31, 2023",
+        "metric": "EBITDA",
+        "value": 11202900000.0,
+        "raw": "1,120.29"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 13275100000.0,
+        "raw": "1,327.51"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 9920100000.0,
+        "raw": "992.01"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "EBITDA",
+        "value": 7998600000.0,
+        "raw": "799.86"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED",
+      "FINTELLECTUAL CORPORATE ADVISORS"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SKYLINE FINANCIAL SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 75.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 142.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 74.62,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 149.62,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/PROSPECTUS & GID_140620241314.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band  Advertisment_140620241314.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0RUJ01013",
+  "exchange_symbol": "544199",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6611",
+      "source_identifier": "3475",
+      "raw_payload_path": "data/raw/bse/2024/3475.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "gem-enviro-management-limited",
+      "raw_payload_path": "data/raw/bse/2024/gem-enviro-management-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED",
+      "normalized_name": "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6611",
+      "source_identifier": "3475",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "FINTELLECTUAL CORPORATE ADVISORS",
+      "normalized_name": "FINTELLECTUAL CORPORATE ADVISORS",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6611",
+      "source_identifier": "3475",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "1.0",
+    "roce": "36.55",
+    "merchant_banker_sebi_reg": "INM000012537",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.shareindia.com",
+    "merchant_banker_headquarters": "Noida",
+    "revenue_in_cr": "4253.02",
+    "ebitda_in_cr": "1327.51"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED', 'FINTELLECTUAL CORPORATE ADVISORS']",
+      "drhp_value": "['SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED', 'FINTELLECTUAL CORPORATE ADVISORS PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "75.0",
+      "drhp_value": "479.0",
+      "note": "source=rhp page=78"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "operations, escalate costs, and negatively impact our stock valuation.",
+      "drhp_value": "Page | 33 3. We are dependent on and derive a substantial portion of our revenue from a limited number of customers. Cancellation by customers or a delay or reduction in their orders could have a material adverse effect on our business, results of operations and financial condition. We have, in the past derived a significant portion of our revenue from limited number of customer and we may continue to derive a significant portion of our revenue from such customer. The details of Top 1, 2, 5 and Top 10 clients are as below: Revenues For the period ended For financial year ended 31-Dec-23 31-Mar-23 31-Mar-22 31-Mar-21 (Amount in ₹ in Lakhs) % of Revenue from Operations (Amount in ₹ in Lakhs) % of Revenue from Operations (Amount in ₹ in Lakhs) % of Revenue from Operations (Amount in ₹ in Lakhs) % of Revenue from Operations Top-1 Customer 599.01 22.85% 1,138.04 26.76% 497.73 15.17% 650.75 25.51% Top-2 Customer 749.77 28.61% 1399.40 32.90% 967.79 29.51% 911.12 35.71% Top-5 Customer 1,076.81 41.08% 1,949.03 46.00% 1,677.04 51.00% 1,294.84 51.00% Top-10 Customer 1,503.15 57.35% 2,444.63 57.00% 2,171.52 66.00% 1,569.17 62.00% As a significant portion of our revenue is concentrated to a sel",
+      "note": "source=rhp page=36"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "eae337c18cc32b7bf9bfbc92277c1a9b11f0d969323522c9b1c39f51b78d5eab",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,443 @@
+{
+  "ipo_id": "hist-2025-5a67076b71",
+  "company_name": "VMS TMT Limited",
+  "slug": "vms-tmt-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/vms-tmt-limited-rhp_96582.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-17",
+    "source": "rhp",
+    "source_page": 387,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-19",
+    "source": "rhp",
+    "source_page": 387,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-09-22",
+    "source": "rhp",
+    "source_page": 387,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-09-23",
+    "source": "rhp",
+    "source_page": 388,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 94.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 99.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 848589000.0,
+      "raw": "₹84.8589 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 396,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 30.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "VARUN MANOJKUMAR JAIN",
+      "RISHABH SUNIL SINGHI",
+      "MANOJKUMAR"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "1. We are dependent on a retail licence agreement with Kamdhenu Limited for sale of TMT bars and the agreement",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "Survey No. 214, Near Water Tank",
+    "source": "rhp",
+    "source_page": 98,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.arihantcapital.com",
+    "source": "rhp",
+    "source_page": 99,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information contained in this section is derived from a report titled",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 10000000.0,
+        "raw": "1"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 0.0,
+        "raw": "0.00"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 20000000.0,
+        "raw": "2"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "Arihant Capital Markets Limited",
+      "ARIHANT CAPITAL MARKETS LTD^1011 SOLITAIRE CORPORATE PARK",
+      "BUILDING 10",
+      "GURU HARGOVINDJI ROAD",
+      "CHAKALA",
+      "ANDHERI EAST",
+      "MUMBAI 400093",
+      "satish.p@arihantcapital.com",
+      "AMOL KSHIRSAGAR / SATISH KUMAR P"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Kfin Technologies Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 99.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 105.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 0.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 99.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1757590797505.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PriceBandAdv_20250915133813.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0SJA01013",
+  "exchange_symbol": "544521",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/vms-tmt-limited-rhp_96582.html",
+      "source_identifier": "vms-tmt-limited-rhp-96582-html",
+      "raw_payload_path": "data/raw/sebi/2025/vms-tmt-limited-rhp-96582-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544521",
+      "raw_payload_path": "data/raw/bse/2025/544521.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "vms-tmt-limited",
+      "raw_payload_path": "data/raw/bse/2025/vms-tmt-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7300",
+      "source_identifier": "4155",
+      "raw_payload_path": "data/raw/bse/2025/4155.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ARIHANT CAPITAL MARKETS LTD",
+      "normalized_name": "ARIHANT CAPITAL MARKETS Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7300",
+      "source_identifier": "4155",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Arihant Capital Markets Limited",
+      "normalized_name": "Arihant Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/vms-tmt-limited-rhp_96582.html",
+      "source_identifier": "vms-tmt-limited-rhp-96582-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-11",
+    "roe": "21.99",
+    "roce": "95.99",
+    "merchant_banker_sebi_reg": "INM000011070",
+    "revenue_in_cr": "1.0",
+    "pat_in_cr": "0.0",
+    "net_worth_in_cr": "2.0",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.arihantcapital.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "company_about",
+      "detail_page_value": "1. We are dependent on a retail licence agreement with Kamdhenu Limited for sale of TMT bars and the agreement",
+      "drhp_value": "growth and expansion. Additionally, we believe that the leverage capacity of our Company will improve our ability to",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Arihant Capital Markets Limited', 'ARIHANT CAPITAL MARKETS LTD^1011 SOLITAIRE CORPORATE PARK', 'BUILDING 10', 'GURU HARGOVINDJI ROAD', 'CHAKALA', 'ANDHERI EAST', 'MUMBAI 400093', 'satish.p@arihantcapital.com', 'AMOL KSHIRSAGAR / SATISH KUMAR P']",
+      "drhp_value": "['Arihant Capital Markets Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information contained in this section is derived from a report titled",
+      "drhp_value": "manufacturing of all types of TMT Bars",
+      "note": "source=rhp page=75"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "8b92aedff04f7744a3429db9ec810806e7b2fa806a89388f57ada5cb5b8dfc27",
+  "valid": true,
+  "validation_errors": []
+}

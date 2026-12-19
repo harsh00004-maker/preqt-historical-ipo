@@ -1,0 +1,513 @@
+{
+  "ipo_id": "hist-2025-8b97b42fb1",
+  "company_name": "Helloji Holidays Limited",
+  "slug": "helloji-holidays-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7478",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-12-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-12-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-12-05",
+    "source": "rhp",
+    "source_page": 297,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-12-08",
+    "source": "rhp",
+    "source_page": 297,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-12-08",
+    "source": "rhp",
+    "source_page": 297,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 110.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 118.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 100000000.0,
+      "raw": "₹10.00 Cr"
+    },
+    "source": "derived",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 100000000.0,
+      "raw": "₹10.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 22,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "or was"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and our Company may have to revise its estimates from time to time on account of various factors beyond its",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2012,
+    "source": "rhp",
+    "source_page": 221,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of company pursuant to Special Resolution passed by the shareholders on May 06, 2025 from Union",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.helloji.com",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "highly competitive travel and tourism industry",
+    "source": "rhp",
+    "source_page": 168,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2025",
+        "metric": "Net Worth",
+        "value": 71636000.0,
+        "raw": "716.36"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 62564000.0,
+        "raw": "625.64"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 20000000.0,
+        "raw": "200.00"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 1951000.0,
+        "raw": "19.51"
+      },
+      {
+        "period": "September 30, 2025",
+        "metric": "Revenue",
+        "value": 126871000.0,
+        "raw": "1,268.71"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 281236000.0,
+        "raw": "2,812.36"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 259677000.0,
+        "raw": "2,596.77"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 171792000.0,
+        "raw": "1,717.92"
+      },
+      {
+        "period": "September 30, 2025",
+        "metric": "PAT",
+        "value": 9072000.0,
+        "raw": "90.72"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 20964000.0,
+        "raw": "209.64"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 18049000.0,
+        "raw": "180.49"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 1955000.0,
+        "raw": "19.55"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "KHAMBATTA SECURITIES LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MAASHITLA SECURITIES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 118.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 118.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 5.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 123.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/E:\\inetpub\\LISTING\\RTA\\DocumentsSMEiPO\\252876\\Addendum_AddendumtoDRHPHellojiHolidays.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum to RHP_011220251436.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisement_011220251436.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/List of Syndicate Members_011220251750.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/E:\\inetpub\\LISTING\\RTA\\DocumentsSMEiPO\\252876\\Eligible_Banks_Banker_to_the_Issue_Agreement.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1FJE01010",
+  "exchange_symbol": "4336",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7478",
+      "source_identifier": "4336",
+      "raw_payload_path": "data/raw/bse/2025/4336.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "helloji-holidays-limited",
+      "raw_payload_path": "data/raw/bse/2025/helloji-holidays-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "KHAMBATTA SECURITIES LIMITED",
+      "normalized_name": "KHAMBATTA SECURITIES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011914",
+      "website": "https://www.khambattasecurities.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7478",
+      "source_identifier": "4336",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "20.63",
+    "roce": "16.13",
+    "merchant_banker_sebi_reg": "INM000011914",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.khambattasecurities.com",
+    "merchant_banker_headquarters": "Delhi",
+    "net_worth_in_cr": "6.26",
+    "revenue_in_cr": "28.12",
+    "pat_in_cr": "2.1",
+    "pat_margin": "7.45",
+    "roe": "33.51",
+    "sale_type": "fresh_only"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-12-09",
+      "drhp_value": "2025-08-29",
+      "note": "source=rhp page=197"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "110.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=330"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "118.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=330"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-12-09",
+      "drhp_value": "2025-08-29",
+      "note": "source=rhp page=197"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "highly competitive travel and tourism industry",
+      "drhp_value": "API-based solutions",
+      "note": "source=rhp page=134"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "110.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=330"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "118.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=330"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "ff8d575ba8f7b030eebd788eed5659955bb7616e6e4b649f650fc1dbf6d8e3bf",
+  "valid": true,
+  "validation_errors": []
+}

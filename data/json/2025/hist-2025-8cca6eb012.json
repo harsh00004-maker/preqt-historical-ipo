@@ -1,0 +1,455 @@
+{
+  "ipo_id": "hist-2025-8cca6eb012",
+  "company_name": "Anlon Healthcare Limited",
+  "slug": "anlon-healthcare-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/anlon-healthcare-limited-rhp_96196.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-08-26",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-08-29",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-09-01",
+    "source": "rhp",
+    "source_page": 336,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-09-02",
+    "source": "rhp",
+    "source_page": 336,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 86.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 91.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 343,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "pledged or"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "growth, financial condition and results of operations.",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "is located) each with wide,",
+    "source": "rhp",
+    "source_page": 101,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.anlon.in",
+    "source": "rhp",
+    "source_page": 95,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "compliant",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2020",
+        "metric": "Revenue",
+        "value": 922800000.0,
+        "raw": "92.28"
+      },
+      {
+        "period": "Fiscal 2020",
+        "metric": "PAT",
+        "value": 922800000.0,
+        "raw": "92.28"
+      },
+      {
+        "period": "Fiscal 2020",
+        "metric": "Net Worth",
+        "value": 922800000.0,
+        "raw": "92.28"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Interactive Financial Services Limited",
+      "Interactive Financial Services Limiited^Office No. 508",
+      "Fifth Floor Priviera",
+      "Nehru Nagar Ahmedabad - 380 015",
+      "Gujarat",
+      "India",
+      "mbd@ifinservices.in",
+      "Jaini Jain"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 91.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 91.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 0.66,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 91.66,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2025/1755835938394.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/RHP_Final_20250822125550.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/Adv_20250821181300.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0Y8W01017",
+  "exchange_symbol": "544497",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/anlon-healthcare-limited-rhp_96196.html",
+      "source_identifier": "anlon-healthcare-limited-rhp-96196-html",
+      "raw_payload_path": "data/raw/sebi/2025/anlon-healthcare-limited-rhp-96196-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544497",
+      "raw_payload_path": "data/raw/bse/2025/544497.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "anlon-healthcare-limited",
+      "raw_payload_path": "data/raw/bse/2025/anlon-healthcare-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7257",
+      "source_identifier": "4112",
+      "raw_payload_path": "data/raw/bse/2025/4112.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Interactive Financial Services Limiited",
+      "normalized_name": "Interactive Financial Services Limiited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7257",
+      "source_identifier": "4112",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Interactive Financial Services Limited",
+      "normalized_name": "Interactive Financial Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012856",
+      "website": "https://www.ifinservices.in",
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/anlon-healthcare-limited-rhp_96196.html",
+      "source_identifier": "anlon-healthcare-limited-rhp-96196-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-08-22",
+    "roe": "8.5",
+    "roce": "25.0",
+    "merchant_banker_sebi_reg": "INM000012856",
+    "revenue_in_cr": "92.28",
+    "pat_in_cr": "92.28",
+    "net_worth_in_cr": "92.28",
+    "pat_margin": "100.0",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.ifinservices.in",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "58.47"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['pledged or']",
+      "drhp_value": "['as under:']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "growth, financial condition and results of operations.",
+      "drhp_value": "operations due to strikes, lockouts, disputes or other problems with our work force in the past and our",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Interactive Financial Services Limited', 'Interactive Financial Services Limiited^Office No. 508', 'Fifth Floor Priviera', 'Nehru Nagar Ahmedabad - 380 015', 'Gujarat', 'India', 'mbd@ifinservices.in', 'Jaini Jain']",
+      "drhp_value": "['Interactive Financial Services Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "compliant",
+      "drhp_value": "API manufacturing",
+      "note": "source=rhp page=187"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2020', metric='Revenue', value=922800000.0, raw='92.28'), FinancialRow(period='Fiscal 2020', metric='PAT', value=922800000.0, raw='92.28'), FinancialRow(period='Fiscal 2020', metric='Net Worth', value=922800000.0, raw='92.28')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2025', metric='Net Worth', value=804217000.0, raw='8,042.17'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=210314000.0, raw='2,103.14'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=73743000.0, raw='737.43'), FinancialRow(period='Fiscal 2025', metric='Revenue', value=1204551000.0, raw='12,045.51'), FinancialRow(period='Fiscal 2024', metric='Revenue', value=666919000.0, raw='6,669.19'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=1131200000.0, raw='11,312.00'), FinancialRow(period='Fiscal 2025', metric='PAT', value=205179000.0, raw='2,051.79'), FinancialRow(period='Fiscal 2024', metric='PAT', value=96571000.0, raw='965.71'), FinancialRow(period='Fiscal 2023', metric='PAT', value=58200000.0, raw='582.00'), FinancialRow(period='Fiscal 2025', metric='Total Borrowings', value=583474000.0, raw='5,834.74'), FinancialRow(period='Fiscal 2024', metric='Total Borrowings', value=745631000.0, raw='7,456.31'), FinancialRow(period='Fiscal 2023', metric='Total Borrowings', value=663867000.0, raw='6,638.67')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "02d43fd95361650572afb8048a5a6b81274c48767d60fc44e6f87b5d8017ce8d",
+  "valid": true,
+  "validation_errors": []
+}

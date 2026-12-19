@@ -1,0 +1,419 @@
+{
+  "ipo_id": "hist-2025-18ab7f63d2",
+  "company_name": "LGT BUSINESS CONNEXTIONS LIMITED",
+  "slug": "lgt-business-connextions-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7245",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-08-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-08-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-08-21",
+    "source": "sebi",
+    "source_page": 323,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-08-22",
+    "source": "sebi",
+    "source_page": 323,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-08-25",
+    "source": "sebi",
+    "source_page": 323,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-08-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 107.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "sebi",
+    "source_page": 8,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 252820000.0,
+      "raw": "₹25.282 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 28100000.0,
+      "raw": "₹2.81 Cr"
+    },
+    "source": "sebi",
+    "source_page": 11,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 28100000.0,
+      "raw": "₹2.81 Cr"
+    },
+    "source": "sebi",
+    "source_page": 24,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 0.01,
+    "source": "sebi",
+    "source_page": 109,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "as follows:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "are not owned by us and the same have been taken on rent/leave & licence basis. . In the event of termination/",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2016,
+    "source": "sebi",
+    "source_page": 308,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "New No. 38, Old No. 44, First Floor, Brindavan Street Extn, West Mambalam, Chennai, Tamil Nadu- 600 033",
+    "source": "sebi",
+    "source_page": 2,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.lgtholidays.com",
+    "source": "sebi",
+    "source_page": 71,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Tour and Travel Industry",
+    "source": "sebi",
+    "source_page": 279,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 100809400000.0,
+        "raw": "10,080.94"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 12450600000.0,
+        "raw": "1,245.06"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Mark Corporate Advisors Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MARK CORPORATE ADVISORS PRIVATE LIMITED",
+    "source": "sebi",
+    "source_page": 73,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 107.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 85.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -25.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 81.35,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/LGT_ Corrigendum to Prospectus_210820251326.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE191201016",
+  "exchange_symbol": "4101",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7245",
+      "source_identifier": "4101",
+      "raw_payload_path": "data/raw/bse/2025/4101.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "lgt-business-connextions-limited",
+      "raw_payload_path": "data/raw/bse/2025/lgt-business-connextions-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Mark Corporate Advisors Private Limited",
+      "normalized_name": "Mark Corporate Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012128",
+      "website": "https://www.markcorporateadvisors.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7245",
+      "source_identifier": "4101",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roce": "45.19",
+    "merchant_banker_sebi_reg": "INM000012128",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.markcorporateadvisors.com",
+    "merchant_banker_headquarters": "New Delhi",
+    "revenue_in_cr": "10080.94",
+    "net_worth_in_cr": "1245.06",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "107.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['as follows:']",
+      "drhp_value": "['not a']",
+      "note": "source=sebi page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "are not owned by us and the same have been taken on rent/leave & licence basis. . In the event of termination/",
+      "drhp_value": "operations and potential damage to our brand reputation. Any interruptions or failures in the timely supply of these",
+      "note": "source=sebi page=None"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-08-26",
+      "drhp_value": "2012-01-20",
+      "note": "source=sebi page=79"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "Tour and Travel Industry",
+      "drhp_value": "travel",
+      "note": "source=sebi page=37"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2025', metric='Revenue', value=100809400000.0, raw='10,080.94'), FinancialRow(period='March 31, 2025', metric='Net Worth', value=12450600000.0, raw='1,245.06')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2025', metric='Revenue', value=1004291000.0, raw='10,042.91'), FinancialRow(period='March 31, 2024', metric='Revenue', value=893574000.0, raw='8,935.74'), FinancialRow(period='March 31, 2023', metric='Revenue', value=609938000.0, raw='6,099.38'), FinancialRow(period='March 31, 2025', metric='EBITDA', value=76539000.0, raw='765.39'), FinancialRow(period='March 31, 2024', metric='EBITDA', value=52672000.0, raw='526.72'), FinancialRow(period='March 31, 2023', metric='EBITDA', value=40381000.0, raw='403.81'), FinancialRow(period='March 31, 2025', metric='PAT', value=52159000.0, raw='521.59'), FinancialRow(period='March 31, 2024', metric='PAT', value=36317000.0, raw='363.17'), FinancialRow(period='March 31, 2023', metric='PAT', value=29743000.0, raw='297.43')]",
+      "note": "source=sebi page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "74b2c48f36e694b032b9a029ed23f434583296be3fcddc6402e95ec3f10bc3c5",
+  "valid": true,
+  "validation_errors": []
+}

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import io
+import json
 import logging
 import zipfile
 from pathlib import Path
@@ -27,6 +28,22 @@ def _extract_pdf_from_zip(raw: bytes) -> Optional[bytes]:
         return None
 
 
+def _write_cache_meta(pdf_path: Path, cand: AnchorDocumentCandidate, actual_url: str) -> None:
+    meta_path = pdf_path.with_suffix(".meta.json")
+    if meta_path.exists():
+        return
+    meta = {
+        "url": actual_url,
+        "source": cand.source,
+        "priority": cand.priority,
+        "title": cand.title,
+        "notice_no": cand.notice_no,
+        "document_date": cand.document_date,
+        "page_url": cand.page_url,
+    }
+    meta_path.write_text(json.dumps(meta, indent=2), encoding="utf-8")
+
+
 def download_anchor_pdf(
     http: RateLimitedClient,
     cand: AnchorDocumentCandidate,
@@ -41,6 +58,7 @@ def download_anchor_pdf(
 
     if pdf_path.exists() and pdf_path.stat().st_size > 100:
         if pdf_path.read_bytes()[:5] == b"%PDF-":
+            _write_cache_meta(pdf_path, cand, cand.url)
             return pdf_path
 
     headers = {
@@ -68,6 +86,7 @@ def download_anchor_pdf(
                 log.debug("Non-PDF response from %s (first bytes: %r)", url, raw[:20])
                 continue
             pdf_path.write_bytes(raw)
+            _write_cache_meta(pdf_path, cand, url)
             return pdf_path
         except Exception as exc:  # noqa: BLE001
             log.debug("Download failed for %s: %s", url, exc)

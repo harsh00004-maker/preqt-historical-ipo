@@ -1,0 +1,505 @@
+{
+  "ipo_id": "hist-2025-68c6f31373",
+  "company_name": "CAPITALNUMBERS INFOTECH LIMITED",
+  "slug": "capitalnumbers-infotech-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6945",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-01-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-01-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-01-23",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-01-24",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-01-24",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-01-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 250.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 263.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 400,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 10000000.0,
+      "raw": "₹1.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 86,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 319,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "MUKUL GUPTA",
+      "VIPUL GUPTA AND HERPRIT GUPTA"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategies, please refer chapter titled “Risk Factors” beginning on page 29 of this Red Herring Prospectus.",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2012,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registered_office": {
+    "value": "Mani Casadona IT Building, 8th Floor, 8E4, East Tower, Plot 2 F/4, Action Area |, 2F, Newtown, New Town, North 24 Parganas, New Town, West Bengal, India, 700156",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "https://www.canitalnumbers.com/",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "digital lending sector",
+    "source": "rhp",
+    "source_page": 111,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 981721000.0,
+        "raw": "9,817.21"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 925723000.0,
+        "raw": "9,257.23"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 690718000.0,
+        "raw": "6,907.18"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 364133000.0,
+        "raw": "3,641.33"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 252713000.0,
+        "raw": "2,527.13"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 226741000.0,
+        "raw": "2,267.41"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 259888000.0,
+        "raw": "2,598.88"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 173528000.0,
+        "raw": "1,735.28"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 158382000.0,
+        "raw": "1,583.82"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "GYR CAPITAL ADVISORS PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG INTIME INDIA PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 263.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 274.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -1.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 261.35,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_CAPITAL NUMBERS_160120251043.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_160120251043.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0WXM01011",
+  "exchange_symbol": "3803",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6945",
+      "source_identifier": "3803",
+      "raw_payload_path": "data/raw/bse/2025/3803.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "capitalnumbers-infotech--limited",
+      "raw_payload_path": "data/raw/bse/2025/capitalnumbers-infotech--limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "GYR CAPITAL ADVISORS PRIVATE LIMITED",
+      "normalized_name": "GYR Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012810",
+      "website": "https://www.gyrcapitaladvisors.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6945",
+      "source_identifier": "3803",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "roe": "16.89",
+    "roce": "22.42",
+    "merchant_banker_sebi_reg": "INM000012810",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.gyrcapitaladvisors.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "98.17",
+    "ebitda_in_cr": "36.41",
+    "pat_in_cr": "25.99",
+    "pat_margin": "26.47",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "31.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "250.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "263.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['GYR CAPITAL ADVISORS PRIVATE LIMITED']",
+      "drhp_value": "['GYR CAPITAL ADVISORS PRIVATE LIMITED', 'CAPITALNUMBERS INFOTECH LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Mani Casadona IT Building, 8th Floor, 8E4, East Tower, Plot 2 F/4, Action Area |, 2F, Newtown, New Town, North 24 Parganas, New Town, West Bengal, India, 700156",
+      "drhp_value": "is situated at least two working days prior to the Bid/Offer",
+      "note": "source=rhp page=59"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "https://www.canitalnumbers.com/",
+      "drhp_value": "https://www.capitalnumbers.com",
+      "note": "source=rhp page=54"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "250.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "263.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['GYR CAPITAL ADVISORS PRIVATE LIMITED']",
+      "drhp_value": "['GYR CAPITAL ADVISORS PRIVATE LIMITED', 'CAPITALNUMBERS INFOTECH LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "Mani Casadona IT Building, 8th Floor, 8E4, East Tower, Plot 2 F/4, Action Area |, 2F, Newtown, New Town, North 24 Parganas, New Town, West Bengal, India, 700156",
+      "drhp_value": "is situated at least two working days prior to the Bid/Offer",
+      "note": "source=rhp page=59"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "https://www.canitalnumbers.com/",
+      "drhp_value": "https://www.capitalnumbers.com",
+      "note": "source=rhp page=54"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "digital lending sector",
+      "drhp_value": "digital consulting",
+      "note": "source=rhp page=104"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "a8e488d522608090530b26fc6e64c508ac85f083edd0e3f3d7dfac53ac55362d",
+  "valid": true,
+  "validation_errors": []
+}

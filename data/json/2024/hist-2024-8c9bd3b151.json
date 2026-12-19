@@ -1,0 +1,471 @@
+{
+  "ipo_id": "hist-2024-8c9bd3b151",
+  "company_name": "THREE M PAPER BOARDS LIMITED",
+  "slug": "three-m-paper-boards-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6636",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-07-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-07-16",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-07-18",
+    "source": "rhp",
+    "source_page": 273,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-07-19",
+    "source": "rhp",
+    "source_page": 273,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-07-19",
+    "source": "rhp",
+    "source_page": 273,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-07-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 67.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 69.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 285000000.0,
+      "raw": "₹28.5 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "held in dematerialized form"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": [
+      {
+        "purpose": "Hitendra Dhanji Shah",
+        "amount": null
+      },
+      {
+        "purpose": "Prafulla Hitendra Shah",
+        "amount": null
+      },
+      {
+        "purpose": "Rushabh Hitendra Shah",
+        "amount": null
+      },
+      {
+        "purpose": "Hitendra Dhanji Shah HUF",
+        "amount": null
+      },
+      {
+        "purpose": "Harsha Rushabh Shah",
+        "amount": null
+      },
+      {
+        "purpose": "Jagdish Gada",
+        "amount": null
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "company_about": {
+    "value": "Three M Paper Boards Limited (formerly known as “Three M Paper Boards Private Limited and Three-M-Paper",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1989,
+    "source": "rhp",
+    "source_page": 193,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "at A33 & 34, Floor-2, 5-B Royal Industrial Estate, Naigaon Cross Road,",
+    "source": "rhp",
+    "source_page": 6,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "industry": {
+    "value": "related information contained in this Red Herring Prospectus is derived from",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 310000000.0,
+        "raw": "31,"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 20240000000.0,
+        "raw": "2024,"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "COMFORT SECURITIES LIMITED",
+      "Comfort Securities"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 69.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 76.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 10.8,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 79.8,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/FINAL RHP_100720241122.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Stat_Ad_Price_band_final_100720241119.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/corporates/download/385518/SME_IPO%20BasisOfAllotment/PROSPECTUS_20240718144844.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0UK501010",
+  "exchange_symbol": "544214",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6636",
+      "source_identifier": "3500",
+      "raw_payload_path": "data/raw/bse/2024/3500.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "three-m-paper-boards-limited",
+      "raw_payload_path": "data/raw/bse/2024/three-m-paper-boards-limited.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/three-m-paper-boards-ipo/1774/",
+      "source_identifier": "ch-INE0UK501010",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0UK501010.json",
+      "fetched_at": "2026-12-17T10:57:13.821844+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "COMFORT SECURITIES LIMITED",
+      "normalized_name": "COMFORT SECURITIES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6636",
+      "source_identifier": "3500",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Comfort Securities",
+      "normalized_name": "Comfort Securities",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/three-m-paper-boards-ipo/1774/",
+      "source_identifier": "ch-INE0UK501010",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "67.0",
+    "roe": "18.57",
+    "roce": "19.71",
+    "revenue_in_cr": "31.0",
+    "ebitda_in_cr": "21.66",
+    "pat_in_cr": "6.62",
+    "pat_margin": "2.02"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information contained in this Red Herring Prospectus is derived from",
+      "drhp_value": "wide cost pressures could also affect consumer behaviour and spending for BPC pr",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['COMFORT SECURITIES LIMITED']",
+      "drhp_value": "['Comfort Securities Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "69.0",
+      "drhp_value": "68.5",
+      "note": "source=rhp page=100"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['held in dematerialized form']",
+      "drhp_value": "['Our Promoters are interested in our Company to the extent that they have promoted our Company', 'to the extent of']",
+      "note": "source=rhp page=179"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Three M Paper Boards Limited (formerly known as “Three M Paper Boards Private Limited and Three-M-Paper",
+      "drhp_value": "43 Such factors may also delay the delivery of our products to customers, risking the loss of customers or repeat orders. EXTERNAL RISK FACTORS Risks related to India 1. Our business and operations are located in India and as such, we are subject to regulatory, economic, social and political uncertainties in India, many of which are beyond our control. The Indian economy and capital markets are influenced by economic, political and market conditions in India and globally. We are incorporated in India, and almost all of our business and all of our personnel are located in India. Consequently, our business, cash flows and results of operations will be affected by a number of macroeconomic and demographic factors in India which are beyond our control. In particular, our total income and profitability are strongly correlated to consumer discretionary spending in India, which is influenced by general economic conditions, salaries and employment levels and consumer confidence. Recessionary economic cycles, a protracted economic slowdown, a worsening economy, increased unemployment, increased energy prices, rising interest rates or other industry-wide cost pressures could also affect cons",
+      "note": "source=rhp page=47"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2022', metric='Revenue', value=310000000.0, raw='31,'), FinancialRow(period='March 31, 2021', metric='Revenue', value=20240000000.0, raw='2024,')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2024', metric='Net Worth', value=611039000.0, raw='6,110.39'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=472567000.0, raw='4,725.67'), FinancialRow(period='March 31, 2022', metric='Net Worth', value=406414000.0, raw='4,064.14'), FinancialRow(period='March 31, 2021', metric='Net Worth', value=373658000.0, raw='3,736.58'), FinancialRow(period='March 31, 2024', metric='Revenue', value=2760156000.0, raw='27,601.56'), FinancialRow(period='March 31, 2023', metric='Revenue', value=3297492000.0, raw='32,974.92'), FinancialRow(period='March 31, 2022', metric='Revenue', value=3160049000.0, raw='31,600.49'), FinancialRow(period='March 31, 2021', metric='Revenue', value=1655214000.0, raw='16,552.14'), FinancialRow(period='March 31, 2024', metric='PAT', value=113472000.0, raw='1,134.72'), FinancialRow(period='March 31, 2023', metric='PAT', value=66153000.0, raw='661.53'), FinancialRow(period='March 31, 2022', metric='PAT', value=32756000.0, raw='327.56'), FinancialRow(period='March 31, 2021', metric='PAT', value=17263000.0, raw='172.63')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "f4ccdaf4df0c38a2fa813e9ff78ab9c047a77a48eeaa73e40e31ce64bbc90a5e",
+  "valid": true,
+  "validation_errors": []
+}

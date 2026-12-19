@@ -1,0 +1,461 @@
+{
+  "ipo_id": "hist-2024-db42662e18",
+  "company_name": "ARCHIT NUWOOD INDUSTRIES LIMITED",
+  "slug": "archit-nuwood-industries-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6717",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-08-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-08-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-04",
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-09-05",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-05",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-06",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.75
+  },
+  "price_band_low": {
+    "value": 257.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 270.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 400,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1684800000.0,
+      "raw": "₹168.48 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "debarred or prohibited from accessing the capital markets or restrained from buying",
+      "selling"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Archit Nuwood Industries Limited is engaged in the business of manufacturing of MDF & HDF boards, and Prelaminated",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2017,
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our company, please refer to section",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing of MDF & HDF boards",
+    "source": "rhp",
+    "source_page": 18,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY2020-2021",
+        "metric": "Revenue",
+        "value": 165510000000.0,
+        "raw": "16551"
+      },
+      {
+        "period": "FY2020-2021",
+        "metric": "PAT",
+        "value": 3600000000.0,
+        "raw": "360"
+      },
+      {
+        "period": "FY2020-2021",
+        "metric": "Net Worth",
+        "value": 3000000000.0,
+        "raw": "300"
+      },
+      {
+        "period": "FY2021-2022",
+        "metric": "Revenue",
+        "value": 545790000000.0,
+        "raw": "54579"
+      },
+      {
+        "period": "FY2021-2022",
+        "metric": "PAT",
+        "value": 3600000000.0,
+        "raw": "360"
+      },
+      {
+        "period": "FY2021-2022",
+        "metric": "Net Worth",
+        "value": 3000000000.0,
+        "raw": "300"
+      },
+      {
+        "period": "FY2022-2023",
+        "metric": "Revenue",
+        "value": 622530000000.0,
+        "raw": "62253"
+      },
+      {
+        "period": "FY2022-2023",
+        "metric": "PAT",
+        "value": 3600000000.0,
+        "raw": "360"
+      },
+      {
+        "period": "FY2022-2023",
+        "metric": "Net Worth",
+        "value": 3000000000.0,
+        "raw": "300"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Maashitla Securities Pvt. Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": "SME Platform of BSE Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_price_final": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_260820241728.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/price band_260820241919.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": null,
+  "exchange_symbol": "3577",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6717",
+      "source_identifier": "3577",
+      "raw_payload_path": "data/raw/bse/2024/3577.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED",
+      "normalized_name": "SHARE INDIA CAPITAL SERVICES PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012537",
+      "website": "https://www.shareindia.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6717",
+      "source_identifier": "3577",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "8.0",
+    "roe": "80.01",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012537",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.shareindia.com",
+    "merchant_banker_headquarters": "Delhi",
+    "revenue_in_cr": "62253.0",
+    "pat_in_cr": "360.0",
+    "net_worth_in_cr": "300.0",
+    "pat_margin": "0.58"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "open_date",
+      "detail_page_value": "2024-08-26",
+      "drhp_value": "2024-08-30",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2024-08-26",
+      "drhp_value": "2024-09-03",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['debarred or prohibited from accessing the capital markets or restrained from buying', 'selling']",
+      "drhp_value": "['set forth in the table below:']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Archit Nuwood Industries Limited is engaged in the business of manufacturing of MDF & HDF boards, and Prelaminated",
+      "drhp_value": "will depend greatly on our ability to effectively implement our business and growth strategies.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='FY2020-2021', metric='Revenue', value=165510000000.0, raw='16551'), FinancialRow(period='FY2020-2021', metric='PAT', value=3600000000.0, raw='360'), FinancialRow(period='FY2020-2021', metric='Net Worth', value=3000000000.0, raw='300'), FinancialRow(period='FY2021-2022', metric='Revenue', value=545790000000.0, raw='54579'), FinancialRow(period='FY2021-2022', metric='PAT', value=3600000000.0, raw='360'), FinancialRow(period='FY2021-2022', metric='Net Worth', value=3000000000.0, raw='300'), FinancialRow(period='FY2022-2023', metric='Revenue', value=622530000000.0, raw='62253'), FinancialRow(period='FY2022-2023', metric='PAT', value=3600000000.0, raw='360'), FinancialRow(period='FY2022-2023', metric='Net Worth', value=3000000000.0, raw='300')]",
+      "drhp_value": "[FinancialRow(period='2023-24', metric='Revenue', value=20230000000.0, raw='2023'), FinancialRow(period='2022-23', metric='Revenue', value=240000000.0, raw='24')]",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=1684800000.0 raw='₹168.48 Cr'",
+      "drhp_value": "amount=1620400000.0 raw='₹162.04 Cr'",
+      "note": "source=rhp page=40"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "b8464beeaa492d2cdd945d24130a891af09b9ca596941c46b88b7dab2b3dd735",
+  "valid": true,
+  "validation_errors": []
+}

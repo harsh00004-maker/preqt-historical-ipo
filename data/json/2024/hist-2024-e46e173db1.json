@@ -1,0 +1,427 @@
+{
+  "ipo_id": "hist-2024-e46e173db1",
+  "company_name": "SHARE SAMADHAN LIMITED",
+  "slug": "share-samadhan-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6749",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-09-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-12",
+    "source": "rhp",
+    "source_page": 343,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-09-13",
+    "source": "rhp",
+    "source_page": 343,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-13",
+    "source": "rhp",
+    "source_page": 343,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-16",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 70.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 74.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 172300000.0,
+      "raw": "₹17.23 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "involved in a legal proceeding before an arbitral tribunal"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations and adversely affect our results of operations. Our operation could also be disrupted if our clients",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 164,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "B-35, Lower Ground Floor, South Extension Part-II, New Delhi- 110049,",
+    "source": "rhp",
+    "source_page": 69,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.sharesamadhan.com",
+    "source": "rhp",
+    "source_page": 69,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Media",
+    "source": "rhp",
+    "source_page": 308,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 16000.0,
+        "raw": "16"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 92823530.0,
+        "raw": "92,823.53"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 27574220.0,
+        "raw": "27,574.22"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Narnolia Financial Services Limited",
+      "Narnolia Financial"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SKYLINE FINANCIAL SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 74.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 73.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 0.87,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 74.87,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_060920241243.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/SHARE SAMADHAN LIMITED_060920241243.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/319510/SME_IPO%20BasisOfAllotment/Prospectus_20240912145041.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0LY301010",
+  "exchange_symbol": "544251",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6749",
+      "source_identifier": "3608",
+      "raw_payload_path": "data/raw/bse/2024/3608.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "share-samadhan-limited",
+      "raw_payload_path": "data/raw/bse/2024/share-samadhan-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/share-samadhan-ipo/1842/",
+      "source_identifier": "ch-INE0LY301010",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0LY301010.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Narnolia Financial Services Limited",
+      "normalized_name": "Narnolia Financial Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010791",
+      "website": "https://www.narnolia.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6749",
+      "source_identifier": "3608",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Narnolia Financial",
+      "normalized_name": "Narnolia Financial",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/share-samadhan-ipo/1842/",
+      "source_identifier": "ch-INE0LY301010",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "18.0",
+    "merchant_banker_sebi_reg": "INM000010791",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.narnolia.com",
+    "merchant_banker_headquarters": "Kolkata",
+    "revenue_in_cr": "0.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Narnolia Financial Services Limited']",
+      "drhp_value": "['NARNOLIA FINANCIAL SERVICES LIMITED', 'Please read Section 26 and 32 of Companies Act, 2013 SHARE SAMADHAN LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "operations and adversely affect our results of operations. Our operation could also be disrupted if our clients",
+      "drhp_value": "Page 29 of 448 2. Our business heavily relies on the expertise and guidance of our Directors and Key Managerial Personnel to ensure sustained success. The loss of any of them could have a significant impact on our company. Our Company’s success is heavily reliant on the continued services and support of our Key Managerial Personnel, as well as the guidance and contributions of our directors. These individuals play a crucial role in executing our day-to-day operations and driving the growth of our business. The loss of any of our Key Management Personnel or Directors, or the inability to recruit suitable replacements, could have a significant adverse effect on our Company. The departure of these key individuals could seriously impair our ability to manage and expand our business efficiently, ultimately impacting on our bottom line. We understand the importance of retaining qualified employees at a reasonable cost and recognize that their skills and expertise are crucial to executing our growth strategy. Without a competent and committed workforce, we may struggle to achieve our business objectives. For further information regarding our Directors and Key Managerial Personnel, please ",
+      "note": "source=rhp page=33"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "339762dfd3f86691c3037850b9e0f0f7f82f20c375fe87ff48f974784c4f9f90",
+  "valid": true,
+  "validation_errors": []
+}

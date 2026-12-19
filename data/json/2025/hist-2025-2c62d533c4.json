@@ -1,0 +1,479 @@
+{
+  "ipo_id": "hist-2025-2c62d533c4",
+  "company_name": "SHARVAYA METALS LIMITED",
+  "slug": "sharvaya-metals-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7273",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2025-09-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-09-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "refund_date": {
+    "value": "2025-09-11",
+    "source": "rhp",
+    "source_page": 66,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-09-11",
+    "source": "rhp",
+    "source_page": 66,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-12",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 192.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 196.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 41500000.0,
+      "raw": "₹4.15 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 282,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "SHREYANS KATARIYA"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "31 9. Our business is dependent on the performance of certain other industries which we are serving particularly automobile, tractors, railways, farm equipment etc. Any adverse changes in the conditions affecting these industries can adversely impact our business and financial condition. We indirectly serve different customers in different industries including but not limited to particularly Automotive Chemical/ Avaiation, Constructions, Consumer Appliances, Cookware, Defense /Marine, Engineering, Extrusions, etc any adverse impact in the industry may affect the demand for our products in those specific industry and effect our revenue from operations. Below is a break-up of our revenue from operations from different industry segments we cater to – (₹ in Lakhs) Particulars For the Year Ended March 31, 2025 For the Year Ended March 31, 2024 For the Year Ended March 31, 2023 Revenue % of Revenue# Revenue % of Revenue# Revenue % of Revenue# Automotive 2,676.40 23.79 75.73 1.06 414.78 5.91 Chemical/Aviation - - 1.20 0.02 - 0.00 Constructions 1,056.66 9.39 2,473.20 34.61 1,841.55 26.25 Consumer Appliances 671.48 5.97 422.47 5.91 463.56 6.61 Cookware 18.04 0.16 83.05 1.16 258.84 3.69 Defe",
+    "source": "rhp",
+    "source_page": 36,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2014,
+    "source": "rhp",
+    "source_page": 206,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "s of our Company, please refer to the section titled “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.sharvayametals.com",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "aluminium industry",
+    "source": "rhp",
+    "source_page": 25,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 1125166000.0,
+        "raw": "11,251.66"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 714535000.0,
+        "raw": "7,145.35"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 701504000.0,
+        "raw": "7,015.04"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "EBITDA",
+        "value": 193029000.0,
+        "raw": "1,930.29"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 35568000.0,
+        "raw": "355.68"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 33670000.0,
+        "raw": "336.70"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 125093000.0,
+        "raw": "1,250.93"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 15357000.0,
+        "raw": "153.57"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 19496000.0,
+        "raw": "194.96"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Expert Global Consultants Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 196.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 219.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 12.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 208.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Sharvaya Metals Limited -RHP & GID_030920251314.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_030920251314.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0UJF01018",
+  "exchange_symbol": "4128",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7273",
+      "source_identifier": "4128",
+      "raw_payload_path": "data/raw/bse/2025/4128.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "sharvaya-metals-limited",
+      "raw_payload_path": "data/raw/bse/2025/sharvaya-metals-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Expert Global Consultants Private Limited",
+      "normalized_name": "Expert Global Consultants Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012874",
+      "website": "https://www.expertglobal.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7273",
+      "source_identifier": "4128",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "pe_ratio": "41.0",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012874",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.expertglobal.in",
+    "merchant_banker_headquarters": "New Delhi",
+    "revenue_in_cr": "112.52",
+    "ebitda_in_cr": "19.3",
+    "pat_in_cr": "12.51",
+    "pat_margin": "11.12",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "192.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "196.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "196.0",
+      "drhp_value": "88.0",
+      "note": "source=rhp page=210"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "192.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "196.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "196.0",
+      "drhp_value": "88.0",
+      "note": "source=rhp page=210"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "aluminium industry",
+      "drhp_value": "providing Aluminium products to both domestic",
+      "note": "source=rhp page=25"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "4cd37bd4337dd0fab34df3982cdc28cce5fbbe90808e01baebd0de0247fbbac9",
+  "valid": true,
+  "validation_errors": []
+}

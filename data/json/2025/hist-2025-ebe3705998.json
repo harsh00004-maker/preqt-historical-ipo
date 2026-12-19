@@ -1,0 +1,431 @@
+{
+  "ipo_id": "hist-2025-ebe3705998",
+  "company_name": "SK MINERALS AND ADDITIVES LIMITED",
+  "slug": "sk-minerals-and-additives-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7383",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-10-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-10-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-10-15",
+    "source": "rhp",
+    "source_page": 385,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-10-16",
+    "source": "rhp",
+    "source_page": 385,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-10-16",
+    "source": "rhp",
+    "source_page": 385,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 120.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 127.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 14900000.0,
+      "raw": "₹1.49 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 100000000.0,
+      "raw": "₹10.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 27,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "MRS"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "As of this Red Herring Prospectus, our company is engaged in the business of trading and manufacturing of",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 264,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to the chapter titled “Our",
+    "source": "rhp",
+    "source_page": 73,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.skminerals.net",
+    "source": "rhp",
+    "source_page": 73,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information in this Red Herring Prospectus sourced from the Ken",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 1143931000.0,
+        "raw": "11,439.31"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 751798000.0,
+        "raw": "7,517.98"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 47428000.0,
+        "raw": "474.28"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Khambatta Securities Ltd"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MAASHITLA SECURITIES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": "SME Platform of BSE Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_price_final": {
+    "value": 127.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 145.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 25.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 152.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum to RHP_091020252003.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price band advertisement_091020252003.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE13YH01017",
+  "exchange_symbol": "4237",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7383",
+      "source_identifier": "4237",
+      "raw_payload_path": "data/raw/bse/2025/4237.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "sk-minerals-&-additives-limited",
+      "raw_payload_path": "data/raw/bse/2025/sk-minerals-_-additives-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Khambatta Securities Ltd",
+      "normalized_name": "Khambatta Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011914",
+      "website": "https://www.khambattasecurities.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7383",
+      "source_identifier": "4237",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "17.52",
+    "roce": "8.22",
+    "merchant_banker_sebi_reg": "INM000011914",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.khambattasecurities.com",
+    "merchant_banker_headquarters": "Delhi",
+    "sale_type": "fresh_only",
+    "net_worth_in_cr": "114.39"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Khambatta Securities Ltd']",
+      "drhp_value": "['KHAMBATTA SECURITIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-10-17",
+      "drhp_value": "2025-04-10",
+      "note": "source=rhp page=253"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "As of this Red Herring Prospectus, our company is engaged in the business of trading and manufacturing of",
+      "drhp_value": "50 | P a g e There can be no assurance that the pending applications will be granted or that existing objections will be resolved in our favor. Failure to secure registration or adequately protect our intellectual property may adversely impact our business operations, reputation, and brand value. The following table sets forth the details of trademark applications that are currently pending or have been objected to by the relevant authority: Sr. No. Trademark Application/Registration No. Date of Application Class Issuing Authority Current Status 1. Dairyfine- SRN 6170214 October 31, 2023 5 Registrar of Trade Marks Objected 2. Dairyfine-TM 6170218 October 31, 2023 5 Registrar of Trade Marks Accepted and Advertised 3. Dairyfine-pH Buffer 6170213 October 31, 2023 5 Registrar of Trade Marks Accepted and Advertised 4. Dairyfine- ProChlor 6170216 October 31, 2023 5 Registrar of Trade Marks Objected 5. BAKEFRESH 5507806 June 28, 2022 5 Registrar of Trade Marks Objected 6. Dairyfine- Protogen 6345605 March 13, 2024 35 Registrar of Trade Marks Objected 7. Dairyfine- Protogen 6345604 March 13, 2024 5 Registrar of Trade Marks Objected 8. HOFNIL 6461603 June 03, 2024 1 Registrar of Trade Marks",
+      "note": "source=rhp page=52"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2025', metric='Net Worth', value=1143931000.0, raw='11,439.31'), FinancialRow(period='March 31, 2024', metric='Net Worth', value=751798000.0, raw='7,517.98'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=47428000.0, raw='474.28')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2025', metric='Net Worth', value=286855000.0, raw='2,868.55'), FinancialRow(period='March 31, 2024', metric='Net Worth', value=236606000.0, raw='2,366.06'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=127224000.0, raw='1,272.24'), FinancialRow(period='March 31, 2025', metric='Revenue', value=852669000.0, raw='8,526.69'), FinancialRow(period='March 31, 2024', metric='Revenue', value=2116724000.0, raw='21,167.24'), FinancialRow(period='March 31, 2023', metric='Revenue', value=1087685000.0, raw='10,876.85'), FinancialRow(period='March 31, 2025', metric='PAT', value=50249000.0, raw='502.49'), FinancialRow(period='March 31, 2024', metric='PAT', value=109382000.0, raw='1,093.82'), FinancialRow(period='March 31, 2023', metric='PAT', value=30954000.0, raw='309.54')]",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "120.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=418"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "127.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=418"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:41:04.580878+00:00",
+  "content_hash": "0bd114e8054291da971bb27ee25ca1cde0c3ad6a7b5325c3807632b48cd3b70b",
+  "valid": true,
+  "validation_errors": []
+}

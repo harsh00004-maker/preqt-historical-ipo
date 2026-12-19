@@ -1,0 +1,501 @@
+{
+  "ipo_id": "hist-2025-44902c634d",
+  "company_name": "LOGICIEL SOLUTIONS LIMITED",
+  "slug": "logiciel-solutions-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7470",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-11-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-12-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-12-03",
+    "source": "rhp",
+    "source_page": 281,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-12-04",
+    "source": "rhp",
+    "source_page": 281,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-12-04",
+    "source": "rhp",
+    "source_page": 281,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-12-05",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 183.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 193.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 58960000.0,
+      "raw": "₹5.896 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 500000000.0,
+      "raw": "₹50.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 55,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "as follows:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Our Company was incorporated as Logiciel Solutions Private Limited under the provisions of the Companies Act, 1956",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2011,
+    "source": "rhp",
+    "source_page": 263,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "s of our Company, please refer to the section titled \"Our History and Certain",
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.logiciel.io",
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2025",
+        "metric": "Revenue",
+        "value": 12718800000.0,
+        "raw": "1271.88"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 20905500000.0,
+        "raw": "2,090.55"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 16936200000.0,
+        "raw": "1,693.62"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 13921000000.0,
+        "raw": "1,392.10"
+      },
+      {
+        "period": "September 30, 2025",
+        "metric": "EBITDA",
+        "value": 5033600000.0,
+        "raw": "503.36"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "EBITDA",
+        "value": 8142400000.0,
+        "raw": "814.24"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 6164200000.0,
+        "raw": "616.42"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 2518600000.0,
+        "raw": "251.86"
+      },
+      {
+        "period": "September 30, 2025",
+        "metric": "PAT",
+        "value": 3554800000.0,
+        "raw": "355.48"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 5474300000.0,
+        "raw": "547.43"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 3972600000.0,
+        "raw": "397.26"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 1344000000.0,
+        "raw": "134.40"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Fintellectual Corporate Advisors Private Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "FINTELLECTUAL CORPORATE ADVISORS PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 193.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 154.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -46.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 146.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Addendum to RHP_281120252001.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/PriceBandadvertisement_271120251841.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1BA901016",
+  "exchange_symbol": "4328",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7470",
+      "source_identifier": "4328",
+      "raw_payload_path": "data/raw/bse/2025/4328.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "logiciel-solutions-limited",
+      "raw_payload_path": "data/raw/bse/2025/logiciel-solutions-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Fintellectual Corporate Advisors Private Limited",
+      "normalized_name": "Fintellectual Corporate Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012944",
+      "website": "https://www.fintellectualadvisors.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7470",
+      "source_identifier": "4328",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "13.94",
+    "roce": "17.42",
+    "merchant_banker_sebi_reg": "INM000012944",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.fintellectualadvisors.com",
+    "merchant_banker_headquarters": "Noida",
+    "sale_type": "ofs_only",
+    "revenue_in_cr": "2090.55",
+    "ebitda_in_cr": "814.24",
+    "pat_in_cr": "547.43",
+    "pat_margin": "26.19",
+    "pe_ratio": "52.43"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Our Company was incorporated as Logiciel Solutions Private Limited under the provisions of the Companies Act, 1956",
+      "drhp_value": "The following information is qualified in its entirety by, and should be read together with, the more detailed financial and",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "183.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=308"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "193.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=308"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Our Company was incorporated as Logiciel Solutions Private Limited under the provisions of the Companies Act, 1956",
+      "drhp_value": "The following information is qualified in its entirety by, and should be read together with, the more detailed financial and",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "specific",
+      "drhp_value": "creating tailored",
+      "note": "source=rhp page=142"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "183.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=308"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "193.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=308"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "30df0c1cef15ffc1d4aaad53f61f0f6377e336fd6a84c0b51d0fd62bdc7c1bb7",
+  "valid": true,
+  "validation_errors": []
+}

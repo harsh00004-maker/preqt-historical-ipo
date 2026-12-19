@@ -1,0 +1,547 @@
+{
+  "ipo_id": "hist-2025-02c330a348",
+  "company_name": "Glottis Limited",
+  "slug": "glottis-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/glottis-limited-rhp_96944.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 109,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2025-09-29",
+    "source": "rhp",
+    "source_page": 381,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-10-01",
+    "source": "rhp",
+    "source_page": 381,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-10-03",
+    "source": "rhp",
+    "source_page": 381,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-10-06",
+    "source": "rhp",
+    "source_page": 381,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-10-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 120.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 129.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1600000000.0,
+      "raw": "₹160.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1600000000.0,
+      "raw": "₹160.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 388,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 30.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 40.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Ramkumar Senthilvel",
+      "Kuttappan Manikandan"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategy, plans, revenue and profitability (including, without limitation, any financial or operating projections or",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2022,
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located), at least two working days prior to the Bid/Offer Opening Date and shall be made",
+    "source": "rhp",
+    "source_page": 107,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "www.glottislogistics.in",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "report",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 9411730000.0,
+        "raw": "9,411.73"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 4971770000.0,
+        "raw": "4,971.77"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 4782730000.0,
+        "raw": "4,782.73"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "EBITDA",
+        "value": 784500000.0,
+        "raw": "784.50"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "EBITDA",
+        "value": 403580000.0,
+        "raw": "403.58"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "EBITDA",
+        "value": 334710000.0,
+        "raw": "334.71"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 561440000.0,
+        "raw": "561.44"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 309580000.0,
+        "raw": "309.58"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 224370000.0,
+        "raw": "224.37"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Total Borrowings",
+        "value": 221410000.0,
+        "raw": "221.41"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Total Borrowings",
+        "value": 80810000.0,
+        "raw": "80.81"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Total Borrowings",
+        "value": 306120000.0,
+        "raw": "306.12"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 985290000.0,
+        "raw": "985.29"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 423510000.0,
+        "raw": "423.51"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 115170000.0,
+        "raw": "115.17"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Pantomath Capital Advisors Private Limited",
+      "KFin Technologies Limited",
+      "Pantomath Capital Advisors Private Limited^Pantomath Nucleus House",
+      "Saki Vihar Road",
+      "Andheri East",
+      "Mumbai -400 072 Maharashtra",
+      "India",
+      "glottis.ipo@pantomathgroup.com",
+      "Ashish Baid"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 103,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 129.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 88.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -45.15,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 83.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1759211081569.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/GlottisRHP_20250924203029.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/BSE_20250924203030.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0TQE01026",
+  "exchange_symbol": "544557",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/glottis-limited-rhp_96944.html",
+      "source_identifier": "glottis-limited-rhp-96944-html",
+      "raw_payload_path": "data/raw/sebi/2025/glottis-limited-rhp-96944-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544557",
+      "raw_payload_path": "data/raw/bse/2025/544557.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "glottis-limited",
+      "raw_payload_path": "data/raw/bse/2025/glottis-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7346",
+      "source_identifier": "4200",
+      "raw_payload_path": "data/raw/bse/2025/4200.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Pantomath Capital Advisors Private Limited",
+      "normalized_name": "Pantomath Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012110",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7346",
+      "source_identifier": "4200",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Pantomath Capital Advisors Private Limited",
+      "normalized_name": "Pantomath Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012110",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/glottis-limited-rhp_96944.html",
+      "source_identifier": "glottis-limited-rhp-96944-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/glottis-limited-rhp_96944.html",
+      "source_identifier": "glottis-limited-rhp-96944-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-24",
+    "pe_ratio": "25.6",
+    "roe": "194.82",
+    "merchant_banker_sebi_reg": "INM000012110",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.pantomathgroup.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "941.17",
+    "ebitda_in_cr": "78.45",
+    "pat_in_cr": "56.14",
+    "net_worth_in_cr": "98.53",
+    "pat_margin": "5.97"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['Ramkumar Senthilvel', 'Kuttappan Manikandan']",
+      "drhp_value": "['in dematerialized form as on the date of this Red Herring']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "strategy, plans, revenue and profitability (including, without limitation, any financial or operating projections or",
+      "drhp_value": "which requires us to comply with certain terms and conditions to continue our operations. As on the date of",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Pantomath Capital Advisors Private Limited', 'KFin Technologies Limited', 'Pantomath Capital Advisors Private Limited^Pantomath Nucleus House', 'Saki Vihar Road', 'Andheri East', 'Mumbai -400 072 Maharashtra', 'India', 'glottis.ipo@pantomathgroup.com', 'Ashish Baid']",
+      "drhp_value": "['Pantomath Capital Advisors Private Limited', 'KFin Technologies Limited', 'GLOTTIS LIMITED', 'January 31, 2022, the partnership firm was converted into a private limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-10-07",
+      "drhp_value": "2025-04-23",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "report",
+      "drhp_value": "same industry as us",
+      "note": "source=rhp page=134"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "3e725ecfd6f99d38d578d6575b8ca4a1c7d3123011a5b41e8a19e9367da4ea6c",
+  "valid": true,
+  "validation_errors": []
+}

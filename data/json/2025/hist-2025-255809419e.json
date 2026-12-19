@@ -1,0 +1,596 @@
+{
+  "ipo_id": "hist-2025-255809419e",
+  "company_name": "Capillary Technologies India Limited",
+  "slug": "capillary-technologies-india-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/capillary-technologies-india-limited-rhp_99850.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-11-14",
+    "source": "rhp",
+    "source_page": 567,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-11-18",
+    "source": "rhp",
+    "source_page": 567,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-11-19",
+    "source": "rhp",
+    "source_page": 567,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-11-20",
+    "source": "rhp",
+    "source_page": 567,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-11-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 549.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 577.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "rhp",
+    "source_page": 186,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 3450000000.0,
+      "raw": "₹345.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 3450000000.0,
+      "raw": "₹345.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 20000000.0,
+      "raw": "₹2.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "CAPILLARY TECHNOLOGIES INTERNATIONAL PTE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2011,
+    "source": "rhp",
+    "source_page": 355,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company was shifted to #360, bearing PID No.101/360,",
+    "source": "rhp",
+    "source_page": 114,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.jmfl.com",
+    "source": "rhp",
+    "source_page": 115,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "wide vertical penetration",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": null,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "IIFL Capital Services Limited",
+      "Nomura Financial Advisory and Securities (India) Private Limited",
+      "JM Financial Limited^7th floor",
+      "Cnergy",
+      "Prabhadevi",
+      "Mumbai 400025",
+      "capillary.ipo@jmfl.com",
+      "Prachee Dhuri#IIFL Capital Services Limited^24th floor",
+      "One Lodha Place",
+      "Lower Parel",
+      "Mumbai 400013",
+      "capillary.ipo@iiflcap.com",
+      "Dhruv Bhavsar",
+      "Pawan Kumar Jain#Nomura Financial Advisory and Securities (India) Private Limited^Ceejay House",
+      "11th floor",
+      "Worli",
+      "Mumbai 400018",
+      "capillaryipo@nomura.com",
+      "Vishal Kanjani",
+      "Kshitij Thakur"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 117,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 577.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 560.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 29.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 606.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Capillary Technologies  Limited- RHP & GID_131120252030.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1771411971970.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/CapillaryCorrigendumtoRHP_20251112193711.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/CapillaryPriceBandStatAd_20251112193711.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0ILV01024",
+  "exchange_symbol": "544614",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/capillary-technologies-india-limited-rhp_99850.html",
+      "source_identifier": "capillary-technologies-india-limited-rhp-99850-html",
+      "raw_payload_path": "data/raw/sebi/2025/capillary-technologies-india-limited-rhp-99850-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544614",
+      "raw_payload_path": "data/raw/bse/2025/544614.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "capillary-technologies-india-limited",
+      "raw_payload_path": "data/raw/bse/2025/capillary-technologies-india-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7443",
+      "source_identifier": "4297",
+      "raw_payload_path": "data/raw/bse/2025/4297.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7443",
+      "source_identifier": "4297",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7443",
+      "source_identifier": "4297",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7443",
+      "source_identifier": "4297",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/capillary-technologies-india-limited-rhp_99850.html",
+      "source_identifier": "capillary-technologies-india-limited-rhp-99850-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/capillary-technologies-india-limited-rhp_99850.html",
+      "source_identifier": "capillary-technologies-india-limited-rhp-99850-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "normalized_name": "Nomura Financial Advisory and Securities (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011419",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/capillary-technologies-india-limited-rhp_99850.html",
+      "source_identifier": "capillary-technologies-india-limited-rhp-99850-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-11-12",
+    "pe_ratio": "5.0",
+    "roe": "0.22",
+    "roce": "0.5",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Bengaluru"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+      "drhp_value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'JM Financial Limited^7th floor', 'Cnergy', 'Prabhadevi', 'Mumbai 400025', 'capillary.ipo@jmfl.com', 'Prachee Dhuri#IIFL Capital Services Limited^24th floor', 'One Lodha Place', 'Lower Parel', 'Mumbai 400013', 'capillary.ipo@iiflcap.com', 'Dhruv Bhavsar', 'Pawan Kumar Jain#Nomura Financial Advisory and Securities (India) Private Limited^Ceejay House', '11th floor', 'Worli', 'Mumbai 400018', 'capillaryipo@nomura.com', 'Vishal Kanjani', 'Kshitij Thakur']",
+      "drhp_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'CAPILLARY TECHNOLOGIES INDIA LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "577.0",
+      "drhp_value": "308.0",
+      "note": "source=rhp page=139"
+    },
+    {
+      "field": "incorporation_year",
+      "detail_page_value": "2011",
+      "drhp_value": "2012",
+      "note": "source=rhp page=3"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+      "drhp_value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'JM Financial Limited^7th floor', 'Cnergy', 'Prabhadevi', 'Mumbai 400025', 'capillary.ipo@jmfl.com', 'Prachee Dhuri#IIFL Capital Services Limited^24th floor', 'One Lodha Place', 'Lower Parel', 'Mumbai 400013', 'capillary.ipo@iiflcap.com', 'Dhruv Bhavsar', 'Pawan Kumar Jain#Nomura Financial Advisory and Securities (India) Private Limited^Ceejay House', '11th floor', 'Worli', 'Mumbai 400018', 'capillaryipo@nomura.com', 'Vishal Kanjani', 'Kshitij Thakur']",
+      "drhp_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'CAPILLARY TECHNOLOGIES INDIA LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "577.0",
+      "drhp_value": "308.0",
+      "note": "source=rhp page=139"
+    },
+    {
+      "field": "incorporation_year",
+      "detail_page_value": "2011",
+      "drhp_value": "2012",
+      "note": "source=rhp page=3"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+      "drhp_value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'JM Financial Limited^7th floor', 'Cnergy', 'Prabhadevi', 'Mumbai 400025', 'capillary.ipo@jmfl.com', 'Prachee Dhuri#IIFL Capital Services Limited^24th floor', 'One Lodha Place', 'Lower Parel', 'Mumbai 400013', 'capillary.ipo@iiflcap.com', 'Dhruv Bhavsar', 'Pawan Kumar Jain#Nomura Financial Advisory and Securities (India) Private Limited^Ceejay House', '11th floor', 'Worli', 'Mumbai 400018', 'capillaryipo@nomura.com', 'Vishal Kanjani', 'Kshitij Thakur']",
+      "drhp_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'CAPILLARY TECHNOLOGIES INDIA LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "577.0",
+      "drhp_value": "308.0",
+      "note": "source=rhp page=139"
+    },
+    {
+      "field": "incorporation_year",
+      "detail_page_value": "2011",
+      "drhp_value": "2012",
+      "note": "source=rhp page=3"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+      "drhp_value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'JM Financial Limited^7th floor', 'Cnergy', 'Prabhadevi', 'Mumbai 400025', 'capillary.ipo@jmfl.com', 'Prachee Dhuri#IIFL Capital Services Limited^24th floor', 'One Lodha Place', 'Lower Parel', 'Mumbai 400013', 'capillary.ipo@iiflcap.com', 'Dhruv Bhavsar', 'Pawan Kumar Jain#Nomura Financial Advisory and Securities (India) Private Limited^Ceejay House', '11th floor', 'Worli', 'Mumbai 400018', 'capillaryipo@nomura.com', 'Vishal Kanjani', 'Kshitij Thakur']",
+      "drhp_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'CAPILLARY TECHNOLOGIES INDIA LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "577.0",
+      "drhp_value": "308.0",
+      "note": "source=rhp page=139"
+    },
+    {
+      "field": "incorporation_year",
+      "detail_page_value": "2011",
+      "drhp_value": "2012",
+      "note": "source=rhp page=3"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India, inflation, deflation, unanticipated turbulence",
+      "drhp_value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'JM Financial Limited^7th floor', 'Cnergy', 'Prabhadevi', 'Mumbai 400025', 'capillary.ipo@jmfl.com', 'Prachee Dhuri#IIFL Capital Services Limited^24th floor', 'One Lodha Place', 'Lower Parel', 'Mumbai 400013', 'capillary.ipo@iiflcap.com', 'Dhruv Bhavsar', 'Pawan Kumar Jain#Nomura Financial Advisory and Securities (India) Private Limited^Ceejay House', '11th floor', 'Worli', 'Mumbai 400018', 'capillaryipo@nomura.com', 'Vishal Kanjani', 'Kshitij Thakur']",
+      "drhp_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Nomura Financial Advisory and Securities (India) Private Limited', 'CAPILLARY TECHNOLOGIES INDIA LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "577.0",
+      "drhp_value": "308.0",
+      "note": "source=rhp page=139"
+    },
+    {
+      "field": "incorporation_year",
+      "detail_page_value": "2011",
+      "drhp_value": "2012",
+      "note": "source=rhp page=3"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "fde71ee59c85471fb0302896ec8f04ef4df1ca4a2cba523c899212589bdb0c81",
+  "valid": true,
+  "validation_errors": []
+}

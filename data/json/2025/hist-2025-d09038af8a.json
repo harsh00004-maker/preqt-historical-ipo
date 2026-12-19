@@ -1,0 +1,532 @@
+{
+  "ipo_id": "hist-2025-d09038af8a",
+  "company_name": "Ganesh Consumer Products Limited",
+  "slug": "ganesh-consumer-products-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/ganesh-consumer-products-limited-rhp_96738.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-22",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-24",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-09-25",
+    "source": "rhp",
+    "source_page": 461,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-09-26",
+    "source": "rhp",
+    "source_page": 461,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 306.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 322.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1300000000.0,
+      "raw": "₹130.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1300000000.0,
+      "raw": "₹130.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 468,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Purushottam Das Mimani",
+      "Manish Mimani"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Unless otherwise stated, references in this section to “we”, “our” or “us” (including in the context of any financial",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "Ganesh Consumer Products Limited",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.ganeshconsumer.com",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related terms",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "Net Worth",
+        "value": 2241330000.0,
+        "raw": "2,241.33"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 2186470000.0,
+        "raw": "2,186.47"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 2016160000.0,
+        "raw": "2,016.16"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 8504620000.0,
+        "raw": "8,504.62"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 7590730000.0,
+        "raw": "7,590.73"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 6107510000.0,
+        "raw": "6,107.51"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 354320000.0,
+        "raw": "354.32"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 269920000.0,
+        "raw": "269.92"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 271040000.0,
+        "raw": "271.04"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Total Borrowings",
+        "value": 500000000.0,
+        "raw": "500.00"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 382870000.0,
+        "raw": "382.87"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 861280000.0,
+        "raw": "861.28"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "DAM Capital Advisors Limited",
+      "DAM Capital Advisors Limited^Altimus 2202",
+      "Level 22",
+      "Pandukar Budhkam Marg",
+      "Worli",
+      "Mumbai - 400018 Maharashtra",
+      "India",
+      "ganesh.ipo@damcapital.in",
+      "Puneet Agnihotri / Chandresh Sharma",
+      "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)^24th Floor",
+      "One Lodha Place",
+      "Senapati Bapat Marg Lower Parel (West)",
+      "Mumbai 400 013 Maharashtra",
+      "ganeshgrains.ipo@iiflcap.com#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower Rahimtullah Sayani Road Opposite Parel ST Depot",
+      "Prabhadevi Mumbai – 400 025 Maharashtra",
+      "ganeshconsumer.ipo@motilaloswal.com"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 322.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 295.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -28.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 293.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1758515492334.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download/8888888/PreAnchor/PricebandAd_20250918142452.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE652V01016",
+  "exchange_symbol": "544528",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/ganesh-consumer-products-limited-rhp_96738.html",
+      "source_identifier": "ganesh-consumer-products-limited-rhp-96738-html",
+      "raw_payload_path": "data/raw/sebi/2025/ganesh-consumer-products-limited-rhp-96738-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544528",
+      "raw_payload_path": "data/raw/bse/2025/544528.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "ganesh-consumer-products-limited",
+      "raw_payload_path": "data/raw/bse/2025/ganesh-consumer-products-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7312",
+      "source_identifier": "4168",
+      "raw_payload_path": "data/raw/bse/2025/4168.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7312",
+      "source_identifier": "4168",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7312",
+      "source_identifier": "4168",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/ganesh-consumer-products-limited-rhp_96738.html",
+      "source_identifier": "ganesh-consumer-products-limited-rhp-96738-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-16",
+    "roe": "15.81",
+    "roce": "70.6",
+    "merchant_banker_sebi_reg": "INM000011336",
+    "sale_type": "fresh_only",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.damcapital.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "224.13",
+    "revenue_in_cr": "850.46",
+    "pat_in_cr": "35.43",
+    "pat_margin": "4.17",
+    "pe_ratio": "50.15"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "fresh_issue_size",
+      "detail_page_value": "amount=1300000000.0 raw='₹130.0 Cr'",
+      "drhp_value": "amount=13000000000.0 raw='₹1300.0 Cr'",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Purushottam Das Mimani', 'Manish Mimani']",
+      "drhp_value": "['as follows:']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['DAM Capital Advisors Limited', 'DAM Capital Advisors Limited^Altimus 2202', 'Level 22', 'Pandukar Budhkam Marg', 'Worli', 'Mumbai - 400018 Maharashtra', 'India', 'ganesh.ipo@damcapital.in', 'Puneet Agnihotri / Chandresh Sharma', 'IIFL Capital Services Limited (formerly known as IIFL Securities Limited)^24th Floor', 'One Lodha Place', 'Senapati Bapat Marg Lower Parel (West)', 'Mumbai 400 013 Maharashtra', 'ganeshgrains.ipo@iiflcap.com#Motilal Oswal Investment Advisors Limited^Motilal Oswal Tower Rahimtullah Sayani Road Opposite Parel ST Depot', 'Prabhadevi Mumbai – 400 025 Maharashtra', 'ganeshconsumer.ipo@motilaloswal.com']",
+      "drhp_value": "['DAM Capital Advisors Limited', 'GANESH CONSUMER PRODUCTS LIMITED', 'Our Company was originally incorporated as a private limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Unless otherwise stated, references in this section to “we”, “our” or “us” (including in the context of any financial",
+      "drhp_value": "25 to such raw materials and products, or any real or perceived contamination in our products, could subject us to regulatory and legal action, damage our reputation and have an adverse effect on our business, results of operations and financial condition. • We are dependent on the strength of our brand and reputation, if we are unable to maintain and enhance our brand and reputation, the sales of our products may suffer which would have a material adverse effect on our business operations. • Our business is dependent on our distribution network. An inability to expand or effectively manage our distribution network, or any disruptions in our distribution network may have an adverse effect on our business, results of operations, financial condition and cash flows. • We have incurred indebtedness and are required to comply with certain restrictive covenants under our financing agreements. Any non-compliance may lead to, amongst others, accelerated repayment schedule, enforcement of security and suspension of further drawdowns, which may adversely affect our business, results of operations, financial condition and cash flows. For a further discussion of factors that could cause our ac",
+      "note": "source=rhp page=25"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related terms",
+      "drhp_value": "market",
+      "note": "source=rhp page=271"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "d47f6bd82685f1720bbf7efdfe6c0cdf7b6e89254c276ba49775ebe46ec20db1",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,589 @@
+{
+  "ipo_id": "hist-2024-8727aab354",
+  "company_name": "Capital Small Finance Bank Limited",
+  "slug": "capital-small-finance-bank-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/capital-small-finance-bank-limited-rhp_81021.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:17.126724+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-02-07",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-02-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-02-12",
+    "source": "rhp",
+    "source_page": 431,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2024-02-13",
+    "source": "rhp",
+    "source_page": 431,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-02-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 445.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 468.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 32,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4500000000.0,
+      "raw": "₹450.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 4500000000.0,
+      "raw": "₹450.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 441,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Bank to the extent they have promoted our Bank",
+      "to the extent: (i) of their shareholding"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": [
+      {
+        "purpose": "Sarvjit Singh Samra",
+        "amount": null
+      },
+      {
+        "purpose": "Amarjit Singh Samra",
+        "amount": null
+      },
+      {
+        "purpose": "Navneet Kaur Samra",
+        "amount": null
+      },
+      {
+        "purpose": "Surinder Kaur Samra",
+        "amount": null
+      },
+      {
+        "purpose": "Dinesh Gupta (jointly with Deepali Gupta)",
+        "amount": null
+      },
+      {
+        "purpose": "Amarpreet Kaur Hayer",
+        "amount": null
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies, contains forward-",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2017,
+    "source": "rhp",
+    "source_page": 277,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Capital Small Finance Bank Limited",
+    "source": "rhp",
+    "source_page": 89,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.nuvama.com",
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing educational",
+    "source": "rhp",
+    "source_page": 277,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2023",
+        "metric": "Net Worth",
+        "value": 71175800000.0,
+        "raw": "7,117.58"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "Net Worth",
+        "value": 55651200000.0,
+        "raw": "5,565.12"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 61061000000.0,
+        "raw": "6,106.10"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 51578100000.0,
+        "raw": "5,157.81"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Revenue",
+        "value": 41521600000.0,
+        "raw": "4,152.16"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "Revenue",
+        "value": 34280800000.0,
+        "raw": "3,428.08"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 72548200000.0,
+        "raw": "7,254.82"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 63240300000.0,
+        "raw": "6,324.03"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "PAT",
+        "value": 5439100000.0,
+        "raw": "543.91"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "PAT",
+        "value": 4109200000.0,
+        "raw": "410.92"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 9359600000.0,
+        "raw": "935.96"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 6256900000.0,
+        "raw": "625.69"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Nuvama Wealth Management Limited",
+      "DAM Capital Advisors Limited",
+      "Equirus Capital Private Limited",
+      "Financial Services Limited",
+      "has demerged and now transferred to Nuvama Wealth Management Limited",
+      "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 468.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 435.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -33.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 434.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2024/1706848499920.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_060220241924.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE646H01017",
+  "exchange_symbol": "544120",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/capital-small-finance-bank-limited-rhp_81021.html",
+      "source_identifier": "capital-small-finance-bank-limited-rhp-81021-html",
+      "raw_payload_path": "data/raw/sebi/2024/capital-small-finance-bank-limited-rhp-81021-html.html",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6437",
+      "source_identifier": "3306",
+      "raw_payload_path": "data/raw/bse/2024/3306.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544120",
+      "raw_payload_path": "data/raw/bse/2024/544120.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "capital-small-finance-bank-ltd",
+      "raw_payload_path": "data/raw/bse/2024/capital-small-finance-bank-ltd.json",
+      "fetched_at": "2026-12-17T08:31:17.126724+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Nuvama Wealth Management Limited",
+      "normalized_name": "Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/capital-small-finance-bank-limited-rhp_81021.html",
+      "source_identifier": "capital-small-finance-bank-limited-rhp-81021-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/capital-small-finance-bank-limited-rhp_81021.html",
+      "source_identifier": "capital-small-finance-bank-limited-rhp-81021-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Equirus Capital Private Limited",
+      "normalized_name": "Equirus Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/capital-small-finance-bank-limited-rhp_81021.html",
+      "source_identifier": "capital-small-finance-bank-limited-rhp-81021-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Financial Services Limited",
+      "normalized_name": "Financial Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/capital-small-finance-bank-limited-rhp_81021.html",
+      "source_identifier": "capital-small-finance-bank-limited-rhp-81021-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "has demerged and now transferred to Nuvama Wealth Management Limited",
+      "normalized_name": "has demerged and now transferred to Nuvama Wealth Management Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/capital-small-finance-bank-limited-rhp_81021.html",
+      "source_identifier": "capital-small-finance-bank-limited-rhp-81021-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "normalized_name": "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6437",
+      "source_identifier": "3306",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6437",
+      "source_identifier": "3306",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "EQUIRUS CAPITAL PRIVATE LIMITED",
+      "normalized_name": "EQUIRUS CAPITAL PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6437",
+      "source_identifier": "3306",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-02-02",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "29.12",
+    "roe": "11.1",
+    "roce": "2.5",
+    "merchant_banker_sebi_reg": "INM000013004",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.nuvama.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "6106.1",
+    "revenue_in_cr": "7254.82",
+    "pat_in_cr": "935.96",
+    "pat_margin": "12.9"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Nuvama Wealth Management Limited', 'DAM Capital Advisors Limited', 'Equirus Capital Private Limited', 'Financial Services Limited', 'has demerged and now transferred to Nuvama Wealth Management Limited', 'Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)']",
+      "drhp_value": "['Nuvama Wealth Management Limited', 'DAM Capital Advisors Limited', 'Equirus Capital Private Limited', 'Financial Services Limited', 'has demerged and now transferred to Nuvama Wealth Management Limited', 'CAPITAL SMALL FINANCE BANK LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['interested in our Bank to the extent they have promoted our Bank', 'to the extent: (i) of their shareholding']",
+      "drhp_value": "['SARVJIT SINGH SAMRA', 'AMARJIT SINGH SAMRA', 'NAVNEET KAUR SAMRA']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:17.126724+00:00",
+  "last_updated_at": "2026-12-17T08:31:17.126724+00:00",
+  "content_hash": "a283d5a9bc652879fc869405f31259ea288e69e6ade255385d60d925ee404d8e",
+  "valid": true,
+  "validation_errors": []
+}

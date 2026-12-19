@@ -1,0 +1,510 @@
+{
+  "ipo_id": "hist-2025-3edba3edf7",
+  "company_name": "Shringar House of Mangalsutra Limited",
+  "slug": "shringar-house-of-mangalsutra-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/shringar-house-of-mangalsutra-limited-rhp_96477.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-09-10",
+    "source": "rhp",
+    "source_page": 356,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-09-12",
+    "source": "rhp",
+    "source_page": 356,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-09-15",
+    "source": "rhp",
+    "source_page": 357,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-09-16",
+    "source": "rhp",
+    "source_page": 357,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-09-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 155.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 165.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 81,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 600000.0,
+      "raw": "₹0.06 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": 365,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "as follows:"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "requires significant working capital, and the actual amount of our future working capital requirements may differ",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": ", see the section titled “History and Certain Corporate Matters -",
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.shringar.ms",
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "future",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Net Worth",
+        "value": 2008450000.0,
+        "raw": "2,008.45"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Net Worth",
+        "value": 1368470000.0,
+        "raw": "1,368.47"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 1057230000.0,
+        "raw": "1,057.23"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 14298150000.0,
+        "raw": "14,298.15"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Revenue",
+        "value": 11015230000.0,
+        "raw": "11,015.23"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 9502170000.0,
+        "raw": "9,502.17"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "PAT",
+        "value": 611140000.0,
+        "raw": "611.14"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "PAT",
+        "value": 311050000.0,
+        "raw": "311.05"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 233580000.0,
+        "raw": "233.58"
+      },
+      {
+        "period": "Fiscal 2025",
+        "metric": "Total Borrowings",
+        "value": 1231110000.0,
+        "raw": "1,231.11"
+      },
+      {
+        "period": "Fiscal 2024",
+        "metric": "Total Borrowings",
+        "value": 1100910000.0,
+        "raw": "1,100.91"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Total Borrowings",
+        "value": 931870000.0,
+        "raw": "931.87"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Choice Capital Advisors Private Limited",
+      "CHOICE CAPITAL ADVISORS PRIVATE LIMITED^Sunil Patodia TowerJ.B. Nagar",
+      "Andheri (East)",
+      "Mumbai",
+      "Maharashtra",
+      "400 099",
+      "022 - 6707 9959",
+      "022 - 6707 9999",
+      "shoml.ipo@choiceindia.com",
+      "Nimisha Joshi/Anuj Killa"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MUFG Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 165.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 187.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 19.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 184.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1757410410192.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Price Band Advertisment_090920251723.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1B3L01017",
+  "exchange_symbol": "544512",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/shringar-house-of-mangalsutra-limited-rhp_96477.html",
+      "source_identifier": "shringar-house-of-mangalsutra-limited-rhp-96477-html",
+      "raw_payload_path": "data/raw/sebi/2025/shringar-house-of-mangalsutra-limited-rhp-96477-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544512",
+      "raw_payload_path": "data/raw/bse/2025/544512.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "shringar-house-of-mangalsutra-limited",
+      "raw_payload_path": "data/raw/bse/2025/shringar-house-of-mangalsutra-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7284",
+      "source_identifier": "4139",
+      "raw_payload_path": "data/raw/bse/2025/4139.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "CHOICE CAPITAL ADVISORS PRIVATE LIMITED",
+      "normalized_name": "CHOICE CAPITAL ADVISORS PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7284",
+      "source_identifier": "4139",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Choice Capital Advisors Private Limited",
+      "normalized_name": "Choice Capital Advisors Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/shringar-house-of-mangalsutra-limited-rhp_96477.html",
+      "source_identifier": "shringar-house-of-mangalsutra-limited-rhp-96477-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-09-02",
+    "roe": "36.2",
+    "roce": "32.43",
+    "merchant_banker_sebi_reg": "INM000011872",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.choiceindia.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "200.84",
+    "revenue_in_cr": "1429.82",
+    "pat_in_cr": "61.11",
+    "pat_margin": "4.27",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "28.73"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Choice Capital Advisors Private Limited', 'CHOICE CAPITAL ADVISORS PRIVATE LIMITED^Sunil Patodia TowerJ.B. Nagar', 'Andheri (East)', 'Mumbai', 'Maharashtra', '400 099', '022 - 6707 9959', '022 - 6707 9999', 'shoml.ipo@choiceindia.com', 'Nimisha Joshi/Anuj Killa']",
+      "drhp_value": "['Choice Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "165.0",
+      "drhp_value": "100.0",
+      "note": "source=rhp page=99"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "requires significant working capital, and the actual amount of our future working capital requirements may differ",
+      "drhp_value": "114 Other Current Assets Other Current Assets include advances to suppliers, balance with government authorities, and prepaid expenses. For the Fiscal 2023, Fiscal 2024 and Fiscal 2025, the Company’s other current assets day were maintained at 1 day. It is anticipated to be maintained at 1 day for Fiscal 2026. Trade Payables Our business model requires up front payment for procurement of gold, which is the key raw material for Mangalsutra manufacturing. In Fiscal 2023, the Company’s trade payable holding period was at 2 days due to faster payments and the same level was maintained in Fiscal 2024. Although at the end of Fiscal 2025, our trade payable holding level temporarily increased to 7 days, it is expected to be reduced to 2 days in Fiscal 2026. Other Current Liabilities and Provisions Other Current Liabilities include payable to statutory authorities, advances from customers etc. For the Fiscal 2023, Fiscal 2024 and Fiscal 2025, the Company’s other current liabilities days were 3 days, 3 days and 2 days respectively. It is anticipated to be at 2 days in Fiscal 2026. Note: 1. Holding period level (in days) of Inventories is calculated by dividing average inventories by revenue ",
+      "note": "source=rhp page=118"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "future",
+      "drhp_value": "manufacturing Mangalsutras",
+      "note": "source=rhp page=48"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2025', metric='Net Worth', value=2008450000.0, raw='2,008.45'), FinancialRow(period='Fiscal 2024', metric='Net Worth', value=1368470000.0, raw='1,368.47'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=1057230000.0, raw='1,057.23'), FinancialRow(period='Fiscal 2025', metric='Revenue', value=14298150000.0, raw='14,298.15'), FinancialRow(period='Fiscal 2024', metric='Revenue', value=11015230000.0, raw='11,015.23'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=9502170000.0, raw='9,502.17'), FinancialRow(period='Fiscal 2025', metric='PAT', value=611140000.0, raw='611.14'), FinancialRow(period='Fiscal 2024', metric='PAT', value=311050000.0, raw='311.05'), FinancialRow(period='Fiscal 2023', metric='PAT', value=233580000.0, raw='233.58'), FinancialRow(period='Fiscal 2025', metric='Total Borrowings', value=1231110000.0, raw='1,231.11'), FinancialRow(period='Fiscal 2024', metric='Total Borrowings', value=1100910000.0, raw='1,100.91'), FinancialRow(period='Fiscal 2023', metric='Total Borrowings', value=931870000.0, raw='931.87')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2025', metric='Revenue', value=14298150000.0, raw='14,298.15'), FinancialRow(period='Fiscal 2024', metric='Revenue', value=11015230000.0, raw='11,015.23'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=9502170000.0, raw='9,502.17'), FinancialRow(period='Fiscal 2025', metric='EBITDA', value=926120000.0, raw='926.12'), FinancialRow(period='Fiscal 2024', metric='EBITDA', value=507560000.0, raw='507.56'), FinancialRow(period='Fiscal 2023', metric='EBITDA', value=388860000.0, raw='388.86'), FinancialRow(period='Fiscal 2025', metric='PAT', value=611140000.0, raw='611.14'), FinancialRow(period='Fiscal 2024', metric='PAT', value=311050000.0, raw='311.05'), FinancialRow(period='Fiscal 2023', metric='PAT', value=233580000.0, raw='233.58')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T12:54:05.353946+00:00",
+  "content_hash": "162d0db4bfdb282bb83a6be24ba86fbf04b21b3102e2a57bcbb124e616ee4027",
+  "valid": true,
+  "validation_errors": []
+}

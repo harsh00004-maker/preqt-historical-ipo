@@ -1,0 +1,545 @@
+{
+  "ipo_id": "hist-2024-18f9287d9c",
+  "company_name": "Exicom Tele-Systems Limited",
+  "slug": "exicom-tele-systems-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/exicom-tele-systems-limited-rhp_81622.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-02-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-02-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-03-01",
+    "source": "rhp",
+    "source_page": 428,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-03-04",
+    "source": "rhp",
+    "source_page": 428,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-03-04",
+    "source": "rhp",
+    "source_page": 428,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-03-05",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 135.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 142.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 100,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 3290000000.0,
+      "raw": "₹329.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 3290000000.0,
+      "raw": "₹329.0 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 142,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "also promoters of a company forming part of our Promoter Group",
+      "identified as our"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and the terms of the Offer, including the merits and risks involved. Potential investors should consult their tax,",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1994,
+    "source": "rhp",
+    "source_page": 106,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "8, Electronics Complex",
+    "source": "rhp",
+    "source_page": 93,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mnclgroup.com",
+    "source": "rhp",
+    "source_page": 94,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "wide market opportunity for EV charging products",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2023",
+        "metric": "Revenue",
+        "value": 45504200000.0,
+        "raw": "4,550.42"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "Revenue",
+        "value": 21594900000.0,
+        "raw": "2,159.49"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "EBITDA",
+        "value": 4146300000.0,
+        "raw": "414.63"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "EBITDA",
+        "value": 439400000.0,
+        "raw": "43.94"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "PAT",
+        "value": 2746300000.0,
+        "raw": "274.63"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "PAT",
+        "value": -677500000.0,
+        "raw": "(67.75)"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Monarch Networth Capital Limited",
+      "EXICOM TELE-SYSTEMS LIMITED",
+      "Unistone Capital Private Limited",
+      "Systematix Corporate Services Limited",
+      "Monarch Networth Capital Ltd",
+      "Unistone Capital Private Ltd"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 142.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 264.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 83.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 225.65,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2024/1708514387666.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Exicom Tele-Systems Limited_260220242021.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/8. Price Band ad_260220242021.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum Filing Letters (Enclosures)_270220242042.zip"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE777F01014",
+  "exchange_symbol": "544133",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/exicom-tele-systems-limited-rhp_81622.html",
+      "source_identifier": "exicom-tele-systems-limited-rhp-81622-html",
+      "raw_payload_path": "data/raw/sebi/2024/exicom-tele-systems-limited-rhp-81622-html.html",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6470",
+      "source_identifier": "3336",
+      "raw_payload_path": "data/raw/bse/2024/3336.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544133",
+      "raw_payload_path": "data/raw/bse/2024/544133.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "exicom-tele-systems-limited",
+      "raw_payload_path": "data/raw/bse/2024/exicom-tele-systems-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Monarch Networth Capital Limited",
+      "normalized_name": "Monarch Networth Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/exicom-tele-systems-limited-rhp_81622.html",
+      "source_identifier": "exicom-tele-systems-limited-rhp-81622-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "EXICOM TELE-SYSTEMS LIMITED",
+      "normalized_name": "EXICOM TELE-SYSTEMS LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/exicom-tele-systems-limited-rhp_81622.html",
+      "source_identifier": "exicom-tele-systems-limited-rhp-81622-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Unistone Capital Private Limited",
+      "normalized_name": "Unistone Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012449",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/exicom-tele-systems-limited-rhp_81622.html",
+      "source_identifier": "exicom-tele-systems-limited-rhp-81622-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Systematix Corporate Services Limited",
+      "normalized_name": "Systematix Corporate Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/feb-2024/exicom-tele-systems-limited-rhp_81622.html",
+      "source_identifier": "exicom-tele-systems-limited-rhp-81622-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Monarch Networth Capital Ltd",
+      "normalized_name": "Monarch Networth Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6470",
+      "source_identifier": "3336",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Unistone Capital Private Ltd",
+      "normalized_name": "Unistone Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6470",
+      "source_identifier": "3336",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Systematix Corporate Services Limited",
+      "normalized_name": "Systematix Corporate Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6470",
+      "source_identifier": "3336",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2024-02-21",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "155.96",
+    "roe": "8.82",
+    "roce": "9.17",
+    "merchant_banker_sebi_reg": "INM000011013",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.mnclgroup.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "4550.42",
+    "ebitda_in_cr": "414.63",
+    "pat_in_cr": "274.63",
+    "pat_margin": "6.04"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "promoters",
+      "detail_page_value": "['also promoters of a company forming part of our Promoter Group', 'identified as our']",
+      "drhp_value": "['pledged or are otherwise encumbered']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Monarch Networth Capital Limited', 'EXICOM TELE-SYSTEMS LIMITED', 'Unistone Capital Private Limited', 'Systematix Corporate Services Limited', 'Monarch Networth Capital Ltd', 'Unistone Capital Private Ltd']",
+      "drhp_value": "['Monarch Networth Capital Limited', 'EXICOM TELE-SYSTEMS LIMITED', 'Unistone Capital Private Limited', 'Systematix Corporate Services Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "142.0",
+      "drhp_value": "135.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and the terms of the Offer, including the merits and risks involved. Potential investors should consult their tax,",
+      "drhp_value": "42 significant suppliers 12. If the current sales of our Li-ion based energy storage solutions (“Li-ion Batteries”) are not maintained due to, amongst others, any delay in the industry wide adoption of Li-ion Batteries or its obsolescence in the future, our business, financial condition and results of operations may be adversely affected. Our business and financial performance have historically been, and may continue to be, dependent on the sale of our Li-ion Batteries to deliver back-up power during grid interruptions or intermittent renewable energy supply at telecommunication sites and data centres. The table below sets forth the contribution from the sale of Li-ion Batteries to our total revenue from operations for the six months period ended September 30, 2023 and September 30, 2022 and Financial Years stated below: Particulars For the six months ended For the Financial Year September 30, 2023 September 30, 2022 2023 2022 2021 Amount of revenue generated (₹ in million) % of total revenue from operations Amount of revenue generated (₹ in million) % of total revenue from operations Amount of revenue generated (₹ in million) % of total revenue from operations Amount of revenue ge",
+      "note": "source=rhp page=46"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "wide market opportunity for EV charging products",
+      "drhp_value": "telecommunications equipment trading",
+      "note": "source=rhp page=229"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T08:31:05.006228+00:00",
+  "content_hash": "c0eb89de5c4254f258eff20ed006f6fbc71859839f35a677fbaca37e3b79429e",
+  "valid": true,
+  "validation_errors": []
+}

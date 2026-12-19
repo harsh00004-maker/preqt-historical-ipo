@@ -1,0 +1,446 @@
+{
+  "ipo_id": "hist-2024-8b070a9d3b",
+  "company_name": "BROACH LIFECARE HOSPITAL LIMITED",
+  "slug": "broach-lifecare-hospital-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6686",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T08:31:05.006228+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2024-08-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-08-16",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-08-19",
+    "source": "rhp",
+    "source_page": 251,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-08-20",
+    "source": "rhp",
+    "source_page": 251,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-08-20",
+    "source": "rhp",
+    "source_page": 251,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-08-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 25.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 6000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 40199999.99999999,
+      "raw": "₹4.02 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "unable",
+      "or unwilling to be associated"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "activities including from the Government of India, the State Governments and other such regulatory authorities that are",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2023,
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "from 11.00 a.m. to 5.00 p.m. on working days from the date of this Prospectus until the Issue closing date.",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "www.maplehospital.in",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "same industry",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 37174000000.0,
+        "raw": "3,717.40"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 23725800000.0,
+        "raw": "2,372.58"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 86803100000.0,
+        "raw": "8,680.31"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Fedex Securities Limited",
+      "Fedex Securities"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "FEDEX SECURITIES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 25.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 47.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 24.87,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 49.87,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP&GID_120820241722.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.fedsec.in/download-section/IPO%20Documents/SME/2024-25/BROACH%20LIFECARE%20HOSPITAL%20LIMITED/Broach%20Lifecare%20Hospital%20Limited-%20Prospectus.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0SFZ01018",
+  "exchange_symbol": "544231",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6686",
+      "source_identifier": "3548",
+      "raw_payload_path": "data/raw/bse/2024/3548.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "broach-lifecare-hospital-limited",
+      "raw_payload_path": "data/raw/bse/2024/broach-lifecare-hospital-limited.json",
+      "fetched_at": "2026-12-17T08:31:05.006228+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/broach-lifecare-hospital-ipo/1807/",
+      "source_identifier": "ch-INE0SFZ01018",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0SFZ01018.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Fedex Securities Limited",
+      "normalized_name": "Fedex Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010163",
+      "website": "https://www.fedsec.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6686",
+      "source_identifier": "3548",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Fedex Securities",
+      "normalized_name": "Fedex Securities",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/broach-lifecare-hospital-ipo/1807/",
+      "source_identifier": "ch-INE0SFZ01018",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "25.0",
+    "roe": "8.51",
+    "roce": "4.09",
+    "merchant_banker_sebi_reg": "INM000010163",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.fedsec.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "ebitda_in_cr": "3717.4",
+    "pat_in_cr": "2372.58",
+    "net_worth_in_cr": "8680.31"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=40199999.99999999 raw='₹4.02 Cr'",
+      "drhp_value": "amount=40200000.0 raw='₹4.02 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['unable', 'or unwilling to be associated']",
+      "drhp_value": "['subject to any pledge']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Fedex Securities Limited']",
+      "drhp_value": "['FEDEX SECURITIES PRIVATE LIMITED', 'KFIN TECHNOLOGIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2024-08-21",
+      "drhp_value": "2023-12-21",
+      "note": "source=rhp page=140"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities including from the Government of India, the State Governments and other such regulatory authorities that are",
+      "drhp_value": "30 21. We have not yet placed orders in relation to the capital expenditure to be incurred for the purchase of equipment / machinery. In the event of any delay in placing the orders, or in the event the vendors are not able to provide the equipment / machinery or other materials in timely manner, or at all, may result in time and cost overruns and our business, prospects and results of operations may be adversely affected. We intend to utilize portions of the Net Proceeds for funding capital expenditure requirements towards purchase of equipment / machinery. While we have procured quotations from vendors in relation to the capital expenditure to be incurred, we have not placed any firm orders for any of them. For details in respect of the foregoing, see “Objects of the Issue” on page 70. Such quotations are valid for a certain period of time and may be subject to revisions, and other commercial and technical factors. We cannot assure you that we will be able to undertake such capital expenditure within the cost indicated by such quotations or that there will not be cost escalations. Further, the actual amount and timing of our future capital requirements may differ from our estimat",
+      "note": "source=rhp page=33"
+    }
+  ],
+  "first_seen_at": "2026-12-17T08:31:05.006228+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "6557af2cac8a90ccdc5e71dc9e56252a908a92b9a6add4d735f3e0324f8dfd9f",
+  "valid": true,
+  "validation_errors": []
+}

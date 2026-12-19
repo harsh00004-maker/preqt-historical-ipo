@@ -1,0 +1,601 @@
+{
+  "ipo_id": "hist-2025-9d95f3c1f8",
+  "company_name": "Emmvee Photovoltaic Power Limited",
+  "slug": "emmvee-photovoltaic-power-limited",
+  "detail_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/emmvee-photovoltaic-power-limited-rhp_97701.html",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T06:07:04.432106+00:00",
+  "status": {
+    "value": "listed",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-11-11",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "close_date": {
+    "value": "2025-11-13",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.75
+  },
+  "allotment_date": {
+    "value": "2025-11-14",
+    "source": "rhp",
+    "source_page": 445,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2025-11-17",
+    "source": "rhp",
+    "source_page": 445,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-11-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 206.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 217.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 21438620000.0,
+      "raw": "₹2143.862 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 3780690000.0,
+      "raw": "₹378.069 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 3780690000.0,
+      "raw": "₹378.069 Cr"
+    },
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "NSE",
+      "BSE"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 451,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Manjunatha Donthi Venkatarathnaiah",
+      "Shubha Manjunatha Donthi",
+      "Suhas Donthi Manjunatha",
+      "Sumanth"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2024,
+    "source": "rhp",
+    "source_page": 265,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Emmvee Photovoltaic Power Limited",
+    "source": "rhp",
+    "source_page": 95,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "construction and operation of one or more photovoltaic systems",
+    "source": "rhp",
+    "source_page": 268,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 95444400000.0,
+        "raw": "9,544.44"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 64437000000.0,
+        "raw": "6,443.70"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 2889900000.0,
+        "raw": "288.99"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 897100000.0,
+        "raw": "89.71"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 144130200000.0,
+        "raw": "14,413.02"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 51962100000.0,
+        "raw": "5,196.21"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 16277100000.0,
+        "raw": "1,627.71"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 13396800000.0,
+        "raw": "1,339.68"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "IIFL Capital Services Limited",
+      "Jefferies India Private Limited",
+      "Kotak Mahindra Capital Company Limited",
+      "KFin Technologies Limited",
+      "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)^24th Floor",
+      "One Lodha Place Senapati Bapat Marg",
+      "Lower Parel (West) Mumbai 400 013",
+      "Maharashtra",
+      "India",
+      "emmvee.ipo@iiflcap.com",
+      "Mansi Sampat/ Pawan Jain#Jefferies India Private Limited^Level 16",
+      "Express Towers Nariman Point Mumbai",
+      "400 021 India",
+      "Emmvee.IPO@jefferies.com",
+      "Suhani Bhareja#JM Financial Limited^7th Floor",
+      "Cnergy",
+      "Appa Saheb Marathe Marg Prabhadevi",
+      "Mumbai 400 051 Maharashtra",
+      "emmveephotovoltaic.ipo@jmfl.com",
+      "Prachee Dhuri#Kotak Mahindra Capital Company Limited^27 BKC",
+      "1st Floor",
+      "Plot No. C –27 “G” Block",
+      "Bandra Kurla Complex Bandra (East)",
+      "Mumbai",
+      "400 051 Maharashtra",
+      "Emmvee.ipo@kotak.com",
+      "Ganesh Rane"
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 97,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 217.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 217.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 2.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 219.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2025/1762843611096.pdf"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/RHP_20251107125452.pdf"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/PB_20251107125452.pdf"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE1C6T01020",
+  "exchange_symbol": "544608",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/emmvee-photovoltaic-power-limited-rhp_97701.html",
+      "source_identifier": "emmvee-photovoltaic-power-limited-rhp-97701-html",
+      "raw_payload_path": "data/raw/sebi/2025/emmvee-photovoltaic-power-limited-rhp-97701-html.html",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544608",
+      "raw_payload_path": "data/raw/bse/2025/544608.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "emmvee-photovoltaic-power-limited",
+      "raw_payload_path": "data/raw/bse/2025/emmvee-photovoltaic-power-limited.json",
+      "fetched_at": "2026-12-15T06:07:04.432106+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7434",
+      "source_identifier": "4288",
+      "raw_payload_path": "data/raw/bse/2025/4288.json",
+      "fetched_at": "2026-12-15T08:23:43.141584+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "normalized_name": "IIFL Capital Services Limited (formerly known as IIFL Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7434",
+      "source_identifier": "4288",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7434",
+      "source_identifier": "4288",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7434",
+      "source_identifier": "4288",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7434",
+      "source_identifier": "4288",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/emmvee-photovoltaic-power-limited-rhp_97701.html",
+      "source_identifier": "emmvee-photovoltaic-power-limited-rhp-97701-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/emmvee-photovoltaic-power-limited-rhp_97701.html",
+      "source_identifier": "emmvee-photovoltaic-power-limited-rhp-97701-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Jefferies India Private Limited",
+      "normalized_name": "Jefferies India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011443",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/emmvee-photovoltaic-power-limited-rhp_97701.html",
+      "source_identifier": "emmvee-photovoltaic-power-limited-rhp-97701-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/emmvee-photovoltaic-power-limited-rhp_97701.html",
+      "source_identifier": "emmvee-photovoltaic-power-limited-rhp-97701-html",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "KFin Technologies Limited",
+      "normalized_name": "KFin Technologies Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "sebi",
+      "source_url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/emmvee-photovoltaic-power-limited-rhp_97701.html",
+      "source_identifier": "emmvee-photovoltaic-power-limited-rhp-97701-html",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sebi_filing_date": "2025-11-05",
+    "roe": "29.85",
+    "roce": "10.3",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "9544.44",
+    "pat_in_cr": "288.99",
+    "net_worth_in_cr": "1627.71",
+    "pat_margin": "3.03",
+    "pe_ratio": "70.97"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'KFin Technologies Limited', 'IIFL Capital Services Limited (formerly known as IIFL Securities Limited)^24th Floor', 'One Lodha Place Senapati Bapat Marg', 'Lower Parel (West) Mumbai 400 013', 'Maharashtra', 'India', 'emmvee.ipo@iiflcap.com', 'Mansi Sampat/ Pawan Jain#Jefferies India Private Limited^Level 16', 'Express Towers Nariman Point Mumbai', '400 021 India', 'Emmvee.IPO@jefferies.com', 'Suhani Bhareja#JM Financial Limited^7th Floor', 'Cnergy', 'Appa Saheb Marathe Marg Prabhadevi', 'Mumbai 400 051 Maharashtra', 'emmveephotovoltaic.ipo@jmfl.com', 'Prachee Dhuri#Kotak Mahindra Capital Company Limited^27 BKC', '1st Floor', 'Plot No. C –27 “G” Block', 'Bandra Kurla Complex Bandra (East)', 'Mumbai', '400 051 Maharashtra', 'Emmvee.ipo@kotak.com', 'Ganesh Rane']",
+      "drhp_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'KFin Technologies Limited', 'EMMVEE PHOTOVOLTAIC POWER LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+      "drhp_value": "34 Our business is subject to changes in demand for solar PV modules. For instance, during Fiscal 2025, due to fast changing solar technological advancement, we reduced the production of polycrystalline modules, which resulted in a decline in revenues from polycrystalline modules. Further, we started manufacturing Mono PERC modules from Fiscal 2023 onwards and till the introduction of TOPCon modules, we had an existing order backlog for Mono PERC orders. Further the market also shifted to higher efficiency products. Demand for solar products is generally affected by factors such as inter alia the energy supply, reliability of solar power as an energy source, availability of resources to install and promote solar projects including land and suitable storage solutions, price volatility in raw materials, availability of alternative sources of renewable energy and the availability of government incentives and benefits to support the manufacture of solar products. The demand for solar products and related technologies may not grow at the rate we anticipate and may not grow at all. If demand for solar solutions and relevant technologies weaken, our productivity, business prospects and fu",
+      "note": "source=rhp page=39"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'KFin Technologies Limited', 'IIFL Capital Services Limited (formerly known as IIFL Securities Limited)^24th Floor', 'One Lodha Place Senapati Bapat Marg', 'Lower Parel (West) Mumbai 400 013', 'Maharashtra', 'India', 'emmvee.ipo@iiflcap.com', 'Mansi Sampat/ Pawan Jain#Jefferies India Private Limited^Level 16', 'Express Towers Nariman Point Mumbai', '400 021 India', 'Emmvee.IPO@jefferies.com', 'Suhani Bhareja#JM Financial Limited^7th Floor', 'Cnergy', 'Appa Saheb Marathe Marg Prabhadevi', 'Mumbai 400 051 Maharashtra', 'emmveephotovoltaic.ipo@jmfl.com', 'Prachee Dhuri#Kotak Mahindra Capital Company Limited^27 BKC', '1st Floor', 'Plot No. C –27 “G” Block', 'Bandra Kurla Complex Bandra (East)', 'Mumbai', '400 051 Maharashtra', 'Emmvee.ipo@kotak.com', 'Ganesh Rane']",
+      "drhp_value": "['JM Financial Limited', 'IIFL Capital Services Limited', 'Jefferies India Private Limited', 'Kotak Mahindra Capital Company Limited', 'KFin Technologies Limited', 'EMMVEE PHOTOVOLTAIC POWER LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+      "drhp_value": "34 Our business is subject to changes in demand for solar PV modules. For instance, during Fiscal 2025, due to fast changing solar technological advancement, we reduced the production of polycrystalline modules, which resulted in a decline in revenues from polycrystalline modules. Further, we started manufacturing Mono PERC modules from Fiscal 2023 onwards and till the introduction of TOPCon modules, we had an existing order backlog for Mono PERC orders. Further the market also shifted to higher efficiency products. Demand for solar products is generally affected by factors such as inter alia the energy supply, reliability of solar power as an energy source, availability of resources to install and promote solar projects including land and suitable storage solutions, price volatility in raw materials, availability of alternative sources of renewable energy and the availability of government incentives and benefits to support the manufacture of solar products. The demand for solar products and related technologies may not grow at the rate we anticipate and may not grow at all. If demand for solar solutions and relevant technologies weaken, our productivity, business prospects and fu",
+      "note": "source=rhp page=39"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "construction and operation of one or more photovoltaic systems",
+      "drhp_value": "generation",
+      "note": "source=rhp page=267"
+    }
+  ],
+  "first_seen_at": "2026-12-15T06:07:04.432106+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "37d0acc8d34d68adb9111aaafe7cdf7030499d722effa5c443701413da91f736",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,475 @@
+{
+  "ipo_id": "hist-INE0P4701011",
+  "company_name": "Sahaj Solar",
+  "slug": "sahaj-solar",
+  "detail_url": "https://www.chittorgarh.com/ipo/sahaj-solar-ipo/1771/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:57:13.821844+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2024-07-11",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-07-15",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-07-16",
+    "source": "rhp",
+    "source_page": 352,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-07-18",
+    "source": "rhp",
+    "source_page": 352,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-07-18",
+    "source": "rhp",
+    "source_page": 352,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-07-19",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 525200000.00000006,
+      "raw": "₹52.52 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "49 | P a g e 38. Terrorist attacks, civil unrests and other acts of violence or war involving India or other countries could adversely affect the financial markets, our business, financial condition and the price of our Equity Shares. Any major hostilities involving India or other acts of violence, including civil unrest or similar events that are beyond our control, could have a material adverse effect on India’s economy and our business. Incidents such as the terrorist attacks in India, other incidents such as those in US, Indonesia, Madrid and London, and other acts of violence may adversely affect the Indian stock markets where our Equity Shares will trade. Such acts could negatively impact business sentiment as well as trade between countries, which could adversely affect our Company’s business and profitability. Additionally, such events could have a material adverse effect on the market for securities of Indian companies, including the Equity Shares. 39. We cannot guarantee the accuracy or completeness of facts and other statistics with respect to India, the Indian economy and industry in which we operate contained in the Red Herring Prospectus. While facts and other statist",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "of our Company is situated. The Offer Price shall be",
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.sahajsolar.com",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "assembling",
+    "source": "rhp",
+    "source_page": 148,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Net Worth",
+        "value": 329312000.0,
+        "raw": "3,293.12"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 163733000.0,
+        "raw": "1,637.33"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 100205000.0,
+        "raw": "1,002.05"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 92201000.0,
+        "raw": "922.01"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 2011741000.0,
+        "raw": "20,117.41"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 1853615000.0,
+        "raw": "18,536.15"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 667700000.0,
+        "raw": "6,677.00"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 619336000.0,
+        "raw": "6,193.36"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 131608000.0,
+        "raw": "1,316.08"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 63490000.0,
+        "raw": "634.90"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 10231000.0,
+        "raw": "102.31"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 5985000.0,
+        "raw": "59.85"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Total Borrowings",
+        "value": 568086000.0,
+        "raw": "5,680.86"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 136197000.0,
+        "raw": "1,361.97"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 171135000.0,
+        "raw": "1,711.35"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 150287000.0,
+        "raw": "1,502.87"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Kunvarji Finstock"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Kunvarji Finstock Private Limited",
+    "source": "rhp",
+    "source_page": 65,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 180.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/SahajSolarLtd_RHP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0P4701011",
+  "exchange_symbol": "SAHAJSOLAR",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/sahaj-solar-ipo/1771/",
+      "source_identifier": "ch-INE0P4701011",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0P4701011.json",
+      "fetched_at": "2026-12-17T10:57:13.821844+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Kunvarji Finstock",
+      "normalized_name": "Kunvarji Finstock",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012564",
+      "website": "https://www.kunvarji.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/sahaj-solar-ipo/1771/",
+      "source_identifier": "ch-INE0P4701011",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "31.0",
+    "roce": "100.0",
+    "merchant_banker_sebi_reg": "INM000012564",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.kunvarji.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "net_worth_in_cr": "32.93",
+    "revenue_in_cr": "201.17",
+    "pat_in_cr": "13.16",
+    "pat_margin": "6.54",
+    "roe": "39.96"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "180.0",
+      "drhp_value": "167.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kunvarji Finstock']",
+      "drhp_value": "['Kunvarji Finstock Private Limited', 'KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-17T10:57:13.821844+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "e68c3e513a6c29c9c0e6266991de31157564ef414b8fb7f850d65bc64ac2e3a3",
+  "valid": true,
+  "validation_errors": []
+}

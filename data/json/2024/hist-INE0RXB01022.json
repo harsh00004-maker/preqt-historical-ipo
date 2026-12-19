@@ -1,0 +1,368 @@
+{
+  "ipo_id": "hist-INE0RXB01022",
+  "company_name": "Jeyyam Global Foods",
+  "slug": "jeyyam-global-foods",
+  "detail_url": "https://www.chittorgarh.com/ipo/jeyyam-global-foods-ipo/1827/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-17T10:01:55.061705+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2024-09-02",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2024-09-04",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-09-05",
+    "source": "rhp",
+    "source_page": 322,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-09-06",
+    "source": "rhp",
+    "source_page": 322,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-09-06",
+    "source": "rhp",
+    "source_page": 322,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-09-09",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 24,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 819400000.0,
+      "raw": "₹81.94 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 737400000.0,
+      "raw": "₹73.74 Cr"
+    },
+    "source": "rhp",
+    "source_page": 95,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 81935000.0,
+      "raw": "₹8.1935 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "LITIGATIONS AGINST OUR PROMOTERS:"
+    ],
+    "source": "rhp",
+    "source_page": 286,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "29 5. We require a number of approvals, NOCs, licenses, registrations and permits in the ordinary course of our business. Some of the approvals are required to be obtained by our Company and any failure or delay in obtaining the same in a timely manner may adversely affect our operations. We require several statutory and regulatory permits, licenses, and approvals to operate our business. Many of these approvals are granted for fixed periods of time and need renewal from time to time. Presently, we have applied for updating licenses and approvals in the name of “Jeyyam Global Foods Limited” from “Jeyyam Global Foods Private Limited” and “Jeyyam Food Park LLP”. We require to keep already obtained valid key approvals such as Tax Registration, Udyam Registration, FSSAI License, Legal Metrology Verification Certificate and etc. for running our operations in a smooth manner. Some of our permits, licenses and approvals are subject to several conditions and we cannot provide any assurance that we will be able to continuously meet such conditions or be able to prove compliance with such conditions to the statutory authorities, which may lead to the cancellation, revocation or suspension of",
+    "source": "rhp",
+    "source_page": 33,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2010,
+    "source": "rhp",
+    "source_page": 220,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "at No. 37, Old No. 19, Padmavathiyar Road, Gopalapuram, Chennai, Tamil Nadu – 600086.",
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "www.jeyyamfoods.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "trading of food",
+    "source": "rhp",
+    "source_page": 43,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2023-2024",
+        "metric": "Revenue",
+        "value": 6298100000.0,
+        "raw": "62,981.00"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Corpwis Advisors"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Corpwis Advisors Private Limited",
+    "source": "rhp",
+    "source_page": 69,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 61.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/JeyyamGlobalFoodsLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2024,
+  "isin": "INE0RXB01022",
+  "exchange_symbol": "JEYYAM",
+  "validation_status": "verified",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/jeyyam-global-foods-ipo/1827/",
+      "source_identifier": "ch-INE0RXB01022",
+      "raw_payload_path": "data/raw/chittorgarh/2024/ch-INE0RXB01022.json",
+      "fetched_at": "2026-12-17T10:01:55.061705+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Corpwis Advisors",
+      "normalized_name": "Corpwis Advisors",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/jeyyam-global-foods-ipo/1827/",
+      "source_identifier": "ch-INE0RXB01022",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "59.0",
+    "roe": "18.81",
+    "roce": "37.66",
+    "merchant_banker_sebi_reg": "INM000012962",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.corpwis.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "629.81"
+  },
+  "still_missing": [],
+  "conflicts": [],
+  "first_seen_at": "2026-12-17T10:01:55.061705+00:00",
+  "last_updated_at": "2026-12-17T10:57:13.821844+00:00",
+  "content_hash": "c27249375191b3d6bdc0b1cde168f122ae1997579fdf22a94a3e88ad36d81c8c",
+  "valid": true,
+  "validation_errors": []
+}

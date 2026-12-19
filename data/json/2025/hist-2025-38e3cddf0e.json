@@ -1,0 +1,622 @@
+{
+  "ipo_id": "hist-2025-38e3cddf0e",
+  "company_name": "Schloss Bangalore Limited",
+  "slug": "schloss-bangalore-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7083",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2025-05-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-05-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-05-29",
+    "source": "sebi",
+    "source_page": 4,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-05-30",
+    "source": "sebi",
+    "source_page": 4,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-05-30",
+    "source": "rhp",
+    "source_page": 529,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-06-02",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 413.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 435.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 34,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 25000000000.0,
+      "raw": "₹2500.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 25000000000.0,
+      "raw": "₹2500.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 10000000000.0,
+      "raw": "₹1000.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 75.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "PROJECT BALLET BANGALORE HOLDINGS (DIFC) PVT LTD",
+      "BSREP III JOY (TWO) HOLDINGS (DIFC) LIMITED",
+      "BSREP III TADOBA HOLDINGS (DIFC) PVT LTD"
+    ],
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "36 Financial Information” beginning on page 343. Our Restated Consolidated Financial Information has been prepared in accordance with the SEBI ICDR Regulations. Internal Risk Factors 1. Any deterioration in the quality or reputation of our “The Leela” brand could have an adverse effect on our business, financial condition and results of operations. We own, operate, manage and develop luxury hotels and resorts under “The Leela” brand. We undertake our business through either (i) direct ownership and management of the hotels, or (ii) hotel management agreements with third-party hotel owners, pursuant to which we provide hotel management services as hotel operator. In addition, The Leela Mumbai located in Mumbai (Maharashtra) is under a franchise arrangement with a third-party hotel owner and operator, pursuant to which we have granted such hotel owner and operator a license to use our brand and intellectual property rights for operating the hotel. Our ability to attract guests to the hotels in our Portfolio largely depends on the public recognition and perception of our “The Leela” brand and its associated reputation. Such dependence makes our business susceptible to risks regarding ",
+    "source": "rhp",
+    "source_page": 40,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2019,
+    "source": "rhp",
+    "source_page": 122,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "The Leela Palace, Diplomatic Enclave, Africa Avenue, Netaji Nagar, South Delhi, New Delhi, Delhi, 110 023, India",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "company_website": {
+    "value": "www.theleela.com",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "luxury hotel sector",
+    "source": "rhp",
+    "source_page": 92,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2025",
+        "metric": "PAT",
+        "value": 4765800000.0,
+        "raw": "476.58"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": -212700000.0,
+        "raw": "(21.27)"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": -6167900000.0,
+        "raw": "(616.79)"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "EBITDA",
+        "value": 70016800000.0,
+        "raw": "7,001.68"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 60002600000.0,
+        "raw": "6,000.26"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 42362900000.0,
+        "raw": "4,236.29"
+      },
+      {
+        "period": "March 31, 2025",
+        "metric": "Revenue",
+        "value": 140655600000.0,
+        "raw": "14,065.56"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 122650000000.0,
+        "raw": "12,265.00"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 90326700000.0,
+        "raw": "9,032.67"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "BoFA Securities India Limited",
+      "Morgan Stanley IndiaCompany Private Limited",
+      "J.P. Morgan India Private Limited",
+      "Kotak Mahindra Capital Company Limited",
+      "Axis Capital Limited",
+      "Citigroup Global Markets IndiaPrivate Limited",
+      "IIFL Capital Services Limited",
+      "ICICI Securities Limited",
+      "Motilal Oswal InvestmentAdvisors Limited",
+      "SBI Capital Markets Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 113,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 435.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 406.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": 0.55,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 435.55,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/SCHLOSS BANGALORE LIMITED - RHP & GID_210520252027.zip"
+      },
+      {
+        "doc_type": "PDF",
+        "url": "https://listing.bseindia.com/Download//PreAnchor/Priceband_20250521154235.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0AQ201015",
+  "exchange_symbol": "3938",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7083",
+      "source_identifier": "3938",
+      "raw_payload_path": "data/raw/bse/2025/3938.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544408",
+      "raw_payload_path": "data/raw/bse/2025/544408.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "schloss-bangalore-limited",
+      "raw_payload_path": "data/raw/bse/2025/schloss-bangalore-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7083",
+      "source_identifier": "3938",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BoFA Securities India Limited",
+      "normalized_name": "BofA Securities India Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011625",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7083",
+      "source_identifier": "3938",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Morgan Stanley IndiaCompany Private Limited",
+      "normalized_name": "Morgan Stanley IndiaCompany Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7083",
+      "source_identifier": "3938",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "J.P. Morgan India Private Limited",
+      "normalized_name": "J.P. Morgan India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000002970",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7083",
+      "source_identifier": "3938",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7083",
+      "source_identifier": "3938",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Axis Capital Limited",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7083",
+      "source_identifier": "3938",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets IndiaPrivate Limited",
+      "normalized_name": "Citigroup Global Markets IndiaPrivate Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7083",
+      "source_identifier": "3938",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "IIFL Capital Services Limited",
+      "normalized_name": "IIFL Capital Services Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7083",
+      "source_identifier": "3938",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7083",
+      "source_identifier": "3938",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal InvestmentAdvisors Limited",
+      "normalized_name": "Motilal Oswal InvestmentAdvisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7083",
+      "source_identifier": "3938",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=7083",
+      "source_identifier": "3938",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "pe_ratio": "93.06",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "pat_in_cr": "476.58",
+    "ebitda_in_cr": "7001.68",
+    "revenue_in_cr": "14065.56",
+    "pat_margin": "3.39",
+    "sale_type": "fresh_and_ofs"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "435.0",
+      "drhp_value": "103.59",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['PROJECT BALLET BANGALORE HOLDINGS (DIFC) PVT LTD', 'BSREP III JOY (TWO) HOLDINGS (DIFC) LIMITED', 'BSREP III TADOBA HOLDINGS (DIFC) PVT LTD']",
+      "drhp_value": "['held in dematerialised form']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'BoFA Securities India Limited', 'Morgan Stanley IndiaCompany Private Limited', 'J.P. Morgan India Private Limited', 'Kotak Mahindra Capital Company Limited', 'Axis Capital Limited', 'Citigroup Global Markets IndiaPrivate Limited', 'IIFL Capital Services Limited', 'ICICI Securities Limited', 'Motilal Oswal InvestmentAdvisors Limited', 'SBI Capital Markets Limited']",
+      "drhp_value": "['JM Financial Limited', 'BofA Securities India Limited', 'J.P. Morgan India Private Limited', 'Kotak Mahindra Capital Company Limited', 'Citigroup Global Markets India Private Limited', 'ICICI Securities Limited', 'Motilal Oswal Investment Advisors Limited', 'SBI Capital Markets Limited', 'KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "nii_reservation",
+      "detail_page_value": "75.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=505"
+    },
+    {
+      "field": "registered_office",
+      "detail_page_value": "The Leela Palace, Diplomatic Enclave, Africa Avenue, Netaji Nagar, South Delhi, New Delhi, Delhi, 110 023, India",
+      "drhp_value": "Schloss Bangalore Limited",
+      "note": "source=rhp page=109"
+    },
+    {
+      "field": "company_website",
+      "detail_page_value": "www.theleela.com",
+      "drhp_value": "https://www.jmfl.com",
+      "note": "source=rhp page=110"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T11:19:36.151574+00:00",
+  "content_hash": "19b78fabb9b3540708e355604871fb17c81b510379ebb6dceecdb04b849e5489",
+  "valid": true,
+  "validation_errors": []
+}

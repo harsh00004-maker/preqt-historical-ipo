@@ -1,0 +1,510 @@
+{
+  "ipo_id": "hist-2025-5ef236ed63",
+  "company_name": "SWASTH FOODTECH INDIA LIMITED",
+  "slug": "swasth-foodtech-india-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6982",
+  "board_type": "sme",
+  "scraped_at": "2026-12-15T09:04:22.575561+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2025-02-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2025-02-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2025-02-24",
+    "source": "sebi",
+    "source_page": 63,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2025-02-25",
+    "source": "sebi",
+    "source_page": 63,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2025-02-25",
+    "source": "sebi",
+    "source_page": 63,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2025-02-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 94.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 149234000.0,
+      "raw": "₹14.9234 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "DILIP CHHAJER",
+      "SHREY JAIN",
+      "LAKSHAY JAIN",
+      "VANDANA CHHAJER",
+      "CHHAJER"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, especially information with respect to our plans and strategies,",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "sebi",
+    "source_page": 69,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_website": {
+    "value": "https://www.swasthfoodtech.com",
+    "source": "sebi",
+    "source_page": 58,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information disclosed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2024",
+        "metric": "Revenue",
+        "value": 133249800000.0,
+        "raw": "13,324.98"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 99896400000.0,
+        "raw": "9,989.64"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 1221000000.0,
+        "raw": "122.10"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "EBITDA",
+        "value": 4721900000.0,
+        "raw": "472.19"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 1899300000.0,
+        "raw": "189.93"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 24200000.0,
+        "raw": "2.42"
+      },
+      {
+        "period": "March 31, 2024",
+        "metric": "PAT",
+        "value": 1932400000.0,
+        "raw": "193.24"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 26900000.0,
+        "raw": "2.69"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 11400000.0,
+        "raw": "1.14"
+      }
+    ],
+    "source": "sebi",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Horizon Management Private Ltd"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MAS Services Limited",
+    "source": "sebi",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": "SME Platform of BSE Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_price_final": {
+    "value": 94.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": 94.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.95
+  },
+  "listing_gain_pct": {
+    "value": -4.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 89.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "PDF",
+        "url": "https://www.bseindia.com/downloads/ipo/Corrigendum to Prospectus_180220251256.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2025,
+  "isin": "INE0TIR01017",
+  "exchange_symbol": "3838",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6982",
+      "source_identifier": "3838",
+      "raw_payload_path": "data/raw/bse/2025/3838.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "swasth-foodtech-india-limited",
+      "raw_payload_path": "data/raw/bse/2025/swasth-foodtech-india-limited.json",
+      "fetched_at": "2026-12-15T09:04:22.575561+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Horizon Management Private Ltd",
+      "normalized_name": "Horizon Management Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012926",
+      "website": "https://www.horizonmanagement.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6982",
+      "source_identifier": "3838",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "roe": "22.67",
+    "roce": "75.0",
+    "merchant_banker_sebi_reg": "INM000012926",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.horizonmanagement.in",
+    "merchant_banker_headquarters": "Kolkata",
+    "revenue_in_cr": "13324.98",
+    "ebitda_in_cr": "472.19",
+    "pat_in_cr": "193.24",
+    "pat_margin": "1.45",
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "94.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "open_date",
+      "detail_page_value": "2025-02-20",
+      "drhp_value": "2025-02-19",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2025-02-24",
+      "drhp_value": "2025-02-21",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Horizon Management Private Ltd']",
+      "drhp_value": "['Horizon Management Private Limited']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-02-28",
+      "drhp_value": "2025-02-27",
+      "note": "source=sebi page=63"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, especially information with respect to our plans and strategies,",
+      "drhp_value": "34 There is no guarantee on the timeliness of all or any part of our customers’ payments and whether they will be able to fulfil their obligations, which may arise from their financial difficulties, deterioration in their business performance, or a downturn in the global economy. If such events or circumstances occur, our financial performance and our operating cash flows may be adversely affected. 26. Our Company requires significant amount of working capital for a continuing growth. Our inability to meet our working capital requirements may adversely affect our results of operations. Our business requires a significant amount of working capital. As per our settled business terms, we majorly require our customers to pay the full amount of the consideration only after they receive the order, as a result, significant amounts of our working capital are often required to finance the purchase of raw material and execution of manufacturing processes before payment is received from our customers. Further, we are also required to meet the increasing demand and for achieving the same, adequate stocks have to be maintained which requires sufficient working capital. In the event, we are unab",
+      "note": "source=sebi page=39"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information disclosed",
+      "drhp_value": "unorganized segment using our brand names",
+      "note": "source=sebi page=35"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "open_date",
+      "detail_page_value": "2025-02-20",
+      "drhp_value": "2025-02-19",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2025-02-24",
+      "drhp_value": "2025-02-21",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Horizon Management Private Ltd']",
+      "drhp_value": "['Horizon Management Private Limited']",
+      "note": "source=sebi page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2025-02-28",
+      "drhp_value": "2025-02-27",
+      "note": "source=sebi page=63"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following section, especially information with respect to our plans and strategies,",
+      "drhp_value": "34 There is no guarantee on the timeliness of all or any part of our customers’ payments and whether they will be able to fulfil their obligations, which may arise from their financial difficulties, deterioration in their business performance, or a downturn in the global economy. If such events or circumstances occur, our financial performance and our operating cash flows may be adversely affected. 26. Our Company requires significant amount of working capital for a continuing growth. Our inability to meet our working capital requirements may adversely affect our results of operations. Our business requires a significant amount of working capital. As per our settled business terms, we majorly require our customers to pay the full amount of the consideration only after they receive the order, as a result, significant amounts of our working capital are often required to finance the purchase of raw material and execution of manufacturing processes before payment is received from our customers. Further, we are also required to meet the increasing demand and for achieving the same, adequate stocks have to be maintained which requires sufficient working capital. In the event, we are unab",
+      "note": "source=sebi page=39"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information disclosed",
+      "drhp_value": "unorganized segment using our brand names",
+      "note": "source=sebi page=35"
+    }
+  ],
+  "first_seen_at": "2026-12-15T09:04:22.575561+00:00",
+  "last_updated_at": "2026-12-15T12:33:39.123993+00:00",
+  "content_hash": "5c9ace3e93a431b3f82f187daa98bef6f248e371ae20d2d4526c44a41dcf9475",
+  "valid": true,
+  "validation_errors": []
+}
