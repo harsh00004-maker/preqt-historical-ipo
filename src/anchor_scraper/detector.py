@@ -139,7 +139,8 @@ def analyze_anchor_document(
         ("sr." in full_low or "s.no" in full_low or "no." in full_low)
         and ("equity shares" in full_low or "shares allocated" in full_low or "amount" in full_low)
     )
-    is_final = phrase_hits >= 2 or (phrase_hits >= 1 and has_table_cols)
+    has_anchor_context = any(k in full_low for k in ("anchor", "investor", "bidder", "mutual fund"))
+    is_final = phrase_hits >= 2 or (phrase_hits >= 1 and has_table_cols) or (is_scanned and has_table_cols and has_anchor_context)
 
     if not is_final:
         return AnchorDocumentAnalysis(

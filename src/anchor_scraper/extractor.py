@@ -11,13 +11,13 @@ import pymupdf
 
 from .detector import AnchorDocumentAnalysis
 from .models import AnchorDocumentCandidate, AnchorInvestorEntry
-from .normalizer import normalize_investor_name
+from .normalizer import normalize_investor_name, segment_concatenated_words
 from .utils import to_float
 
 log = logging.getLogger(__name__)
 
 _SUBTABLE_STOP_RE = re.compile(
-    r"scheme[\s\-]*wise\s+detail|mutual\s+fund\s+scheme|out\s+of\s+the\s+total\s+allocation",
+    r"scheme[\s\-]*wise\s*detail|mutual\s*fund\s*scheme|out\s*of\s*the\s*total\s*allocation|we\s*request\s*you",
     re.I,
 )
 _TOTAL_ROW_RE = re.compile(r"^\s*(?:total|grand\s+total)\b", re.I)
@@ -162,6 +162,12 @@ def _row_from_compact_cells(
             amount = to_float(cells[col_map["amount"]])
     elif non_pct:
         # Heuristic assignment by magnitude / price match
+        if len(non_pct) == 4:
+            # Usually: shares, pct (without % sign), price, amount
+            sorted_vals = sorted(non_pct)
+            if pct is None and sorted_vals[0] <= 100.0:
+                pct = sorted_vals[0]
+                non_pct = [v for v in non_pct if v != sorted_vals[0]]
         if len(non_pct) == 3:
             # Usually: shares, price, amount OR shares, amount, price
             if default_price and abs(non_pct[1] - default_price) <= 1.0:
@@ -184,6 +190,7 @@ def _row_from_compact_cells(
     if shares is None and amount is None:
         return None
 
+    raw_name = segment_concatenated_words(raw_name)
     return AnchorInvestorEntry(
         ipo_id=cand.ipo_id,
         sr_no=sr_no,
@@ -245,6 +252,25 @@ def _extract_with_pymupdf_tables(
                     if in_anchor_table or res.investors:
                         stop_all = True
                     continue
+
+                # Merge multi-row split headers at top of table (e.g. Zinka Logistics)
+                if len(raw_rows) >= 2 and not _SR_NO_RE.match((_compact_row(raw_rows[1]) or [""])[0]):
+                    merged_hdr = list(_compact_row(raw_rows[0]))
+                    hdr_consume = 1
+                    for hr in raw_rows[1:5]:
+                        hc = _compact_row(hr)
+                        if not hc or _SR_NO_RE.match(hc[0]):
+                            break
+                        h_low = " ".join(hc).lower()
+                        if any(k in h_low for k in ("equity", "shares", "allocated", "portion", "price", "share)", "amount", "no.")):
+                            merged_hdr.extend(hc)
+                            hdr_consume += 1
+                        else:
+                            break
+                    if hdr_consume > 1 and _is_header_like(merged_hdr):
+                        in_anchor_table = True
+                        res.table_found = True
+                        raw_rows = raw_rows[hdr_consume:]
 
                 for raw_row in raw_rows:
                     cells = _compact_row(raw_row)
@@ -391,7 +417,7 @@ def _extract_from_text_lines(
             AnchorInvestorEntry(
                 ipo_id=cand.ipo_id,
                 sr_no=sr_val,
-                investor_name=raw_name,
+                investor_name=segment_concatenated_words(raw_name),
                 normalized_investor_name=normalize_investor_name(raw_name),
                 shares_allocated=shares,
                 allocation_price=price,
@@ -566,7 +592,9 @@ def _learn_tsv_columns(header_words: list[dict]) -> list[tuple[str, int]]:
         cx = w["left"] + w["width"] // 2
         if any(k in tl for k in ("sr.", "s.no", "sl.", "sr no")) or tl in ("sr", "no."):
             anchors.setdefault("sr_no", cx)
-        elif ("name" in tl or "investor" in tl) and "portion" not in tl and "percentage" not in tl:
+        elif "name" in tl and "portion" not in tl and "percentage" not in tl:
+            anchors["investor_name"] = cx
+        elif "investor" in tl and "portion" not in tl and "percentage" not in tl and cx < anchors.get("shares", 10**9):
             anchors.setdefault("investor_name", cx)
         elif ("share" in tl or "equity" in tl) and "price" not in tl:
             anchors.setdefault("shares", cx)
@@ -576,6 +604,12 @@ def _learn_tsv_columns(header_words: list[dict]) -> list[tuple[str, int]]:
             anchors.setdefault("pct", cx)
         elif "bid" in tl or "price" in tl:
             anchors.setdefault("price", cx)
+
+    # Guard: investor_name must sit between sr_no and shares, never on top of pct/amount.
+    if "sr_no" in anchors and "shares" in anchors and anchors["shares"] > anchors["sr_no"] + 120:
+        inv_x = anchors.get("investor_name")
+        if inv_x is None or inv_x >= anchors["shares"] - 30 or inv_x <= anchors["sr_no"] + 30:
+            anchors["investor_name"] = anchors["sr_no"] + int((anchors["shares"] - anchors["sr_no"]) * 0.45)
 
     cols = sorted(((name, x) for name, x in anchors.items()), key=lambda item: item[1])
     return cols
@@ -617,7 +651,7 @@ def _extract_from_tsv_tables(
 
     def _flush_row() -> None:
         nonlocal cur_sr, cur_name, cur_shares, cur_amount, cur_pct, cur_price
-        raw_name = " ".join(cur_name).strip()
+        raw_name = segment_concatenated_words(" ".join(cur_name).strip())
         if raw_name and len(raw_name) >= 3 and (cur_shares is not None or cur_amount is not None):
             px = cur_price or analysis.anchor_allocation_price
             sh = cur_shares
@@ -666,10 +700,13 @@ def _extract_from_tsv_tables(
                 break
 
             # Detect table header band (1-4 lines)
-            if ("name" in low and "anchor" in low) or ("sr" in low and "shares" in low) or (
-                "name of the mutual fund scheme" in low
+            if (
+                ("name" in low and "anchor" in low)
+                or ("sr" in low and "shares" in low)
+                or (re.search(r"name\s+of\s*scheme", low) and not in_table)
+                or ("name of the mutual fund scheme" in low)
             ):
-                if "mutual fund scheme" in low or "name of scheme" in low:
+                if "mutual fund scheme" in low or re.search(r"name\s+of\s*scheme", low):
                     if in_table:
                         _flush_row()
                         stop_all = True
@@ -677,35 +714,46 @@ def _extract_from_tsv_tables(
                 band_words = list(line_words)
                 for b in range(1, 4):
                     if idx - b >= 0:
-                        prev_txt = " ".join(w["text"] for w in vis_lines[idx - b]).lower()
+                        prev_words = vis_lines[idx - b]
+                        prev_txt = " ".join(w["text"] for w in prev_words).lower()
+                        if (
+                            "following manner" in prev_txt
+                            or "per equity share" in prev_txt
+                            or len(prev_txt) > 70
+                            or max(w["width"] for w in prev_words) > 450
+                        ):
+                            break
                         if any(
                             k in prev_txt
                             for k in ("percentage", "bid", "price", "amount", "no.of", "no. of", "sr.", "equity", "shares")
                         ):
-                            band_words.extend(vis_lines[idx - b])
+                            band_words.extend(prev_words)
                         else:
                             break
+                extra_advance = 0
                 for j in range(1, 4):
                     if idx + j < len(vis_lines):
                         nxt_txt = " ".join(w["text"] for w in vis_lines[idx + j]).lower()
                         if any(k in nxt_txt for k in ("allocated", "portion", "price", "share", "each)", "amount")):
                             band_words.extend(vis_lines[idx + j])
-                            idx += 1
+                            extra_advance = j
                         else:
                             break
+                idx += extra_advance
                 learned = _learn_tsv_columns(band_words)
                 if len(learned) >= 3:
                     col_centers = learned
+                    col_x_ranges = []
                     in_table = True
                     res.table_found = True
-                    # Refine column ranges using detected PDF grid lines if available
+                    # Refine column ranges using detected PDF grid lines if available (skip noisy grids)
                     if pdf_path and page_idx < len(doc_grids):
                         xb, _ = doc_grids[page_idx]
-                        if len(xb) >= len(learned) + 1:
+                        if len(learned) + 1 <= len(xb) <= len(learned) * 2 + 2:
                             ranges: list[tuple[str, int, int]] = []
                             for cname, cx in learned:
                                 for xi in range(len(xb) - 1):
-                                    if xb[xi] <= cx <= xb[xi + 1]:
+                                    if xb[xi] <= cx <= xb[xi + 1] and (xb[xi + 1] - xb[xi]) >= 35:
                                         ranges.append((cname, xb[xi], xb[xi + 1]))
                                         break
                             if len(ranges) == len(learned):
@@ -719,15 +767,31 @@ def _extract_from_tsv_tables(
 
             # If the page has horizontal grid lines, a grid boundary between the previous
             # visual line and this line separates table rows (handles multi-line centered Sr. No.).
+            has_grid_rows = False
+            crossed_grid = False
             if pdf_path and page_idx < len(doc_grids) and idx > 0:
                 _, yb = doc_grids[page_idx]
-                if len(yb) >= 5:
-                    prev_y = min(w["top"] + w["height"] // 2 for w in vis_lines[idx - 1])
-                    cur_y_mid = min(w["top"] + w["height"] // 2 for w in line_words)
-                    if any(prev_y < gy < cur_y_mid for gy in yb):
+                prev_y = min(w["top"] + w["height"] // 2 for w in vis_lines[idx - 1])
+                cur_y_mid = min(w["top"] + w["height"] // 2 for w in line_words)
+                # Only treat page as having table grid rows if a real table row band encloses cur_y_mid
+                # (prevents letterhead/footer lines from suppressing row flushes).
+                table_lines_y = [gy for gy in yb if prev_y - 250 <= gy <= cur_y_mid + 250]
+                if len(table_lines_y) >= 2:
+                    has_grid_rows = True
+                    if any(prev_y < gy < cur_y_mid for gy in table_lines_y):
+                        crossed_grid = True
                         _flush_row()
 
-            if _TOTAL_ROW_RE.match(low) or "total" == line_words[0]["text"].lower():
+            if (
+                _TOTAL_ROW_RE.match(low)
+                or "total" == line_words[0]["text"].lower()
+                or (
+                    in_table
+                    and len(res.investors) >= 2
+                    and not re.search(r"[a-zA-Z]{3,}", line_txt)
+                    and re.search(r"\b100(?:\.0{1,2})?\s*%", line_txt)
+                )
+            ):
                 _flush_row()
                 res.found_total_row = True
                 nums = [
@@ -783,10 +847,36 @@ def _extract_from_tsv_tables(
             px_txt = " ".join(buckets.get("price", [])).strip()
 
             m_sr = _SR_NO_RE.match(sr_txt)
-            # Start new row on explicit Sr. No., or if a new numeric shares/amount arrives when current row already has one
+            if m_sr is None and sr_txt:
+                m_lead_sr = re.match(r"^(\d{1,3})[.)]\s+(.+)$", sr_txt)
+                if m_lead_sr:
+                    m_sr = m_lead_sr
+                    name_txt = f"{m_lead_sr.group(2)} {name_txt}".strip()
+            # Start new row on explicit Sr. No., or if a new numeric shares/amount arrives when current row already has one.
+            # When inside the same horizontal grid band (has_grid_rows and not crossed_grid),
+            # a mid-cell Sr. No. belongs to the current multi-line row rather than starting a new row.
             has_new_sh = bool(sh_txt and to_float(sh_txt.split()[0]) is not None)
             has_new_amt = bool(amt_txt and to_float(amt_txt.split()[0]) is not None)
-            if m_sr or (
+            is_next_sr = bool(m_sr and cur_sr is not None and int(m_sr.group(1)) != cur_sr)
+            same_grid_cell = (
+                has_grid_rows
+                and not crossed_grid
+                and not is_next_sr
+                and not has_new_sh
+                and not has_new_amt
+                and (cur_shares is not None or cur_amount is not None)
+            )
+            centered_sr_for_cur_row = (
+                m_sr is not None
+                and cur_sr is None
+                and not has_new_sh
+                and not has_new_amt
+                and (cur_shares is not None or cur_amount is not None)
+            )
+            if same_grid_cell or centered_sr_for_cur_row:
+                if m_sr and cur_sr is None:
+                    cur_sr = int(m_sr.group(1))
+            elif m_sr or (
                 (cur_shares is not None and has_new_sh)
                 or (cur_amount is not None and has_new_amt)
             ):
@@ -820,7 +910,32 @@ def _extract_from_tsv_tables(
 
 
 def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractionResult:
-    """Infer missing allocation_price from median(amount/shares) and missing allocation_amount from shares*price."""
+    """Infer missing allocation_price/shares/amount, fix %/price swaps, and fix OCR scaling."""
+    all_implied = [
+        round(inv.allocation_amount / inv.shares_allocated, 2)
+        for inv in res.investors
+        if inv.shares_allocated
+        and inv.shares_allocated > 0
+        and inv.allocation_amount
+        and inv.allocation_amount > inv.shares_allocated
+    ]
+    all_implied = [r for r in all_implied if r >= 5.0]
+    if all_implied:
+        all_implied.sort()
+        consistent_imp = all_implied[len(all_implied) // 2]
+        # Check if implied price (amount / shares) is consistent across the table
+        agree = sum(1 for r in all_implied if abs(r - consistent_imp) / consistent_imp < 0.02)
+        if agree >= max(2, int(len(all_implied) * 0.7)):
+            for inv in res.investors:
+                if (
+                    inv.allocation_price is not None
+                    and 0.0 < inv.allocation_price <= 100.0
+                    and inv.percentage_of_anchor_portion is None
+                    and abs(inv.allocation_price - consistent_imp) / consistent_imp > 0.25
+                ):
+                    inv.percentage_of_anchor_portion = inv.allocation_price
+                    inv.allocation_price = consistent_imp
+
     ratios = [
         round(inv.allocation_amount / inv.shares_allocated, 2)
         for inv in res.investors
@@ -831,13 +946,53 @@ def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractio
         and inv.allocation_amount > inv.shares_allocated
     ]
     ratios = [r for r in ratios if r >= 5.0]
+    if not ratios:
+        ratios = [
+            inv.allocation_price
+            for inv in res.investors
+            if inv.allocation_price is not None and inv.allocation_price >= 5.0
+        ]
     if ratios:
         ratios.sort()
         med_px = ratios[len(ratios) // 2]
         for inv in res.investors:
             if inv.allocation_price is None:
                 inv.allocation_price = med_px
+    else:
+        med_px = None
+
     for inv in res.investors:
+        # Guard against swapped shares_allocated & allocation_price (e.g. sh=148, px=79588)
+        if (
+            med_px is not None
+            and inv.allocation_price is not None
+            and (inv.allocation_price > med_px * 3 or inv.allocation_price > 10000)
+        ):
+            if inv.shares_allocated is not None and abs(inv.shares_allocated - med_px) < 1e-3:
+                inv.shares_allocated = inv.allocation_price
+                inv.allocation_price = med_px
+            elif inv.allocation_amount is not None and inv.allocation_amount > med_px * 10:
+                inv.shares_allocated = float(round(inv.allocation_amount / med_px))
+                inv.allocation_price = med_px
+
+        # Fix OCR comma-as-dot in shares_allocated (e.g. 326.718 -> 326718)
+        sh = inv.shares_allocated
+        if sh is not None and abs(sh - round(sh)) > 1e-6 and abs(sh * 1000 - round(sh * 1000)) < 1e-4:
+            scaled_sh = float(round(sh * 1000))
+            if inv.allocation_price and inv.allocation_amount:
+                expected = scaled_sh * inv.allocation_price
+                if (
+                    abs(inv.allocation_amount - expected) / max(expected, 1.0) < 0.02
+                    or inv.allocation_amount < scaled_sh
+                ):
+                    inv.shares_allocated = scaled_sh
+                    inv.allocation_amount = round(expected, 2)
+            elif inv.allocation_price:
+                inv.shares_allocated = scaled_sh
+
+        if inv.shares_allocated is None and inv.allocation_price and inv.allocation_amount:
+            inv.shares_allocated = float(round(inv.allocation_amount / inv.allocation_price))
+
         if (
             inv.allocation_price
             and inv.shares_allocated
@@ -845,6 +1000,97 @@ def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractio
         ):
             inv.allocation_amount = round(inv.shares_allocated * inv.allocation_price, 2)
     return res
+
+
+def _repair_sandwiched_sr_nos(res: TableExtractionResult) -> TableExtractionResult:
+    """Repair single-row OCR sr_no glitches strictly sandwiched between (N-1) and (N+1)."""
+    invs = res.investors
+    for i in range(1, len(invs) - 1):
+        prev_sr = invs[i - 1].sr_no
+        nxt_sr = invs[i + 1].sr_no
+        if (
+            prev_sr is not None
+            and nxt_sr is not None
+            and nxt_sr == prev_sr + 2
+            and invs[i].sr_no != prev_sr + 1
+        ):
+            invs[i].sr_no = prev_sr + 1
+    return res
+
+
+def _merge_split_rows(
+    res: TableExtractionResult,
+    reported_total: Optional[float] = None,
+) -> TableExtractionResult:
+    """Merge consecutive 2-line OCR rows split into (sr_no=None, sr_no=N) with identical shares."""
+    if len(res.investors) < 2:
+        return res
+    rep = res.table_total_shares or reported_total
+    if rep and rep > 0:
+        cur_sum = sum(inv.shares_allocated or 0.0 for inv in res.investors)
+        # Never merge rows if current sum already matches reported total (avoids deleting valid equal-share rows)
+        if abs(cur_sum - rep) / rep <= 0.005:
+            return res
+    merged: list[AnchorInvestorEntry] = []
+    i = 0
+    while i < len(res.investors):
+        cur = res.investors[i]
+        if (
+            i + 1 < len(res.investors)
+            and cur.sr_no is None
+            and res.investors[i + 1].sr_no is not None
+            and not (i == 0 and res.investors[i + 1].sr_no == 2)
+            and cur.shares_allocated is not None
+            and res.investors[i + 1].shares_allocated is not None
+            and abs(cur.shares_allocated - res.investors[i + 1].shares_allocated) < 1e-3
+        ):
+            nxt = res.investors[i + 1]
+            combined_name = f"{cur.investor_name} {nxt.investor_name}".strip()
+            merged.append(
+                AnchorInvestorEntry(
+                    ipo_id=nxt.ipo_id,
+                    sr_no=nxt.sr_no,
+                    investor_name=combined_name,
+                    normalized_investor_name=normalize_investor_name(combined_name),
+                    shares_allocated=nxt.shares_allocated,
+                    allocation_price=nxt.allocation_price or cur.allocation_price,
+                    allocation_amount=nxt.allocation_amount or cur.allocation_amount,
+                    percentage_of_anchor_portion=nxt.percentage_of_anchor_portion
+                    if nxt.percentage_of_anchor_portion is not None
+                    else cur.percentage_of_anchor_portion,
+                    anchor_bidding_date=nxt.anchor_bidding_date or cur.anchor_bidding_date,
+                    source=nxt.source,
+                    source_url=nxt.source_url,
+                    document_date=nxt.document_date or cur.document_date,
+                )
+            )
+            i += 2
+            continue
+        merged.append(cur)
+        i += 1
+    res.investors = merged
+    return res
+
+
+def _extraction_quality_key(
+    res: TableExtractionResult,
+    analysis: AnchorDocumentAnalysis,
+) -> tuple[int, float, int, int]:
+    """Rank extraction candidates: exact total_anchor_shares match and clean sr_no win."""
+    if not res.investors:
+        return (0, -1e9, 0, 0)
+    rep = getattr(res, "reported_total_shares", None) or analysis.total_anchor_shares
+    total_sh = sum(inv.shares_allocated or 0.0 for inv in res.investors)
+    if rep and rep > 0:
+        rel_err = abs(total_sh - rep) / rep
+        exact_match = 1 if rel_err <= 0.01 else 0
+    else:
+        rel_err = 0.5
+        exact_match = 0
+
+    sr_nos = [inv.sr_no for inv in res.investors if inv.sr_no is not None]
+    no_dups = 1 if len(sr_nos) == len(set(sr_nos)) else 0
+    return (exact_match, -rel_err, no_dups, len(res.investors))
 
 
 def extract_anchor_table(
@@ -855,15 +1101,68 @@ def extract_anchor_table(
     max_pages: int = 40,
 ) -> TableExtractionResult:
     """Extract complete multi-page Anchor Investor table from PDF."""
+    best_res: Optional[TableExtractionResult] = None
+
+    def _consider(raw_res: TableExtractionResult) -> bool:
+        nonlocal best_res
+        if not raw_res.investors:
+            return False
+        processed = _repair_sandwiched_sr_nos(
+            _merge_split_rows(
+                _fill_missing_price_and_amount(raw_res),
+                reported_total=analysis.total_anchor_shares,
+            )
+        )
+        if best_res is None or _extraction_quality_key(processed, analysis) > _extraction_quality_key(best_res, analysis):
+            best_res = processed
+        key = _extraction_quality_key(best_res, analysis)
+        # Fast-path return when primary extractor already matches reported total cleanly
+        return key[0] == 1 and key[2] == 1
+
     if not analysis.is_scanned:
         res = _extract_with_pymupdf_tables(pdf_path, cand, analysis, max_pages=max_pages)
-        if res.investors:
-            return _fill_missing_price_and_amount(res)
+        if _consider(res):
+            return best_res  # type: ignore[return-value]
 
     if any(analysis.pages_tsv):
         tsv_res = _extract_from_tsv_tables(cand, analysis, pdf_path=pdf_path)
-        if tsv_res.investors:
-            return _fill_missing_price_and_amount(tsv_res)
+        if _consider(tsv_res):
+            return best_res  # type: ignore[return-value]
 
     # Fallback to line-based extraction
-    return _extract_from_text_lines(cand, analysis)
+    line_res = _extract_from_text_lines(cand, analysis)
+    if _consider(line_res):
+        return best_res  # type: ignore[return-value]
+
+    if best_res is not None:
+        return best_res
+
+    # Final fallback: scanned PDF with a garbled pre-embedded OCR layer (digital extractors returned 0 rows)
+    if not any(analysis.pages_tsv) and pdf_path.exists():
+        import tempfile
+        from .utils import extract_page_with_ocr
+
+        doc = pymupdf.open(str(pdf_path))
+        try:
+            n_pages = min(len(doc), max_pages, 15)
+        finally:
+            doc.close()
+        if n_pages > 0:
+            tsv_pages: list[list[dict]] = []
+            with tempfile.TemporaryDirectory() as tmp_str:
+                tmp_dir = Path(tmp_str)
+                for pi in range(n_pages):
+                    _, tsv_words = extract_page_with_ocr(pdf_path, pi + 1, tmp_dir)
+                    tsv_pages.append(tsv_words)
+            analysis.pages_tsv = tsv_pages
+            if any(tsv_pages):
+                tsv_res = _extract_from_tsv_tables(cand, analysis, pdf_path=pdf_path)
+                if tsv_res.investors:
+                    return _repair_sandwiched_sr_nos(
+                        _merge_split_rows(
+                            _fill_missing_price_and_amount(tsv_res),
+                            reported_total=analysis.total_anchor_shares,
+                        )
+                    )
+
+    return line_res

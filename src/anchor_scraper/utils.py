@@ -133,6 +133,7 @@ def to_float(raw: str) -> Optional[float]:
     if not raw:
         return None
     cleaned = re.sub(r"[,`\s₹$]", "", raw).strip()
+    cleaned = re.sub(r"/-$", "", cleaned)
     if cleaned.startswith("(") and cleaned.endswith(")"):
         cleaned = "-" + cleaned[1:-1]
     try:
@@ -178,6 +179,9 @@ def is_unreadable_text(text: str) -> bool:
     if not text or len(text.strip()) < 25:
         return True
     if "(cid:" in text:
+        return True
+    # Detect garbled pre-embedded OCR layers (e.g. TOI'/\L, ]\{utual, Managers,,)
+    if "\\" in text or re.search(r"[/\\|{}\[\]]{2,}|,,", text):
         return True
     alpha = sum(1 for c in text if c.isalpha())
     return alpha < 15
@@ -302,6 +306,7 @@ class IpoInputRecord:
     open_date: Optional[str] = None
     close_date: Optional[str] = None
     listing_date: Optional[str] = None
+    detail_url: Optional[str] = None
     source_references: list[dict[str, Any]] = field(default_factory=list)
     documents: list[dict[str, Any]] = field(default_factory=list)
 
@@ -327,6 +332,7 @@ def load_ipos_from_preqt_db(preqt_db_path: Path, year: int) -> list[IpoInputReco
                     open_date=(d.get("open_date") or {}).get("value"),
                     close_date=(d.get("close_date") or {}).get("value"),
                     listing_date=(d.get("listing_date") or {}).get("value"),
+                    detail_url=d.get("detail_url"),
                     source_references=d.get("source_references") or [],
                     documents=(d.get("documents") or {}).get("value") or [],
                 )

@@ -14,6 +14,7 @@ from .detector import AnchorDocumentAnalysis, analyze_anchor_document
 from .discovery import discover_anchor_documents
 from .downloader import download_anchor_pdf
 from .extractor import TableExtractionResult, extract_anchor_table
+from .leaderboard import export_leaderboard
 from .models import (
     AnchorDocumentCandidate,
     AnchorExtractionRecord,
@@ -237,6 +238,14 @@ def run_anchor_scraper(
                 )
                 dump_anchor_json(out_record, anchor_json_dir)
                 anchor_store.save(out_record)
+                if val_status == "pass" and "://" not in str(anchor_db_url):
+                    try:
+                        export_leaderboard(
+                            anchor_db=Path(anchor_db_url),
+                            ipo_db=preqt_db_path,
+                        )
+                    except Exception as exc:
+                        log.warning("Leaderboard auto-update failed: %s", exc)
 
                 block = (
                     f"[{idx}/{stats.selected_ipos}] {rec.company_name}\n"

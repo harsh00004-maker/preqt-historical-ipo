@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2024-b77a3edfce",
+    "company_name": "Deepak Builders and Engineers India Limited",
+    "issue_year": 2024,
+    "isin": "INE0OPA01019",
+    "exchange_symbol": "544276",
+    "total_anchor_shares": 3842939.0,
+    "total_anchor_amount": 780116617.0,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2024-10-18",
+    "document_date": "2024-10-18",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241018-14&attachedId=52963686-7f36-40ab-aaa3-32c73d6b8a24",
+    "source_priority": 1,
+    "document_title": "Public Issue of  DEEPAK BUILDERS & ENGINEERS INDIA LIMITED - Allocation to Anchor Investors (Anchor Allocation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-2024-b77a3edfce_946a6ac25d.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2024-b77a3edfce",
+      "sr_no": null,
+      "investor_name": "Saint Capital Fund",
+      "normalized_investor_name": "Saint Capital Fund",
+      "shares_allocated": 511000.0,
+      "allocation_price": 203.0,
+      "allocation_amount": 103733000.0,
+      "percentage_of_anchor_portion": 13.3,
+      "anchor_bidding_date": "2024-10-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241018-14&attachedId=52963686-7f36-40ab-aaa3-32c73d6b8a24",
+      "document_date": "2024-10-18"
+    },
+    {
+      "ipo_id": "hist-2024-b77a3edfce",
+      "sr_no": 2,
+      "investor_name": "Neo mile Growth Fund",
+      "normalized_investor_name": "Neo mile Growth Fund",
+      "shares_allocated": 1477885.0,
+      "allocation_price": 203.0,
+      "allocation_amount": 300010655.0,
+      "percentage_of_anchor_portion": 38.46,
+      "anchor_bidding_date": "2024-10-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241018-14&attachedId=52963686-7f36-40ab-aaa3-32c73d6b8a24",
+      "document_date": "2024-10-18"
+    },
+    {
+      "ipo_id": "hist-2024-b77a3edfce",
+      "sr_no": 3,
+      "investor_name": "Zeal Global Opportunities Fund",
+      "normalized_investor_name": "Zeal Global Opportunities Fund",
+      "shares_allocated": 376096.0,
+      "allocation_price": 203.0,
+      "allocation_amount": 76347488.0,
+      "percentage_of_anchor_portion": 9.79,
+      "anchor_bidding_date": "2024-10-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241018-14&attachedId=52963686-7f36-40ab-aaa3-32c73d6b8a24",
+      "document_date": "2024-10-18"
+    },
+    {
+      "ipo_id": "hist-2024-b77a3edfce",
+      "sr_no": 4,
+      "investor_name": "Citadel Capital Fund",
+      "normalized_investor_name": "Citadel Capital Fund",
+      "shares_allocated": 985281.0,
+      "allocation_price": 203.0,
+      "allocation_amount": 200012043.0,
+      "percentage_of_anchor_portion": 25.64,
+      "anchor_bidding_date": "2024-10-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241018-14&attachedId=52963686-7f36-40ab-aaa3-32c73d6b8a24",
+      "document_date": "2024-10-18"
+    },
+    {
+      "ipo_id": "hist-2024-b77a3edfce",
+      "sr_no": 5,
+      "investor_name": "Elite Capital Fund",
+      "normalized_investor_name": "Elite Capital Fund",
+      "shares_allocated": 492677.0,
+      "allocation_price": 203.0,
+      "allocation_amount": 100013431.0,
+      "percentage_of_anchor_portion": 12.82,
+      "anchor_bidding_date": "2024-10-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241018-14&attachedId=52963686-7f36-40ab-aaa3-32c73d6b8a24",
+      "document_date": "2024-10-18"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2024-b77a3edfce",
+      "company_name": "Deepak Builders and Engineers India Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of  DEEPAK BUILDERS & ENGINEERS INDIA LIMITED - Allocation to Anchor Investors (Anchor Allocation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241018-14&attachedId=52963686-7f36-40ab-aaa3-32c73d6b8a24",
+      "notice_no": "20241018-14",
+      "document_date": "2024-10-18",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20241018-14"
+    }
+  ],
+  "updated_at": "2026-12-21T10:47:48.715066+00:00"
+}

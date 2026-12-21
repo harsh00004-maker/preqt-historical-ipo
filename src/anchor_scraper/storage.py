@@ -10,6 +10,7 @@ from sqlalchemy.orm import Session
 
 from .models import AnchorExtractionRecord
 from .orm import AnchorBase, IpoAnchorInvestorRow, IpoAnchorSummaryRow
+from .resolver import ensure_anchor_mapping_schema, resolve_investor_in_session
 
 log = logging.getLogger(__name__)
 
@@ -37,7 +38,7 @@ class AnchorStore:
             if db_file and db_file != ":memory:":
                 Path(db_file).parent.mkdir(parents=True, exist_ok=True)
         self.engine = create_engine(url, pool_pre_ping=True)
-        AnchorBase.metadata.create_all(self.engine)
+        ensure_anchor_mapping_schema(self.engine)
 
     def save(self, record: AnchorExtractionRecord) -> None:
         """Persist IPO-level anchor summary and (when validated) investor rows."""
@@ -70,9 +71,13 @@ class AnchorStore:
             s.execute(delete(IpoAnchorInvestorRow).where(IpoAnchorInvestorRow.ipo_id == summary.ipo_id))
             if record.validation_status == "pass":
                 for inv in record.investors:
+                    anchor_investor_id = resolve_investor_in_session(
+                        s, inv.normalized_investor_name or inv.investor_name
+                    )
                     s.add(
                         IpoAnchorInvestorRow(
                             ipo_id=summary.ipo_id,
+                            anchor_investor_id=anchor_investor_id,
                             sr_no=inv.sr_no,
                             investor_name=inv.investor_name,
                             normalized_investor_name=inv.normalized_investor_name,

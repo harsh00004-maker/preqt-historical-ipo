@@ -259,6 +259,11 @@ def discover_anchor_documents(
         for c in _discover_from_bse_announcements(http, record):
             _add(c)
 
+    # Fallback Priority 3: Chittorgarh IPO detail page anchor PDFs (useful for NSE-only SME IPOs)
+    if not any(c.priority <= 3 for c in candidates):
+        for c in _discover_from_chittorgarh(http, record):
+            _add(c)
+
     # Fallback Priority 4: RHP / DRHP / Prospectus from existing record.documents
     if not any(c.priority <= 3 for c in candidates) and record.documents:
         for doc in record.documents:
@@ -278,3 +283,66 @@ def discover_anchor_documents(
 
     candidates.sort(key=lambda c: (c.priority, c.notice_no or "", c.url))
     return candidates
+
+
+def _discover_from_chittorgarh(
+    http: RateLimitedClient,
+    record: IpoInputRecord,
+) -> list[AnchorDocumentCandidate]:
+    """Extract anchor investor PDF URLs from the IPO's Chittorgarh detail page."""
+    urls_to_check: list[str] = []
+    if record.detail_url and "chittorgarh.com" in record.detail_url.lower():
+        urls_to_check.append(record.detail_url)
+    for ref in record.source_references or []:
+        ref_url = str(ref.get("url") or "").strip()
+        if ref_url and "chittorgarh.com" in ref_url.lower() and ref_url not in urls_to_check:
+            urls_to_check.append(ref_url)
+
+    if not urls_to_check:
+        return []
+
+    from selectolax.parser import HTMLParser
+
+    out: list[AnchorDocumentCandidate] = []
+    seen: set[str] = set()
+    for page_url in urls_to_check[:1]:
+        try:
+            resp = http.get(page_url, headers={"User-Agent": BSE_HEADERS["User-Agent"]})
+            if resp.status_code >= 400 or not resp.text:
+                continue
+            html = resp.text
+        except Exception as exc:  # noqa: BLE001
+            log.debug("Chittorgarh fallback fetch failed for %s: %s", record.company_name, exc)
+            continue
+
+        pdf_candidates: list[tuple[str, str]] = []
+        tree = HTMLParser(html)
+        for a in tree.css("a[href]"):
+            href = (a.attributes.get("href") or "").strip()
+            if ".pdf" in href.lower():
+                pdf_candidates.append((href, (a.text() or "").strip()))
+
+        unescaped = html.replace("\\/", "/")
+        for url in re.findall(r'https?://[^\s"\'<>\\]+\.pdf', unescaped, re.IGNORECASE):
+            pdf_candidates.append((url, ""))
+
+        for pdf_url, link_text in pdf_candidates:
+            low_u = pdf_url.lower()
+            low_t = link_text.lower()
+            if "anchor" not in low_u and "anchor" not in low_t:
+                continue
+            if pdf_url in seen:
+                continue
+            seen.add(pdf_url)
+            out.append(
+                AnchorDocumentCandidate(
+                    ipo_id=record.ipo_id,
+                    company_name=record.company_name,
+                    source="chittorgarh_anchor",
+                    priority=3,
+                    title=link_text or "Chittorgarh Anchor Investor PDF",
+                    url=pdf_url,
+                    page_url=page_url,
+                )
+            )
+    return out
