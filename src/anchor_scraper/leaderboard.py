@@ -55,6 +55,7 @@ def build_leaderboard(
     ipo_db: Path = IPO_DB_PATH,
     issue_year: Optional[int] = None,
     board_filter: Optional[str] = None,
+    min_ipos: int = 1,
 ) -> list[dict]:
     """Compute aggregated anchor investor leaderboard rows."""
     ipo_conn = sqlite3.connect(ipo_db)
@@ -118,6 +119,8 @@ def build_leaderboard(
     leaderboard: list[dict] = []
     for parent, g in groups.items():
         total_ipos = len(g["ipo_boards"])
+        if total_ipos < min_ipos:
+            continue
         sme_ipos = sum(1 for b in g["ipo_boards"].values() if b == "sme")
         mainboard_ipos = sum(1 for b in g["ipo_boards"].values() if b == "mainboard")
 
@@ -149,9 +152,10 @@ def export_leaderboard(
     ipo_db: Path = IPO_DB_PATH,
     out_csv: Path = OUT_CSV_PATH,
     out_json: Path = OUT_JSON_PATH,
+    min_ipos: int = 2,
 ) -> list[dict]:
     """Build and write leaderboard to CSV and JSON."""
-    rows = build_leaderboard(anchor_db=anchor_db, ipo_db=ipo_db)
+    rows = build_leaderboard(anchor_db=anchor_db, ipo_db=ipo_db, min_ipos=min_ipos)
     out_csv.parent.mkdir(parents=True, exist_ok=True)
 
     if rows:

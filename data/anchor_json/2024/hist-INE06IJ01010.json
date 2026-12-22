@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE06IJ01010",
+    "company_name": "Utssav CZ Gold Jewels",
+    "issue_year": 2024,
+    "isin": "INE06IJ01010",
+    "exchange_symbol": "UTSSAV",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": null,
+    "document_date": null,
+    "source": "bse",
+    "source_url": null,
+    "source_priority": null,
+    "document_title": null,
+    "local_pdf_path": null
+  },
+  "investors": [],
+  "validation_status": "no_anchor_data",
+  "validation_reasons": [
+    "No final BSE Anchor Investor allocation document found"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE06IJ01010",
+      "company_name": "Utssav CZ Gold Jewels",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (UTSSAV)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_UTSSAV.zip",
+      "notice_no": null,
+      "document_date": "2024-07-31",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=UTSSAV&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:32:08.349397+00:00"
+}

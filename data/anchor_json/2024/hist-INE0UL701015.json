@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0UL701015",
+    "company_name": "Shubhshree Biofuels Energy",
+    "issue_year": 2024,
+    "isin": "INE0UL701015",
+    "exchange_symbol": "SHUBHSHREE",
+    "total_anchor_shares": 393600.0,
+    "total_anchor_amount": 46838400.0,
+    "anchor_allocation_price": 119.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2024-09-06",
+    "document_date": "2024-09-06",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SHUBHSHREE.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (SHUBHSHREE)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0UL701015_ede73bf9b1.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0UL701015",
+      "sr_no": 1,
+      "investor_name": "NEXT ORB IT VENTURES FUND",
+      "normalized_investor_name": "NEXT ORB IT VENTURES FUND",
+      "shares_allocated": 168000.0,
+      "allocation_price": 119.0,
+      "allocation_amount": 19992000.0,
+      "percentage_of_anchor_portion": 42.68,
+      "anchor_bidding_date": "2024-09-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SHUBHSHREE.zip",
+      "document_date": "2024-09-06"
+    },
+    {
+      "ipo_id": "hist-INE0UL701015",
+      "sr_no": 2,
+      "investor_name": "MINT FOCUSED GROWTH FUND PCC- CELL 1",
+      "normalized_investor_name": "MINT FOCUSED GROWTH FUND PCC- CELL 1",
+      "shares_allocated": 127200.0,
+      "allocation_price": 119.0,
+      "allocation_amount": 15136800.0,
+      "percentage_of_anchor_portion": 32.32,
+      "anchor_bidding_date": "2024-09-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SHUBHSHREE.zip",
+      "document_date": "2024-09-06"
+    },
+    {
+      "ipo_id": "hist-INE0UL701015",
+      "sr_no": 3,
+      "investor_name": "CRAFT EMERGING MARKET FUND PCC-CITADEL CAPITAL FUND",
+      "normalized_investor_name": "CRAFT EMERGING MARKET FUND PCC-CITADEL CAPITAL FUND",
+      "shares_allocated": 98400.0,
+      "allocation_price": 119.0,
+      "allocation_amount": 11709600.0,
+      "percentage_of_anchor_portion": 25.0,
+      "anchor_bidding_date": "2024-09-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SHUBHSHREE.zip",
+      "document_date": "2024-09-06"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0UL701015",
+      "company_name": "Shubhshree Biofuels Energy",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (SHUBHSHREE)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_SHUBHSHREE.zip",
+      "notice_no": null,
+      "document_date": "2024-09-09",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=SHUBHSHREE&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T11:01:34.100687+00:00"
+}

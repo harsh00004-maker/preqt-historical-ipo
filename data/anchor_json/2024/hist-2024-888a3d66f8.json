@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-2024-888a3d66f8",
+    "company_name": "NACDAC INFRASTRUCTURE LIMITED",
+    "issue_year": 2024,
+    "isin": "INE0LB101011",
+    "exchange_symbol": "544313",
+    "total_anchor_shares": 780000.0,
+    "total_anchor_amount": 780000.0,
+    "anchor_allocation_price": 35.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2024-12-16",
+    "document_date": "2024-12-16",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241216-15&attachedId=6a562c65-9571-4eec-bd09-08311a2b3e68",
+    "source_priority": 1,
+    "document_title": "Public Issue of NACDAC INFRASTRUCTURE LIMITED - Allocation to Anchor Investors (Company Anchor Allocation Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-2024-888a3d66f8_f5367dd3c9.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2024-888a3d66f8",
+      "sr_no": 1,
+      "investor_name": "VIKASA INDIA EIF I FUND - INCUBE GLOBAL OPPORTUNITIES",
+      "normalized_investor_name": "VIKASA INDIA EIF I FUND - INCUBE GLOBAL OPPORTUNITIES",
+      "shares_allocated": 288000.0,
+      "allocation_price": 35.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-12-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241216-15&attachedId=6a562c65-9571-4eec-bd09-08311a2b3e68",
+      "document_date": "2024-12-16"
+    },
+    {
+      "ipo_id": "hist-2024-888a3d66f8",
+      "sr_no": 2,
+      "investor_name": "AL MAHA INVESTMENT FUND PCC-ONYX STRATEGY",
+      "normalized_investor_name": "AL MAHA INVESTMENT FUND PCC-ONYX STRATEGY",
+      "shares_allocated": 492000.0,
+      "allocation_price": 35.0,
+      "allocation_amount": 17220000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-12-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241216-15&attachedId=6a562c65-9571-4eec-bd09-08311a2b3e68",
+      "document_date": "2024-12-16"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2024-888a3d66f8",
+      "company_name": "NACDAC INFRASTRUCTURE LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of NACDAC INFRASTRUCTURE LIMITED - Allocation to Anchor Investors (Company Anchor Allocation Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241216-15&attachedId=6a562c65-9571-4eec-bd09-08311a2b3e68",
+      "notice_no": "20241216-15",
+      "document_date": "2024-12-16",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20241216-15"
+    }
+  ],
+  "updated_at": "2026-12-22T06:59:38.178041+00:00"
+}

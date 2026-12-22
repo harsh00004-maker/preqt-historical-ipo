@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0QXL01015",
+    "company_name": "V.L.Infraprojects",
+    "issue_year": 2024,
+    "isin": "INE0QXL01015",
+    "exchange_symbol": "VLINFRA",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": null,
+    "document_date": null,
+    "source": "bse",
+    "source_url": null,
+    "source_priority": null,
+    "document_title": null,
+    "local_pdf_path": null
+  },
+  "investors": [],
+  "validation_status": "no_anchor_data",
+  "validation_reasons": [
+    "No final BSE Anchor Investor allocation document found"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0QXL01015",
+      "company_name": "V.L.Infraprojects",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (VLINFRA)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_VLINFRA.zip",
+      "notice_no": null,
+      "document_date": "2024-07-23",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=VLINFRA&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:34:23.849373+00:00"
+}

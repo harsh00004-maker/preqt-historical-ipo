@@ -1,0 +1,69 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0TO501019",
+    "company_name": "HVAX Technologies",
+    "issue_year": 2024,
+    "isin": "INE0TO501019",
+    "exchange_symbol": "HVAX",
+    "total_anchor_shares": 207000.0,
+    "total_anchor_amount": 94806000.0,
+    "anchor_allocation_price": 458.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2024-09-27",
+    "document_date": "2024-09-27",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_HVAX.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (HVAX)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0TO501019_0b2d4c918b.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0TO501019",
+      "sr_no": null,
+      "investor_name": "No. Shares Shares allocated (per Amount Allocated asa%of Anchor equity Allocated (in Investor Portion share) )",
+      "normalized_investor_name": "No. Shares Shares allocated (per Amount Allocated asa%of Anchor equity Allocated (in Investor Portion share) )",
+      "shares_allocated": 76500.0,
+      "allocation_price": 458.0,
+      "allocation_amount": 35037000.0,
+      "percentage_of_anchor_portion": 36.96,
+      "anchor_bidding_date": "2024-09-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_HVAX.zip",
+      "document_date": "2024-09-27"
+    },
+    {
+      "ipo_id": "hist-INE0TO501019",
+      "sr_no": null,
+      "investor_name": "PCC-Onyx Strategy",
+      "normalized_investor_name": "PCC-Onyx Strategy",
+      "shares_allocated": 64500.0,
+      "allocation_price": 458.0,
+      "allocation_amount": 29541000.0,
+      "percentage_of_anchor_portion": 31.16,
+      "anchor_bidding_date": "2024-09-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_HVAX.zip",
+      "document_date": "2024-09-27"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Sum of shares (141,000) != reported total_anchor_shares (207,000)"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0TO501019",
+      "company_name": "HVAX Technologies",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (HVAX)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_HVAX.zip",
+      "notice_no": null,
+      "document_date": "2024-09-27",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=HVAX&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T11:00:38.022776+00:00"
+}

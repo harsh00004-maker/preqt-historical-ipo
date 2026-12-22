@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0V9V01010",
+    "company_name": "Dhanlaxmi Crop Science",
+    "issue_year": 2024,
+    "isin": "INE0V9V01010",
+    "exchange_symbol": "DHANLAXMI",
+    "total_anchor_shares": 1158000.0,
+    "total_anchor_amount": 63690000.0,
+    "anchor_allocation_price": 55.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2024-12-06",
+    "document_date": "2024-12-06",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_DHANLAXMI.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (DHANLAXMI)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0V9V01010_20301151bb.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0V9V01010",
+      "sr_no": null,
+      "investor_name": "A SHIK A GLOBAL SECURITIES PRIVATE LIMITED",
+      "normalized_investor_name": "A SHIK A GLOBAL SECURITIES PRIVATE LIMITED",
+      "shares_allocated": 184000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 10120000.0,
+      "percentage_of_anchor_portion": 15.89,
+      "anchor_bidding_date": "2024-12-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_DHANLAXMI.zip",
+      "document_date": "2024-12-06"
+    },
+    {
+      "ipo_id": "hist-INE0V9V01010",
+      "sr_no": null,
+      "investor_name": "VIJIT GROWTH FUND V I KAS A INDIA EIF I FUND-",
+      "normalized_investor_name": "VIJIT GROWTH FUND V I KAS A INDIA EIF I FUND-",
+      "shares_allocated": 182000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-12-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_DHANLAXMI.zip",
+      "document_date": "2024-12-06"
+    },
+    {
+      "ipo_id": "hist-INE0V9V01010",
+      "sr_no": null,
+      "investor_name": "IN CUBE GLOBAL OPPORTUNITIES EMINENCE GLOBAL FUND PCC",
+      "normalized_investor_name": "IN CUBE GLOBAL OPPORTUNITIES EMINENCE GLOBAL FUND PCC",
+      "shares_allocated": 366000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 20130000.0,
+      "percentage_of_anchor_portion": 31.61,
+      "anchor_bidding_date": "2024-12-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_DHANLAXMI.zip",
+      "document_date": "2024-12-06"
+    },
+    {
+      "ipo_id": "hist-INE0V9V01010",
+      "sr_no": null,
+      "investor_name": "-EUBIL I A CAPITAL PARTNERS A BUD ANT I A CAP IT A LVCC-",
+      "normalized_investor_name": "EUBIL I A CAPITAL PARTNERS A BUD ANT I A CAP IT A LVCC-",
+      "shares_allocated": 234000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 12870000.0,
+      "percentage_of_anchor_portion": 20.21,
+      "anchor_bidding_date": "2024-12-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_DHANLAXMI.zip",
+      "document_date": "2024-12-06"
+    },
+    {
+      "ipo_id": "hist-INE0V9V01010",
+      "sr_no": null,
+      "investor_name": "ABUNDANT I A CAPITAL I I I",
+      "normalized_investor_name": "ABUNDANT I A CAPITAL I I I",
+      "shares_allocated": 192000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 10560000.0,
+      "percentage_of_anchor_portion": 16.58,
+      "anchor_bidding_date": "2024-12-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_DHANLAXMI.zip",
+      "document_date": "2024-12-06"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0V9V01010",
+      "company_name": "Dhanlaxmi Crop Science",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (DHANLAXMI)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_DHANLAXMI.zip",
+      "notice_no": null,
+      "document_date": "2024-12-09",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=DHANLAXMI&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:18:42.611947+00:00"
+}

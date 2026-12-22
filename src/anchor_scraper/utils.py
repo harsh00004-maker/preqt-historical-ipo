@@ -132,10 +132,22 @@ class RateLimitedClient:
 def to_float(raw: str) -> Optional[float]:
     if not raw:
         return None
-    cleaned = re.sub(r"[,`\s₹$]", "", raw).strip()
+    # Strip trailing OCR slash/dash artifacts like "/-", "i-", "l-"
+    normalized = re.sub(r"[il/|]?\-$", "", raw.strip(), flags=re.I)
+    # Indian lakh-style OCR dot before 3 digits (e.g. "2,32.000" -> "2,32000")
+    normalized = re.sub(r"(,\d{2})\.(\d{3})\b", r"\1\2", normalized)
+    # A dot followed later by a comma (e.g. "11,99.95,200") is an OCR comma, not a decimal point
+    normalized = re.sub(r"\.(?=[^.]*,)", "", normalized)
+    cleaned = re.sub(r"[,`\s₹$]", "", normalized).strip()
     cleaned = re.sub(r"/-$", "", cleaned)
     if cleaned.startswith("(") and cleaned.endswith(")"):
         cleaned = "-" + cleaned[1:-1]
+    if cleaned.count(".") >= 2:
+        parts = cleaned.split(".")
+        if len(parts[-1]) == 2 and all(p.isdigit() for p in parts if p):
+            cleaned = "".join(parts[:-1]) + "." + parts[-1]
+        elif all(p.isdigit() for p in parts if p):
+            cleaned = "".join(parts)
     try:
         return float(cleaned)
     except ValueError:

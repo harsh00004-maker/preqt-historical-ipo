@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0TG801013",
+    "company_name": "Paramount Dye Tec",
+    "issue_year": 2024,
+    "isin": "INE0TG801013",
+    "exchange_symbol": "PARAMOUNT",
+    "total_anchor_shares": 691200.0,
+    "total_anchor_amount": 691200.0,
+    "anchor_allocation_price": 117.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2024-09-27",
+    "document_date": "2024-09-27",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PARAMOUNT.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (PARAMOUNT)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0TG801013_93c1fe67f7.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0TG801013",
+      "sr_no": 1,
+      "investor_name": "NAV Capital VCC - NAV Capital Emerging Star Fund",
+      "normalized_investor_name": "NAV Capital VCC - NAV Capital Emerging Star Fund",
+      "shares_allocated": 256800.0,
+      "allocation_price": 117.0,
+      "allocation_amount": 30045600.0,
+      "percentage_of_anchor_portion": 37.15,
+      "anchor_bidding_date": "2024-09-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PARAMOUNT.zip",
+      "document_date": "2024-09-27"
+    },
+    {
+      "ipo_id": "hist-INE0TG801013",
+      "sr_no": 2,
+      "investor_name": "Money Wise Financial Services Private Limited",
+      "normalized_investor_name": "Money Wise Financial Services Private Limited",
+      "shares_allocated": 176400.0,
+      "allocation_price": 117.0,
+      "allocation_amount": 20638800.0,
+      "percentage_of_anchor_portion": 25.52,
+      "anchor_bidding_date": "2024-09-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PARAMOUNT.zip",
+      "document_date": "2024-09-27"
+    },
+    {
+      "ipo_id": "hist-INE0TG801013",
+      "sr_no": 3,
+      "investor_name": "Next Orbit Growth Fund - III",
+      "normalized_investor_name": "Next Orbit Growth Fund - III",
+      "shares_allocated": 86400.0,
+      "allocation_price": 117.0,
+      "allocation_amount": 10108800.0,
+      "percentage_of_anchor_portion": 12.5,
+      "anchor_bidding_date": "2024-09-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PARAMOUNT.zip",
+      "document_date": "2024-09-27"
+    },
+    {
+      "ipo_id": "hist-INE0TG801013",
+      "sr_no": 4,
+      "investor_name": "TGISME Fund",
+      "normalized_investor_name": "TGISME Fund",
+      "shares_allocated": 171600.0,
+      "allocation_price": 117.0,
+      "allocation_amount": 20077200.0,
+      "percentage_of_anchor_portion": 24.83,
+      "anchor_bidding_date": "2024-09-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PARAMOUNT.zip",
+      "document_date": "2024-09-27"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0TG801013",
+      "company_name": "Paramount Dye Tec",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (PARAMOUNT)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_PARAMOUNT.zip",
+      "notice_no": null,
+      "document_date": "2024-09-30",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=PARAMOUNT&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:22:34.296147+00:00"
+}

@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0TD101011",
+    "company_name": "Identical Brains Studios",
+    "issue_year": 2024,
+    "isin": "INE0TD101011",
+    "exchange_symbol": "IDENTICAL",
+    "total_anchor_shares": 1048000.0,
+    "total_anchor_amount": 56592000.0,
+    "anchor_allocation_price": 54.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2024-12-17",
+    "document_date": "2024-12-17",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_IDENTICAL.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (IDENTICAL)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0TD101011_47fcf75513.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0TD101011",
+      "sr_no": 1,
+      "investor_name": "Holani Venture Capital Fund-Holani Venture Capital Fund -I",
+      "normalized_investor_name": "Holani Venture Capital Fund-Holani Venture Capital Fund -I",
+      "shares_allocated": 192000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 10368000.0,
+      "percentage_of_anchor_portion": 18.32,
+      "anchor_bidding_date": "2024-12-17",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_IDENTICAL.zip",
+      "document_date": "2024-12-17"
+    },
+    {
+      "ipo_id": "hist-INE0TD101011",
+      "sr_no": 2,
+      "investor_name": "Vikasa India EIF Fund-Incube Global Opportunities",
+      "normalized_investor_name": "Vikasa India EIF Fund-Incube Global Opportunities",
+      "shares_allocated": 232000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 12528000.0,
+      "percentage_of_anchor_portion": 22.14,
+      "anchor_bidding_date": "2024-12-17",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_IDENTICAL.zip",
+      "document_date": "2024-12-17"
+    },
+    {
+      "ipo_id": "hist-INE0TD101011",
+      "sr_no": 3,
+      "investor_name": "Rajas than Global Securities Private Limited",
+      "normalized_investor_name": "Rajas than Global Securities Private Limited",
+      "shares_allocated": 186000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 10044000.0,
+      "percentage_of_anchor_portion": 17.75,
+      "anchor_bidding_date": "2024-12-17",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_IDENTICAL.zip",
+      "document_date": "2024-12-17"
+    },
+    {
+      "ipo_id": "hist-INE0TD101011",
+      "sr_no": 4,
+      "investor_name": "LRSD Securities Private Limited",
+      "normalized_investor_name": "LRSD Securities Private Limited",
+      "shares_allocated": 186000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 10044000.0,
+      "percentage_of_anchor_portion": 17.75,
+      "anchor_bidding_date": "2024-12-17",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_IDENTICAL.zip",
+      "document_date": "2024-12-17"
+    },
+    {
+      "ipo_id": "hist-INE0TD101011",
+      "sr_no": 5,
+      "investor_name": "Abundant i a Capital VCC Abundant i Capital III",
+      "normalized_investor_name": "Abundant i a Capital VCC Abundant i Capital III",
+      "shares_allocated": 252000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 13608000.0,
+      "percentage_of_anchor_portion": 24.05,
+      "anchor_bidding_date": "2024-12-17",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_IDENTICAL.zip",
+      "document_date": "2024-12-17"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0TD101011",
+      "company_name": "Identical Brains Studios",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (IDENTICAL)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_IDENTICAL.zip",
+      "notice_no": null,
+      "document_date": "2024-12-18",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=IDENTICAL&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T11:00:01.333935+00:00"
+}

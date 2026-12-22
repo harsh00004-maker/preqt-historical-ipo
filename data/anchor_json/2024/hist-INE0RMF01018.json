@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0RMF01018",
+    "company_name": "Osel Devices",
+    "issue_year": 2024,
+    "isin": "INE0RMF01018",
+    "exchange_symbol": "OSELDEVICE",
+    "total_anchor_shares": 1257600.0,
+    "total_anchor_amount": 201216000.0,
+    "anchor_allocation_price": 160.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2024-09-13",
+    "document_date": "2024-09-13",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_OSELDEVICE.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (OSELDEVICE)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0RMF01018_c380791578.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0RMF01018",
+      "sr_no": 1,
+      "investor_name": "lnvicta Continuum Fund l",
+      "normalized_investor_name": "lnvicta Continuum Fund l",
+      "shares_allocated": 468800.0,
+      "allocation_price": 160.0,
+      "allocation_amount": 75008000.0,
+      "percentage_of_anchor_portion": 37.28,
+      "anchor_bidding_date": "2024-09-13",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_OSELDEVICE.zip",
+      "document_date": "2024-09-13"
+    },
+    {
+      "ipo_id": "hist-INE0RMF01018",
+      "sr_no": 2,
+      "investor_name": "Next Orbit Ventures Fund",
+      "normalized_investor_name": "Next Orbit Ventures Fund",
+      "shares_allocated": 240000.0,
+      "allocation_price": 160.0,
+      "allocation_amount": 38400000.0,
+      "percentage_of_anchor_portion": 19.08,
+      "anchor_bidding_date": "2024-09-13",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_OSELDEVICE.zip",
+      "document_date": "2024-09-13"
+    },
+    {
+      "ipo_id": "hist-INE0RMF01018",
+      "sr_no": 3,
+      "investor_name": "Nova Global Opportunities Touchstone",
+      "normalized_investor_name": "Nova Global Opportunities Touchstone",
+      "shares_allocated": 88800.0,
+      "allocation_price": 160.0,
+      "allocation_amount": 14208000.0,
+      "percentage_of_anchor_portion": 7.06,
+      "anchor_bidding_date": "2024-09-13",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_OSELDEVICE.zip",
+      "document_date": "2024-09-13"
+    },
+    {
+      "ipo_id": "hist-INE0RMF01018",
+      "sr_no": 4,
+      "investor_name": "SB Oooor tun i ties Fund I",
+      "normalized_investor_name": "SB Oooor tun i ties Fund I",
+      "shares_allocated": 119200.0,
+      "allocation_price": 160.0,
+      "allocation_amount": 19072000.0,
+      "percentage_of_anchor_portion": 9.48,
+      "anchor_bidding_date": "2024-09-13",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_OSELDEVICE.zip",
+      "document_date": "2024-09-13"
+    },
+    {
+      "ipo_id": "hist-INE0RMF01018",
+      "sr_no": 5,
+      "investor_name": "Acintvo Investment Fund PCC",
+      "normalized_investor_name": "Acintvo Investment Fund PCC",
+      "shares_allocated": 340800.0,
+      "allocation_price": 160.0,
+      "allocation_amount": 54528000.0,
+      "percentage_of_anchor_portion": 27.1,
+      "anchor_bidding_date": "2024-09-13",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_OSELDEVICE.zip",
+      "document_date": "2024-09-13"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0RMF01018",
+      "company_name": "Osel Devices",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (OSELDEVICE)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_OSELDEVICE.zip",
+      "notice_no": null,
+      "document_date": "2024-09-16",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=OSELDEVICE&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:48:08.714846+00:00"
+}

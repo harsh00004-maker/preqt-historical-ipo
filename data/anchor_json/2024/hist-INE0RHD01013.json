@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0RHD01013",
+    "company_name": "Emerald Tyre Manufacturers",
+    "issue_year": 2024,
+    "isin": "INE0RHD01013",
+    "exchange_symbol": "ETML",
+    "total_anchor_shares": 1464000.0,
+    "total_anchor_amount": 1464000.0,
+    "anchor_allocation_price": 95.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2024-12-05",
+    "document_date": "2024-12-05",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ETML.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (ETML)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0RHD01013_ed527e887b.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0RHD01013",
+      "sr_no": 1,
+      "investor_name": "HDFC BANK LIMITED",
+      "normalized_investor_name": "HDFC BANK LIMITED",
+      "shares_allocated": 210000.0,
+      "allocation_price": 95.0,
+      "allocation_amount": 19950000.0,
+      "percentage_of_anchor_portion": 14.34,
+      "anchor_bidding_date": "2024-12-05",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ETML.zip",
+      "document_date": "2024-12-05"
+    },
+    {
+      "ipo_id": "hist-INE0RHD01013",
+      "sr_no": 2,
+      "investor_name": "KINGS MAN WEALTH FUND PCCAUR I SSE SPECIAL OPPORTUNITIES FUND",
+      "normalized_investor_name": "KINGS MAN WEALTH FUND PCCAUR I SSE SPECIAL OPPORTUNITIES FUND",
+      "shares_allocated": 262800.0,
+      "allocation_price": 95.0,
+      "allocation_amount": 24966000.0,
+      "percentage_of_anchor_portion": 17.95,
+      "anchor_bidding_date": "2024-12-05",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ETML.zip",
+      "document_date": "2024-12-05"
+    },
+    {
+      "ipo_id": "hist-INE0RHD01013",
+      "sr_no": 3,
+      "investor_name": "3 SIGMA GLOBAL FUND",
+      "normalized_investor_name": "3 SIGMA GLOBAL FUND",
+      "shares_allocated": 262800.0,
+      "allocation_price": 95.0,
+      "allocation_amount": 24966000.0,
+      "percentage_of_anchor_portion": 17.95,
+      "anchor_bidding_date": "2024-12-05",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ETML.zip",
+      "document_date": "2024-12-05"
+    },
+    {
+      "ipo_id": "hist-INE0RHD01013",
+      "sr_no": 4,
+      "investor_name": "GLOBAL OPPORTUNITIES",
+      "normalized_investor_name": "GLOBAL OPPORTUNITIES",
+      "shares_allocated": 517200.0,
+      "allocation_price": 95.0,
+      "allocation_amount": 49134000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-12-05",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ETML.zip",
+      "document_date": "2024-12-05"
+    },
+    {
+      "ipo_id": "hist-INE0RHD01013",
+      "sr_no": 5,
+      "investor_name": "ABUNDANT I A CAP IT A LVCC- ABUNDANT I A CAPITAL I I I",
+      "normalized_investor_name": "ABUNDANT I A CAP IT A LVCC- ABUNDANT I A CAPITAL I I I",
+      "shares_allocated": 211200.0,
+      "allocation_price": 95.0,
+      "allocation_amount": 20064000.0,
+      "percentage_of_anchor_portion": 14.43,
+      "anchor_bidding_date": "2024-12-05",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ETML.zip",
+      "document_date": "2024-12-05"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0RHD01013",
+      "company_name": "Emerald Tyre Manufacturers",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (ETML)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_ETML.zip",
+      "notice_no": null,
+      "document_date": "2024-12-05",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=ETML&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:18:59.964502+00:00"
+}

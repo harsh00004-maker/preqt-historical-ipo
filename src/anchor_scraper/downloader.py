@@ -61,15 +61,20 @@ def download_anchor_pdf(
             _write_cache_meta(pdf_path, cand, cand.url)
             return pdf_path
 
+    default_ref = "https://www.nseindia.in/" if "nseindia." in cand.url.lower() else "https://www.bseindia.com/"
     headers = {
         "User-Agent": BSE_HEADERS["User-Agent"],
-        "Referer": cand.page_url or "https://www.bseindia.com/",
-        "Accept": "application/pdf,application/octet-stream,*/*;q=0.8",
+        "Referer": cand.page_url or default_ref,
+        "Accept": "application/pdf,application/zip,application/octet-stream,*/*;q=0.8",
     }
 
     urls_to_try = [cand.url]
     if "/AttachLive/" in cand.url:
         urls_to_try.append(cand.url.replace("/AttachLive/", "/AttachHis/"))
+    if "nsearchives.nseindia.com/" in cand.url:
+        urls_to_try.append(cand.url.replace("nsearchives.nseindia.com/", "nsearchives.nseindia.in/"))
+    elif "nsearchives.nseindia.in/" in cand.url:
+        urls_to_try.append(cand.url.replace("nsearchives.nseindia.in/", "nsearchives.nseindia.com/"))
 
     for url in urls_to_try:
         try:

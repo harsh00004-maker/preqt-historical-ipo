@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0SVY01018",
+    "company_name": "Kataria Industries",
+    "issue_year": 2024,
+    "isin": "INE0SVY01018",
+    "exchange_symbol": "KATARIA",
+    "total_anchor_shares": 1617600.0,
+    "total_anchor_amount": 155289600.0,
+    "anchor_allocation_price": 96.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2024-07-15",
+    "document_date": "2024-07-15",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KATARIA.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (KATARIA)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0SVY01018_f01dcd2b00.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0SVY01018",
+      "sr_no": 1,
+      "investor_name": "AG DYNAMIC FUNDS LIMITED 96/-",
+      "normalized_investor_name": "AG DYNAMIC FUNDS LIMITED 96/-",
+      "shares_allocated": 432000.0,
+      "allocation_price": 96.0,
+      "allocation_amount": 41472000.0,
+      "percentage_of_anchor_portion": 26.71,
+      "anchor_bidding_date": "2024-07-15",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KATARIA.zip",
+      "document_date": "2024-07-15"
+    },
+    {
+      "ipo_id": "hist-INE0SVY01018",
+      "sr_no": 2,
+      "investor_name": "NORTH STAR OPPORTUNITIES FUND VCC-BULL VALUE IN CORPORA TED VCC SUB-FUND 96/-",
+      "normalized_investor_name": "NORTH STAR OPPORTUNITIES FUND VCC-BULL VALUE IN CORPORA TED VCC SUB-FUND 96/-",
+      "shares_allocated": 530400.0,
+      "allocation_price": 96.0,
+      "allocation_amount": 50918400.0,
+      "percentage_of_anchor_portion": 32.79,
+      "anchor_bidding_date": "2024-07-15",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KATARIA.zip",
+      "document_date": "2024-07-15"
+    },
+    {
+      "ipo_id": "hist-INE0SVY01018",
+      "sr_no": 3,
+      "investor_name": "RADIANT GLOBAL FUND- CLASS B PAR TIC I PAT ING SHARES 96/-",
+      "normalized_investor_name": "RADIANT GLOBAL FUND- CLASS B PAR TIC I PAT ING SHARES 96/-",
+      "shares_allocated": 241200.0,
+      "allocation_price": 96.0,
+      "allocation_amount": 23155200.0,
+      "percentage_of_anchor_portion": 14.91,
+      "anchor_bidding_date": "2024-07-15",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KATARIA.zip",
+      "document_date": "2024-07-15"
+    },
+    {
+      "ipo_id": "hist-INE0SVY01018",
+      "sr_no": 4,
+      "investor_name": "EMINENCE GLOBAL FUND PCC- EUBIL I A CAPITAL PARTNERS FUND I 96/-",
+      "normalized_investor_name": "EMINENCE GLOBAL FUND PCC- EUBIL I A CAPITAL PARTNERS FUND I 96/-",
+      "shares_allocated": 414000.0,
+      "allocation_price": 96.0,
+      "allocation_amount": 39744000.0,
+      "percentage_of_anchor_portion": 25.59,
+      "anchor_bidding_date": "2024-07-15",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KATARIA.zip",
+      "document_date": "2024-07-15"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0SVY01018",
+      "company_name": "Kataria Industries",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (KATARIA)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_KATARIA.zip",
+      "notice_no": null,
+      "document_date": "2024-07-16",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=KATARIA&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:34:50.270900+00:00"
+}

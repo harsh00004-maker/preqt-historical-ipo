@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0RXB01022",
+    "company_name": "Jeyyam Global Foods",
+    "issue_year": 2024,
+    "isin": "INE0RXB01022",
+    "exchange_symbol": "JEYYAM",
+    "total_anchor_shares": null,
+    "total_anchor_amount": 3776000.0,
+    "anchor_allocation_price": 61.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2024-08-30",
+    "document_date": "2024-08-30",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_JEYYAM.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (JEYYAM)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0RXB01022_3ceae448f7.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0RXB01022",
+      "sr_no": 1,
+      "investor_name": "SAINT CAPITAL FUND",
+      "normalized_investor_name": "SAINT CAPITAL FUND",
+      "shares_allocated": 1476000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 90036000.0,
+      "percentage_of_anchor_portion": 39.09,
+      "anchor_bidding_date": "2024-08-30",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_JEYYAM.zip",
+      "document_date": "2024-08-30"
+    },
+    {
+      "ipo_id": "hist-INE0RXB01022",
+      "sr_no": 2,
+      "investor_name": "FIN A VENUE CAPITAL TRUST - FIN A VENUE GROWTH FUND",
+      "normalized_investor_name": "FIN A VENUE CAPITAL TRUST - FIN A VENUE GROWTH FUND",
+      "shares_allocated": 824000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 50264000.0,
+      "percentage_of_anchor_portion": 21.82,
+      "anchor_bidding_date": "2024-08-30",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_JEYYAM.zip",
+      "document_date": "2024-08-30"
+    },
+    {
+      "ipo_id": "hist-INE0RXB01022",
+      "sr_no": 3,
+      "investor_name": "VIKASA INDIA EIF I FUND - INCUBE GLOBAL OPPORTUNITIES",
+      "normalized_investor_name": "VIKASA INDIA EIF I FUND - INCUBE GLOBAL OPPORTUNITIES",
+      "shares_allocated": 492000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 30012000.0,
+      "percentage_of_anchor_portion": 13.03,
+      "anchor_bidding_date": "2024-08-30",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_JEYYAM.zip",
+      "document_date": "2024-08-30"
+    },
+    {
+      "ipo_id": "hist-INE0RXB01022",
+      "sr_no": 4,
+      "investor_name": "PERENNIAL EMERGING GROWTH FUND",
+      "normalized_investor_name": "PERENNIAL EMERGING GROWTH FUND",
+      "shares_allocated": 328000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 20008000.0,
+      "percentage_of_anchor_portion": 8.69,
+      "anchor_bidding_date": "2024-08-30",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_JEYYAM.zip",
+      "document_date": "2024-08-30"
+    },
+    {
+      "ipo_id": "hist-INE0RXB01022",
+      "sr_no": 5,
+      "investor_name": "SB OPPORTUNITIES FUND I",
+      "normalized_investor_name": "SB OPPORTUNITIES FUND I",
+      "shares_allocated": 328000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 20008000.0,
+      "percentage_of_anchor_portion": 8.69,
+      "anchor_bidding_date": "2024-08-30",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_JEYYAM.zip",
+      "document_date": "2024-08-30"
+    },
+    {
+      "ipo_id": "hist-INE0RXB01022",
+      "sr_no": 6,
+      "investor_name": "ASHIKA GLOBAL SECURITIES PVT LTD",
+      "normalized_investor_name": "ASHIKA GLOBAL SECURITIES PVT LTD",
+      "shares_allocated": 328000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 20008000.0,
+      "percentage_of_anchor_portion": 8.69,
+      "anchor_bidding_date": "2024-08-30",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_JEYYAM.zip",
+      "document_date": "2024-08-30"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0RXB01022",
+      "company_name": "Jeyyam Global Foods",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (JEYYAM)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_JEYYAM.zip",
+      "notice_no": null,
+      "document_date": "2024-09-02",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=JEYYAM&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:28:50.560037+00:00"
+}

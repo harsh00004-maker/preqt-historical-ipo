@@ -1,0 +1,125 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0SMR01011",
+    "company_name": "United Heat Transfer",
+    "issue_year": 2024,
+    "isin": "INE0SMR01011",
+    "exchange_symbol": "UHTL",
+    "total_anchor_shares": 10030000.0,
+    "total_anchor_amount": 591770000.0,
+    "anchor_allocation_price": 59.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2024-10-21",
+    "document_date": "2024-10-21",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_UHTL.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (UHTL)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0SMR01011_1f9b1f2f6e.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0SMR01011",
+      "sr_no": 1,
+      "investor_name": "Bharat Venture Opportunities (Formally Known as Abakkus India Venture Fund)",
+      "normalized_investor_name": "Bharat Venture Opportunities (Formally Known as Abakkus India Venture Fund)",
+      "shares_allocated": 510000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 30090000.0,
+      "percentage_of_anchor_portion": 35.56,
+      "anchor_bidding_date": "2024-10-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_UHTL.zip",
+      "document_date": "2024-10-21"
+    },
+    {
+      "ipo_id": "hist-INE0SMR01011",
+      "sr_no": 2,
+      "investor_name": "Saint Capital Fund Rajas than Global Securities",
+      "normalized_investor_name": "Saint Capital Fund Rajas than Global Securities",
+      "shares_allocated": 244000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 14396000.0,
+      "percentage_of_anchor_portion": 17.02,
+      "anchor_bidding_date": "2024-10-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_UHTL.zip",
+      "document_date": "2024-10-21"
+    },
+    {
+      "ipo_id": "hist-INE0SMR01011",
+      "sr_no": 3,
+      "investor_name": "Private Limited",
+      "normalized_investor_name": "Private Limited",
+      "shares_allocated": 170000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 10030000.0,
+      "percentage_of_anchor_portion": 11.85,
+      "anchor_bidding_date": "2024-10-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_UHTL.zip",
+      "document_date": "2024-10-21"
+    },
+    {
+      "ipo_id": "hist-INE0SMR01011",
+      "sr_no": 4,
+      "investor_name": "Swyom India Alpha Fund Zeta Global Funds (OEIC)",
+      "normalized_investor_name": "Swyom India Alpha Fund Zeta Global Funds (OEIC)",
+      "shares_allocated": 170000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 10030000.0,
+      "percentage_of_anchor_portion": 11.85,
+      "anchor_bidding_date": "2024-10-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_UHTL.zip",
+      "document_date": "2024-10-21"
+    },
+    {
+      "ipo_id": "hist-INE0SMR01011",
+      "sr_no": 5,
+      "investor_name": "PCC Limited-Zeta Series B",
+      "normalized_investor_name": "PCC Limited-Zeta Series B",
+      "shares_allocated": 170000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 10030000.0,
+      "percentage_of_anchor_portion": 11.85,
+      "anchor_bidding_date": "2024-10-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_UHTL.zip",
+      "document_date": "2024-10-21"
+    },
+    {
+      "ipo_id": "hist-INE0SMR01011",
+      "sr_no": 6,
+      "investor_name": "Vijit Growth Fund",
+      "normalized_investor_name": "Vijit Growth Fund",
+      "shares_allocated": 170000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 10030000.0,
+      "percentage_of_anchor_portion": 11.85,
+      "anchor_bidding_date": "2024-10-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_UHTL.zip",
+      "document_date": "2024-10-21"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Sum of shares (1,434,000) != reported total_anchor_shares (10,030,000)"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0SMR01011",
+      "company_name": "United Heat Transfer",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (UHTL)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_UHTL.zip",
+      "notice_no": null,
+      "document_date": "2024-10-22",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=UHTL&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:21:36.414207+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "summary": {
+    "ipo_id": "hist-2024-e92a6704fd",
+    "company_name": "Stanley Lifestyles Limited",
+    "issue_year": 2024,
+    "isin": "INE01A001028",
+    "exchange_symbol": "544202",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": 5.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": "2024-06-13",
+    "document_date": "2024-06-13",
+    "source": "rhp",
+    "source_url": "https://www.bseindia.com/downloads/ipo/Stanley Lifestyles Ltd_200620242110.zip",
+    "source_priority": 4,
+    "document_title": "RHP (fallback)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-2024-e92a6704fd_4aeef2fa07.pdf"
+  },
+  "investors": [],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Anchor allocation table detected but 0 investor rows extracted"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2024-e92a6704fd",
+      "company_name": "Stanley Lifestyles Limited",
+      "source": "rhp",
+      "priority": 4,
+      "title": "RHP (fallback)",
+      "url": "https://www.bseindia.com/downloads/ipo/Stanley Lifestyles Ltd_200620242110.zip",
+      "notice_no": null,
+      "document_date": null,
+      "page_url": null
+    },
+    {
+      "ipo_id": "hist-2024-e92a6704fd",
+      "company_name": "Stanley Lifestyles Limited",
+      "source": "rhp",
+      "priority": 4,
+      "title": "RHP (fallback)",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2024/1718346721264.pdf",
+      "notice_no": null,
+      "document_date": null,
+      "page_url": null
+    }
+  ],
+  "updated_at": "2026-12-22T05:10:05.003630+00:00"
+}

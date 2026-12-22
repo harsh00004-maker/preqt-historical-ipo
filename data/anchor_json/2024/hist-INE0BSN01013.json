@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0BSN01013",
+    "company_name": "S A Tech Software India",
+    "issue_year": 2024,
+    "isin": "INE0BSN01013",
+    "exchange_symbol": "SATECH",
+    "total_anchor_shares": 1082000.0,
+    "total_anchor_amount": 63838000.0,
+    "anchor_allocation_price": 59.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2024-07-25",
+    "document_date": "2024-07-25",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SATECH.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (SATECH)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0BSN01013_acde41ade1.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0BSN01013",
+      "sr_no": 1,
+      "investor_name": "ASHIKA GLOBAL SECURITIES PRIVATE LIMITED Rs. 59/-",
+      "normalized_investor_name": "ASHIKA GLOBAL SECURITIES PRIVATE LIMITED Rs. 59/-",
+      "shares_allocated": 170000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 10030000.0,
+      "percentage_of_anchor_portion": 15.71,
+      "anchor_bidding_date": "2024-07-25",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SATECH.zip",
+      "document_date": "2024-07-25"
+    },
+    {
+      "ipo_id": "hist-INE0BSN01013",
+      "sr_no": 2,
+      "investor_name": "KINGS MAN WEALTH FUND PCC KIF - II Rs. 59/-",
+      "normalized_investor_name": "KINGS MAN WEALTH FUND PCC KIF - II Rs. 59/-",
+      "shares_allocated": 170000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 10030000.0,
+      "percentage_of_anchor_portion": 15.71,
+      "anchor_bidding_date": "2024-07-25",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SATECH.zip",
+      "document_date": "2024-07-25"
+    },
+    {
+      "ipo_id": "hist-INE0BSN01013",
+      "sr_no": 3,
+      "investor_name": "RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED Rs. 59/-",
+      "normalized_investor_name": "RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED Rs. 59/-",
+      "shares_allocated": 202000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 11918000.0,
+      "percentage_of_anchor_portion": 18.67,
+      "anchor_bidding_date": "2024-07-25",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SATECH.zip",
+      "document_date": "2024-07-25"
+    },
+    {
+      "ipo_id": "hist-INE0BSN01013",
+      "sr_no": 4,
+      "investor_name": "ARROW EMERGING OPPORTUNITIES FUND LIMITED Rs. 59/-",
+      "normalized_investor_name": "ARROW EMERGING OPPORTUNITIES FUND LIMITED Rs. 59/-",
+      "shares_allocated": 170000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 10030000.0,
+      "percentage_of_anchor_portion": 15.71,
+      "anchor_bidding_date": "2024-07-25",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SATECH.zip",
+      "document_date": "2024-07-25"
+    },
+    {
+      "ipo_id": "hist-INE0BSN01013",
+      "sr_no": 5,
+      "investor_name": "SILVER STALLION LIMITED Rs. 59/-",
+      "normalized_investor_name": "SILVER STALLION LIMITED Rs. 59/-",
+      "shares_allocated": 200000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 11800000.0,
+      "percentage_of_anchor_portion": 18.49,
+      "anchor_bidding_date": "2024-07-25",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SATECH.zip",
+      "document_date": "2024-07-25"
+    },
+    {
+      "ipo_id": "hist-INE0BSN01013",
+      "sr_no": 6,
+      "investor_name": "VIKASA INDIA EIF | FUND – INCUBE GLOBAL OPPORTUNITIES Rs. 59/-",
+      "normalized_investor_name": "VIKASA INDIA EIF | FUND – INCUBE GLOBAL OPPORTUNITIES Rs. 59/-",
+      "shares_allocated": 170000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 10030000.0,
+      "percentage_of_anchor_portion": 15.71,
+      "anchor_bidding_date": "2024-07-25",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SATECH.zip",
+      "document_date": "2024-07-25"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0BSN01013",
+      "company_name": "S A Tech Software India",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (SATECH)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_SATECH.zip",
+      "notice_no": null,
+      "document_date": "2024-07-26",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=SATECH&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:33:07.025631+00:00"
+}

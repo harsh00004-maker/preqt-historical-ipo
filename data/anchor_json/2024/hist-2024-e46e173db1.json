@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2024-e46e173db1",
+    "company_name": "SHARE SAMADHAN LIMITED",
+    "issue_year": 2024,
+    "isin": "INE0LY301010",
+    "exchange_symbol": "544251",
+    "total_anchor_shares": 923200.0,
+    "total_anchor_amount": 68316800.0,
+    "anchor_allocation_price": 74.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2024-09-06",
+    "document_date": "2024-09-06",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240906-12&attachedId=b8c7669d-3759-464a-853b-ce6137682583",
+    "source_priority": 1,
+    "document_title": "Public Issue of Share Samadhan Limited - Allocation to Anchor Investors (Anchor Letter Company.pdf)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-2024-e46e173db1_fd63c6ab87.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2024-e46e173db1",
+      "sr_no": 1,
+      "investor_name": "Pine Oak Global Fund 74/-",
+      "normalized_investor_name": "Pine Oak Global Fund 74/-",
+      "shares_allocated": 337600.0,
+      "allocation_price": 74.0,
+      "allocation_amount": 24982400.0,
+      "percentage_of_anchor_portion": 36.57,
+      "anchor_bidding_date": "2024-09-06",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240906-12&attachedId=b8c7669d-3759-464a-853b-ce6137682583",
+      "document_date": "2024-09-06"
+    },
+    {
+      "ipo_id": "hist-2024-e46e173db1",
+      "sr_no": 2,
+      "investor_name": "Neo mile Growth Fund - Series I",
+      "normalized_investor_name": "Neo mile Growth Fund - Series I",
+      "shares_allocated": 248000.0,
+      "allocation_price": 74.0,
+      "allocation_amount": 18352000.0,
+      "percentage_of_anchor_portion": 26.86,
+      "anchor_bidding_date": "2024-09-06",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240906-12&attachedId=b8c7669d-3759-464a-853b-ce6137682583",
+      "document_date": "2024-09-06"
+    },
+    {
+      "ipo_id": "hist-2024-e46e173db1",
+      "sr_no": 3,
+      "investor_name": "Meru Investment Fund PCC- Cell 1",
+      "normalized_investor_name": "Meru Investment Fund PCC- Cell 1",
+      "shares_allocated": 201600.0,
+      "allocation_price": 74.0,
+      "allocation_amount": 14918400.0,
+      "percentage_of_anchor_portion": 21.84,
+      "anchor_bidding_date": "2024-09-06",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240906-12&attachedId=b8c7669d-3759-464a-853b-ce6137682583",
+      "document_date": "2024-09-06"
+    },
+    {
+      "ipo_id": "hist-2024-e46e173db1",
+      "sr_no": 4,
+      "investor_name": "Zeta Global Funds (OEIC) PCC Limited – Zeta Series B Fund PC",
+      "normalized_investor_name": "Zeta Global Funds (OEIC) PCC Limited – Zeta Series B Fund PC",
+      "shares_allocated": 136000.0,
+      "allocation_price": 74.0,
+      "allocation_amount": 10064000.0,
+      "percentage_of_anchor_portion": 14.73,
+      "anchor_bidding_date": "2024-09-06",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240906-12&attachedId=b8c7669d-3759-464a-853b-ce6137682583",
+      "document_date": "2024-09-06"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2024-e46e173db1",
+      "company_name": "SHARE SAMADHAN LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of Share Samadhan Limited - Allocation to Anchor Investors (Anchor Letter Company.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240906-12&attachedId=b8c7669d-3759-464a-853b-ce6137682583",
+      "notice_no": "20240906-12",
+      "document_date": "2024-09-06",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20240906-12"
+    }
+  ],
+  "updated_at": "2026-12-22T06:24:19.209825+00:00"
+}

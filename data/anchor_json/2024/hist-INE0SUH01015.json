@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0SUH01015",
+    "company_name": "Envirotech Systems",
+    "issue_year": 2024,
+    "isin": "INE0SUH01015",
+    "exchange_symbol": "ENVIRO",
+    "total_anchor_shares": 1406000.0,
+    "total_anchor_amount": 78736000.0,
+    "anchor_allocation_price": 56.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2024-09-13",
+    "document_date": "2024-09-13",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ENVIRO.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (ENVIRO)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0SUH01015_3e6d49bf91.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0SUH01015",
+      "sr_no": 1,
+      "investor_name": "LRSD SECURITIES LIMITED",
+      "normalized_investor_name": "LRSD SECURITIES LIMITED",
+      "shares_allocated": 612000.0,
+      "allocation_price": 56.0,
+      "allocation_amount": 34272000.0,
+      "percentage_of_anchor_portion": 43.53,
+      "anchor_bidding_date": "2024-09-13",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ENVIRO.zip",
+      "document_date": "2024-09-13"
+    },
+    {
+      "ipo_id": "hist-INE0SUH01015",
+      "sr_no": 2,
+      "investor_name": "RAJAS THAN SECURITIES LIMITED",
+      "normalized_investor_name": "RAJAS THAN SECURITIES LIMITED",
+      "shares_allocated": 614000.0,
+      "allocation_price": 56.0,
+      "allocation_amount": 34384000.0,
+      "percentage_of_anchor_portion": 43.67,
+      "anchor_bidding_date": "2024-09-13",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ENVIRO.zip",
+      "document_date": "2024-09-13"
+    },
+    {
+      "ipo_id": "hist-INE0SUH01015",
+      "sr_no": 3,
+      "investor_name": "ABUNDANT I A CAP IT A LVCC ABUNDANT I A CAPITAL I I I",
+      "normalized_investor_name": "ABUNDANT I A CAP IT A LVCC ABUNDANT I A CAPITAL I I I",
+      "shares_allocated": 180000.0,
+      "allocation_price": 56.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 12.8,
+      "anchor_bidding_date": "2024-09-13",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ENVIRO.zip",
+      "document_date": "2024-09-13"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0SUH01015",
+      "company_name": "Envirotech Systems",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (ENVIRO)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_ENVIRO.zip",
+      "notice_no": null,
+      "document_date": "2024-09-13",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=ENVIRO&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T11:01:22.288962+00:00"
+}

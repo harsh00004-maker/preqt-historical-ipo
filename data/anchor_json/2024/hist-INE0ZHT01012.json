@@ -1,0 +1,84 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0ZHT01012",
+    "company_name": "Technichem Organics",
+    "issue_year": 2024,
+    "isin": "INE0ZHT01012",
+    "exchange_symbol": "544327",
+    "total_anchor_shares": 1298000.0,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2024-12-30",
+    "document_date": "2024-12-30",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241230-18&attachedId=d8e458e7-dcb3-48a8-ba75-45b75f6b860c",
+    "source_priority": 1,
+    "document_title": "Public Issue of  TECHNICHEM ORGANICS LIMITED- Allocation to Anchor Investors (Anchor letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0ZHT01012_ed9d919940.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0ZHT01012",
+      "sr_no": 3,
+      "investor_name": "Vikasa tndia EIF I Fund - Incube Global Opportunities Abundant i a Capital VCC-Abundant i a Capital-III",
+      "normalized_investor_name": "Vikasa tndia EIF I Fund - Incube Global Opportunities Abundant i a Capital VCC-Abundant i a Capital-III",
+      "shares_allocated": 194000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 10670000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-12-30",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241230-18&attachedId=d8e458e7-dcb3-48a8-ba75-45b75f6b860c",
+      "document_date": "2024-12-30"
+    },
+    {
+      "ipo_id": "hist-INE0ZHT01012",
+      "sr_no": 5,
+      "investor_name": "Pink Oak Global Fund",
+      "normalized_investor_name": "Pink Oak Global Fund",
+      "shares_allocated": 364000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 20020000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-12-30",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241230-18&attachedId=d8e458e7-dcb3-48a8-ba75-45b75f6b860c",
+      "document_date": "2024-12-30"
+    },
+    {
+      "ipo_id": "hist-INE0ZHT01012",
+      "sr_no": 6,
+      "investor_name": "A rnest a Global Opportunities Fund PCC- A rnest a Global Fund",
+      "normalized_investor_name": "A rnest a Global Opportunities Fund PCC- A rnest a Global Fund",
+      "shares_allocated": 182000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-12-30",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241230-18&attachedId=d8e458e7-dcb3-48a8-ba75-45b75f6b860c",
+      "document_date": "2024-12-30"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Sum of shares (740,000) != reported total_anchor_shares (1,298,000)",
+    "Missing Sr. No. sequence (possible truncated table): [1, 2, 4]"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0ZHT01012",
+      "company_name": "Technichem Organics",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of  TECHNICHEM ORGANICS LIMITED- Allocation to Anchor Investors (Anchor letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241230-18&attachedId=d8e458e7-dcb3-48a8-ba75-45b75f6b860c",
+      "notice_no": "20241230-18",
+      "document_date": "2024-12-30",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20241230-18"
+    }
+  ],
+  "updated_at": "2026-12-22T10:12:15.497189+00:00"
+}

@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2024-62b1d1793e",
+    "company_name": "AZTEC FLUIDS & MACHINERY LIMITED",
+    "issue_year": 2024,
+    "isin": "INE0SCB01016",
+    "exchange_symbol": "544177",
+    "total_anchor_shares": 1022000.0,
+    "total_anchor_amount": 68474000.0,
+    "anchor_allocation_price": 67.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2024-05-09",
+    "document_date": "2024-05-09",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240509-14&attachedId=fef0356f-1ebc-477c-b797-e9e144666fca",
+    "source_priority": 1,
+    "document_title": "Public Issue of Aztec Fluids & Machinery Limited-Allocation to Anchor Investors (Company  Anchor Allocation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-2024-62b1d1793e_6218811176.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2024-62b1d1793e",
+      "sr_no": 1,
+      "investor_name": "Fin a venue Capital Fin a venue Growth Fund",
+      "normalized_investor_name": "Fin a venue Capital Fin a venue Growth Fund",
+      "shares_allocated": 300000.0,
+      "allocation_price": 67.0,
+      "allocation_amount": 20100000.0,
+      "percentage_of_anchor_portion": 29.35,
+      "anchor_bidding_date": "2024-05-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240509-14&attachedId=fef0356f-1ebc-477c-b797-e9e144666fca",
+      "document_date": "2024-05-09"
+    },
+    {
+      "ipo_id": "hist-2024-62b1d1793e",
+      "sr_no": 2,
+      "investor_name": "Resonance Opportunities Fund",
+      "normalized_investor_name": "Resonance Opportunities Fund",
+      "shares_allocated": 262000.0,
+      "allocation_price": 67.0,
+      "allocation_amount": 17554000.0,
+      "percentage_of_anchor_portion": 25.63,
+      "anchor_bidding_date": "2024-05-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240509-14&attachedId=fef0356f-1ebc-477c-b797-e9e144666fca",
+      "document_date": "2024-05-09"
+    },
+    {
+      "ipo_id": "hist-2024-62b1d1793e",
+      "sr_no": 3,
+      "investor_name": "AG Dynamic Funds Limited",
+      "normalized_investor_name": "AG Dynamic Funds Limited",
+      "shares_allocated": 160000.0,
+      "allocation_price": 67.0,
+      "allocation_amount": 10720000.0,
+      "percentage_of_anchor_portion": 15.66,
+      "anchor_bidding_date": "2024-05-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240509-14&attachedId=fef0356f-1ebc-477c-b797-e9e144666fca",
+      "document_date": "2024-05-09"
+    },
+    {
+      "ipo_id": "hist-2024-62b1d1793e",
+      "sr_no": 4,
+      "investor_name": "Imap India Capital Investment Trust -Catalyst New India Fund",
+      "normalized_investor_name": "Imap India Capital Investment Trust -Catalyst New India Fund",
+      "shares_allocated": 150000.0,
+      "allocation_price": 67.0,
+      "allocation_amount": 10050000.0,
+      "percentage_of_anchor_portion": 14.68,
+      "anchor_bidding_date": "2024-05-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240509-14&attachedId=fef0356f-1ebc-477c-b797-e9e144666fca",
+      "document_date": "2024-05-09"
+    },
+    {
+      "ipo_id": "hist-2024-62b1d1793e",
+      "sr_no": 5,
+      "investor_name": "Visionary Value Fund",
+      "normalized_investor_name": "Visionary Value Fund",
+      "shares_allocated": 150000.0,
+      "allocation_price": 67.0,
+      "allocation_amount": 10050000.0,
+      "percentage_of_anchor_portion": 14.68,
+      "anchor_bidding_date": "2024-05-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240509-14&attachedId=fef0356f-1ebc-477c-b797-e9e144666fca",
+      "document_date": "2024-05-09"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2024-62b1d1793e",
+      "company_name": "AZTEC FLUIDS & MACHINERY LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of Aztec Fluids & Machinery Limited-Allocation to Anchor Investors (Company  Anchor Allocation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240509-14&attachedId=fef0356f-1ebc-477c-b797-e9e144666fca",
+      "notice_no": "20240509-14",
+      "document_date": "2024-05-09",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20240509-14"
+    }
+  ],
+  "updated_at": "2026-12-22T06:26:07.480220+00:00"
+}

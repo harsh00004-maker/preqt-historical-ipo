@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0Q6001012",
+    "company_name": "Paramount Speciality Forgings",
+    "issue_year": 2024,
+    "isin": "INE0Q6001012",
+    "exchange_symbol": "PSFL",
+    "total_anchor_shares": 1560000.0,
+    "total_anchor_amount": 92040000.0,
+    "anchor_allocation_price": 59.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2024-09-17",
+    "document_date": "2024-09-17",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PSFL.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (PSFL)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0Q6001012_d7a34b7d3f.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0Q6001012",
+      "sr_no": null,
+      "investor_name": "Smart Horizon Opportunity Fund 1.",
+      "normalized_investor_name": "Smart Horizon Opportunity Fund 1.",
+      "shares_allocated": 244000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 14396000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-09-17",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PSFL.zip",
+      "document_date": "2024-09-17"
+    },
+    {
+      "ipo_id": "hist-INE0Q6001012",
+      "sr_no": null,
+      "investor_name": "2 Vikasa India EIFI Fund-Incube Global Opportunities",
+      "normalized_investor_name": "2 Vikasa India EIFI Fund-Incube Global Opportunities",
+      "shares_allocated": 340000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 20060000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-09-17",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PSFL.zip",
+      "document_date": "2024-09-17"
+    },
+    {
+      "ipo_id": "hist-INE0Q6001012",
+      "sr_no": null,
+      "investor_name": "India Equity Fund1 3",
+      "normalized_investor_name": "India Equity Fund1 3",
+      "shares_allocated": 466000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 27494000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-09-17",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PSFL.zip",
+      "document_date": "2024-09-17"
+    },
+    {
+      "ipo_id": "hist-INE0Q6001012",
+      "sr_no": null,
+      "investor_name": "4 Swyom India Alpha Fund",
+      "normalized_investor_name": "4 Swyom India Alpha Fund",
+      "shares_allocated": 170000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 10030000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-09-17",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PSFL.zip",
+      "document_date": "2024-09-17"
+    },
+    {
+      "ipo_id": "hist-INE0Q6001012",
+      "sr_no": null,
+      "investor_name": "5 In v i cta Continuum Fund I",
+      "normalized_investor_name": "5 In v i cta Continuum Fund I",
+      "shares_allocated": 340000.0,
+      "allocation_price": 59.0,
+      "allocation_amount": 20060000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-09-17",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PSFL.zip",
+      "document_date": "2024-09-17"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0Q6001012",
+      "company_name": "Paramount Speciality Forgings",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (PSFL)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_PSFL.zip",
+      "notice_no": null,
+      "document_date": "2024-09-17",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=PSFL&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:26:01.060611+00:00"
+}

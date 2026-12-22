@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0R4Z01018",
+    "company_name": "Brace Port Logistics",
+    "issue_year": 2024,
+    "isin": "INE0R4Z01018",
+    "exchange_symbol": "BRACEPORT",
+    "total_anchor_shares": 537600.0,
+    "total_anchor_amount": 4300800.0,
+    "anchor_allocation_price": 8.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2024-08-19",
+    "document_date": "2024-08-19",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_BRACEPORT.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (BRACEPORT)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0R4Z01018_e76ed57f67.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0R4Z01018",
+      "sr_no": 1,
+      "investor_name": "HOL AN I VENTURE CAPITAL FUND 1",
+      "normalized_investor_name": "HOL AN I VENTURE CAPITAL FUND 1",
+      "shares_allocated": 251200.0,
+      "allocation_price": 80.0,
+      "allocation_amount": 20096000.0,
+      "percentage_of_anchor_portion": 46.73,
+      "anchor_bidding_date": "2024-08-19",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_BRACEPORT.zip",
+      "document_date": "2024-08-19"
+    },
+    {
+      "ipo_id": "hist-INE0R4Z01018",
+      "sr_no": 2,
+      "investor_name": "MERU INVESTMENT FUND PCC-CELL1 RAJAS THAN GLOBAL SECURITIES PRIVATE",
+      "normalized_investor_name": "MERU INVESTMENT FUND PCC-CELL1 RAJAS THAN GLOBAL SECURITIES PRIVATE",
+      "shares_allocated": 158400.0,
+      "allocation_price": 80.0,
+      "allocation_amount": 12672000.0,
+      "percentage_of_anchor_portion": 29.46,
+      "anchor_bidding_date": "2024-08-19",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_BRACEPORT.zip",
+      "document_date": "2024-08-19"
+    },
+    {
+      "ipo_id": "hist-INE0R4Z01018",
+      "sr_no": 3,
+      "investor_name": "LIMITED",
+      "normalized_investor_name": "LIMITED",
+      "shares_allocated": 128000.0,
+      "allocation_price": 80.0,
+      "allocation_amount": 10240000.0,
+      "percentage_of_anchor_portion": 23.81,
+      "anchor_bidding_date": "2024-08-19",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_BRACEPORT.zip",
+      "document_date": "2024-08-19"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0R4Z01018",
+      "company_name": "Brace Port Logistics",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (BRACEPORT)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_BRACEPORT.zip",
+      "notice_no": null,
+      "document_date": "2024-08-19",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=BRACEPORT&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:30:39.607292+00:00"
+}

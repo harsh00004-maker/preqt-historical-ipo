@@ -17,7 +17,14 @@ from .utils import to_float
 log = logging.getLogger(__name__)
 
 _SUBTABLE_STOP_RE = re.compile(
-    r"scheme[\s\-]*wise\s*detail|mutual\s*fund\s*scheme|out\s*of\s*the\s*total\s*allocation|we\s*request\s*you",
+    r"scheme[\s\-]*wise\s*detail|mutual\s*fund\s*scheme|out\s*of\s*the\s*total\s*allocation|"
+    r"we\s*request\s*you|name\s*of\s*(?:the\s*)?mutual\s*fund",
+    re.I,
+)
+_NOISE_ROW_RE = re.compile(
+    r"(?:corp\.?\s*&\s*regd\.?\s*office|corporate\s*office|regd\.?\s*office|registered\s*office|"
+    r"cin\s*no|website\s*:|tel\s*:|fax\s*:|email\s*:|phone\s*nos?\s*:|"
+    r"pro\s*v\s*i\s*ding\s+ground\s+transport|shares\s*\(.*per.*investor)",
     re.I,
 )
 _TOTAL_ROW_RE = re.compile(r"^\s*(?:total|grand\s+total)\b", re.I)
@@ -134,8 +141,8 @@ def _row_from_compact_cells(
     if not raw_name or len(raw_name) < 2:
         return None
 
-    # Skip subtotal/header noise
-    if _TOTAL_ROW_RE.match(raw_name) or _is_header_like(cells):
+    # Skip subtotal/header/footer noise
+    if _TOTAL_ROW_RE.match(raw_name) or _NOISE_ROW_RE.search(raw_name) or _is_header_like(cells):
         return None
 
     shares: Optional[float] = None
@@ -731,10 +738,12 @@ def _extract_from_tsv_tables(
                         else:
                             break
                 extra_advance = 0
-                for j in range(1, 4):
+                for j in range(1, 8):
                     if idx + j < len(vis_lines):
                         nxt_txt = " ".join(w["text"] for w in vis_lines[idx + j]).lower()
-                        if any(k in nxt_txt for k in ("allocated", "portion", "price", "share", "each)", "amount")):
+                        if re.search(r"\d+(?:\.\d+)?\s*%|\b\d[\d,]{3,}\b", nxt_txt):
+                            break
+                        if any(k in nxt_txt for k in ("allocated", "portion", "price", "share", "each)", "amount", "(rs.)", "equity", "no.of", "no. of", "%", "investor")):
                             band_words.extend(vis_lines[idx + j])
                             extra_advance = j
                         else:
@@ -778,7 +787,7 @@ def _extract_from_tsv_tables(
                 table_lines_y = [gy for gy in yb if prev_y - 250 <= gy <= cur_y_mid + 250]
                 if len(table_lines_y) >= 2:
                     has_grid_rows = True
-                    if any(prev_y < gy < cur_y_mid for gy in table_lines_y):
+                    if any(prev_y < gy < cur_y_mid for gy in table_lines_y) and cur_name:
                         crossed_grid = True
                         _flush_row()
 
@@ -848,15 +857,15 @@ def _extract_from_tsv_tables(
 
             m_sr = _SR_NO_RE.match(sr_txt)
             if m_sr is None and sr_txt:
-                m_lead_sr = re.match(r"^(\d{1,3})[.)]\s+(.+)$", sr_txt)
+                m_lead_sr = re.match(r"^(\d{1,3})(?:[.)])?\s+([A-Za-z].+)$", sr_txt)
                 if m_lead_sr:
                     m_sr = m_lead_sr
                     name_txt = f"{m_lead_sr.group(2)} {name_txt}".strip()
             # Start new row on explicit Sr. No., or if a new numeric shares/amount arrives when current row already has one.
             # When inside the same horizontal grid band (has_grid_rows and not crossed_grid),
             # a mid-cell Sr. No. belongs to the current multi-line row rather than starting a new row.
-            has_new_sh = bool(sh_txt and to_float(sh_txt.split()[0]) is not None)
-            has_new_amt = bool(amt_txt and to_float(amt_txt.split()[0]) is not None)
+            has_new_sh = bool(sh_txt and any(to_float(t) is not None for t in sh_txt.split()))
+            has_new_amt = bool(amt_txt and any(to_float(t) is not None for t in amt_txt.split()))
             is_next_sr = bool(m_sr and cur_sr is not None and int(m_sr.group(1)) != cur_sr)
             same_grid_cell = (
                 has_grid_rows
@@ -869,11 +878,18 @@ def _extract_from_tsv_tables(
             centered_sr_for_cur_row = (
                 m_sr is not None
                 and cur_sr is None
+                and not name_txt
                 and not has_new_sh
                 and not has_new_amt
                 and (cur_shares is not None or cur_amount is not None)
             )
-            if same_grid_cell or centered_sr_for_cur_row:
+            empty_name_for_cur_nums = (
+                not cur_name
+                and not has_new_sh
+                and not has_new_amt
+                and (cur_shares is not None or cur_amount is not None)
+            )
+            if same_grid_cell or centered_sr_for_cur_row or empty_name_for_cur_nums:
                 if m_sr and cur_sr is None:
                     cur_sr = int(m_sr.group(1))
             elif m_sr or (
@@ -887,11 +903,23 @@ def _extract_from_tsv_tables(
             if name_txt:
                 cur_name.append(name_txt)
             if sh_txt and cur_shares is None:
-                v = to_float(sh_txt.split()[0])
+                v = to_float(sh_txt)
+                if v is None:
+                    for tok in sh_txt.split():
+                        tv = to_float(tok)
+                        if tv is not None and tv >= 10:
+                            v = tv
+                            break
                 if v is not None and v >= 10:
                     cur_shares = v
             if amt_txt and cur_amount is None:
-                v = to_float(amt_txt.split()[0])
+                v = to_float(amt_txt)
+                if v is None:
+                    for tok in amt_txt.split():
+                        tv = to_float(tok)
+                        if tv is not None and tv >= 100:
+                            v = tv
+                            break
                 if v is not None and v >= 100:
                     cur_amount = v
             if pct_txt and cur_pct is None:
@@ -911,6 +939,12 @@ def _extract_from_tsv_tables(
 
 def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractionResult:
     """Infer missing allocation_price/shares/amount, fix %/price swaps, and fix OCR scaling."""
+    if res.table_total_shares is not None and res.table_total_shares < 1000:
+        res.table_total_shares = None
+    res.investors = [
+        inv for inv in res.investors
+        if not _NOISE_ROW_RE.search(inv.investor_name or "")
+    ]
     all_implied = [
         round(inv.allocation_amount / inv.shares_allocated, 2)
         for inv in res.investors
@@ -925,7 +959,7 @@ def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractio
         consistent_imp = all_implied[len(all_implied) // 2]
         # Check if implied price (amount / shares) is consistent across the table
         agree = sum(1 for r in all_implied if abs(r - consistent_imp) / consistent_imp < 0.02)
-        if agree >= max(2, int(len(all_implied) * 0.7)):
+        if agree >= max(2, int(len(all_implied) * 0.5)):
             for inv in res.investors:
                 if (
                     inv.allocation_price is not None
@@ -935,6 +969,16 @@ def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractio
                 ):
                     inv.percentage_of_anchor_portion = inv.allocation_price
                     inv.allocation_price = consistent_imp
+                elif (
+                    inv.allocation_price is not None
+                    and abs(inv.allocation_price - consistent_imp) / consistent_imp > 0.25
+                    and inv.allocation_amount is not None
+                    and inv.allocation_amount > consistent_imp * 10
+                ):
+                    exp_sh = round(inv.allocation_amount / consistent_imp)
+                    if abs(inv.allocation_amount - exp_sh * consistent_imp) <= max(2.0, consistent_imp * 0.05):
+                        inv.allocation_price = consistent_imp
+                        inv.shares_allocated = float(exp_sh)
 
     ratios = [
         round(inv.allocation_amount / inv.shares_allocated, 2)
@@ -962,6 +1006,17 @@ def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractio
         med_px = None
 
     for inv in res.investors:
+        # Recover allocation_price when it landed in allocation_amount (e.g. SRM: sh=905100, px=None, amt=210)
+        if (
+            inv.allocation_price is None
+            and inv.allocation_amount is not None
+            and inv.shares_allocated is not None
+            and inv.allocation_amount < inv.shares_allocated
+            and 1.0 <= inv.allocation_amount <= 10000.0
+        ):
+            inv.allocation_price = inv.allocation_amount
+            inv.allocation_amount = round(inv.shares_allocated * inv.allocation_price, 2)
+
         # Guard against swapped shares_allocated & allocation_price (e.g. sh=148, px=79588)
         if (
             med_px is not None
@@ -975,7 +1030,45 @@ def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractio
                 inv.shares_allocated = float(round(inv.allocation_amount / med_px))
                 inv.allocation_price = med_px
 
-        # Fix OCR comma-as-dot in shares_allocated (e.g. 326.718 -> 326718)
+        # Recover shares_allocated from exact amount / price when OCR dropped digits/commas
+        # (e.g. 12.324 -> 1,232,400; 648.0 -> 648,186; 2.37 -> 136,794; 570.0*570.0 -> 263,146)
+        sh = inv.shares_allocated
+        if (
+            sh is not None
+            and inv.allocation_price
+            and inv.allocation_price >= 5.0
+            and inv.allocation_amount
+            and inv.allocation_amount > inv.allocation_price * 10
+        ):
+            expected_sh = round(inv.allocation_amount / inv.allocation_price)
+            if (
+                expected_sh > sh * 1.5
+                and abs(inv.allocation_amount - expected_sh * inv.allocation_price) <= max(2.0, inv.allocation_price * 0.05)
+            ):
+                is_fractional_sh = abs(sh - round(sh)) > 1e-6
+                sh_prefix = str(int(round(sh)))
+                is_prefix_trunc = len(sh_prefix) >= 3 and str(expected_sh).startswith(sh_prefix)
+                is_price_dup = abs(sh - inv.allocation_price) < 1e-3
+                is_sr_or_tiny = sh <= 500 and expected_sh > sh * 10 and abs(inv.allocation_amount - expected_sh * inv.allocation_price) <= 1.0
+                if is_fractional_sh or is_prefix_trunc or is_price_dup or is_sr_or_tiny:
+                    inv.shares_allocated = float(expected_sh)
+                    inv.allocation_amount = round(expected_sh * inv.allocation_price, 2)
+            elif (
+                sh > expected_sh * 1.5
+                and abs(inv.allocation_amount - expected_sh * inv.allocation_price) <= max(2.0, inv.allocation_price * 0.05)
+                and str(int(round(sh))).startswith(str(expected_sh))
+            ):
+                inv.shares_allocated = float(expected_sh)
+                inv.allocation_amount = round(expected_sh * inv.allocation_price, 2)
+            elif (
+                (abs(sh - inv.allocation_price) < 1e-3 or sh <= 100)
+                and inv.allocation_amount > inv.allocation_price * 10
+            ):
+                # When shares column held price/sr_no/pct and amount column actually held shares (e.g. VVIP, Forge Auto)
+                inv.shares_allocated = inv.allocation_amount
+                inv.allocation_amount = round(inv.shares_allocated * inv.allocation_price, 2)
+
+        # Fix OCR comma-as-dot in shares_allocated when amount is missing (e.g. 326.718 -> 326718)
         sh = inv.shares_allocated
         if sh is not None and abs(sh - round(sh)) > 1e-6 and abs(sh * 1000 - round(sh * 1000)) < 1e-4:
             scaled_sh = float(round(sh * 1000))
@@ -996,15 +1089,17 @@ def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractio
         if (
             inv.allocation_price
             and inv.shares_allocated
-            and (inv.allocation_amount is None or inv.allocation_amount < inv.shares_allocated)
+            and (inv.allocation_amount is None or inv.allocation_amount <= inv.shares_allocated)
         ):
             inv.allocation_amount = round(inv.shares_allocated * inv.allocation_price, 2)
     return res
 
 
 def _repair_sandwiched_sr_nos(res: TableExtractionResult) -> TableExtractionResult:
-    """Repair single-row OCR sr_no glitches strictly sandwiched between (N-1) and (N+1)."""
+    """Repair single-row OCR sr_no glitches at row 1 or strictly sandwiched between (N-1) and (N+1)."""
     invs = res.investors
+    if len(invs) >= 2 and invs[0].sr_no is None and invs[1].sr_no == 2:
+        invs[0].sr_no = 1
     for i in range(1, len(invs) - 1):
         prev_sr = invs[i - 1].sr_no
         nxt_sr = invs[i + 1].sr_no
@@ -1128,23 +1223,25 @@ def extract_anchor_table(
         tsv_res = _extract_from_tsv_tables(cand, analysis, pdf_path=pdf_path)
         if _consider(tsv_res):
             return best_res  # type: ignore[return-value]
+        if _consider(_extract_from_tsv_tables(cand, analysis, pdf_path=None)):
+            return best_res  # type: ignore[return-value]
 
     # Fallback to line-based extraction
     line_res = _extract_from_text_lines(cand, analysis)
     if _consider(line_res):
         return best_res  # type: ignore[return-value]
 
-    if best_res is not None:
+    if best_res is not None and _extraction_quality_key(best_res, analysis)[0] == 1:
         return best_res
 
-    # Final fallback: scanned PDF with a garbled pre-embedded OCR layer (digital extractors returned 0 rows)
-    if not any(analysis.pages_tsv) and pdf_path.exists():
+    # Final fallback: PDF with a garbled pre-embedded OCR layer (digital extractors returned 0 rows or failed exact total)
+    if not analysis.is_scanned and pdf_path.exists():
         import tempfile
         from .utils import extract_page_with_ocr
 
         doc = pymupdf.open(str(pdf_path))
         try:
-            n_pages = min(len(doc), max_pages, 15)
+            n_pages = min(len(doc), max_pages, 6 if best_res is not None else 15)
         finally:
             doc.close()
         if n_pages > 0:

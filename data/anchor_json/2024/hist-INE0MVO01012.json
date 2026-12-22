@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0MVO01012",
+    "company_name": "Rappid Valves (India)",
+    "issue_year": 2024,
+    "isin": "INE0MVO01012",
+    "exchange_symbol": "RAPPID",
+    "total_anchor_shares": 389400.0,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2024-09-20",
+    "document_date": "2024-09-20",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_RAPPID.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (RAPPID)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0MVO01012_a580ebd8d3.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0MVO01012",
+      "sr_no": null,
+      "investor_name": "1. Smart Horizon Opportunity Fund",
+      "normalized_investor_name": "1. Smart Horizon Opportunity Fund",
+      "shares_allocated": 135000.0,
+      "allocation_price": 222.0,
+      "allocation_amount": 29970000.0,
+      "percentage_of_anchor_portion": 34.67,
+      "anchor_bidding_date": "2024-09-20",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_RAPPID.zip",
+      "document_date": "2024-09-20"
+    },
+    {
+      "ipo_id": "hist-INE0MVO01012",
+      "sr_no": null,
+      "investor_name": "2. Leading Light Fund VCC The Triumph Fund",
+      "normalized_investor_name": "2. Leading Light Fund VCC The Triumph Fund",
+      "shares_allocated": 101400.0,
+      "allocation_price": 222.0,
+      "allocation_amount": 22510800.0,
+      "percentage_of_anchor_portion": 26.04,
+      "anchor_bidding_date": "2024-09-20",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_RAPPID.zip",
+      "document_date": "2024-09-20"
+    },
+    {
+      "ipo_id": "hist-INE0MVO01012",
+      "sr_no": null,
+      "investor_name": "3. Ashika Global Securities Private Limited",
+      "normalized_investor_name": "3. Ashika Global Securities Private Limited",
+      "shares_allocated": 90000.0,
+      "allocation_price": 222.0,
+      "allocation_amount": 19980000.0,
+      "percentage_of_anchor_portion": 23.11,
+      "anchor_bidding_date": "2024-09-20",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_RAPPID.zip",
+      "document_date": "2024-09-20"
+    },
+    {
+      "ipo_id": "hist-INE0MVO01012",
+      "sr_no": null,
+      "investor_name": "SB Opportunities Fund",
+      "normalized_investor_name": "SB Opportunities Fund",
+      "shares_allocated": 63000.0,
+      "allocation_price": 222.0,
+      "allocation_amount": 13986000.0,
+      "percentage_of_anchor_portion": 16.18,
+      "anchor_bidding_date": "2024-09-20",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_RAPPID.zip",
+      "document_date": "2024-09-20"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0MVO01012",
+      "company_name": "Rappid Valves (India)",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (RAPPID)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_RAPPID.zip",
+      "notice_no": null,
+      "document_date": "2024-09-23",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=RAPPID&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T11:01:11.717083+00:00"
+}

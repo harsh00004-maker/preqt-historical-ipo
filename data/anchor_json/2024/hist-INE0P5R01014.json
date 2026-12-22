@@ -1,0 +1,69 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0P5R01014",
+    "company_name": "Purple United Sales",
+    "issue_year": 2024,
+    "isin": "INE0P5R01014",
+    "exchange_symbol": "PURPLEUTED",
+    "total_anchor_shares": 741000.0,
+    "total_anchor_amount": 93366000.0,
+    "anchor_allocation_price": 126.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2024-12-11",
+    "document_date": "2024-12-11",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PURPLEUTED.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (PURPLEUTED)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0P5R01014_b946163cda.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0P5R01014",
+      "sr_no": null,
+      "investor_name": "No. Shares allocated Portion",
+      "normalized_investor_name": "No. Shares allocated Portion",
+      "shares_allocated": 318000.0,
+      "allocation_price": 126.0,
+      "allocation_amount": 40068000.0,
+      "percentage_of_anchor_portion": 42.91,
+      "anchor_bidding_date": "2024-12-11",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PURPLEUTED.zip",
+      "document_date": "2024-12-11"
+    },
+    {
+      "ipo_id": "hist-INE0P5R01014",
+      "sr_no": null,
+      "investor_name": "Vikasa India EIFI Fund-Incube Global",
+      "normalized_investor_name": "Vikasa India EIFI Fund-Incube Global",
+      "shares_allocated": 80000.0,
+      "allocation_price": 126.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 10.8,
+      "anchor_bidding_date": "2024-12-11",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PURPLEUTED.zip",
+      "document_date": "2024-12-11"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Sum of shares (398,000) != reported total_anchor_shares (741,000)"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0P5R01014",
+      "company_name": "Purple United Sales",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (PURPLEUTED)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_PURPLEUTED.zip",
+      "notice_no": null,
+      "document_date": "2024-12-11",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=PURPLEUTED&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T11:00:11.074042+00:00"
+}

@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0V9N01017",
+    "company_name": "Prizor Viztech",
+    "issue_year": 2024,
+    "isin": "INE0V9N01017",
+    "exchange_symbol": "PRIZOR",
+    "total_anchor_shares": 814400.0,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2024-07-11",
+    "document_date": "2024-07-11",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PRIZOR.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (PRIZOR)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0V9N01017_95b324df58.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0V9N01017",
+      "sr_no": 1,
+      "investor_name": "Nova Global Opportunities Fund PCC-",
+      "normalized_investor_name": "Nova Global Opportunities Fund PCC-",
+      "shares_allocated": 232000.0,
+      "allocation_price": 87.0,
+      "allocation_amount": 20184000.0,
+      "percentage_of_anchor_portion": 28.49,
+      "anchor_bidding_date": "2024-07-11",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PRIZOR.zip",
+      "document_date": "2024-07-11"
+    },
+    {
+      "ipo_id": "hist-INE0V9N01017",
+      "sr_no": 2,
+      "investor_name": "Next Orbit Ventures Fund",
+      "normalized_investor_name": "Next Orbit Ventures Fund",
+      "shares_allocated": 174400.0,
+      "allocation_price": 87.0,
+      "allocation_amount": 15172800.0,
+      "percentage_of_anchor_portion": 21.41,
+      "anchor_bidding_date": "2024-07-11",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PRIZOR.zip",
+      "document_date": "2024-07-11"
+    },
+    {
+      "ipo_id": "hist-INE0V9N01017",
+      "sr_no": 3,
+      "investor_name": "Vikasa India EIFI Fund-Incube Global",
+      "normalized_investor_name": "Vikasa India EIFI Fund-Incube Global",
+      "shares_allocated": 230400.0,
+      "allocation_price": 87.0,
+      "allocation_amount": 20044800.0,
+      "percentage_of_anchor_portion": 28.29,
+      "anchor_bidding_date": "2024-07-11",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PRIZOR.zip",
+      "document_date": "2024-07-11"
+    },
+    {
+      "ipo_id": "hist-INE0V9N01017",
+      "sr_no": 4,
+      "investor_name": "Craft Emerging Market Fund PCC-Elite",
+      "normalized_investor_name": "Craft Emerging Market Fund PCC-Elite",
+      "shares_allocated": 177600.0,
+      "allocation_price": 87.0,
+      "allocation_amount": 15451200.0,
+      "percentage_of_anchor_portion": 21.81,
+      "anchor_bidding_date": "2024-07-11",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PRIZOR.zip",
+      "document_date": "2024-07-11"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0V9N01017",
+      "company_name": "Prizor Viztech",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (PRIZOR)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_PRIZOR.zip",
+      "notice_no": null,
+      "document_date": "2024-07-12",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=PRIZOR&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:49:17.154422+00:00"
+}

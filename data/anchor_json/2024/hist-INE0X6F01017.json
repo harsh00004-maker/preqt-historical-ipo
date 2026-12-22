@@ -1,0 +1,127 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0X6F01017",
+    "company_name": "SD Retail",
+    "issue_year": 2024,
+    "isin": "INE0X6F01017",
+    "exchange_symbol": "SDREAMS",
+    "total_anchor_shares": 1412000.0,
+    "total_anchor_amount": 184972000.0,
+    "anchor_allocation_price": 131.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2024-09-19",
+    "document_date": "2024-09-19",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SDREAMS.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (SDREAMS)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0X6F01017_9ee04ad25b.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0X6F01017",
+      "sr_no": 1,
+      "investor_name": "Shares Anchor Investor Share) North Star Opportunities Fund VCC - Bull Value in corpora ted VCC SUB-Fund",
+      "normalized_investor_name": "Shares Anchor Investor Share) North Star Opportunities Fund VCC - Bull Value in corpora ted VCC SUB-Fund",
+      "shares_allocated": 305000.0,
+      "allocation_price": 131.0,
+      "allocation_amount": 39955000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-09-19",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SDREAMS.zip",
+      "document_date": "2024-09-19"
+    },
+    {
+      "ipo_id": "hist-INE0X6F01017",
+      "sr_no": 2,
+      "investor_name": "NAV Capital VCC-NAV Capital Emerging Star Fund",
+      "normalized_investor_name": "NAV Capital VCC-NAV Capital Emerging Star Fund",
+      "shares_allocated": 2000.0,
+      "allocation_price": 131.0,
+      "allocation_amount": 262000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-09-19",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SDREAMS.zip",
+      "document_date": "2024-09-19"
+    },
+    {
+      "ipo_id": "hist-INE0X6F01017",
+      "sr_no": null,
+      "investor_name": "3,43,22,000",
+      "normalized_investor_name": "3,43,22,000",
+      "shares_allocated": 10.84,
+      "allocation_price": 131.0,
+      "allocation_amount": 153000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-09-19",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SDREAMS.zip",
+      "document_date": "2024-09-19"
+    },
+    {
+      "ipo_id": "hist-INE0X6F01017",
+      "sr_no": null,
+      "investor_name": "Catalyst New India Fund",
+      "normalized_investor_name": "Catalyst New India Fund",
+      "shares_allocated": 10.0,
+      "allocation_price": 131.0,
+      "allocation_amount": 77000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-09-19",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SDREAMS.zip",
+      "document_date": "2024-09-19"
+    },
+    {
+      "ipo_id": "hist-INE0X6F01017",
+      "sr_no": null,
+      "investor_name": "Fund",
+      "normalized_investor_name": "Fund",
+      "shares_allocated": 77000.0,
+      "allocation_price": 131.0,
+      "allocation_amount": 10087000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-09-19",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SDREAMS.zip",
+      "document_date": "2024-09-19"
+    },
+    {
+      "ipo_id": "hist-INE0X6F01017",
+      "sr_no": null,
+      "investor_name": "Fund",
+      "normalized_investor_name": "Fund",
+      "shares_allocated": 77000.0,
+      "allocation_price": 131.0,
+      "allocation_amount": 10087000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-09-19",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SDREAMS.zip",
+      "document_date": "2024-09-19"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "shares*price != amount on 2 row(s): row 3 (3,43,22,000): 10.84*131.0=1420.04 != 153000.00; row 4 (Catalyst New India Fund): 10.0*131.0=1310.00 != 77000.00",
+    "Sum of shares (461,021) != reported total_anchor_shares (1,412,000)",
+    "Duplicate investor record(s) detected: ['Fund']"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0X6F01017",
+      "company_name": "SD Retail",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (SDREAMS)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_SDREAMS.zip",
+      "notice_no": null,
+      "document_date": "2024-09-20",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=SDREAMS&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:24:50.430167+00:00"
+}

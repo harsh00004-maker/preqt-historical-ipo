@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0N1401016",
+    "company_name": "Neelam Linens & Garments (India)",
+    "issue_year": 2024,
+    "isin": "INE0N1401016",
+    "exchange_symbol": "NEELAM",
+    "total_anchor_shares": 1536000.0,
+    "total_anchor_amount": 36864000.0,
+    "anchor_allocation_price": 24.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2024-11-07",
+    "document_date": "2024-11-07",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_NEELAM.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (NEELAM)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0N1401016_c36b4b87f1.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0N1401016",
+      "sr_no": 1,
+      "investor_name": "Fund",
+      "normalized_investor_name": "Fund",
+      "shares_allocated": 768000.0,
+      "allocation_price": 24.0,
+      "allocation_amount": 18432000.0,
+      "percentage_of_anchor_portion": 50.0,
+      "anchor_bidding_date": "2024-11-07",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_NEELAM.zip",
+      "document_date": "2024-11-07"
+    },
+    {
+      "ipo_id": "hist-INE0N1401016",
+      "sr_no": 2,
+      "investor_name": "Saint Capital Fund",
+      "normalized_investor_name": "Saint Capital Fund",
+      "shares_allocated": 768000.0,
+      "allocation_price": 24.0,
+      "allocation_amount": 18432000.0,
+      "percentage_of_anchor_portion": 50.0,
+      "anchor_bidding_date": "2024-11-07",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_NEELAM.zip",
+      "document_date": "2024-11-07"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0N1401016",
+      "company_name": "Neelam Linens & Garments (India)",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (NEELAM)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_NEELAM.zip",
+      "notice_no": null,
+      "document_date": "2024-11-08",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=NEELAM&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:20:53.659984+00:00"
+}

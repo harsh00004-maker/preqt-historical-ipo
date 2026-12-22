@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2024-80d3884039",
+    "company_name": "Nova Agritech Limited",
+    "issue_year": 2024,
+    "isin": "INE02H701025",
+    "exchange_symbol": "544100",
+    "total_anchor_shares": 10522220.0,
+    "total_anchor_amount": 431411020.0,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2024-01-19",
+    "document_date": "2024-01-19",
+    "source": "nse_anchor",
+    "source_url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_NOVAAGRI.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (NOVAAGRI)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-2024-80d3884039_1a68d28680.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2024-80d3884039",
+      "sr_no": null,
+      "investor_name": "No. Shares Equity Allocated () Portion allocated Share) A G DYNAMIC FUNDS",
+      "normalized_investor_name": "No. Shares Equity Allocated () Portion allocated Share) A G DYNAMIC FUNDS",
+      "shares_allocated": 3170390.0,
+      "allocation_price": 41.0,
+      "allocation_amount": 129985990.0,
+      "percentage_of_anchor_portion": 30.13,
+      "anchor_bidding_date": "2024-01-19",
+      "source": "nse_anchor",
+      "source_url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_NOVAAGRI.zip",
+      "document_date": "2024-01-19"
+    },
+    {
+      "ipo_id": "hist-2024-80d3884039",
+      "sr_no": null,
+      "investor_name": "LIMITED NEO MILE GROWTH FUND-",
+      "normalized_investor_name": "LIMITED NEO MILE GROWTH FUND-",
+      "shares_allocated": 2473240.0,
+      "allocation_price": 41.0,
+      "allocation_amount": 101402840.0,
+      "percentage_of_anchor_portion": 23.5,
+      "anchor_bidding_date": "2024-01-19",
+      "source": "nse_anchor",
+      "source_url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_NOVAAGRI.zip",
+      "document_date": "2024-01-19"
+    },
+    {
+      "ipo_id": "hist-2024-80d3884039",
+      "sr_no": null,
+      "investor_name": "SERIES I",
+      "normalized_investor_name": "SERIES I",
+      "shares_allocated": 2439295.0,
+      "allocation_price": 41.0,
+      "allocation_amount": 100011095.0,
+      "percentage_of_anchor_portion": 23.18,
+      "anchor_bidding_date": "2024-01-19",
+      "source": "nse_anchor",
+      "source_url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_NOVAAGRI.zip",
+      "document_date": "2024-01-19"
+    },
+    {
+      "ipo_id": "hist-2024-80d3884039",
+      "sr_no": null,
+      "investor_name": "QUANTUM-STATE",
+      "normalized_investor_name": "QUANTUM-STATE",
+      "shares_allocated": 2439295.0,
+      "allocation_price": 41.0,
+      "allocation_amount": 100011095.0,
+      "percentage_of_anchor_portion": 23.18,
+      "anchor_bidding_date": "2024-01-19",
+      "source": "nse_anchor",
+      "source_url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_NOVAAGRI.zip",
+      "document_date": "2024-01-19"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2024-80d3884039",
+      "company_name": "Nova Agritech Limited",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (NOVAAGRI)",
+      "url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_NOVAAGRI.zip",
+      "notice_no": null,
+      "document_date": "2024-01-23",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=NOVAAGRI&series=Equity&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T11:08:52.254220+00:00"
+}

@@ -1,9 +1,11 @@
 """BSE-first official document discovery for Anchor Investor allocations."""
 from __future__ import annotations
 
+import json
 import logging
 import re
 from datetime import datetime, timedelta
+from pathlib import Path
 from typing import Optional
 from urllib.parse import urljoin
 
@@ -26,6 +28,9 @@ _BSE_NOTICE_PAGE = "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCi
 _BSE_ANN_API = "https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w"
 _BSE_ATTACH_LIVE = "https://www.bseindia.com/xml-data/corpfiling/AttachLive/"
 _BSE_ATTACH_HIS = "https://www.bseindia.com/xml-data/corpfiling/AttachHis/"
+_NSE_HOME = "https://www.nseindia.in/"
+_NSE_IPO_DETAIL_API = "https://www.nseindia.in/api/ipo-detail"
+_NSE_WARMED_CLIENTS: set[int] = set()
 
 _ANCHOR_TERMS = (
     "anchor investor",
@@ -259,30 +264,222 @@ def discover_anchor_documents(
         for c in _discover_from_bse_announcements(http, record):
             _add(c)
 
-    # Fallback Priority 3: Chittorgarh IPO detail page anchor PDFs (useful for NSE-only SME IPOs)
-    if not any(c.priority <= 3 for c in candidates):
-        for c in _discover_from_chittorgarh(http, record):
+    # Secondary NSE ipo-detail check (covers NSE Emerge SMEs and NSE-led IPOs)
+    if not any(c.priority == 1 for c in candidates):
+        for c in _discover_from_nse(http, record):
             _add(c)
-
-    # Fallback Priority 4: RHP / DRHP / Prospectus from existing record.documents
-    if not any(c.priority <= 3 for c in candidates) and record.documents:
-        for doc in record.documents:
-            dt_low = str(doc.get("doc_type") or "").lower()
-            doc_url = str(doc.get("url") or "")
-            if doc_url and (dt_low in ("rhp", "drhp", "prospectus") or "rhp" in doc_url.lower()):
-                _add(
-                    AnchorDocumentCandidate(
-                        ipo_id=record.ipo_id,
-                        company_name=record.company_name,
-                        source="rhp",
-                        priority=4,
-                        title=f"{doc.get('doc_type') or 'PDF'} (fallback)",
-                        url=doc_url,
-                    )
-                )
 
     candidates.sort(key=lambda c: (c.priority, c.notice_no or "", c.url))
     return candidates
+
+
+_CHITTORGARH_BASE = "https://www.chittorgarh.com"
+_CHITTORGARH_REPORT_ALL_API = (
+    "https://webnodejs.chittorgarh.com/cloud/report/data-read/82/{page}/12/{year}/{fy}/0/all/0"
+)
+_CHITTORGARH_HEADERS = {
+    "User-Agent": BSE_HEADERS["User-Agent"],
+    "Origin": _CHITTORGARH_BASE,
+    "Referer": f"{_CHITTORGARH_BASE}/",
+}
+_CHITTORGARH_INDEX_CACHE: dict[int, list[dict[str, str]]] = {}
+
+
+_NSE_EQUITY_CSV_URL = "https://archives.nseindia.com/content/equities/EQUITY_L.csv"
+_NSE_ISIN_MAP_CACHE: Optional[dict[str, str]] = None
+
+
+def _load_nse_isin_map(http: RateLimitedClient) -> dict[str, str]:
+    """Load ISIN -> NSE symbol map from NSE EQUITY_L.csv (cached on disk)."""
+    global _NSE_ISIN_MAP_CACHE
+    if _NSE_ISIN_MAP_CACHE is not None:
+        return _NSE_ISIN_MAP_CACHE
+
+    cache_path = Path("data/cache/nse_equity_l.csv")
+    csv_text: Optional[str] = None
+    if cache_path.exists() and cache_path.stat().st_size > 1000:
+        csv_text = cache_path.read_text(encoding="utf-8", errors="ignore")
+    else:
+        try:
+            resp = http.get(_NSE_EQUITY_CSV_URL, headers={"User-Agent": BSE_HEADERS["User-Agent"]})
+            if resp.status_code < 400 and resp.text and "ISIN NUMBER" in resp.text:
+                csv_text = resp.text
+                cache_path.parent.mkdir(parents=True, exist_ok=True)
+                cache_path.write_text(csv_text, encoding="utf-8")
+        except Exception as exc:  # noqa: BLE001
+            log.debug("NSE EQUITY_L.csv fetch failed: %s", exc)
+
+    mapping: dict[str, str] = {}
+    if csv_text:
+        import csv
+
+        for row in csv.DictReader(csv_text.splitlines()):
+            clean_row = {str(k).strip(): v for k, v in row.items() if k is not None}
+            isin = (clean_row.get("ISIN NUMBER") or "").strip().upper()
+            sym = (clean_row.get("SYMBOL") or "").strip().upper()
+            if isin and sym:
+                mapping[isin] = sym
+    _NSE_ISIN_MAP_CACHE = mapping
+    return mapping
+
+
+def _discover_from_nse(
+    http: RateLimitedClient,
+    record: IpoInputRecord,
+) -> list[AnchorDocumentCandidate]:
+    """Discover Anchor Allocation ZIP/PDF from NSE issue-information API."""
+    sym = (record.exchange_symbol or "").strip().upper()
+    if not sym or sym.isdigit():
+        isin = (record.isin or "").strip().upper()
+        sym = _load_nse_isin_map(http).get(isin, "") if isin else ""
+    if not sym or sym.isdigit():
+        return []
+
+    if id(http) not in _NSE_WARMED_CLIENTS:
+        http.warm_session(_NSE_HOME, headers={"User-Agent": BSE_HEADERS["User-Agent"]})
+        _NSE_WARMED_CLIENTS.add(id(http))
+
+    for series in ("SME", "Equity"):
+        page_url = f"https://www.nseindia.in/market-data/issue-information?symbol={sym}&series={series}&type=Past"
+        try:
+            resp = http.get(
+                _NSE_IPO_DETAIL_API,
+                params={"symbol": sym, "series": series, "type": "Past"},
+                headers={
+                    "User-Agent": BSE_HEADERS["User-Agent"],
+                    "Accept": "application/json,*/*",
+                    "Referer": page_url,
+                },
+            )
+            if resp.status_code >= 400 or not resp.text:
+                continue
+            data = resp.json()
+        except Exception as exc:  # noqa: BLE001
+            log.debug("NSE ipo-detail failed for %s (%s): %s", sym, series, exc)
+            continue
+
+        items = (data.get("issueInfo") or {}).get("dataList") or []
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            title = str(item.get("title") or "").strip().lower()
+            val = str(item.get("value") or "").strip()
+            if "anchor allocation report" in title and val.startswith("http"):
+                return [
+                    AnchorDocumentCandidate(
+                        ipo_id=record.ipo_id,
+                        company_name=record.company_name,
+                        source="nse_anchor",
+                        priority=1,
+                        title=f"NSE Anchor Allocation Report ({sym})",
+                        url=val,
+                        document_date=record.open_date or record.listing_date or record.close_date,
+                        page_url=page_url,
+                    )
+                ]
+    return []
+
+
+def _load_chittorgarh_year_index(http: RateLimitedClient, year: int) -> list[dict[str, str]]:
+    """Fetch and cache Chittorgarh report-82 IPO index (Mainboard + SME) for ``year``."""
+    if year in _CHITTORGARH_INDEX_CACHE:
+        return _CHITTORGARH_INDEX_CACHE[year]
+
+    disk_cache = Path(f"data/cache/chittorgarh/index_{year}.json")
+    if disk_cache.exists() and disk_cache.stat().st_size > 10:
+        try:
+            import json
+
+            entries = json.loads(disk_cache.read_text(encoding="utf-8"))
+            if isinstance(entries, list) and entries:
+                _CHITTORGARH_INDEX_CACHE[year] = entries
+                return entries
+        except Exception:  # noqa: BLE001
+            pass
+
+    entries: list[dict[str, str]] = []
+    seen_urls: set[str] = set()
+    fys = (f"{year - 1}-{str(year)[-2:]}", f"{year}-{str(year + 1)[-2:]}")
+    for fy in fys:
+        for page in range(1, 25):
+            url = _CHITTORGARH_REPORT_ALL_API.format(page=page, year=year, fy=fy)
+            try:
+                resp = http.get(url, headers=_CHITTORGARH_HEADERS)
+                if resp.status_code >= 400 or not resp.text:
+                    break
+                rows = resp.json().get("reportTableData") or []
+            except Exception as exc:  # noqa: BLE001
+                log.debug("Chittorgarh index fetch failed (%s): %s", url, exc)
+                break
+            if not rows:
+                break
+            added = 0
+            for row in rows:
+                if not isinstance(row, dict):
+                    continue
+                comp_html = str(row.get("Company") or "")
+                m = re.search(r'href=["\']([^"\']+)["\']', comp_html)
+                if not m:
+                    continue
+                href = m.group(1).strip()
+                detail_url = href if href.startswith("http") else f"{_CHITTORGARH_BASE}{href}"
+                if detail_url in seen_urls:
+                    continue
+                seen_urls.add(detail_url)
+                added += 1
+                comp_name = re.sub(r"<[^>]+>", "", comp_html).strip()
+                comp_name = re.sub(r"\s+IPO$", "", comp_name, flags=re.I).strip()
+                entries.append(
+                    {
+                        "url": detail_url,
+                        "isin": str(row.get("~isin") or "").strip().upper(),
+                        "bse_code": str(row.get("~bse_script_code") or "").strip(),
+                        "name_norm": _clean_company_query(comp_name).lower(),
+                    }
+                )
+            if added == 0:
+                break
+
+    if entries:
+        try:
+            import json
+
+            disk_cache.parent.mkdir(parents=True, exist_ok=True)
+            disk_cache.write_text(json.dumps(entries, ensure_ascii=False), encoding="utf-8")
+        except Exception:  # noqa: BLE001
+            pass
+
+    _CHITTORGARH_INDEX_CACHE[year] = entries
+    return entries
+
+
+def _lookup_chittorgarh_detail_url(http: RateLimitedClient, record: IpoInputRecord) -> Optional[str]:
+    """Find Chittorgarh IPO detail URL by ISIN, BSE scrip code, or company name."""
+    year = record.issue_year
+    if not year and record.open_date and len(record.open_date) >= 4 and record.open_date[:4].isdigit():
+        year = int(record.open_date[:4])
+    if not year:
+        return None
+
+    entries = _load_chittorgarh_year_index(http, year)
+    rec_isin = (record.isin or "").strip().upper()
+    rec_sym = (record.exchange_symbol or "").strip()
+    rec_norm = _clean_company_query(record.company_name).lower()
+
+    if rec_isin:
+        for e in entries:
+            if e["isin"] and e["isin"] == rec_isin:
+                return e["url"]
+    if rec_sym and rec_sym.isdigit():
+        for e in entries:
+            if e["bse_code"] and e["bse_code"] == rec_sym:
+                return e["url"]
+    if rec_norm:
+        for e in entries:
+            en = e["name_norm"]
+            if en and (en == rec_norm or rec_norm in en or en in rec_norm):
+                return e["url"]
+    return None
 
 
 def _discover_from_chittorgarh(
@@ -294,9 +491,14 @@ def _discover_from_chittorgarh(
     if record.detail_url and "chittorgarh.com" in record.detail_url.lower():
         urls_to_check.append(record.detail_url)
     for ref in record.source_references or []:
-        ref_url = str(ref.get("url") or "").strip()
+        ref_url = str(ref.get("source_url") or ref.get("url") or "").strip()
         if ref_url and "chittorgarh.com" in ref_url.lower() and ref_url not in urls_to_check:
             urls_to_check.append(ref_url)
+
+    if not urls_to_check:
+        found_url = _lookup_chittorgarh_detail_url(http, record)
+        if found_url:
+            urls_to_check.append(found_url)
 
     if not urls_to_check:
         return []

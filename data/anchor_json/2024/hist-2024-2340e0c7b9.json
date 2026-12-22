@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2024-2340e0c7b9",
+    "company_name": "AFCOM HOLDINGS LIMITED",
+    "issue_year": 2024,
+    "isin": "INE0OXY01013",
+    "exchange_symbol": "544224",
+    "total_anchor_shares": 1896000.0,
+    "total_anchor_amount": 204768000.0,
+    "anchor_allocation_price": 108.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2024-08-01",
+    "document_date": "2024-08-01",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240801-31&attachedId=a40cd574-2d14-45ff-bf3a-eed8f277ce7c",
+    "source_priority": 1,
+    "document_title": "Public Issue of AFCOM HOLDINGS LIMITED- Allocation to Anchor Investors (Afcom Anchor Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-2024-2340e0c7b9_ddcd99a091.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2024-2340e0c7b9",
+      "sr_no": 1,
+      "investor_name": "HDFC Bank Limited 108/-",
+      "normalized_investor_name": "HDFC Bank Limited 108/-",
+      "shares_allocated": 186000.0,
+      "allocation_price": 108.0,
+      "allocation_amount": 20088000.0,
+      "percentage_of_anchor_portion": 9.81,
+      "anchor_bidding_date": "2024-08-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240801-31&attachedId=a40cd574-2d14-45ff-bf3a-eed8f277ce7c",
+      "document_date": "2024-08-01"
+    },
+    {
+      "ipo_id": "hist-2024-2340e0c7b9",
+      "sr_no": 2,
+      "investor_name": "Saint Capital Fund 108/-",
+      "normalized_investor_name": "Saint Capital Fund 108/-",
+      "shares_allocated": 372000.0,
+      "allocation_price": 108.0,
+      "allocation_amount": 40176000.0,
+      "percentage_of_anchor_portion": 19.62,
+      "anchor_bidding_date": "2024-08-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240801-31&attachedId=a40cd574-2d14-45ff-bf3a-eed8f277ce7c",
+      "document_date": "2024-08-01"
+    },
+    {
+      "ipo_id": "hist-2024-2340e0c7b9",
+      "sr_no": 3,
+      "investor_name": "3. In v est i Global Opportunity 108/- 108/-",
+      "normalized_investor_name": "3. In v est i Global Opportunity 108/- 108/-",
+      "shares_allocated": 186000.0,
+      "allocation_price": 108.0,
+      "allocation_amount": 20088000.0,
+      "percentage_of_anchor_portion": 9.81,
+      "anchor_bidding_date": "2024-08-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240801-31&attachedId=a40cd574-2d14-45ff-bf3a-eed8f277ce7c",
+      "document_date": "2024-08-01"
+    },
+    {
+      "ipo_id": "hist-2024-2340e0c7b9",
+      "sr_no": 4,
+      "investor_name": "Vikasa India EIF I Fund - 108/-",
+      "normalized_investor_name": "Vikasa India EIF I Fund - 108/-",
+      "shares_allocated": 966000.0,
+      "allocation_price": 108.0,
+      "allocation_amount": 104328000.0,
+      "percentage_of_anchor_portion": 50.95,
+      "anchor_bidding_date": "2024-08-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240801-31&attachedId=a40cd574-2d14-45ff-bf3a-eed8f277ce7c",
+      "document_date": "2024-08-01"
+    },
+    {
+      "ipo_id": "hist-2024-2340e0c7b9",
+      "sr_no": 5,
+      "investor_name": "Pine OAK Global Fund 108/-",
+      "normalized_investor_name": "Pine OAK Global Fund 108/-",
+      "shares_allocated": 186000.0,
+      "allocation_price": 108.0,
+      "allocation_amount": 20088000.0,
+      "percentage_of_anchor_portion": 9.81,
+      "anchor_bidding_date": "2024-08-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240801-31&attachedId=a40cd574-2d14-45ff-bf3a-eed8f277ce7c",
+      "document_date": "2024-08-01"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2024-2340e0c7b9",
+      "company_name": "AFCOM HOLDINGS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of AFCOM HOLDINGS LIMITED- Allocation to Anchor Investors (Afcom Anchor Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240801-31&attachedId=a40cd574-2d14-45ff-bf3a-eed8f277ce7c",
+      "notice_no": "20240801-31",
+      "document_date": "2024-08-01",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20240801-31"
+    }
+  ],
+  "updated_at": "2026-12-22T06:59:39.315585+00:00"
+}

@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0SI601032",
+    "company_name": "Anya Polytech & Fertilizers",
+    "issue_year": 2024,
+    "isin": "INE0SI601032",
+    "exchange_symbol": "ANYA",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 1,
+    "anchor_bidding_date": "2024-12-24",
+    "document_date": "2024-12-24",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ANYA.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (ANYA)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0SI601032_d632289468.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0SI601032",
+      "sr_no": null,
+      "investor_name": "Exchange Plaza, Bandra Kurla Complex, Date:",
+      "normalized_investor_name": "Exchange Plaza, Bandra Kurla Complex, Date:",
+      "shares_allocated": 22.0,
+      "allocation_price": 5.0,
+      "allocation_amount": 30.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-12-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ANYA.zip",
+      "document_date": "2024-12-24"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "shares*price != amount on 1 row(s): row 1 (Exchange Plaza, Bandra Kurla C): 22.0*5.0=110.00 != 30.00"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0SI601032",
+      "company_name": "Anya Polytech & Fertilizers",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (ANYA)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_ANYA.zip",
+      "notice_no": null,
+      "document_date": "2024-12-26",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=ANYA&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:17:31.151855+00:00"
+}

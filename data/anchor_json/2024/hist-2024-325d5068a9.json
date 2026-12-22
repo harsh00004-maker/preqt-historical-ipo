@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2024-325d5068a9",
+    "company_name": "PUNE E STOCK BROKING LIMITED",
+    "issue_year": 2024,
+    "isin": "INE510U01018",
+    "exchange_symbol": "544141",
+    "total_anchor_shares": 1172800.0,
+    "total_anchor_amount": 97342400.0,
+    "anchor_allocation_price": 83.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2024-03-06",
+    "document_date": "2024-03-06",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240306-8&attachedId=8352fff6-43bb-4474-b2b0-68b85e717e0d",
+    "source_priority": 1,
+    "document_title": "Public Issue of Pune E- Stock Broking Limited-Allocation to Anchor Investors (AnchorAllocation  Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-2024-325d5068a9_d66fb7a2e2.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2024-325d5068a9",
+      "sr_no": 1,
+      "investor_name": "Rajas than Global Securities Pvt",
+      "normalized_investor_name": "Rajas than Global Securities Pvt",
+      "shares_allocated": 688000.0,
+      "allocation_price": 83.0,
+      "allocation_amount": 57104000.0,
+      "percentage_of_anchor_portion": 58.66,
+      "anchor_bidding_date": "2024-03-06",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240306-8&attachedId=8352fff6-43bb-4474-b2b0-68b85e717e0d",
+      "document_date": "2024-03-06"
+    },
+    {
+      "ipo_id": "hist-2024-325d5068a9",
+      "sr_no": 2,
+      "investor_name": "LRSD Securities Pvt.Ltd.",
+      "normalized_investor_name": "LRSD Securities Pvt.Ltd.",
+      "shares_allocated": 241600.0,
+      "allocation_price": 83.0,
+      "allocation_amount": 20052800.0,
+      "percentage_of_anchor_portion": 20.6,
+      "anchor_bidding_date": "2024-03-06",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240306-8&attachedId=8352fff6-43bb-4474-b2b0-68b85e717e0d",
+      "document_date": "2024-03-06"
+    },
+    {
+      "ipo_id": "hist-2024-325d5068a9",
+      "sr_no": 3,
+      "investor_name": "India Growth Story Scheme-1",
+      "normalized_investor_name": "India Growth Story Scheme-1",
+      "shares_allocated": 121600.0,
+      "allocation_price": 83.0,
+      "allocation_amount": 10092800.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-03-06",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240306-8&attachedId=8352fff6-43bb-4474-b2b0-68b85e717e0d",
+      "document_date": "2024-03-06"
+    },
+    {
+      "ipo_id": "hist-2024-325d5068a9",
+      "sr_no": 4,
+      "investor_name": "India Equity Fund",
+      "normalized_investor_name": "India Equity Fund",
+      "shares_allocated": 121600.0,
+      "allocation_price": 83.0,
+      "allocation_amount": 10092800.0,
+      "percentage_of_anchor_portion": 10.37,
+      "anchor_bidding_date": "2024-03-06",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240306-8&attachedId=8352fff6-43bb-4474-b2b0-68b85e717e0d",
+      "document_date": "2024-03-06"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2024-325d5068a9",
+      "company_name": "PUNE E STOCK BROKING LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of Pune E- Stock Broking Limited-Allocation to Anchor Investors (AnchorAllocation  Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240306-8&attachedId=8352fff6-43bb-4474-b2b0-68b85e717e0d",
+      "notice_no": "20240306-8",
+      "document_date": "2024-03-06",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20240306-8"
+    }
+  ],
+  "updated_at": "2026-12-22T10:11:47.894752+00:00"
+}

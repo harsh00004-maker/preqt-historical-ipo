@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0SBP01018",
+    "company_name": "Esprit Stones",
+    "issue_year": 2024,
+    "isin": "INE0SBP01018",
+    "exchange_symbol": "ESPRIT",
+    "total_anchor_shares": 1612800.0,
+    "total_anchor_amount": 140313600.0,
+    "anchor_allocation_price": 87.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2024-07-25",
+    "document_date": "2024-07-25",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ESPRIT.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (ESPRIT)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0SBP01018_28f6845a43.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0SBP01018",
+      "sr_no": 1,
+      "investor_name": "FOUNDERS COLLECTIVE FUND RAJAS THAN GLOBAL",
+      "normalized_investor_name": "FOUNDERS COLLECTIVE FUND RAJAS THAN GLOBAL",
+      "shares_allocated": 576000.0,
+      "allocation_price": 87.0,
+      "allocation_amount": 50112000.0,
+      "percentage_of_anchor_portion": 35.71,
+      "anchor_bidding_date": "2024-07-25",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ESPRIT.zip",
+      "document_date": "2024-07-25"
+    },
+    {
+      "ipo_id": "hist-INE0SBP01018",
+      "sr_no": 2,
+      "investor_name": "SECURITIES PRIVATE LIMITED NA V CAPITAL VCC -",
+      "normalized_investor_name": "SECURITIES PRIVATE LIMITED NA V CAPITAL VCC -",
+      "shares_allocated": 230400.0,
+      "allocation_price": 87.0,
+      "allocation_amount": 20044800.0,
+      "percentage_of_anchor_portion": 14.29,
+      "anchor_bidding_date": "2024-07-25",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ESPRIT.zip",
+      "document_date": "2024-07-25"
+    },
+    {
+      "ipo_id": "hist-INE0SBP01018",
+      "sr_no": 3,
+      "investor_name": "CAP IT AL EMERGING FUND STEP TRADE REVOLUTION",
+      "normalized_investor_name": "CAP IT AL EMERGING FUND STEP TRADE REVOLUTION",
+      "shares_allocated": 230400.0,
+      "allocation_price": 87.0,
+      "allocation_amount": 20044800.0,
+      "percentage_of_anchor_portion": 14.29,
+      "anchor_bidding_date": "2024-07-25",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ESPRIT.zip",
+      "document_date": "2024-07-25"
+    },
+    {
+      "ipo_id": "hist-INE0SBP01018",
+      "sr_no": 4,
+      "investor_name": "FUND",
+      "normalized_investor_name": "FUND",
+      "shares_allocated": 230400.0,
+      "allocation_price": 87.0,
+      "allocation_amount": 20044800.0,
+      "percentage_of_anchor_portion": 14.29,
+      "anchor_bidding_date": "2024-07-25",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ESPRIT.zip",
+      "document_date": "2024-07-25"
+    },
+    {
+      "ipo_id": "hist-INE0SBP01018",
+      "sr_no": 5,
+      "investor_name": "AIDOS INDIA FUND LIMITED",
+      "normalized_investor_name": "AIDOS INDIA FUND LIMITED",
+      "shares_allocated": 345600.0,
+      "allocation_price": 87.0,
+      "allocation_amount": 30067200.0,
+      "percentage_of_anchor_portion": 21.43,
+      "anchor_bidding_date": "2024-07-25",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ESPRIT.zip",
+      "document_date": "2024-07-25"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0SBP01018",
+      "company_name": "Esprit Stones",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (ESPRIT)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_ESPRIT.zip",
+      "notice_no": null,
+      "document_date": "2024-07-26",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=ESPRIT&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:52:59.406380+00:00"
+}

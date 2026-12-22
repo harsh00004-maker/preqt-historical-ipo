@@ -1,0 +1,51 @@
+{
+  "summary": {
+    "ipo_id": "hist-2024-7a2d0f87bb",
+    "company_name": "Mukka Proteins Limited",
+    "issue_year": 2024,
+    "isin": "INE0CG401037",
+    "exchange_symbol": "544135",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": 5.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": "2019-11-09",
+    "document_date": "2024-02-24",
+    "source": "rhp",
+    "source_url": "https://www.bseindia.com/downloads/ipo/RHP & GID_280220241827.zip",
+    "source_priority": 4,
+    "document_title": "RHP (fallback)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-2024-7a2d0f87bb_1516049842.pdf"
+  },
+  "investors": [],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Anchor allocation table detected but 0 investor rows extracted"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2024-7a2d0f87bb",
+      "company_name": "Mukka Proteins Limited",
+      "source": "rhp",
+      "priority": 4,
+      "title": "RHP (fallback)",
+      "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_280220241827.zip",
+      "notice_no": null,
+      "document_date": null,
+      "page_url": null
+    },
+    {
+      "ipo_id": "hist-2024-7a2d0f87bb",
+      "company_name": "Mukka Proteins Limited",
+      "source": "rhp",
+      "priority": 4,
+      "title": "RHP (fallback)",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2024/1709007228279.pdf",
+      "notice_no": null,
+      "document_date": null,
+      "page_url": null
+    }
+  ],
+  "updated_at": "2026-12-22T05:18:54.983210+00:00"
+}

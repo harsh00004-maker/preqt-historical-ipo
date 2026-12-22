@@ -1,0 +1,126 @@
+{
+  "summary": {
+    "ipo_id": "hist-2024-dbf7d3714c",
+    "company_name": "NEW SWAN MULTITECH LIMITED",
+    "issue_year": 2024,
+    "isin": "INE0GEN01012",
+    "exchange_symbol": "544082",
+    "total_anchor_shares": 1428000.0,
+    "total_anchor_amount": 94248000.0,
+    "anchor_allocation_price": 66.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2024-01-10",
+    "document_date": "2024-01-10",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240110-10&attachedId=23e469da-d158-4595-9789-9c69b1cd34aa",
+    "source_priority": 1,
+    "document_title": "Public Issue of New Swan Multitech Limited -Allocation to Anchor Investors (Company Confirmation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-2024-dbf7d3714c_06f62112a1.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2024-dbf7d3714c",
+      "sr_no": 2,
+      "investor_name": "Astorne Capital VCC-",
+      "normalized_investor_name": "Astorne Capital VCC-",
+      "shares_allocated": 202000.0,
+      "allocation_price": 66.0,
+      "allocation_amount": 13332000.0,
+      "percentage_of_anchor_portion": 14.15,
+      "anchor_bidding_date": "2024-01-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240110-10&attachedId=23e469da-d158-4595-9789-9c69b1cd34aa",
+      "document_date": "2024-01-10"
+    },
+    {
+      "ipo_id": "hist-2024-dbf7d3714c",
+      "sr_no": 3,
+      "investor_name": "LRSD Securities Pvt Ltd",
+      "normalized_investor_name": "LRSD Securities Pvt Ltd",
+      "shares_allocated": 202000.0,
+      "allocation_price": 66.0,
+      "allocation_amount": 13332000.0,
+      "percentage_of_anchor_portion": 14.15,
+      "anchor_bidding_date": "2024-01-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240110-10&attachedId=23e469da-d158-4595-9789-9c69b1cd34aa",
+      "document_date": "2024-01-10"
+    },
+    {
+      "ipo_id": "hist-2024-dbf7d3714c",
+      "sr_no": 4,
+      "investor_name": "Meru Investment Fund PCC-Cell1 Persistent Growth Fund-",
+      "normalized_investor_name": "Meru Investment Fund PCC-Cell1 Persistent Growth Fund-",
+      "shares_allocated": 202000.0,
+      "allocation_price": 66.0,
+      "allocation_amount": 13332000.0,
+      "percentage_of_anchor_portion": 14.15,
+      "anchor_bidding_date": "2024-01-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240110-10&attachedId=23e469da-d158-4595-9789-9c69b1cd34aa",
+      "document_date": "2024-01-10"
+    },
+    {
+      "ipo_id": "hist-2024-dbf7d3714c",
+      "sr_no": 5,
+      "investor_name": "Varsu India Growth Story Scheme 1 LC Radiance Fund VCC",
+      "normalized_investor_name": "Varsu India Growth Story Scheme 1 LC Radiance Fund VCC",
+      "shares_allocated": 202000.0,
+      "allocation_price": 66.0,
+      "allocation_amount": 13332000.0,
+      "percentage_of_anchor_portion": 14.15,
+      "anchor_bidding_date": "2024-01-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240110-10&attachedId=23e469da-d158-4595-9789-9c69b1cd34aa",
+      "document_date": "2024-01-10"
+    },
+    {
+      "ipo_id": "hist-2024-dbf7d3714c",
+      "sr_no": 6,
+      "investor_name": "(Formerly Known Lighthouse Radiance Venture Fund VCC) Global Ventures",
+      "normalized_investor_name": "(Formerly Known Lighthouse Radiance Venture Fund VCC) Global Ventures",
+      "shares_allocated": 158000.0,
+      "allocation_price": 66.0,
+      "allocation_amount": 10428000.0,
+      "percentage_of_anchor_portion": 11.06,
+      "anchor_bidding_date": "2024-01-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240110-10&attachedId=23e469da-d158-4595-9789-9c69b1cd34aa",
+      "document_date": "2024-01-10"
+    },
+    {
+      "ipo_id": "hist-2024-dbf7d3714c",
+      "sr_no": 7,
+      "investor_name": "Fund-VPK Global Ventures Fund-Scheme 1",
+      "normalized_investor_name": "Fund-VPK Global Ventures Fund-Scheme 1",
+      "shares_allocated": 158000.0,
+      "allocation_price": 66.0,
+      "allocation_amount": 10428000.0,
+      "percentage_of_anchor_portion": 11.06,
+      "anchor_bidding_date": "2024-01-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240110-10&attachedId=23e469da-d158-4595-9789-9c69b1cd34aa",
+      "document_date": "2024-01-10"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Sum of shares (1,124,000) != reported total_anchor_shares (1,428,000)",
+    "Missing Sr. No. sequence (possible truncated table): [1]"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2024-dbf7d3714c",
+      "company_name": "NEW SWAN MULTITECH LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of New Swan Multitech Limited -Allocation to Anchor Investors (Company Confirmation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240110-10&attachedId=23e469da-d158-4595-9789-9c69b1cd34aa",
+      "notice_no": "20240110-10",
+      "document_date": "2024-01-10",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20240110-10"
+    }
+  ],
+  "updated_at": "2026-12-22T10:12:12.652061+00:00"
+}

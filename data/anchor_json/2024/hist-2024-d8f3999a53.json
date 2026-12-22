@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2024-d8f3999a53",
+    "company_name": "Vraj Iron and Steel Limited",
+    "issue_year": 2024,
+    "isin": "INE0S2V01010",
+    "exchange_symbol": "544204",
+    "total_anchor_shares": 2478259.0,
+    "total_anchor_amount": 512999613.0,
+    "anchor_allocation_price": 207.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2024-06-25",
+    "document_date": "2024-06-25",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240625-27&attachedId=26fd9692-06a8-472a-8cb3-14f8d073e1b6",
+    "source_priority": 1,
+    "document_title": "Public Issue of VRAJ IRON AND STEEL LIMITED - Allocation to Anchor Investors (Intimation Anchor Investor.PDF)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-2024-d8f3999a53_7c54cab251.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2024-d8f3999a53",
+      "sr_no": 1,
+      "investor_name": "Partners Fund IV",
+      "normalized_investor_name": "Partners Fund IV",
+      "shares_allocated": 1207800.0,
+      "allocation_price": 207.0,
+      "allocation_amount": 250014600.0,
+      "percentage_of_anchor_portion": 48.74,
+      "anchor_bidding_date": "2024-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240625-27&attachedId=26fd9692-06a8-472a-8cb3-14f8d073e1b6",
+      "document_date": "2024-06-25"
+    },
+    {
+      "ipo_id": "hist-2024-d8f3999a53",
+      "sr_no": 2,
+      "investor_name": "Securities Private",
+      "normalized_investor_name": "Securities Private",
+      "shares_allocated": 304219.0,
+      "allocation_price": 207.0,
+      "allocation_amount": 62973333.0,
+      "percentage_of_anchor_portion": 12.28,
+      "anchor_bidding_date": "2024-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240625-27&attachedId=26fd9692-06a8-472a-8cb3-14f8d073e1b6",
+      "document_date": "2024-06-25"
+    },
+    {
+      "ipo_id": "hist-2024-d8f3999a53",
+      "sr_no": 3,
+      "investor_name": "Finance Limited",
+      "normalized_investor_name": "Finance Limited",
+      "shares_allocated": 241560.0,
+      "allocation_price": 207.0,
+      "allocation_amount": 50002920.0,
+      "percentage_of_anchor_portion": 9.75,
+      "anchor_bidding_date": "2024-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240625-27&attachedId=26fd9692-06a8-472a-8cb3-14f8d073e1b6",
+      "document_date": "2024-06-25"
+    },
+    {
+      "ipo_id": "hist-2024-d8f3999a53",
+      "sr_no": 4,
+      "investor_name": "Securities Private",
+      "normalized_investor_name": "Securities Private",
+      "shares_allocated": 241560.0,
+      "allocation_price": 207.0,
+      "allocation_amount": 50002920.0,
+      "percentage_of_anchor_portion": 9.75,
+      "anchor_bidding_date": "2024-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240625-27&attachedId=26fd9692-06a8-472a-8cb3-14f8d073e1b6",
+      "document_date": "2024-06-25"
+    },
+    {
+      "ipo_id": "hist-2024-d8f3999a53",
+      "sr_no": 5,
+      "investor_name": "VCC-The Triumph",
+      "normalized_investor_name": "VCC-The Triumph",
+      "shares_allocated": 241560.0,
+      "allocation_price": 207.0,
+      "allocation_amount": 50002920.0,
+      "percentage_of_anchor_portion": 9.75,
+      "anchor_bidding_date": "2024-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240625-27&attachedId=26fd9692-06a8-472a-8cb3-14f8d073e1b6",
+      "document_date": "2024-06-25"
+    },
+    {
+      "ipo_id": "hist-2024-d8f3999a53",
+      "sr_no": 6,
+      "investor_name": "Astorne Capital VCC- ARVEN",
+      "normalized_investor_name": "Astorne Capital VCC- ARVEN",
+      "shares_allocated": 241560.0,
+      "allocation_price": 207.0,
+      "allocation_amount": 50002920.0,
+      "percentage_of_anchor_portion": 9.75,
+      "anchor_bidding_date": "2024-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240625-27&attachedId=26fd9692-06a8-472a-8cb3-14f8d073e1b6",
+      "document_date": "2024-06-25"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2024-d8f3999a53",
+      "company_name": "Vraj Iron and Steel Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of VRAJ IRON AND STEEL LIMITED - Allocation to Anchor Investors (Intimation Anchor Investor.PDF)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240625-27&attachedId=26fd9692-06a8-472a-8cb3-14f8d073e1b6",
+      "notice_no": "20240625-27",
+      "document_date": "2024-06-25",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20240625-27"
+    }
+  ],
+  "updated_at": "2026-12-22T05:09:06.149217+00:00"
+}

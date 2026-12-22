@@ -1,0 +1,126 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0JQS01019",
+    "company_name": "Techera Engineering (India)",
+    "issue_year": 2024,
+    "isin": "INE0JQS01019",
+    "exchange_symbol": "TECHERA",
+    "total_anchor_shares": 1246400.0,
+    "total_anchor_amount": 102204800.0,
+    "anchor_allocation_price": 82.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2024-09-24",
+    "document_date": "2024-09-24",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TECHERA.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (TECHERA)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0JQS01019_16f44867d5.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0JQS01019",
+      "sr_no": 1,
+      "investor_name": "Venture Fund Nav Capital VCC-Nav Capital Emerging",
+      "normalized_investor_name": "Venture Fund Nav Capital VCC-Nav Capital Emerging",
+      "shares_allocated": 232000.0,
+      "allocation_price": 82.0,
+      "allocation_amount": 19024000.0,
+      "percentage_of_anchor_portion": 18.61,
+      "anchor_bidding_date": "2024-09-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TECHERA.zip",
+      "document_date": "2024-09-24"
+    },
+    {
+      "ipo_id": "hist-INE0JQS01019",
+      "sr_no": 2,
+      "investor_name": "Vikasa India EIFI Fund-Incube Global",
+      "normalized_investor_name": "Vikasa India EIFI Fund-Incube Global",
+      "shares_allocated": 164800.0,
+      "allocation_price": 82.0,
+      "allocation_amount": 13513600.0,
+      "percentage_of_anchor_portion": 13.22,
+      "anchor_bidding_date": "2024-09-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TECHERA.zip",
+      "document_date": "2024-09-24"
+    },
+    {
+      "ipo_id": "hist-INE0JQS01019",
+      "sr_no": 4,
+      "investor_name": "Ashika Global Securities Private Limited",
+      "normalized_investor_name": "Ashika Global Securities Private Limited",
+      "shares_allocated": 164800.0,
+      "allocation_price": 82.0,
+      "allocation_amount": 13513600.0,
+      "percentage_of_anchor_portion": 13.22,
+      "anchor_bidding_date": "2024-09-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TECHERA.zip",
+      "document_date": "2024-09-24"
+    },
+    {
+      "ipo_id": "hist-INE0JQS01019",
+      "sr_no": 5,
+      "investor_name": "J4S Venture Fund -I Money wise Financial Services Private",
+      "normalized_investor_name": "J4S Venture Fund -I Money wise Financial Services Private",
+      "shares_allocated": 150400.0,
+      "allocation_price": 82.0,
+      "allocation_amount": 12332800.0,
+      "percentage_of_anchor_portion": 12.07,
+      "anchor_bidding_date": "2024-09-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TECHERA.zip",
+      "document_date": "2024-09-24"
+    },
+    {
+      "ipo_id": "hist-INE0JQS01019",
+      "sr_no": 7,
+      "investor_name": "Paradise Moon investment fund 1",
+      "normalized_investor_name": "Paradise Moon investment fund 1",
+      "shares_allocated": 123200.0,
+      "allocation_price": 82.0,
+      "allocation_amount": 10102400.0,
+      "percentage_of_anchor_portion": 9.88,
+      "anchor_bidding_date": "2024-09-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TECHERA.zip",
+      "document_date": "2024-09-24"
+    },
+    {
+      "ipo_id": "hist-INE0JQS01019",
+      "sr_no": 8,
+      "investor_name": "Try rock Capital Trust -I",
+      "normalized_investor_name": "Try rock Capital Trust -I",
+      "shares_allocated": 123200.0,
+      "allocation_price": 82.0,
+      "allocation_amount": 10102400.0,
+      "percentage_of_anchor_portion": 9.88,
+      "anchor_bidding_date": "2024-09-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TECHERA.zip",
+      "document_date": "2024-09-24"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Sum of shares (958,400) != reported total_anchor_shares (1,246,400)",
+    "Missing Sr. No. sequence (possible truncated table): [3, 6]"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0JQS01019",
+      "company_name": "Techera Engineering (India)",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (TECHERA)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_TECHERA.zip",
+      "notice_no": null,
+      "document_date": "2024-09-25",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=TECHERA&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T11:01:00.544515+00:00"
+}

@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0YAL01017",
+    "company_name": "Picturepost Studios",
+    "issue_year": 2024,
+    "isin": "INE0YAL01017",
+    "exchange_symbol": "PPSL",
+    "total_anchor_shares": 2208000.0,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2024-08-01",
+    "document_date": "2024-08-01",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PPSL.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (PPSL)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0YAL01017_d2e636cac9.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0YAL01017",
+      "sr_no": 1,
+      "investor_name": "Chan a kya Opportunities Fund I",
+      "normalized_investor_name": "Chan a kya Opportunities Fund I",
+      "shares_allocated": 834000.0,
+      "allocation_price": 24.0,
+      "allocation_amount": 20016000.0,
+      "percentage_of_anchor_portion": 37.77,
+      "anchor_bidding_date": "2024-08-01",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PPSL.zip",
+      "document_date": "2024-08-01"
+    },
+    {
+      "ipo_id": "hist-INE0YAL01017",
+      "sr_no": 2,
+      "investor_name": "Craft Emerging Market Fund PCC- Citadel Capital Fund",
+      "normalized_investor_name": "Craft Emerging Market Fund PCC- Citadel Capital Fund",
+      "shares_allocated": 1374000.0,
+      "allocation_price": 24.0,
+      "allocation_amount": 32976000.0,
+      "percentage_of_anchor_portion": 62.23,
+      "anchor_bidding_date": "2024-08-01",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PPSL.zip",
+      "document_date": "2024-08-01"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0YAL01017",
+      "company_name": "Picturepost Studios",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (PPSL)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_PPSL.zip",
+      "notice_no": null,
+      "document_date": "2024-08-02",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=PPSL&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:31:47.342104+00:00"
+}

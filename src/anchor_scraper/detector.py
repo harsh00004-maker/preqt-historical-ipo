@@ -28,34 +28,34 @@ _ALLOC_DOC_PHRASES = (
 )
 
 _BID_DATE_RE = re.compile(
-    r"(?:anchor\s+investor\s+(?:bid(?:ding)?|offer)\s+(?:date|period)|"
-    r"meeting\s+held\s+(?:today\s*,?\s*)?(?:on\s+)?)"
-    r"[:\-]?\s*([A-Za-z]{3,9}\s+\d{1,2}\s*,?\s*\d{4}|\d{1,2}\s+[A-Za-z]{3,9}\s*,?\s*\d{4}|\d{1,2}[./-]\d{1,2}[./-]\d{4})",
+    r"(?:anchor\s*investor\s*(?:bid(?:ding)?|offer)\s*(?:date|period)|"
+    r"meetings?\s*held\s*(?:today\s*,?\s*)?(?:on\s*)?)"
+    r"[:\-]?\s*([A-Za-z]{3,9}\s*\d{1,2}\s*,?\s*\d{4}|\d{1,2}\s*[A-Za-z]{3,9}\s*,?\s*\d{4}|\d{1,2}[./-]\d{1,2}[./-]\d{4})",
     re.I,
 )
 
 _LETTER_DATE_RE = re.compile(
     r"(?:date\s*[:\-]?\s*)?"
-    r"([A-Za-z]{3,9}\s+\d{1,2}\s*,?\s*20\d{2}|\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]{3,9}\s*,?\s*20\d{2}|\d{1,2}[./-]\d{1,2}[./-]20\d{2})",
+    r"([A-Za-z]{3,9}\s*\d{1,2}\s*,?\s*20\d{2}|\d{1,2}(?:st|nd|rd|th)?\s*[A-Za-z]{3,9}\s*,?\s*20\d{2}|\d{1,2}[./-]\d{1,2}[./-]20\d{2})",
     re.I,
 )
 
 _ALLOC_PRICE_RE = re.compile(
-    r"(?:anchor\s+investor\s+(?:allocation|offer|issue)\s+price\s+(?:of\s+)?|"
-    r"at\s+(?:a\s+)?(?:price\s+of\s+)?)"
-    r"(?:rs\.?|inr|₹|=|€|z|t)?\s*([\d,]+(?:\.\d{1,2})?)\s*/?-?\s*(?:per\s+equity\s+share)?",
+    r"(?:anchor\s*investor\s*(?:allocation|offer|issue)\s*price\s*(?:of\s*)?|"
+    r"at\s*(?:a\s*)?(?:price\s*of\s*)?)"
+    r"(?:rs\.?|inr|₹|=|€|z|t)?\s*([\d,]+(?:\.\d{1,2})?)\s*/?-?\s*(?:per\s*equity\s*share)?",
     re.I,
 )
 
 _TOTAL_SHARES_RE = re.compile(
-    r"(?:allocation\s+of\s+(?:an\s+)?aggregate\s+of|aggregate\s+allocation\s+of|"
-    r"finali[sz]ed\s+allocation\s+of(?:\s+an\s+aggregate\s+of)?)\s+"
-    r"([\d,]+)\s+equity\s+shares",
+    r"(?:allocation\s*of\s*(?:an\s*)?aggregate\s*of|aggregate\s*allocation\s*of|"
+    r"finali[sz]ed\s*allocation\s*of(?:\s*an\s*aggregate\s*of)?)\s*"
+    r"([\d,.]+)\s*equity\s*shares",
     re.I,
 )
 
 _TOTAL_INVESTOR_COUNT_RE = re.compile(
-    r"(?:allocated\s+to|amongst|across)\s+(\d{1,4})\s+anchor\s+investors?\b",
+    r"(?:allocated\s*to|amongst|across)\s*(\d{1,4})\s*anchor\s*investors?\b",
     re.I,
 )
 
@@ -87,11 +87,27 @@ def read_pdf_pages(
         total = len(doc)
         limit = min(total, max_pages)
         pages = [doc[i].get_text("text") or "" for i in range(limit)]
+        pages_tsv: list[list[dict[str, Any]]] = [[] for _ in pages]
+        unreadable = [i for i, t in enumerate(pages) if is_unreadable_text(t) or "(cid:" in t]
+        # Populate TSV-format word boxes from PyMuPDF for readable pages (exact coords for hybrid/borderless PDFs)
+        scale = 200.0 / 72.0
+        for i in range(limit):
+            if i not in unreadable:
+                words = doc[i].get_text("words") or []
+                pages_tsv[i] = [
+                    {
+                        "left": int(w[0] * scale),
+                        "top": int(w[1] * scale),
+                        "width": max(1, int((w[2] - w[0]) * scale)),
+                        "height": max(1, int((w[3] - w[1]) * scale)),
+                        "text": str(w[4]),
+                    }
+                    for w in words
+                    if len(w) >= 5 and str(w[4]).strip()
+                ]
     finally:
         doc.close()
 
-    pages_tsv: list[list[dict[str, Any]]] = [[] for _ in pages]
-    unreadable = [i for i, t in enumerate(pages) if is_unreadable_text(t) or "(cid:" in t]
     is_scanned = bool(pages) and len(unreadable) > len(pages) // 2
 
     if unreadable and max_ocr_pages > 0:
@@ -134,10 +150,20 @@ def analyze_anchor_document(
             reason="Document does not mention Anchor Investors",
         )
 
-    phrase_hits = sum(1 for p in _ALLOC_DOC_PHRASES if p in full_low)
+    compact_low = re.sub(r"\s+", "", full_low)
+    phrase_hits = sum(
+        1 for p in _ALLOC_DOC_PHRASES if p in full_low or p.replace(" ", "") in compact_low
+    )
     has_table_cols = (
-        ("sr." in full_low or "s.no" in full_low or "no." in full_low)
-        and ("equity shares" in full_low or "shares allocated" in full_low or "amount" in full_low)
+        ("sr." in full_low or "s.no" in full_low or "no." in full_low or "srno" in compact_low)
+        and (
+            "equity shares" in full_low
+            or "equityshares" in compact_low
+            or "shares allocated" in full_low
+            or "sharesallocated" in compact_low
+            or "no.ofequity" in compact_low
+            or "amount" in full_low
+        )
     )
     has_anchor_context = any(k in full_low for k in ("anchor", "investor", "bidder", "mutual fund"))
     is_final = phrase_hits >= 2 or (phrase_hits >= 1 and has_table_cols) or (is_scanned and has_table_cols and has_anchor_context)
@@ -181,7 +207,7 @@ def analyze_anchor_document(
     m_sh = _TOTAL_SHARES_RE.search(head_text)
     if m_sh:
         val = to_float(m_sh.group(1))
-        if val and val > 0:
+        if val and val >= 1000:
             total_shares = val
 
     reported_count = None

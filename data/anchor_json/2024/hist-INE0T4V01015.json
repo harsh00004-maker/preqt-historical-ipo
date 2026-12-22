@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0T4V01015",
+    "company_name": "Apex Ecotech",
+    "issue_year": 2024,
+    "isin": "INE0T4V01015",
+    "exchange_symbol": "APEXECO",
+    "total_anchor_shares": 988800.0,
+    "total_anchor_amount": 72182400.0,
+    "anchor_allocation_price": 73.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2024-11-26",
+    "document_date": "2024-11-26",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_APEXECO.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (APEXECO)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0T4V01015_c8e8699ef0.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0T4V01015",
+      "sr_no": null,
+      "investor_name": "S No. KINGS MAN WEALTH 1. FUND PCC-AURISSE SPECIAL OPPORTUNITIES FUND",
+      "normalized_investor_name": "S No. KINGS MAN WEALTH 1. FUND PCC-AURISSE SPECIAL OPPORTUNITIES FUND",
+      "shares_allocated": 342400.0,
+      "allocation_price": 73.0,
+      "allocation_amount": 24995200.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-11-26",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_APEXECO.zip",
+      "document_date": "2024-11-26"
+    },
+    {
+      "ipo_id": "hist-INE0T4V01015",
+      "sr_no": null,
+      "investor_name": "2. RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED",
+      "normalized_investor_name": "2. RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED",
+      "shares_allocated": 275200.0,
+      "allocation_price": 73.0,
+      "allocation_amount": 20089600.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-11-26",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_APEXECO.zip",
+      "document_date": "2024-11-26"
+    },
+    {
+      "ipo_id": "hist-INE0T4V01015",
+      "sr_no": null,
+      "investor_name": "3. LRSDSE CUR I TIES PRIVATE LIMITED",
+      "normalized_investor_name": "3. LRSDSE CUR I TIES PRIVATE LIMITED",
+      "shares_allocated": 233600.0,
+      "allocation_price": 73.0,
+      "allocation_amount": 17052800.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-11-26",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_APEXECO.zip",
+      "document_date": "2024-11-26"
+    },
+    {
+      "ipo_id": "hist-INE0T4V01015",
+      "sr_no": null,
+      "investor_name": "4. STRATEGIC SIXTH SENSE CAPITAL FUND",
+      "normalized_investor_name": "4. STRATEGIC SIXTH SENSE CAPITAL FUND",
+      "shares_allocated": 137600.0,
+      "allocation_price": 73.0,
+      "allocation_amount": 10044800.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-11-26",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_APEXECO.zip",
+      "document_date": "2024-11-26"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0T4V01015",
+      "company_name": "Apex Ecotech",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (APEXECO)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_APEXECO.zip",
+      "notice_no": null,
+      "document_date": "2024-11-27",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=APEXECO&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:19:42.179373+00:00"
+}

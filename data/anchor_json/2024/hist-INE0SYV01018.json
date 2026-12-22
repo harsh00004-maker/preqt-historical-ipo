@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0SYV01018",
+    "company_name": "Trom Industries",
+    "issue_year": 2024,
+    "isin": "INE0SYV01018",
+    "exchange_symbol": "TROM",
+    "total_anchor_shares": 776400.0,
+    "total_anchor_amount": 89286000.0,
+    "anchor_allocation_price": 115.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2024-07-24",
+    "document_date": "2024-07-24",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TROM.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (TROM)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0SYV01018_387a90dd9e.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0SYV01018",
+      "sr_no": 1,
+      "investor_name": "Chan a kya Opportunities Fund I",
+      "normalized_investor_name": "Chan a kya Opportunities Fund I",
+      "shares_allocated": 260400.0,
+      "allocation_price": 115.0,
+      "allocation_amount": 29946000.0,
+      "percentage_of_anchor_portion": 33.54,
+      "anchor_bidding_date": "2024-07-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TROM.zip",
+      "document_date": "2024-07-24"
+    },
+    {
+      "ipo_id": "hist-INE0SYV01018",
+      "sr_no": 2,
+      "investor_name": "Step trade Revolution Fund",
+      "normalized_investor_name": "Step trade Revolution Fund",
+      "shares_allocated": 340800.0,
+      "allocation_price": 115.0,
+      "allocation_amount": 39192000.0,
+      "percentage_of_anchor_portion": 43.89,
+      "anchor_bidding_date": "2024-07-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TROM.zip",
+      "document_date": "2024-07-24"
+    },
+    {
+      "ipo_id": "hist-INE0SYV01018",
+      "sr_no": 3,
+      "investor_name": "Perennial Emerging Growth Fund",
+      "normalized_investor_name": "Perennial Emerging Growth Fund",
+      "shares_allocated": 87600.0,
+      "allocation_price": 115.0,
+      "allocation_amount": 10074000.0,
+      "percentage_of_anchor_portion": 11.28,
+      "anchor_bidding_date": "2024-07-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TROM.zip",
+      "document_date": "2024-07-24"
+    },
+    {
+      "ipo_id": "hist-INE0SYV01018",
+      "sr_no": 4,
+      "investor_name": "VPK Global Ventures Fund -Scheme 1",
+      "normalized_investor_name": "VPK Global Ventures Fund -Scheme 1",
+      "shares_allocated": 87600.0,
+      "allocation_price": 115.0,
+      "allocation_amount": 10074000.0,
+      "percentage_of_anchor_portion": 11.28,
+      "anchor_bidding_date": "2024-07-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TROM.zip",
+      "document_date": "2024-07-24"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0SYV01018",
+      "company_name": "Trom Industries",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (TROM)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_TROM.zip",
+      "notice_no": null,
+      "document_date": "2024-07-25",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=TROM&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T11:02:05.454670+00:00"
+}

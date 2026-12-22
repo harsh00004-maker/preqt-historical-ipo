@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0RPM01017",
+    "company_name": "Sati Poly Plast",
+    "issue_year": 2024,
+    "isin": "INE0RPM01017",
+    "exchange_symbol": "SATIPOLY",
+    "total_anchor_shares": 379000.0,
+    "total_anchor_amount": 49270000.0,
+    "anchor_allocation_price": 130.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2024-07-11",
+    "document_date": "2024-07-11",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SATIPOLY.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (SATIPOLY)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0RPM01017_a88bf133b8.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0RPM01017",
+      "sr_no": 1,
+      "investor_name": "EMERGING STAR FUND",
+      "normalized_investor_name": "EMERGING STAR FUND",
+      "shares_allocated": 223000.0,
+      "allocation_price": 130.0,
+      "allocation_amount": 28990000.0,
+      "percentage_of_anchor_portion": 58.84,
+      "anchor_bidding_date": "2024-07-11",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SATIPOLY.zip",
+      "document_date": "2024-07-11"
+    },
+    {
+      "ipo_id": "hist-INE0RPM01017",
+      "sr_no": 2,
+      "investor_name": "A STORNE CAP IT A LVCC-ARVEN",
+      "normalized_investor_name": "A STORNE CAP IT A LVCC-ARVEN",
+      "shares_allocated": 78000.0,
+      "allocation_price": 130.0,
+      "allocation_amount": 10140000.0,
+      "percentage_of_anchor_portion": 20.58,
+      "anchor_bidding_date": "2024-07-11",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SATIPOLY.zip",
+      "document_date": "2024-07-11"
+    },
+    {
+      "ipo_id": "hist-INE0RPM01017",
+      "sr_no": 3,
+      "investor_name": "CRAFT EMERGING MARKET FUND PCC-CITADEL CAPITAL FUND",
+      "normalized_investor_name": "CRAFT EMERGING MARKET FUND PCC-CITADEL CAPITAL FUND",
+      "shares_allocated": 78000.0,
+      "allocation_price": 130.0,
+      "allocation_amount": 10140000.0,
+      "percentage_of_anchor_portion": 20.58,
+      "anchor_bidding_date": "2024-07-11",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SATIPOLY.zip",
+      "document_date": "2024-07-11"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0RPM01017",
+      "company_name": "Sati Poly Plast",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (SATIPOLY)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_SATIPOLY.zip",
+      "notice_no": null,
+      "document_date": "2024-07-12",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=SATIPOLY&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:35:18.476107+00:00"
+}

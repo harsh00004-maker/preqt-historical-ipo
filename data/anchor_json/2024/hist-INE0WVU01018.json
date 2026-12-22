@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0WVU01018",
+    "company_name": "Onyx Biotec",
+    "issue_year": 2024,
+    "isin": "INE0WVU01018",
+    "exchange_symbol": "ONYX",
+    "total_anchor_shares": 1366000.0,
+    "total_anchor_amount": 83326000.0,
+    "anchor_allocation_price": 61.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2024-11-12",
+    "document_date": "2024-11-12",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ONYX.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (ONYX)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-INE0WVU01018_c7d939f68e.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0WVU01018",
+      "sr_no": null,
+      "investor_name": "Share) (Rs.) IN V I CTA CONTINUUM FUND I",
+      "normalized_investor_name": "Share) (Rs.) IN V I CTA CONTINUUM FUND I",
+      "shares_allocated": 266000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 16226000.0,
+      "percentage_of_anchor_portion": 19.47,
+      "anchor_bidding_date": "2024-11-12",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ONYX.zip",
+      "document_date": "2024-11-12"
+    },
+    {
+      "ipo_id": "hist-INE0WVU01018",
+      "sr_no": null,
+      "investor_name": "PCC-CELL",
+      "normalized_investor_name": "PCC-CELL",
+      "shares_allocated": 900000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 54900000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-11-12",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ONYX.zip",
+      "document_date": "2024-11-12"
+    },
+    {
+      "ipo_id": "hist-INE0WVU01018",
+      "sr_no": null,
+      "investor_name": "KIF-II",
+      "normalized_investor_name": "KIF-II",
+      "shares_allocated": 200000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 12200000.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2024-11-12",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ONYX.zip",
+      "document_date": "2024-11-12"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0WVU01018",
+      "company_name": "Onyx Biotec",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (ONYX)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_ONYX.zip",
+      "notice_no": null,
+      "document_date": "2024-11-13",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=ONYX&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-22T10:20:40.757856+00:00"
+}

@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2024-153e32e93d",
+    "company_name": "TRAFIKSOL ITS TECHNOLOGIES LIMITED",
+    "issue_year": 2024,
+    "isin": null,
+    "exchange_symbol": "3609",
+    "total_anchor_shares": 1822000.0,
+    "total_anchor_amount": 127540000.0,
+    "anchor_allocation_price": 70.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2024-09-09",
+    "document_date": "2024-09-09",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240909-11&attachedId=452ce71c-bd0d-42ab-8345-ebf36f1e6066",
+    "source_priority": 1,
+    "document_title": "Public Issue of Trafiksol ITS Technologies Limited -Allocation to Anchor Investors (2 Anchor Allocation final.pdf)",
+    "local_pdf_path": "data/cache/anchor/2024/hist-2024-153e32e93d_8e992b9d48.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2024-153e32e93d",
+      "sr_no": 1,
+      "investor_name": "SB OPPORTUNITIES FUND I",
+      "normalized_investor_name": "SB OPPORTUNITIES FUND I",
+      "shares_allocated": 680000.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 47600000.0,
+      "percentage_of_anchor_portion": 37.32,
+      "anchor_bidding_date": "2024-09-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240909-11&attachedId=452ce71c-bd0d-42ab-8345-ebf36f1e6066",
+      "document_date": "2024-09-09"
+    },
+    {
+      "ipo_id": "hist-2024-153e32e93d",
+      "sr_no": 2,
+      "investor_name": "ORBIT VENTURES",
+      "normalized_investor_name": "ORBIT VENTURES",
+      "shares_allocated": 500000.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 35000000.0,
+      "percentage_of_anchor_portion": 27.44,
+      "anchor_bidding_date": "2024-09-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240909-11&attachedId=452ce71c-bd0d-42ab-8345-ebf36f1e6066",
+      "document_date": "2024-09-09"
+    },
+    {
+      "ipo_id": "hist-2024-153e32e93d",
+      "sr_no": 3,
+      "investor_name": "SAINT CAPITAL FUND",
+      "normalized_investor_name": "SAINT CAPITAL FUND",
+      "shares_allocated": 354000.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 24780000.0,
+      "percentage_of_anchor_portion": 19.43,
+      "anchor_bidding_date": "2024-09-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240909-11&attachedId=452ce71c-bd0d-42ab-8345-ebf36f1e6066",
+      "document_date": "2024-09-09"
+    },
+    {
+      "ipo_id": "hist-2024-153e32e93d",
+      "sr_no": 4,
+      "investor_name": "GLOBAL OPPORTUNITIES FUND PCC- TOUCHSTONE",
+      "normalized_investor_name": "GLOBAL OPPORTUNITIES FUND PCC- TOUCHSTONE",
+      "shares_allocated": 144000.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 7.9,
+      "anchor_bidding_date": "2024-09-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240909-11&attachedId=452ce71c-bd0d-42ab-8345-ebf36f1e6066",
+      "document_date": "2024-09-09"
+    },
+    {
+      "ipo_id": "hist-2024-153e32e93d",
+      "sr_no": 5,
+      "investor_name": "J4S VENTURE FUND-I",
+      "normalized_investor_name": "J4S VENTURE FUND-I",
+      "shares_allocated": 144000.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 7.9,
+      "anchor_bidding_date": "2024-09-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240909-11&attachedId=452ce71c-bd0d-42ab-8345-ebf36f1e6066",
+      "document_date": "2024-09-09"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2024-153e32e93d",
+      "company_name": "TRAFIKSOL ITS TECHNOLOGIES LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of Trafiksol ITS Technologies Limited -Allocation to Anchor Investors (2 Anchor Allocation final.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20240909-11&attachedId=452ce71c-bd0d-42ab-8345-ebf36f1e6066",
+      "notice_no": "20240909-11",
+      "document_date": "2024-09-09",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20240909-11"
+    }
+  ],
+  "updated_at": "2026-12-22T06:24:14.477469+00:00"
+}

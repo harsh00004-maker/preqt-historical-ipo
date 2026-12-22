@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0S2W01018",
+    "company_name": "Paramatrix Technologies",
+    "issue_year": 2024,
+    "isin": "INE0S2W01018",
+    "exchange_symbol": "PARAMATRIX",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": null,
+    "document_date": null,
+    "source": "bse",
+    "source_url": null,
+    "source_priority": null,
+    "document_title": null,
+    "local_pdf_path": null
+  },
+  "investors": [],
+  "validation_status": "no_anchor_data",
+  "validation_reasons": [
+    "No final BSE Anchor Investor allocation document found"
+  ],
+  "discovered_documents": [],
+  "updated_at": "2026-12-22T10:29:17.343264+00:00"
+}
