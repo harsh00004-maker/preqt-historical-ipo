@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-2c62d533c4",
+    "company_name": "SHARVAYA METALS LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0UJF01018",
+    "exchange_symbol": "4128",
+    "total_anchor_shares": 853200.0,
+    "total_anchor_amount": 167227200.0,
+    "anchor_allocation_price": 196.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": "2025-09-03",
+    "document_date": "2025-09-03",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250903-40&attachedId=cb822cad-4be2-425e-b783-a16a640d9167",
+    "source_priority": 1,
+    "document_title": "Public Issue of SHARVAYA METALS LIMITED - Allocation to Anchor Investors (Company Anchor letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-2c62d533c4_45a54f5ea2.pdf"
+  },
+  "investors": [],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Anchor allocation table detected but 0 investor rows extracted"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-2c62d533c4",
+      "company_name": "SHARVAYA METALS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of SHARVAYA METALS LIMITED - Allocation to Anchor Investors (Company Anchor letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250903-40&attachedId=cb822cad-4be2-425e-b783-a16a640d9167",
+      "notice_no": "20250903-40",
+      "document_date": "2025-09-03",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250903-40"
+    }
+  ],
+  "updated_at": "2026-12-23T07:39:03.864762+00:00"
+}

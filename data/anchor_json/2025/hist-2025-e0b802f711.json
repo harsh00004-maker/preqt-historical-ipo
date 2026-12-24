@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-e0b802f711",
+    "company_name": "GB LOGISTICS COMMERCE LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0RWU01016",
+    "exchange_symbol": "3805",
+    "total_anchor_shares": 699600.0,
+    "total_anchor_amount": 71359200.0,
+    "anchor_allocation_price": 102.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2025-01-23",
+    "document_date": "2025-01-23",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-13&attachedId=edc37c71-03d1-49fd-808f-070aef53e1a9",
+    "source_priority": 1,
+    "document_title": "Public Issue of GB LOGISTICS COMMERCE LIMITED - Allocation to Anchor Investors. (Anchor Allocation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-e0b802f711_e950453871.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-e0b802f711",
+      "sr_no": 1,
+      "investor_name": "Chan a kya Opportunities Fund1 Step trade Revolution",
+      "normalized_investor_name": "Chan a kya Opportunities Fund1 Step trade Revolution",
+      "shares_allocated": 198000.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 20196000.0,
+      "percentage_of_anchor_portion": 28.3,
+      "anchor_bidding_date": "2025-01-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-13&attachedId=edc37c71-03d1-49fd-808f-070aef53e1a9",
+      "document_date": "2025-01-23"
+    },
+    {
+      "ipo_id": "hist-2025-e0b802f711",
+      "sr_no": 2,
+      "investor_name": "Fund Ashika Global",
+      "normalized_investor_name": "Fund Ashika Global",
+      "shares_allocated": 148800.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 15177600.0,
+      "percentage_of_anchor_portion": 21.27,
+      "anchor_bidding_date": "2025-01-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-13&attachedId=edc37c71-03d1-49fd-808f-070aef53e1a9",
+      "document_date": "2025-01-23"
+    },
+    {
+      "ipo_id": "hist-2025-e0b802f711",
+      "sr_no": 3,
+      "investor_name": "Securities Private Limited Next Orbit Growth",
+      "normalized_investor_name": "Securities Private Limited Next Orbit Growth",
+      "shares_allocated": 102000.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 10404000.0,
+      "percentage_of_anchor_portion": 14.58,
+      "anchor_bidding_date": "2025-01-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-13&attachedId=edc37c71-03d1-49fd-808f-070aef53e1a9",
+      "document_date": "2025-01-23"
+    },
+    {
+      "ipo_id": "hist-2025-e0b802f711",
+      "sr_no": null,
+      "investor_name": "IIpun Vikasa India EIFI Fund -Incube Global",
+      "normalized_investor_name": "IIpun Vikasa India EIFI Fund -Incube Global",
+      "shares_allocated": 148800.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 15177600.0,
+      "percentage_of_anchor_portion": 21.27,
+      "anchor_bidding_date": "2025-01-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-13&attachedId=edc37c71-03d1-49fd-808f-070aef53e1a9",
+      "document_date": "2025-01-23"
+    },
+    {
+      "ipo_id": "hist-2025-e0b802f711",
+      "sr_no": null,
+      "investor_name": "Opportunities",
+      "normalized_investor_name": "Opportunities",
+      "shares_allocated": 102000.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 10404000.0,
+      "percentage_of_anchor_portion": 14.58,
+      "anchor_bidding_date": "2025-01-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-13&attachedId=edc37c71-03d1-49fd-808f-070aef53e1a9",
+      "document_date": "2025-01-23"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-e0b802f711",
+      "company_name": "GB LOGISTICS COMMERCE LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of GB LOGISTICS COMMERCE LIMITED - Allocation to Anchor Investors. (Anchor Allocation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-13&attachedId=edc37c71-03d1-49fd-808f-070aef53e1a9",
+      "notice_no": "20250123-13",
+      "document_date": "2025-01-23",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250123-13"
+    }
+  ],
+  "updated_at": "2026-12-23T09:59:59.958528+00:00"
+}

@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-df06513dbc",
+    "company_name": "Nanta Tech Limited",
+    "issue_year": 2025,
+    "isin": "INE0YJA01011",
+    "exchange_symbol": "4372",
+    "total_anchor_shares": null,
+    "total_anchor_amount": 360000.0,
+    "anchor_allocation_price": 220.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2025-12-22",
+    "document_date": "2025-12-22",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251222-22&attachedId=1f99e1d9-9bac-43a8-a5dd-873b1e7e2c4d",
+    "source_priority": 1,
+    "document_title": "Public Issue of NANTA TECH LIMITED- Allocation to Anchor Investors (Company Letter Anchor.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-df06513dbc_6faf8eac78.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-df06513dbc",
+      "sr_no": 1,
+      "investor_name": "LRSDSE CUR I TIES PRIVATE LIMITED",
+      "normalized_investor_name": "LRSDSE CUR I TIES PRIVATE LIMITED",
+      "shares_allocated": 177600.0,
+      "allocation_price": 220.0,
+      "allocation_amount": 39072000.0,
+      "percentage_of_anchor_portion": 49.33,
+      "anchor_bidding_date": "2025-12-22",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251222-22&attachedId=1f99e1d9-9bac-43a8-a5dd-873b1e7e2c4d",
+      "document_date": "2025-12-22"
+    },
+    {
+      "ipo_id": "hist-2025-df06513dbc",
+      "sr_no": 2,
+      "investor_name": "INT I CAP IT A LVCC-INT I CAPITAL I",
+      "normalized_investor_name": "INT I CAP IT A LVCC-INT I CAPITAL I",
+      "shares_allocated": 91200.0,
+      "allocation_price": 220.0,
+      "allocation_amount": 20064000.0,
+      "percentage_of_anchor_portion": 25.33,
+      "anchor_bidding_date": "2025-12-22",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251222-22&attachedId=1f99e1d9-9bac-43a8-a5dd-873b1e7e2c4d",
+      "document_date": "2025-12-22"
+    },
+    {
+      "ipo_id": "hist-2025-df06513dbc",
+      "sr_no": 3,
+      "investor_name": "RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED",
+      "normalized_investor_name": "RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED",
+      "shares_allocated": 91200.0,
+      "allocation_price": 220.0,
+      "allocation_amount": 20064000.0,
+      "percentage_of_anchor_portion": 25.33,
+      "anchor_bidding_date": "2025-12-22",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251222-22&attachedId=1f99e1d9-9bac-43a8-a5dd-873b1e7e2c4d",
+      "document_date": "2025-12-22"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-df06513dbc",
+      "company_name": "Nanta Tech Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of NANTA TECH LIMITED- Allocation to Anchor Investors (Company Letter Anchor.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251222-22&attachedId=1f99e1d9-9bac-43a8-a5dd-873b1e7e2c4d",
+      "notice_no": "20251222-22",
+      "document_date": "2025-12-22",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251222-22"
+    }
+  ],
+  "updated_at": "2026-12-23T06:43:33.049011+00:00"
+}

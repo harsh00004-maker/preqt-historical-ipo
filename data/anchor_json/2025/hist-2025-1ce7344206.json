@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-1ce7344206",
+    "company_name": "CHATTEBOX TECHNOLOGIES LIMITED",
+    "issue_year": 2025,
+    "isin": "INE1B4801017",
+    "exchange_symbol": "4188",
+    "total_anchor_shares": 1059600.0,
+    "total_anchor_amount": 121854000.0,
+    "anchor_allocation_price": 115.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2025-09-24",
+    "document_date": "2025-09-24",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-41&attachedId=394cde96-401c-4b06-b93f-ce65b2187646",
+    "source_priority": 1,
+    "document_title": "Public Issue of CHATTERBOX TECHNOLOGIES LIMITED - Allocation to Anchor Investors (Anchor letter_Final.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-1ce7344206_f4c5fd1f2d.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-1ce7344206",
+      "sr_no": 1,
+      "investor_name": "Sanshi Fund I",
+      "normalized_investor_name": "Sanshi Fund I",
+      "shares_allocated": 260400.0,
+      "allocation_price": 115.0,
+      "allocation_amount": 29946000.0,
+      "percentage_of_anchor_portion": 24.58,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-41&attachedId=394cde96-401c-4b06-b93f-ce65b2187646",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-1ce7344206",
+      "sr_no": 2,
+      "investor_name": "Meru Investment Fund PCC-Cell 1",
+      "normalized_investor_name": "Meru Investment Fund PCC-Cell 1",
+      "shares_allocated": 260400.0,
+      "allocation_price": 115.0,
+      "allocation_amount": 29946000.0,
+      "percentage_of_anchor_portion": 24.58,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-41&attachedId=394cde96-401c-4b06-b93f-ce65b2187646",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-1ce7344206",
+      "sr_no": 3,
+      "investor_name": "Viney Growth Fund",
+      "normalized_investor_name": "Viney Growth Fund",
+      "shares_allocated": 189600.0,
+      "allocation_price": 115.0,
+      "allocation_amount": 21804000.0,
+      "percentage_of_anchor_portion": 17.78,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-41&attachedId=394cde96-401c-4b06-b93f-ce65b2187646",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-1ce7344206",
+      "sr_no": 4,
+      "investor_name": "Fin v est a First",
+      "normalized_investor_name": "Fin v est a First",
+      "shares_allocated": 174000.0,
+      "allocation_price": 115.0,
+      "allocation_amount": 20010000.0,
+      "percentage_of_anchor_portion": 16.42,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-41&attachedId=394cde96-401c-4b06-b93f-ce65b2187646",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-1ce7344206",
+      "sr_no": 5,
+      "investor_name": "Mint Focused Growth Fund PCC Cell 1",
+      "normalized_investor_name": "Mint Focused Growth Fund PCC Cell 1",
+      "shares_allocated": 87600.0,
+      "allocation_price": 115.0,
+      "allocation_amount": 10074000.0,
+      "percentage_of_anchor_portion": 8.27,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-41&attachedId=394cde96-401c-4b06-b93f-ce65b2187646",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-1ce7344206",
+      "sr_no": 6,
+      "investor_name": "Money wise Financial Services Pvt Ltd",
+      "normalized_investor_name": "Money wise Financial Services Pvt Ltd",
+      "shares_allocated": 87600.0,
+      "allocation_price": 115.0,
+      "allocation_amount": 10074000.0,
+      "percentage_of_anchor_portion": 8.27,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-41&attachedId=394cde96-401c-4b06-b93f-ce65b2187646",
+      "document_date": "2025-09-24"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-1ce7344206",
+      "company_name": "CHATTEBOX TECHNOLOGIES LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of CHATTERBOX TECHNOLOGIES LIMITED - Allocation to Anchor Investors (Anchor letter_Final.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-41&attachedId=394cde96-401c-4b06-b93f-ce65b2187646",
+      "notice_no": "20250924-41",
+      "document_date": "2025-09-24",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250924-41"
+    }
+  ],
+  "updated_at": "2026-12-23T07:21:17.179729+00:00"
+}

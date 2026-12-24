@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-ba70ddd863",
+    "company_name": "Prodocs Solutions Limited",
+    "issue_year": 2025,
+    "isin": "INE10XK01019",
+    "exchange_symbol": "4348",
+    "total_anchor_shares": 558000.0,
+    "total_anchor_amount": 77004000.0,
+    "anchor_allocation_price": 138.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2025-12-05",
+    "document_date": "2025-12-05",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251205-44&attachedId=7d413a23-e8ca-494f-a8df-372570c9abf4",
+    "source_priority": 1,
+    "document_title": "Public Issue of PRODOCS SOLUTIONS LIMITED- Allocation to Anchor Investors (Anchor_letter_Company.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-ba70ddd863_a71aee8fd7.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-ba70ddd863",
+      "sr_no": 1,
+      "investor_name": "Lords Multi growth Fund",
+      "normalized_investor_name": "Lords Multi growth Fund",
+      "shares_allocated": 340000.0,
+      "allocation_price": 138.0,
+      "allocation_amount": 46920000.0,
+      "percentage_of_anchor_portion": 60.93,
+      "anchor_bidding_date": "2025-12-05",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251205-44&attachedId=7d413a23-e8ca-494f-a8df-372570c9abf4",
+      "document_date": "2025-12-05"
+    },
+    {
+      "ipo_id": "hist-2025-ba70ddd863",
+      "sr_no": 2,
+      "investor_name": "31 Degrees North Fund-31 Degrees North Fund I",
+      "normalized_investor_name": "31 Degrees North Fund-31 Degrees North Fund I",
+      "shares_allocated": 218000.0,
+      "allocation_price": 138.0,
+      "allocation_amount": 30084000.0,
+      "percentage_of_anchor_portion": 39.07,
+      "anchor_bidding_date": "2025-12-05",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251205-44&attachedId=7d413a23-e8ca-494f-a8df-372570c9abf4",
+      "document_date": "2025-12-05"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-ba70ddd863",
+      "company_name": "Prodocs Solutions Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of PRODOCS SOLUTIONS LIMITED- Allocation to Anchor Investors (Anchor_letter_Company.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251205-44&attachedId=7d413a23-e8ca-494f-a8df-372570c9abf4",
+      "notice_no": "20251205-44",
+      "document_date": "2025-12-05",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251205-44"
+    }
+  ],
+  "updated_at": "2026-12-23T06:45:34.301007+00:00"
+}

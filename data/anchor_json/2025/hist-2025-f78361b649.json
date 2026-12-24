@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-f78361b649",
+    "company_name": "MEHUL COLOURS LIMITED",
+    "issue_year": 2025,
+    "isin": "INE1KH601014",
+    "exchange_symbol": "4064",
+    "total_anchor_shares": 854400.0,
+    "total_anchor_amount": 61516800.0,
+    "anchor_allocation_price": 72.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2025-07-29",
+    "document_date": "2025-07-29",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-51&attachedId=a263c99f-f612-4399-b60e-f1d864db1f4e",
+    "source_priority": 1,
+    "document_title": "Public Issue of MEHUL COLOURS LIMITED - Allocation to Anchor Investors (Anchor letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-f78361b649_f53766dc7c.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-f78361b649",
+      "sr_no": 1,
+      "investor_name": "For tune Hands Growth Fund Scheme I",
+      "normalized_investor_name": "For tune Hands Growth Fund Scheme I",
+      "shares_allocated": 227200.0,
+      "allocation_price": 72.0,
+      "allocation_amount": 16358400.0,
+      "percentage_of_anchor_portion": 26.59,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-51&attachedId=a263c99f-f612-4399-b60e-f1d864db1f4e",
+      "document_date": "2025-07-29"
+    },
+    {
+      "ipo_id": "hist-2025-f78361b649",
+      "sr_no": 2,
+      "investor_name": "Cognizant Capital Dynamic Opportunities Fund",
+      "normalized_investor_name": "Cognizant Capital Dynamic Opportunities Fund",
+      "shares_allocated": 209600.0,
+      "allocation_price": 72.0,
+      "allocation_amount": 15091200.0,
+      "percentage_of_anchor_portion": 24.53,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-51&attachedId=a263c99f-f612-4399-b60e-f1d864db1f4e",
+      "document_date": "2025-07-29"
+    },
+    {
+      "ipo_id": "hist-2025-f78361b649",
+      "sr_no": 3,
+      "investor_name": "Ever grow Capital Opportunities Fund",
+      "normalized_investor_name": "Ever grow Capital Opportunities Fund",
+      "shares_allocated": 139200.0,
+      "allocation_price": 72.0,
+      "allocation_amount": 10022400.0,
+      "percentage_of_anchor_portion": 16.29,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-51&attachedId=a263c99f-f612-4399-b60e-f1d864db1f4e",
+      "document_date": "2025-07-29"
+    },
+    {
+      "ipo_id": "hist-2025-f78361b649",
+      "sr_no": 4,
+      "investor_name": "Nav Capital Vcc-Nav Capital Emerging Star Fund",
+      "normalized_investor_name": "Nav Capital Vcc-Nav Capital Emerging Star Fund",
+      "shares_allocated": 139200.0,
+      "allocation_price": 72.0,
+      "allocation_amount": 10022400.0,
+      "percentage_of_anchor_portion": 16.29,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-51&attachedId=a263c99f-f612-4399-b60e-f1d864db1f4e",
+      "document_date": "2025-07-29"
+    },
+    {
+      "ipo_id": "hist-2025-f78361b649",
+      "sr_no": 5,
+      "investor_name": "Mili Capital Investment Trust- Mili Emerging Equities Fund",
+      "normalized_investor_name": "Mili Capital Investment Trust- Mili Emerging Equities Fund",
+      "shares_allocated": 139200.0,
+      "allocation_price": 72.0,
+      "allocation_amount": 10022400.0,
+      "percentage_of_anchor_portion": 16.29,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-51&attachedId=a263c99f-f612-4399-b60e-f1d864db1f4e",
+      "document_date": "2025-07-29"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-f78361b649",
+      "company_name": "MEHUL COLOURS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of MEHUL COLOURS LIMITED - Allocation to Anchor Investors (Anchor letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-51&attachedId=a263c99f-f612-4399-b60e-f1d864db1f4e",
+      "notice_no": "20250729-51",
+      "document_date": "2025-07-29",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250729-51"
+    }
+  ],
+  "updated_at": "2026-12-23T07:42:11.681670+00:00"
+}

@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-c42af25e15",
+    "company_name": "L T ELEVATOR LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0TJ801010",
+    "exchange_symbol": "4149",
+    "total_anchor_shares": 1436800.0,
+    "total_anchor_amount": 112070400.0,
+    "anchor_allocation_price": 78.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2025-09-11",
+    "document_date": "2025-09-11",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250911-46&attachedId=c5d36d2a-cc10-49c0-a32b-37c0d2a8d869",
+    "source_priority": 1,
+    "document_title": "Public Issue of L. T. ELEVATOR LIMITED- Allocation to Anchor Investors (Company_Anchor Investor Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-c42af25e15_54ab6e2d70.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-c42af25e15",
+      "sr_no": 1,
+      "investor_name": "For tune Hands Growth Fund Scheme I",
+      "normalized_investor_name": "For tune Hands Growth Fund Scheme I",
+      "shares_allocated": 204800.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 15974400.0,
+      "percentage_of_anchor_portion": 14.25,
+      "anchor_bidding_date": "2025-09-11",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250911-46&attachedId=c5d36d2a-cc10-49c0-a32b-37c0d2a8d869",
+      "document_date": "2025-09-11"
+    },
+    {
+      "ipo_id": "hist-2025-c42af25e15",
+      "sr_no": 2,
+      "investor_name": "Saint Capital Fund",
+      "normalized_investor_name": "Saint Capital Fund",
+      "shares_allocated": 129600.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 10108800.0,
+      "percentage_of_anchor_portion": 9.02,
+      "anchor_bidding_date": "2025-09-11",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250911-46&attachedId=c5d36d2a-cc10-49c0-a32b-37c0d2a8d869",
+      "document_date": "2025-09-11"
+    },
+    {
+      "ipo_id": "hist-2025-c42af25e15",
+      "sr_no": 3,
+      "investor_name": "In v i cta Continuum Fund I",
+      "normalized_investor_name": "In v i cta Continuum Fund I",
+      "shares_allocated": 684800.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 53414400.0,
+      "percentage_of_anchor_portion": 47.66,
+      "anchor_bidding_date": "2025-09-11",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250911-46&attachedId=c5d36d2a-cc10-49c0-a32b-37c0d2a8d869",
+      "document_date": "2025-09-11"
+    },
+    {
+      "ipo_id": "hist-2025-c42af25e15",
+      "sr_no": 4,
+      "investor_name": "RMS Growth Fund Scheme 1",
+      "normalized_investor_name": "RMS Growth Fund Scheme 1",
+      "shares_allocated": 129600.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 10108800.0,
+      "percentage_of_anchor_portion": 9.02,
+      "anchor_bidding_date": "2025-09-11",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250911-46&attachedId=c5d36d2a-cc10-49c0-a32b-37c0d2a8d869",
+      "document_date": "2025-09-11"
+    },
+    {
+      "ipo_id": "hist-2025-c42af25e15",
+      "sr_no": 5,
+      "investor_name": "India Max Investment Fund Limited",
+      "normalized_investor_name": "India Max Investment Fund Limited",
+      "shares_allocated": 288000.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 22464000.0,
+      "percentage_of_anchor_portion": 20.04,
+      "anchor_bidding_date": "2025-09-11",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250911-46&attachedId=c5d36d2a-cc10-49c0-a32b-37c0d2a8d869",
+      "document_date": "2025-09-11"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-c42af25e15",
+      "company_name": "L T ELEVATOR LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of L. T. ELEVATOR LIMITED- Allocation to Anchor Investors (Company_Anchor Investor Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250911-46&attachedId=c5d36d2a-cc10-49c0-a32b-37c0d2a8d869",
+      "notice_no": "20250911-46",
+      "document_date": "2025-09-11",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250911-46"
+    }
+  ],
+  "updated_at": "2026-12-23T07:38:00.173988+00:00"
+}

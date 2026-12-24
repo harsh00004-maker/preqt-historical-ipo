@@ -24,7 +24,11 @@ _SUBTABLE_STOP_RE = re.compile(
 _NOISE_ROW_RE = re.compile(
     r"(?:corp\.?\s*&\s*regd\.?\s*office|corporate\s*office|regd\.?\s*office|registered\s*office|"
     r"cin\s*no|website\s*:|tel\s*:|fax\s*:|email\s*:|phone\s*nos?\s*:|"
-    r"pro\s*v\s*i\s*ding\s+ground\s+transport|shares\s*\(.*per.*investor)",
+    r"pro\s*v\s*i\s*ding\s+ground\s+transport|shares\s*\(.*per.*investor|"
+    r"\b[LU](?:\s*\d){5}\s*[A-Z]{2}(?:\s*\d){4}\s*(?:PLC|PTC)(?:\s*\d){6}\b|"
+    r"\bsector[\s\-]+\d+.*(?:gurugram|gurgaon|noida)|"
+    r"^\s*(?:india|mumbai|bengaluru|bangalore|delhi|new\s*delhi|gurugram|gurgaon|chennai|kolkata|hyderabad|pune|"
+    r"the\s+chambers,?|phone\s*no\.?:?)\s*$)",
     re.I,
 )
 _TOTAL_ROW_RE = re.compile(r"^\s*(?:total|grand\s+total)\b", re.I)
@@ -43,6 +47,48 @@ class TableExtractionResult:
     table_found: bool = False
     extraction_method: str = "none"  # "pymupdf_tables" | "text_lines" | "none"
     notes: list[str] = field(default_factory=list)
+
+
+def _find_repeated_page_lines(pages_text: list[str]) -> set[str]:
+    """Identify header/footer lines repeated across multiple pages."""
+    if len(pages_text) < 2:
+        return set()
+    counts: dict[str, int] = {}
+    for page_txt in pages_text:
+        lines = [re.sub(r"\s+", " ", ln).strip() for ln in page_txt.splitlines() if ln.strip()]
+        edge_lines = set(lines[:10] + lines[-10:])
+        for ln in edge_lines:
+            low = ln.lower()
+            if len(ln) < 4 or _TOTAL_ROW_RE.match(ln) or _SR_PREFIX_RE.match(ln):
+                continue
+            if "name of" in low and "anchor" in low:
+                continue
+            counts[low] = counts.get(low, 0) + 1
+    return {k for k, v in counts.items() if v >= 2}
+
+
+_HEADER_LEAK_RE = re.compile(
+    r"^(?:(?:no\.?\s*)?(?:equity\s+anchor|anchor\s+investor|name\s+of\s+anchor).*?(?:per\s+equity\s+share\s*\)?|allocation\s+price[^)]*\)|total\s+amount[^)]*\))\s*|"
+    r"shares\s+allocated\s+[\d,\s]+)",
+    re.I,
+)
+_BAD_NAME_WORDS: frozenset[str] = frozenset({"fund", "limited", "ltd", "india", "trust", "capital"})
+
+
+def _clean_investor_name(name: str) -> str:
+    cleaned = _HEADER_LEAK_RE.sub("", name or "").strip()
+    return re.sub(r"\s+", " ", cleaned)
+
+
+def _is_bad_investor_name(name: str) -> bool:
+    s = (name or "").strip()
+    if not s or len(s) < 3:
+        return True
+    if re.fullmatch(r"[\d,.\s]+", s):
+        return True
+    if s.lower() in _BAD_NAME_WORDS:
+        return True
+    return False
 
 
 def _clean_cell(val: object) -> str:
@@ -438,6 +484,7 @@ def _extract_from_text_lines(
         )
         return True
 
+    repeated_lines = _find_repeated_page_lines(analysis.pages_text)
     for page_txt in analysis.pages_text:
         if stop_all:
             break
@@ -446,14 +493,18 @@ def _extract_from_text_lines(
             if not line:
                 continue
             low = line.lower()
+            if low in repeated_lines or _NOISE_ROW_RE.search(line):
+                continue
 
             if in_table and _SUBTABLE_STOP_RE.search(line):
                 stop_all = True
                 break
 
             if not in_table:
-                if ("name of" in low and "anchor" in low) or (
-                    "sr." in low and "equity shares" in low
+                if (
+                    ("name of" in low and "anchor" in low)
+                    or ("sr." in low and "equity shares" in low)
+                    or ("name" in low and ("equity" in low or "totalamount" in low))
                 ):
                     in_table = True
                     res.table_found = True
@@ -710,6 +761,7 @@ def _extract_from_tsv_tables(
             if (
                 ("name" in low and "anchor" in low)
                 or ("sr" in low and "shares" in low)
+                or ("name" in low and ("equity" in low or "totalamount" in low))
                 or (re.search(r"name\s+of\s*scheme", low) and not in_table)
                 or ("name of the mutual fund scheme" in low)
             ):
@@ -741,7 +793,11 @@ def _extract_from_tsv_tables(
                 for j in range(1, 8):
                     if idx + j < len(vis_lines):
                         nxt_txt = " ".join(w["text"] for w in vis_lines[idx + j]).lower()
-                        if re.search(r"\d+(?:\.\d+)?\s*%|\b\d[\d,]{3,}\b", nxt_txt):
+                        if (
+                            re.search(r"\d+(?:\.\d+)?\s*%|\b\d[\d,]{3,}\b", nxt_txt)
+                            or _SR_PREFIX_RE.match(nxt_txt)
+                            or _SR_NO_RE.match(vis_lines[idx + j][0]["text"])
+                        ):
                             break
                         if any(k in nxt_txt for k in ("allocated", "portion", "price", "share", "each)", "amount", "(rs.)", "equity", "no.of", "no. of", "%", "investor")):
                             band_words.extend(vis_lines[idx + j])
@@ -867,10 +923,26 @@ def _extract_from_tsv_tables(
             has_new_sh = bool(sh_txt and any(to_float(t) is not None for t in sh_txt.split()))
             has_new_amt = bool(amt_txt and any(to_float(t) is not None for t in amt_txt.split()))
             is_next_sr = bool(m_sr and cur_sr is not None and int(m_sr.group(1)) != cur_sr)
+            is_complete_prev_entity = bool(
+                cur_sr is not None
+                and cur_shares is not None
+                and cur_amount is not None
+                and cur_name
+                and name_txt
+                and not m_sr
+                and not has_new_sh
+                and not has_new_amt
+                and re.search(
+                    r"\b(?:FUND|LIMITED|LTD\.?|PORTFOLIO|SCHEME|PLAN|TRUST|VCC|LLP|INC\.?|PLC)\s*$",
+                    " ".join(cur_name).strip(),
+                    re.I,
+                )
+            )
             same_grid_cell = (
                 has_grid_rows
                 and not crossed_grid
                 and not is_next_sr
+                and not is_complete_prev_entity
                 and not has_new_sh
                 and not has_new_amt
                 and (cur_shares is not None or cur_amount is not None)
@@ -889,12 +961,29 @@ def _extract_from_tsv_tables(
                 and not has_new_amt
                 and (cur_shares is not None or cur_amount is not None)
             )
-            if same_grid_cell or centered_sr_for_cur_row or empty_name_for_cur_nums:
+            leading_name_for_centered_sr = (
+                m_sr is not None
+                and cur_sr is None
+                and cur_shares is None
+                and cur_amount is None
+                and bool(cur_name)
+            )
+            if same_grid_cell or centered_sr_for_cur_row or empty_name_for_cur_nums or leading_name_for_centered_sr:
                 if m_sr and cur_sr is None:
                     cur_sr = int(m_sr.group(1))
-            elif m_sr or (
-                (cur_shares is not None and has_new_sh)
+            elif (
+                m_sr
+                or is_complete_prev_entity
+                or (cur_shares is not None and has_new_sh)
                 or (cur_amount is not None and has_new_amt)
+                or (
+                    not has_grid_rows
+                    and cur_sr is not None
+                    and cur_shares is not None
+                    and cur_amount is not None
+                    and cur_name
+                    and name_txt
+                )
             ):
                 _flush_row()
                 if m_sr:
@@ -979,6 +1068,17 @@ def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractio
                     if abs(inv.allocation_amount - exp_sh * consistent_imp) <= max(2.0, consistent_imp * 0.05):
                         inv.allocation_price = consistent_imp
                         inv.shares_allocated = float(exp_sh)
+                elif (
+                    inv.allocation_price is not None
+                    and inv.shares_allocated is not None
+                    and inv.allocation_amount is not None
+                    and inv.allocation_amount > consistent_imp * 10
+                    and abs(inv.shares_allocated * inv.allocation_price - inv.allocation_amount)
+                    > max(5.0, inv.allocation_amount * 0.005)
+                    and abs(inv.shares_allocated * consistent_imp - inv.allocation_amount)
+                    <= max(2.0, inv.allocation_amount * 0.001)
+                ):
+                    inv.allocation_price = consistent_imp
 
     ratios = [
         round(inv.allocation_amount / inv.shares_allocated, 2)
@@ -1092,6 +1192,48 @@ def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractio
             and (inv.allocation_amount is None or inv.allocation_amount <= inv.shares_allocated)
         ):
             inv.allocation_amount = round(inv.shares_allocated * inv.allocation_price, 2)
+
+    # Repair shifted/leaked allocation_amount when shares & consistent price are verified
+    if all_implied and agree >= max(2, int(len(all_implied) * 0.5)):
+        sum_sh_all = sum((inv.shares_allocated or 0.0) for inv in res.investors)
+        total_verified = bool(
+            res.table_total_shares
+            and res.table_total_shares > 0
+            and abs(sum_sh_all - res.table_total_shares) <= max(5.0, res.table_total_shares * 0.005)
+        )
+        amt_counts: dict[float, int] = {}
+        for inv in res.investors:
+            if inv.allocation_amount is not None:
+                amt_counts[inv.allocation_amount] = amt_counts.get(inv.allocation_amount, 0) + 1
+        for inv in res.investors:
+            if (
+                inv.shares_allocated is not None
+                and inv.shares_allocated >= 100
+                and inv.allocation_price is not None
+                and abs(inv.allocation_price - consistent_imp) / consistent_imp <= 0.02
+                and inv.allocation_amount is not None
+            ):
+                exp = inv.shares_allocated * inv.allocation_price
+                if abs(exp - inv.allocation_amount) > max(5.0, inv.allocation_amount * 0.005):
+                    if total_verified or amt_counts.get(inv.allocation_amount, 0) > 1:
+                        inv.allocation_amount = round(exp, 2)
+
+    for inv in res.investors:
+
+        cleaned_name = segment_concatenated_words(_clean_investor_name(inv.investor_name))
+        if cleaned_name and cleaned_name != inv.investor_name:
+            inv.investor_name = cleaned_name
+            inv.normalized_investor_name = normalize_investor_name(cleaned_name)
+
+    tot_sh_for_pct = res.table_total_shares or sum(
+        (inv.shares_allocated or 0.0) for inv in res.investors
+    )
+    if tot_sh_for_pct and tot_sh_for_pct > 0:
+        for inv in res.investors:
+            if inv.percentage_of_anchor_portion is None and inv.shares_allocated:
+                inv.percentage_of_anchor_portion = round(
+                    (inv.shares_allocated / tot_sh_for_pct) * 100.0, 2
+                )
     return res
 
 
@@ -1167,25 +1309,246 @@ def _merge_split_rows(
     return res
 
 
+def _extract_with_word_coords(
+    pdf_path: Path,
+    cand: AnchorDocumentCandidate,
+    analysis: AnchorDocumentAnalysis,
+    *,
+    max_pages: int = 40,
+) -> TableExtractionResult:
+    """Extract multi-line Anchor Investor rows using X-Y word coordinates."""
+    res = TableExtractionResult(extraction_method="word_coords")
+    doc = pymupdf.open(str(pdf_path))
+    repeated_lines = _find_repeated_page_lines(analysis.pages_text)
+    col_bounds: Optional[list[tuple[str, float, float]]] = None
+    in_table = False
+    stop_all = False
+
+    def _group_y_lines(words: list[tuple]) -> list[list[tuple]]:
+        if not words:
+            return []
+        sorted_w = sorted(words, key=lambda w: (round(w[1], 1), w[0]))
+        lines: list[list[tuple]] = []
+        cur: list[tuple] = [sorted_w[0]]
+        cur_y = sorted_w[0][1]
+        for w in sorted_w[1:]:
+            if abs(w[1] - cur_y) <= 4.5:
+                cur.append(w)
+            else:
+                lines.append(sorted(cur, key=lambda x: x[0]))
+                cur = [w]
+                cur_y = w[1]
+        if cur:
+            lines.append(sorted(cur, key=lambda x: x[0]))
+        return lines
+
+    def _learn_col_bounds(hdr_words: list[tuple]) -> Optional[list[tuple[str, float, float]]]:
+        anchors: dict[str, float] = {}
+        for x0, _, x1, _, txt, *_ in hdr_words:
+            low = txt.lower()
+            cx = (x0 + x1) / 2.0
+            if low in ("sr.", "sr", "s.", "sl.", "sl") and "sr_no" not in anchors:
+                anchors["sr_no"] = cx
+            elif ("investor" in low or low == "name") and "investor_name" not in anchors:
+                anchors["investor_name"] = cx
+            elif ("shares" in low or "equity" in low) and "shares" not in anchors:
+                anchors["shares"] = cx
+            elif ("%" in low or "portion" in low or "percent" in low) and "pct" not in anchors:
+                anchors["pct"] = cx
+            elif ("price" in low or "bid" in low) and "price" not in anchors:
+                anchors["price"] = cx
+            elif ("amount" in low or "total" in low) and "amount" not in anchors and cx > anchors.get("shares", 0):
+                anchors["amount"] = cx
+        if "investor_name" not in anchors or ("shares" not in anchors and "amount" not in anchors):
+            return None
+        ordered = sorted(anchors.items(), key=lambda kv: kv[1])
+        bounds: list[tuple[str, float, float]] = []
+        for idx, (col, cx) in enumerate(ordered):
+            left = 0.0 if idx == 0 else (ordered[idx - 1][1] + cx) / 2.0
+            right = 1e6 if idx == len(ordered) - 1 else (cx + ordered[idx + 1][1]) / 2.0
+            if col == "sr_no" and idx + 1 < len(ordered):
+                right = min(right, cx + 35.0)
+                if ordered[idx + 1][0] == "investor_name":
+                    pass
+            bounds.append((col, left, right))
+        # Ensure investor_name gets full space between sr_no right-edge and shares left-edge
+        for idx, (col, left, right) in enumerate(bounds):
+            if col == "sr_no" and idx + 1 < len(bounds) and bounds[idx + 1][0] == "investor_name":
+                bounds[idx + 1] = ("investor_name", right, bounds[idx + 1][2])
+        return bounds
+
+    def _assign_col(cx: float, bounds: list[tuple[str, float, float]]) -> str:
+        for col, left, right in bounds:
+            if left <= cx < right:
+                return col
+        return bounds[-1][0]
+
+    pending_sr: Optional[int] = None
+    pending_name: list[str] = []
+    pending_nums: dict[str, list[str]] = {"shares": [], "pct": [], "price": [], "amount": []}
+
+    def _flush_pending() -> None:
+        nonlocal pending_sr, pending_name, pending_nums
+        raw_name = re.sub(r"\s+", " ", " ".join(pending_name)).strip()
+        sr_val = pending_sr
+        sh = to_float("".join(pending_nums["shares"])) if pending_nums["shares"] else None
+        pct = _parse_pct(" ".join(pending_nums["pct"])) if pending_nums["pct"] else None
+        px = to_float("".join(pending_nums["price"])) if pending_nums["price"] else analysis.anchor_allocation_price
+        amt = to_float("".join(pending_nums["amount"])) if pending_nums["amount"] else None
+        pending_sr = None
+        pending_name = []
+        pending_nums = {"shares": [], "pct": [], "price": [], "amount": []}
+
+        if not raw_name or len(raw_name) < 2 or _NOISE_ROW_RE.search(raw_name):
+            return
+        if sh is None and amt is None:
+            return
+        res.investors.append(
+            AnchorInvestorEntry(
+                ipo_id=cand.ipo_id,
+                sr_no=sr_val,
+                investor_name=segment_concatenated_words(raw_name),
+                normalized_investor_name=normalize_investor_name(raw_name),
+                shares_allocated=sh,
+                allocation_price=px or analysis.anchor_allocation_price,
+                allocation_amount=amt,
+                percentage_of_anchor_portion=pct,
+                anchor_bidding_date=analysis.anchor_bidding_date,
+                source=cand.source,
+                source_url=cand.url,
+                document_date=analysis.document_date or cand.document_date,
+            )
+        )
+
+    try:
+        for page_idx in range(min(len(doc), max_pages)):
+            if stop_all:
+                break
+            words = doc[page_idx].get_text("words")
+            y_lines = _group_y_lines(words)
+            i = 0
+            while i < len(y_lines):
+                line_words = y_lines[i]
+                line_txt = re.sub(r"\s+", " ", " ".join(w[4] for w in line_words)).strip()
+                low = line_txt.lower()
+                i += 1
+                if not line_txt or low in repeated_lines or _NOISE_ROW_RE.search(line_txt):
+                    continue
+                if in_table and _SUBTABLE_STOP_RE.search(line_txt):
+                    _flush_pending()
+                    stop_all = True
+                    break
+
+                if not in_table or col_bounds is None:
+                    if ("name of" in low and "anchor" in low) or ("sr" in low and "equity shares" in low) or ("investor" in low and "shares" in low):
+                        hdr_block = list(line_words)
+                        while i < len(y_lines) and len(hdr_block) < 80:
+                            nxt_txt = " ".join(w[4] for w in y_lines[i]).lower()
+                            if _SR_NO_RE.match(y_lines[i][0][4]) or _SR_PREFIX_RE.match(nxt_txt):
+                                break
+                            if any(k in nxt_txt for k in ("allocated", "portion", "bid price", "amount", "equity share")):
+                                hdr_block.extend(y_lines[i])
+                                i += 1
+                            else:
+                                break
+                        learned = _learn_col_bounds(hdr_block)
+                        if learned:
+                            col_bounds = learned
+                            in_table = True
+                            res.table_found = True
+                    continue
+
+                if _is_header_like([line_txt]):
+                    continue
+
+                if _TOTAL_ROW_RE.match(line_txt):
+                    _flush_pending()
+                    res.found_total_row = True
+                    nums = [
+                        to_float(t)
+                        for t in _NUM_TOKEN_RE.findall(line_txt)
+                        if not t.endswith("%") and to_float(t) is not None
+                    ]
+                    nums = [n for n in nums if n is not None and n >= 100]
+                    if len(nums) >= 2:
+                        res.table_total_shares = min(nums[0], nums[-1])
+                        res.table_total_amount = max(nums[0], nums[-1])
+                    elif len(nums) == 1:
+                        res.table_total_shares = nums[0]
+                    stop_all = True
+                    break
+
+                buckets: dict[str, list[str]] = {
+                    "sr_no": [],
+                    "investor_name": [],
+                    "shares": [],
+                    "pct": [],
+                    "price": [],
+                    "amount": [],
+                }
+                for x0, _, x1, _, txt, *_ in line_words:
+                    col = _assign_col((x0 + x1) / 2.0, col_bounds)
+                    buckets[col].append(txt)
+
+                sr_txt = " ".join(buckets["sr_no"]).strip()
+                m_sr = _SR_NO_RE.match(sr_txt)
+                has_nums = bool(buckets["shares"] or buckets["amount"])
+                if m_sr or (has_nums and (pending_nums["shares"] or pending_nums["amount"])):
+                    _flush_pending()
+                if m_sr:
+                    pending_sr = int(m_sr.group(1))
+                if buckets["investor_name"]:
+                    pending_name.extend(buckets["investor_name"])
+                for k in ("shares", "pct", "price", "amount"):
+                    if buckets[k]:
+                        pending_nums[k].extend(buckets[k])
+        _flush_pending()
+    finally:
+        doc.close()
+
+    return res
+
+
 def _extraction_quality_key(
     res: TableExtractionResult,
     analysis: AnchorDocumentAnalysis,
-) -> tuple[int, float, int, int]:
-    """Rank extraction candidates: exact total_anchor_shares match and clean sr_no win."""
+) -> tuple[int, int, int, int, float, int]:
+    """Rank extraction candidates by validation-readiness (total match, row math, sr_no, count)."""
     if not res.investors:
-        return (0, -1e9, 0, 0)
-    rep = getattr(res, "reported_total_shares", None) or analysis.total_anchor_shares
+        return (0, 0, 0, 0, -1e9, 0)
+    rep = res.table_total_shares or analysis.total_anchor_shares
     total_sh = sum(inv.shares_allocated or 0.0 for inv in res.investors)
     if rep and rep > 0:
         rel_err = abs(total_sh - rep) / rep
-        exact_match = 1 if rel_err <= 0.01 else 0
+        exact_match = 1 if rel_err <= 0.005 else 0
     else:
         rel_err = 0.5
         exact_match = 0
 
+    math_bad = 0
+    for inv in res.investors:
+        sh, px, amt = inv.shares_allocated, inv.allocation_price, inv.allocation_amount
+        if sh is None or px is None or amt is None:
+            math_bad += 1
+        elif amt > 0:
+            exp = sh * px
+            if abs(exp - amt) > max(5.0, exp * 0.005):
+                math_bad += 1
+    math_ok = 1 if math_bad == 0 else 0
+
     sr_nos = [inv.sr_no for inv in res.investors if inv.sr_no is not None]
     no_dups = 1 if len(sr_nos) == len(set(sr_nos)) else 0
-    return (exact_match, -rel_err, no_dups, len(res.investors))
+    clean_names = 0 if any(_is_bad_investor_name(inv.investor_name) for inv in res.investors) else 1
+    has_total = 1 if (res.found_total_row or (rep is not None and rep > 0)) else 0
+    return (exact_match, math_ok, clean_names, no_dups, has_total, -rel_err, len(res.investors))
+
+
+def _is_clean_pass(res: Optional[TableExtractionResult], analysis: AnchorDocumentAnalysis) -> bool:
+    if res is None or not res.investors:
+        return False
+    key = _extraction_quality_key(res, analysis)
+    # exact_match == 1, math_ok == 1, clean_names == 1, no_dups == 1, has_total == 1
+    return key[0] == 1 and key[1] == 1 and key[2] == 1 and key[3] == 1 and key[4] == 1
 
 
 def extract_anchor_table(
@@ -1195,7 +1558,7 @@ def extract_anchor_table(
     *,
     max_pages: int = 40,
 ) -> TableExtractionResult:
-    """Extract complete multi-page Anchor Investor table from PDF."""
+    """Extract complete multi-page Anchor Investor table with validation-driven auto-retry."""
     best_res: Optional[TableExtractionResult] = None
 
     def _consider(raw_res: TableExtractionResult) -> bool:
@@ -1210,13 +1573,15 @@ def extract_anchor_table(
         )
         if best_res is None or _extraction_quality_key(processed, analysis) > _extraction_quality_key(best_res, analysis):
             best_res = processed
-        key = _extraction_quality_key(best_res, analysis)
-        # Fast-path return when primary extractor already matches reported total cleanly
-        return key[0] == 1 and key[2] == 1
+        return _is_clean_pass(best_res, analysis)
 
     if not analysis.is_scanned:
         res = _extract_with_pymupdf_tables(pdf_path, cand, analysis, max_pages=max_pages)
         if _consider(res):
+            return best_res  # type: ignore[return-value]
+
+        coord_res = _extract_with_word_coords(pdf_path, cand, analysis, max_pages=max_pages)
+        if _consider(coord_res):
             return best_res  # type: ignore[return-value]
 
     if any(analysis.pages_tsv):
@@ -1231,8 +1596,8 @@ def extract_anchor_table(
     if _consider(line_res):
         return best_res  # type: ignore[return-value]
 
-    if best_res is not None and _extraction_quality_key(best_res, analysis)[0] == 1:
-        return best_res
+    if _is_clean_pass(best_res, analysis):
+        return best_res  # type: ignore[return-value]
 
     # Final fallback: PDF with a garbled pre-embedded OCR layer (digital extractors returned 0 rows or failed exact total)
     if not analysis.is_scanned and pdf_path.exists():
@@ -1254,12 +1619,6 @@ def extract_anchor_table(
             analysis.pages_tsv = tsv_pages
             if any(tsv_pages):
                 tsv_res = _extract_from_tsv_tables(cand, analysis, pdf_path=pdf_path)
-                if tsv_res.investors:
-                    return _repair_sandwiched_sr_nos(
-                        _merge_split_rows(
-                            _fill_missing_price_and_amount(tsv_res),
-                            reported_total=analysis.total_anchor_shares,
-                        )
-                    )
+                _consider(tsv_res)
 
-    return line_res
+    return best_res if best_res is not None else line_res

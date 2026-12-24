@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-1d33587e44",
+    "company_name": "TAKYON NETWORKS LIMITED",
+    "issue_year": 2025,
+    "isin": "INE14OX01013",
+    "exchange_symbol": "4063",
+    "total_anchor_shares": 1068000.0,
+    "total_anchor_amount": 57672000.0,
+    "anchor_allocation_price": 54.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2025-07-29",
+    "document_date": "2025-07-29",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-17&attachedId=534b55c2-b27d-4174-9733-dfb38ec05be4",
+    "source_priority": 1,
+    "document_title": "Public Issue of TAKYON NETWORKS LIMITED Allocation to Anchor Investors (Company Anchor letter_TNL.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-1d33587e44_71ae5b7e16.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-1d33587e44",
+      "sr_no": 1,
+      "investor_name": "FIN A VENUE CAPITAL TRUST- FIN A VENUE",
+      "normalized_investor_name": "FIN A VENUE CAPITAL TRUST- FIN A VENUE",
+      "shares_allocated": 324.0,
+      "allocation_price": 54000.0,
+      "allocation_amount": 17496000.0,
+      "percentage_of_anchor_portion": 30.34,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-17&attachedId=534b55c2-b27d-4174-9733-dfb38ec05be4",
+      "document_date": "2025-07-29"
+    },
+    {
+      "ipo_id": "hist-2025-1d33587e44",
+      "sr_no": 2,
+      "investor_name": "GROWTH FUND INNOVATIVE VISION",
+      "normalized_investor_name": "GROWTH FUND INNOVATIVE VISION",
+      "shares_allocated": 186.0,
+      "allocation_price": 54000.0,
+      "allocation_amount": 10044000.0,
+      "percentage_of_anchor_portion": 17.42,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-17&attachedId=534b55c2-b27d-4174-9733-dfb38ec05be4",
+      "document_date": "2025-07-29"
+    },
+    {
+      "ipo_id": "hist-2025-1d33587e44",
+      "sr_no": 3,
+      "investor_name": "NAV BHARAT INVESTMENT TRUST NAV BHARAT",
+      "normalized_investor_name": "NAV BHARAT INVESTMENT TRUST NAV BHARAT",
+      "shares_allocated": 186.0,
+      "allocation_price": 54000.0,
+      "allocation_amount": 10044000.0,
+      "percentage_of_anchor_portion": 17.42,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-17&attachedId=534b55c2-b27d-4174-9733-dfb38ec05be4",
+      "document_date": "2025-07-29"
+    },
+    {
+      "ipo_id": "hist-2025-1d33587e44",
+      "sr_no": 4,
+      "investor_name": "INVESTMENT OPPORTUNITIES FUND RAJAS THAN GLOBAL SECURITIES PRIVATE",
+      "normalized_investor_name": "INVESTMENT OPPORTUNITIES FUND RAJAS THAN GLOBAL SECURITIES PRIVATE",
+      "shares_allocated": 186.0,
+      "allocation_price": 54000.0,
+      "allocation_amount": 10044000.0,
+      "percentage_of_anchor_portion": 17.42,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-17&attachedId=534b55c2-b27d-4174-9733-dfb38ec05be4",
+      "document_date": "2025-07-29"
+    },
+    {
+      "ipo_id": "hist-2025-1d33587e44",
+      "sr_no": 5,
+      "investor_name": "LIMITED V I NEY GROWTH FUND",
+      "normalized_investor_name": "LIMITED V I NEY GROWTH FUND",
+      "shares_allocated": 186.0,
+      "allocation_price": 54000.0,
+      "allocation_amount": 10044000.0,
+      "percentage_of_anchor_portion": 17.42,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-17&attachedId=534b55c2-b27d-4174-9733-dfb38ec05be4",
+      "document_date": "2025-07-29"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Sum of shares (1,068) != reported total_anchor_shares (1,068,000)"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-1d33587e44",
+      "company_name": "TAKYON NETWORKS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of TAKYON NETWORKS LIMITED Allocation to Anchor Investors (Company Anchor letter_TNL.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-17&attachedId=534b55c2-b27d-4174-9733-dfb38ec05be4",
+      "notice_no": "20250729-17",
+      "document_date": "2025-07-29",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250729-17"
+    }
+  ],
+  "updated_at": "2026-12-23T07:43:40.409350+00:00"
+}

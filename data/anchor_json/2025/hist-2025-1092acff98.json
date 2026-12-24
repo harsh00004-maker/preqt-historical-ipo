@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-1092acff98",
+    "company_name": "LEO DRYFRUITS AND SPICES TRADING LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0RH001011",
+    "exchange_symbol": "3771",
+    "total_anchor_shares": 1324000.0,
+    "total_anchor_amount": 68848000.0,
+    "anchor_allocation_price": 52.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2024-12-31",
+    "document_date": "2024-12-31",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241231-18&attachedId=511f565a-62e3-406f-83e6-b7d9cfbb60c9",
+    "source_priority": 1,
+    "document_title": "Public Issue of LEO DRYFRUITS & SPICES TRADING LIMITED - Allocation to Anchor Investors (Company Anchor Allocation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-1092acff98_c766b5410e.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-1092acff98",
+      "sr_no": 1,
+      "investor_name": "Smart Horizon Opportunity Fund",
+      "normalized_investor_name": "Smart Horizon Opportunity Fund",
+      "shares_allocated": 194000.0,
+      "allocation_price": 52.0,
+      "allocation_amount": 10088000.0,
+      "percentage_of_anchor_portion": 14.65,
+      "anchor_bidding_date": "2024-12-31",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241231-18&attachedId=511f565a-62e3-406f-83e6-b7d9cfbb60c9",
+      "document_date": "2024-12-31"
+    },
+    {
+      "ipo_id": "hist-2025-1092acff98",
+      "sr_no": 2,
+      "investor_name": "Ashika Global Securities",
+      "normalized_investor_name": "Ashika Global Securities",
+      "shares_allocated": 194000.0,
+      "allocation_price": 52.0,
+      "allocation_amount": 10088000.0,
+      "percentage_of_anchor_portion": 14.65,
+      "anchor_bidding_date": "2024-12-31",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241231-18&attachedId=511f565a-62e3-406f-83e6-b7d9cfbb60c9",
+      "document_date": "2024-12-31"
+    },
+    {
+      "ipo_id": "hist-2025-1092acff98",
+      "sr_no": 3,
+      "investor_name": "Saint Capital Fund",
+      "normalized_investor_name": "Saint Capital Fund",
+      "shares_allocated": 194000.0,
+      "allocation_price": 52.0,
+      "allocation_amount": 10088000.0,
+      "percentage_of_anchor_portion": 14.65,
+      "anchor_bidding_date": "2024-12-31",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241231-18&attachedId=511f565a-62e3-406f-83e6-b7d9cfbb60c9",
+      "document_date": "2024-12-31"
+    },
+    {
+      "ipo_id": "hist-2025-1092acff98",
+      "sr_no": 4,
+      "investor_name": "Vikasa India EIFI Fund-Incube Global Opportunities.",
+      "normalized_investor_name": "Vikasa India EIFI Fund-Incube Global Opportunities.",
+      "shares_allocated": 290000.0,
+      "allocation_price": 52.0,
+      "allocation_amount": 15080000.0,
+      "percentage_of_anchor_portion": 21.9,
+      "anchor_bidding_date": "2024-12-31",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241231-18&attachedId=511f565a-62e3-406f-83e6-b7d9cfbb60c9",
+      "document_date": "2024-12-31"
+    },
+    {
+      "ipo_id": "hist-2025-1092acff98",
+      "sr_no": 5,
+      "investor_name": "Chan a kya Opportunities Fund I",
+      "normalized_investor_name": "Chan a kya Opportunities Fund I",
+      "shares_allocated": 194000.0,
+      "allocation_price": 52.0,
+      "allocation_amount": 10088000.0,
+      "percentage_of_anchor_portion": 14.65,
+      "anchor_bidding_date": "2024-12-31",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241231-18&attachedId=511f565a-62e3-406f-83e6-b7d9cfbb60c9",
+      "document_date": "2024-12-31"
+    },
+    {
+      "ipo_id": "hist-2025-1092acff98",
+      "sr_no": 6,
+      "investor_name": "Beacon Stone Capital VCC-Beacon Stone I",
+      "normalized_investor_name": "Beacon Stone Capital VCC-Beacon Stone I",
+      "shares_allocated": 258000.0,
+      "allocation_price": 52.0,
+      "allocation_amount": 13416000.0,
+      "percentage_of_anchor_portion": 19.49,
+      "anchor_bidding_date": "2024-12-31",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241231-18&attachedId=511f565a-62e3-406f-83e6-b7d9cfbb60c9",
+      "document_date": "2024-12-31"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-1092acff98",
+      "company_name": "LEO DRYFRUITS AND SPICES TRADING LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of LEO DRYFRUITS & SPICES TRADING LIMITED - Allocation to Anchor Investors (Company Anchor Allocation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20241231-18&attachedId=511f565a-62e3-406f-83e6-b7d9cfbb60c9",
+      "notice_no": "20241231-18",
+      "document_date": "2024-12-31",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20241231-18"
+    }
+  ],
+  "updated_at": "2026-12-23T10:03:10.767549+00:00"
+}

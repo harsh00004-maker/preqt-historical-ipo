@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-956cd7ed37",
+    "company_name": "STANBIK AGRO LIMITED",
+    "issue_year": 2025,
+    "isin": "INE16QA01011",
+    "exchange_symbol": "4360",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": null,
+    "document_date": null,
+    "source": "bse",
+    "source_url": null,
+    "source_priority": null,
+    "document_title": null,
+    "local_pdf_path": null
+  },
+  "investors": [],
+  "validation_status": "no_anchor_data",
+  "validation_reasons": [
+    "No final BSE Anchor Investor allocation document found"
+  ],
+  "discovered_documents": [],
+  "updated_at": "2026-12-23T06:44:19.050615+00:00"
+}

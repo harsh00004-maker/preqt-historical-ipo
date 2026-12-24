@@ -1,0 +1,126 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-3d47381e28",
+    "company_name": "GK Energy Limited",
+    "issue_year": 2025,
+    "isin": "INE1AG301022",
+    "exchange_symbol": "4163",
+    "total_anchor_shares": 9103136.0,
+    "total_anchor_amount": 1392779808.0,
+    "anchor_allocation_price": 153.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2025-09-18",
+    "document_date": "2025-09-18",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250918-61&attachedId=dc1c08ba-602c-4b77-b715-800c9fe2ff67",
+    "source_priority": 1,
+    "document_title": "Public Issue of GK ENERGY LIMITED - Allocation to Anchor Investors (Anchor intimation letter_GK Energy.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-3d47381e28_237058f273.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-3d47381e28",
+      "sr_no": null,
+      "investor_name": "Shares Investor Price Allocated () Equity Share) PINE BRIDGE GLOBAL FUNDS-",
+      "normalized_investor_name": "Shares Investor Price Allocated () Equity Share) PINE BRIDGE GLOBAL FUNDS-",
+      "shares_allocated": 1470686.0,
+      "allocation_price": 153.0,
+      "allocation_amount": 225014958.0,
+      "percentage_of_anchor_portion": 16.16,
+      "anchor_bidding_date": "2025-09-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250918-61&attachedId=dc1c08ba-602c-4b77-b715-800c9fe2ff67",
+      "document_date": "2025-09-18"
+    },
+    {
+      "ipo_id": "hist-2025-3d47381e28",
+      "sr_no": null,
+      "investor_name": "PINE BRIDGE INDIA EQUITY FUND",
+      "normalized_investor_name": "PINE BRIDGE INDIA EQUITY FUND",
+      "shares_allocated": 0.0,
+      "allocation_price": 153.0,
+      "allocation_amount": 686.0,
+      "percentage_of_anchor_portion": 16.16,
+      "anchor_bidding_date": "2025-09-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250918-61&attachedId=dc1c08ba-602c-4b77-b715-800c9fe2ff67",
+      "document_date": "2025-09-18"
+    },
+    {
+      "ipo_id": "hist-2025-3d47381e28",
+      "sr_no": null,
+      "investor_name": "-EDELWEISS MFAC-EDELWEISS EQUITY SAVINGS FUND",
+      "normalized_investor_name": "EDELWEISS MFAC-EDELWEISS EQUITY SAVINGS FUND",
+      "shares_allocated": 0.0,
+      "allocation_price": 153.0,
+      "allocation_amount": 726.0,
+      "percentage_of_anchor_portion": 2.43,
+      "anchor_bidding_date": "2025-09-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250918-61&attachedId=dc1c08ba-602c-4b77-b715-800c9fe2ff67",
+      "document_date": "2025-09-18"
+    },
+    {
+      "ipo_id": "hist-2025-3d47381e28",
+      "sr_no": null,
+      "investor_name": "-EDELWEISS MFAC-EDELWEISS RECENTLY LISTED IPO FUND",
+      "normalized_investor_name": "EDELWEISS MFAC-EDELWEISS RECENTLY LISTED IPO FUND",
+      "shares_allocated": 443455.0,
+      "allocation_price": 153.0,
+      "allocation_amount": 67848615.0,
+      "percentage_of_anchor_portion": 87.0,
+      "anchor_bidding_date": "2025-09-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250918-61&attachedId=dc1c08ba-602c-4b77-b715-800c9fe2ff67",
+      "document_date": "2025-09-18"
+    },
+    {
+      "ipo_id": "hist-2025-3d47381e28",
+      "sr_no": null,
+      "investor_name": "RETURN FUND",
+      "normalized_investor_name": "RETURN FUND",
+      "shares_allocated": 0.0,
+      "allocation_price": 153.0,
+      "allocation_amount": 830.0,
+      "percentage_of_anchor_portion": 3.59,
+      "anchor_bidding_date": "2025-09-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250918-61&attachedId=dc1c08ba-602c-4b77-b715-800c9fe2ff67",
+      "document_date": "2025-09-18"
+    },
+    {
+      "ipo_id": "hist-2025-3d47381e28",
+      "sr_no": null,
+      "investor_name": "MAURITIUS PRIVATE LIMITED",
+      "normalized_investor_name": "MAURITIUS PRIVATE LIMITED",
+      "shares_allocated": 0.0,
+      "allocation_price": 153.0,
+      "allocation_amount": 830.0,
+      "percentage_of_anchor_portion": 3.59,
+      "anchor_bidding_date": "2025-09-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250918-61&attachedId=dc1c08ba-602c-4b77-b715-800c9fe2ff67",
+      "document_date": "2025-09-18"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "shares*price != amount on 4 row(s): row 2 (PINE BRIDGE INDIA EQUITY FUND): 0.0*153.0=0.00 != 686.00; row 3 (EDELWEISS MFAC-EDELWEISS EQUIT): 0.0*153.0=0.00 != 726.00; row 5 (RETURN FUND): 0.0*153.0=0.00 != 830.00",
+    "Sum of shares (1,914,141) != reported total_anchor_shares (9,103,136)"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-3d47381e28",
+      "company_name": "GK Energy Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of GK ENERGY LIMITED - Allocation to Anchor Investors (Anchor intimation letter_GK Energy.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250918-61&attachedId=dc1c08ba-602c-4b77-b715-800c9fe2ff67",
+      "notice_no": "20250918-61",
+      "document_date": "2025-09-18",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250918-61"
+    }
+  ],
+  "updated_at": "2026-12-23T07:37:34.387492+00:00"
+}

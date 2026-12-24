@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-1f1d4ddd5f",
+    "company_name": "RAVELCARE LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0W4D01018",
+    "exchange_symbol": "4332",
+    "total_anchor_shares": 525000.0,
+    "total_anchor_amount": 68250000.0,
+    "anchor_allocation_price": 130.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2025-11-28",
+    "document_date": "2025-11-28",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251128-38&attachedId=e51935a6-0c59-48bf-8686-8836f264ab16",
+    "source_priority": 1,
+    "document_title": "Public Issue of RAVELCARE LIMITED - Allocation to Anchor Investors (Intimation Anchor Letter Ravelcare_Signed.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-1f1d4ddd5f_35ee013172.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-1f1d4ddd5f",
+      "sr_no": null,
+      "investor_name": "1.​ NAV Capital VCC - Nav Capital Emerging Star Fund",
+      "normalized_investor_name": "1.​ NAV Capital VCC - Nav Capital Emerging Star Fund",
+      "shares_allocated": 140000.0,
+      "allocation_price": 130.0,
+      "allocation_amount": 18200000.0,
+      "percentage_of_anchor_portion": 26.66,
+      "anchor_bidding_date": "2025-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251128-38&attachedId=e51935a6-0c59-48bf-8686-8836f264ab16",
+      "document_date": "2025-11-28"
+    },
+    {
+      "ipo_id": "hist-2025-1f1d4ddd5f",
+      "sr_no": null,
+      "investor_name": "2.​ Lighthouse Canton Special Opportunities Fund - I",
+      "normalized_investor_name": "2.​ Lighthouse Canton Special Opportunities Fund - I",
+      "shares_allocated": 77000.0,
+      "allocation_price": 130.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": 14.67,
+      "anchor_bidding_date": "2025-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251128-38&attachedId=e51935a6-0c59-48bf-8686-8836f264ab16",
+      "document_date": "2025-11-28"
+    },
+    {
+      "ipo_id": "hist-2025-1f1d4ddd5f",
+      "sr_no": null,
+      "investor_name": "3.​ Viney Growth Fund",
+      "normalized_investor_name": "3.​ Viney Growth Fund",
+      "shares_allocated": 77000.0,
+      "allocation_price": 130.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": 14.67,
+      "anchor_bidding_date": "2025-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251128-38&attachedId=e51935a6-0c59-48bf-8686-8836f264ab16",
+      "document_date": "2025-11-28"
+    },
+    {
+      "ipo_id": "hist-2025-1f1d4ddd5f",
+      "sr_no": null,
+      "investor_name": "4.​ Fin v est a First",
+      "normalized_investor_name": "4.​ Fin v est a First",
+      "shares_allocated": 77000.0,
+      "allocation_price": 130.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": 14.67,
+      "anchor_bidding_date": "2025-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251128-38&attachedId=e51935a6-0c59-48bf-8686-8836f264ab16",
+      "document_date": "2025-11-28"
+    },
+    {
+      "ipo_id": "hist-2025-1f1d4ddd5f",
+      "sr_no": null,
+      "investor_name": "5.​ J4S Venture Fund - I",
+      "normalized_investor_name": "5.​ J4S Venture Fund - I",
+      "shares_allocated": 77000.0,
+      "allocation_price": 130.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": 14.67,
+      "anchor_bidding_date": "2025-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251128-38&attachedId=e51935a6-0c59-48bf-8686-8836f264ab16",
+      "document_date": "2025-11-28"
+    },
+    {
+      "ipo_id": "hist-2025-1f1d4ddd5f",
+      "sr_no": null,
+      "investor_name": "6.​ NA V bharat Investment Opportunities Fund",
+      "normalized_investor_name": "6.​ NA V bharat Investment Opportunities Fund",
+      "shares_allocated": 77000.0,
+      "allocation_price": 130.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": 14.67,
+      "anchor_bidding_date": "2025-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251128-38&attachedId=e51935a6-0c59-48bf-8686-8836f264ab16",
+      "document_date": "2025-11-28"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-1f1d4ddd5f",
+      "company_name": "RAVELCARE LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of RAVELCARE LIMITED - Allocation to Anchor Investors (Intimation Anchor Letter Ravelcare_Signed.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251128-38&attachedId=e51935a6-0c59-48bf-8686-8836f264ab16",
+      "notice_no": "20251128-38",
+      "document_date": "2025-11-28",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251128-38"
+    }
+  ],
+  "updated_at": "2026-12-23T07:16:05.336301+00:00"
+}

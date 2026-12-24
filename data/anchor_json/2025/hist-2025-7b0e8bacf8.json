@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-7b0e8bacf8",
+    "company_name": "GAME CHANGERS TEXFAB LIMITED",
+    "issue_year": 2025,
+    "isin": "INE1GUJ01014",
+    "exchange_symbol": "4265",
+    "total_anchor_shares": 895200.0,
+    "total_anchor_amount": 91310400.0,
+    "anchor_allocation_price": 102.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2025-10-27",
+    "document_date": "2025-10-27",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251027-50&attachedId=d16c45f3-1dc5-4a10-b0d9-3178ab39c57c",
+    "source_priority": 1,
+    "document_title": "Public Issue of GAME CHANGERS TEXFAB LIMITED - Allocation to Anchor Investors (anchor.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-7b0e8bacf8_e179087791.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-7b0e8bacf8",
+      "sr_no": 1,
+      "investor_name": "MERU IN V EST EMENT FUND PCC-CELL1",
+      "normalized_investor_name": "MERU IN V EST EMENT FUND PCC-CELL1",
+      "shares_allocated": 98400.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 10036800.0,
+      "percentage_of_anchor_portion": 6.43,
+      "anchor_bidding_date": "2025-10-27",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251027-50&attachedId=d16c45f3-1dc5-4a10-b0d9-3178ab39c57c",
+      "document_date": "2025-10-27"
+    },
+    {
+      "ipo_id": "hist-2025-7b0e8bacf8",
+      "sr_no": 2,
+      "investor_name": "SAINT CAPITAL FUND",
+      "normalized_investor_name": "SAINT CAPITAL FUND",
+      "shares_allocated": 392400.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 40024800.0,
+      "percentage_of_anchor_portion": 25.65,
+      "anchor_bidding_date": "2025-10-27",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251027-50&attachedId=d16c45f3-1dc5-4a10-b0d9-3178ab39c57c",
+      "document_date": "2025-10-27"
+    },
+    {
+      "ipo_id": "hist-2025-7b0e8bacf8",
+      "sr_no": 3,
+      "investor_name": "V ELOCE AIF- VELOCE OPPORTUNITIES FUND",
+      "normalized_investor_name": "V ELOCE AIF- VELOCE OPPORTUNITIES FUND",
+      "shares_allocated": 206400.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 21052800.0,
+      "percentage_of_anchor_portion": 13.49,
+      "anchor_bidding_date": "2025-10-27",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251027-50&attachedId=d16c45f3-1dc5-4a10-b0d9-3178ab39c57c",
+      "document_date": "2025-10-27"
+    },
+    {
+      "ipo_id": "hist-2025-7b0e8bacf8",
+      "sr_no": null,
+      "investor_name": "CP CAPITAL LIMITED",
+      "normalized_investor_name": "CP CAPITAL LIMITED",
+      "shares_allocated": 198000.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 20196000.0,
+      "percentage_of_anchor_portion": 12.94,
+      "anchor_bidding_date": "2025-10-27",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251027-50&attachedId=d16c45f3-1dc5-4a10-b0d9-3178ab39c57c",
+      "document_date": "2025-10-27"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-7b0e8bacf8",
+      "company_name": "GAME CHANGERS TEXFAB LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of GAME CHANGERS TEXFAB LIMITED - Allocation to Anchor Investors (anchor.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251027-50&attachedId=d16c45f3-1dc5-4a10-b0d9-3178ab39c57c",
+      "notice_no": "20251027-50",
+      "document_date": "2025-10-27",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251027-50"
+    }
+  ],
+  "updated_at": "2026-12-23T07:19:13.309963+00:00"
+}

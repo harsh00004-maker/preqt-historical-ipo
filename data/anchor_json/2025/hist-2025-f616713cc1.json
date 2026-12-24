@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-f616713cc1",
+    "company_name": "ASTONEA LABS LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0TG901011",
+    "exchange_symbol": "3945",
+    "total_anchor_shares": 790000.0,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2025-05-26",
+    "document_date": "2025-05-26",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250526-51&attachedId=6c49cbac-d836-48d3-8749-b9659127c64e",
+    "source_priority": 1,
+    "document_title": "Public Issue of ASTONEA LABS LIMITED Allocation to Anchor Investors (Anchor Allocation Letter  Astonea Labs Ltd.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-f616713cc1_0e49db7001.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-f616713cc1",
+      "sr_no": 1,
+      "investor_name": "ARES DIVERSIFIED",
+      "normalized_investor_name": "ARES DIVERSIFIED",
+      "shares_allocated": 300000.0,
+      "allocation_price": 135.0,
+      "allocation_amount": 40500000.0,
+      "percentage_of_anchor_portion": 37.97,
+      "anchor_bidding_date": "2025-05-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250526-51&attachedId=6c49cbac-d836-48d3-8749-b9659127c64e",
+      "document_date": "2025-05-26"
+    },
+    {
+      "ipo_id": "hist-2025-f616713cc1",
+      "sr_no": 2,
+      "investor_name": "A RIAL HOLDINGS 1",
+      "normalized_investor_name": "A RIAL HOLDINGS 1",
+      "shares_allocated": 266000.0,
+      "allocation_price": 135.0,
+      "allocation_amount": 35910000.0,
+      "percentage_of_anchor_portion": 33.67,
+      "anchor_bidding_date": "2025-05-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250526-51&attachedId=6c49cbac-d836-48d3-8749-b9659127c64e",
+      "document_date": "2025-05-26"
+    },
+    {
+      "ipo_id": "hist-2025-f616713cc1",
+      "sr_no": 3,
+      "investor_name": "PERSISTENT GROWTH FUND- V A RSU INDIA GROWTH STORY SCHEME 1",
+      "normalized_investor_name": "PERSISTENT GROWTH FUND- V A RSU INDIA GROWTH STORY SCHEME 1",
+      "shares_allocated": 148000.0,
+      "allocation_price": 135.0,
+      "allocation_amount": 19980000.0,
+      "percentage_of_anchor_portion": 18.73,
+      "anchor_bidding_date": "2025-05-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250526-51&attachedId=6c49cbac-d836-48d3-8749-b9659127c64e",
+      "document_date": "2025-05-26"
+    },
+    {
+      "ipo_id": "hist-2025-f616713cc1",
+      "sr_no": 4,
+      "investor_name": "MIL I CAPITAL INVESTMENT TRUST-MIL I EMERGING EQUITIES FUND",
+      "normalized_investor_name": "MIL I CAPITAL INVESTMENT TRUST-MIL I EMERGING EQUITIES FUND",
+      "shares_allocated": 76000.0,
+      "allocation_price": 135.0,
+      "allocation_amount": 10260000.0,
+      "percentage_of_anchor_portion": 9.62,
+      "anchor_bidding_date": "2025-05-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250526-51&attachedId=6c49cbac-d836-48d3-8749-b9659127c64e",
+      "document_date": "2025-05-26"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-f616713cc1",
+      "company_name": "ASTONEA LABS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of ASTONEA LABS LIMITED Allocation to Anchor Investors (Anchor Allocation Letter  Astonea Labs Ltd.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250526-51&attachedId=6c49cbac-d836-48d3-8749-b9659127c64e",
+      "notice_no": "20250526-51",
+      "document_date": "2025-05-26",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250526-51"
+    }
+  ],
+  "updated_at": "2026-12-23T09:55:06.591137+00:00"
+}

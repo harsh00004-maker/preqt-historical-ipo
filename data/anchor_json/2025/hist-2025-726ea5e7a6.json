@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-726ea5e7a6",
+    "company_name": "AUSTERE SYSTEMS LIMITED",
+    "issue_year": 2025,
+    "isin": "INE104201012",
+    "exchange_symbol": "4124",
+    "total_anchor_shares": 800000.0,
+    "total_anchor_amount": 44000000.0,
+    "anchor_allocation_price": 55.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2025-09-02",
+    "document_date": "2025-09-02",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250902-19&attachedId=11afdba8-a608-473a-ac48-3ea17eed1bc6",
+    "source_priority": 1,
+    "document_title": "Public Issue of AUSTERE SYSTEMS LIMITED- Allocation to Anchor Investors (Company_Anchor .pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-726ea5e7a6_970085edbd.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-726ea5e7a6",
+      "sr_no": 1,
+      "investor_name": "AARTH AIF GROWTH FUND",
+      "normalized_investor_name": "AARTH AIF GROWTH FUND",
+      "shares_allocated": 182000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": 22.75,
+      "anchor_bidding_date": "2025-09-02",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250902-19&attachedId=11afdba8-a608-473a-ac48-3ea17eed1bc6",
+      "document_date": "2025-09-02"
+    },
+    {
+      "ipo_id": "hist-2025-726ea5e7a6",
+      "sr_no": 2,
+      "investor_name": "BEACON STONE CAPITAL VCC-BEACON STONE 1",
+      "normalized_investor_name": "BEACON STONE CAPITAL VCC-BEACON STONE 1",
+      "shares_allocated": 182000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": 22.75,
+      "anchor_bidding_date": "2025-09-02",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250902-19&attachedId=11afdba8-a608-473a-ac48-3ea17eed1bc6",
+      "document_date": "2025-09-02"
+    },
+    {
+      "ipo_id": "hist-2025-726ea5e7a6",
+      "sr_no": 3,
+      "investor_name": "FIN A VENUE CAPITAL TRUST-FIN A VENUE GROWTH FUND",
+      "normalized_investor_name": "FIN A VENUE CAPITAL TRUST-FIN A VENUE GROWTH FUND",
+      "shares_allocated": 182000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": 22.75,
+      "anchor_bidding_date": "2025-09-02",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250902-19&attachedId=11afdba8-a608-473a-ac48-3ea17eed1bc6",
+      "document_date": "2025-09-02"
+    },
+    {
+      "ipo_id": "hist-2025-726ea5e7a6",
+      "sr_no": 4,
+      "investor_name": "RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED",
+      "normalized_investor_name": "RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED",
+      "shares_allocated": 254000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 13970000.0,
+      "percentage_of_anchor_portion": 31.75,
+      "anchor_bidding_date": "2025-09-02",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250902-19&attachedId=11afdba8-a608-473a-ac48-3ea17eed1bc6",
+      "document_date": "2025-09-02"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-726ea5e7a6",
+      "company_name": "AUSTERE SYSTEMS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of AUSTERE SYSTEMS LIMITED- Allocation to Anchor Investors (Company_Anchor .pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250902-19&attachedId=11afdba8-a608-473a-ac48-3ea17eed1bc6",
+      "notice_no": "20250902-19",
+      "document_date": "2025-09-02",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250902-19"
+    }
+  ],
+  "updated_at": "2026-12-23T07:38:54.765711+00:00"
+}

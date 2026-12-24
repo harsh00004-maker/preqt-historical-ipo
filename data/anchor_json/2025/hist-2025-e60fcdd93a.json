@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-e60fcdd93a",
+    "company_name": "SRIGEE DLM LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0RJ901010",
+    "exchange_symbol": "3916",
+    "total_anchor_shares": 484800.0,
+    "total_anchor_amount": 47995200.0,
+    "anchor_allocation_price": 99.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2025-05-02",
+    "document_date": "2025-05-02",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250502-18&attachedId=587e1a59-5b70-4c4e-b2f3-118f27100d25",
+    "source_priority": 1,
+    "document_title": "Public Issue of SRIGEE DLM LIMITED- Allocation to Anchor Investors (Company Anchor Allocation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-e60fcdd93a_5641801cf4.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-e60fcdd93a",
+      "sr_no": 1,
+      "investor_name": "Abundant i a Capital VCC-Abundant i a Capital III Vikasa India EIFI Fund",
+      "normalized_investor_name": "Abundant i a Capital VCC-Abundant i a Capital III Vikasa India EIFI Fund",
+      "shares_allocated": 300000.0,
+      "allocation_price": 99.0,
+      "allocation_amount": 29700000.0,
+      "percentage_of_anchor_portion": 61.88,
+      "anchor_bidding_date": "2025-05-02",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250502-18&attachedId=587e1a59-5b70-4c4e-b2f3-118f27100d25",
+      "document_date": "2025-05-02"
+    },
+    {
+      "ipo_id": "hist-2025-e60fcdd93a",
+      "sr_no": 2,
+      "investor_name": "-Incube Global Opportunities",
+      "normalized_investor_name": "Incube Global Opportunities",
+      "shares_allocated": 184800.0,
+      "allocation_price": 99.0,
+      "allocation_amount": 18295200.0,
+      "percentage_of_anchor_portion": 38.12,
+      "anchor_bidding_date": "2025-05-02",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250502-18&attachedId=587e1a59-5b70-4c4e-b2f3-118f27100d25",
+      "document_date": "2025-05-02"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-e60fcdd93a",
+      "company_name": "SRIGEE DLM LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of SRIGEE DLM LIMITED- Allocation to Anchor Investors (Company Anchor Allocation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250502-18&attachedId=587e1a59-5b70-4c4e-b2f3-118f27100d25",
+      "notice_no": "20250502-18",
+      "document_date": "2025-05-02",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250502-18"
+    }
+  ],
+  "updated_at": "2026-12-23T09:56:24.359275+00:00"
+}

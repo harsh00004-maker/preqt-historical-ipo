@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-263391d2d7",
+    "company_name": "ADMACH SYSTEMS LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0XLO01010",
+    "exchange_symbol": "4369",
+    "total_anchor_shares": 210600.0,
+    "total_anchor_amount": 50333400.0,
+    "anchor_allocation_price": 239.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2025-12-22",
+    "document_date": "2025-12-22",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251222-45&attachedId=37eccce5-a05f-41d5-a45e-df2b0fac1566",
+    "source_priority": 1,
+    "document_title": "Public Issue of ADMACH SYSTEMS LIMITED - Allocation to Anchor Investors (Company_Anchor Details.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-263391d2d7_a2679ed48d.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-263391d2d7",
+      "sr_no": 1,
+      "investor_name": "SB OPPORTUNITIES FUND I I",
+      "normalized_investor_name": "SB OPPORTUNITIES FUND I I",
+      "shares_allocated": 42600.0,
+      "allocation_price": 239.0,
+      "allocation_amount": 10181400.0,
+      "percentage_of_anchor_portion": 20.23,
+      "anchor_bidding_date": "2025-12-22",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251222-45&attachedId=37eccce5-a05f-41d5-a45e-df2b0fac1566",
+      "document_date": "2025-12-22"
+    },
+    {
+      "ipo_id": "hist-2025-263391d2d7",
+      "sr_no": 2,
+      "investor_name": "MINT FOCUSED GROWTH FUND PCC-CELL1",
+      "normalized_investor_name": "MINT FOCUSED GROWTH FUND PCC-CELL1",
+      "shares_allocated": 42000.0,
+      "allocation_price": 239.0,
+      "allocation_amount": 10038000.0,
+      "percentage_of_anchor_portion": 19.94,
+      "anchor_bidding_date": "2025-12-22",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251222-45&attachedId=37eccce5-a05f-41d5-a45e-df2b0fac1566",
+      "document_date": "2025-12-22"
+    },
+    {
+      "ipo_id": "hist-2025-263391d2d7",
+      "sr_no": 3,
+      "investor_name": "CP CAPITAL LIMITED",
+      "normalized_investor_name": "CP CAPITAL LIMITED",
+      "shares_allocated": 84000.0,
+      "allocation_price": 239.0,
+      "allocation_amount": 20076000.0,
+      "percentage_of_anchor_portion": 39.89,
+      "anchor_bidding_date": "2025-12-22",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251222-45&attachedId=37eccce5-a05f-41d5-a45e-df2b0fac1566",
+      "document_date": "2025-12-22"
+    },
+    {
+      "ipo_id": "hist-2025-263391d2d7",
+      "sr_no": 4,
+      "investor_name": "SAINT CAPITAL FUND",
+      "normalized_investor_name": "SAINT CAPITAL FUND",
+      "shares_allocated": 42000.0,
+      "allocation_price": 239.0,
+      "allocation_amount": 10038000.0,
+      "percentage_of_anchor_portion": 19.94,
+      "anchor_bidding_date": "2025-12-22",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251222-45&attachedId=37eccce5-a05f-41d5-a45e-df2b0fac1566",
+      "document_date": "2025-12-22"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-263391d2d7",
+      "company_name": "ADMACH SYSTEMS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of ADMACH SYSTEMS LIMITED - Allocation to Anchor Investors (Company_Anchor Details.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251222-45&attachedId=37eccce5-a05f-41d5-a45e-df2b0fac1566",
+      "notice_no": "20251222-45",
+      "document_date": "2025-12-22",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251222-45"
+    }
+  ],
+  "updated_at": "2026-12-23T06:42:57.604574+00:00"
+}

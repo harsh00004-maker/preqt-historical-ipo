@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-5a67076b71",
+    "company_name": "VMS TMT Limited",
+    "issue_year": 2025,
+    "isin": "INE0SJA01013",
+    "exchange_symbol": "544521",
+    "total_anchor_shares": 2700000.0,
+    "total_anchor_amount": 267300000.0,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2025-09-16",
+    "document_date": "2025-09-16",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250916-28&attachedId=67d9c12c-c62b-4a74-8e5e-2be44f9d11fb",
+    "source_priority": 1,
+    "document_title": "Public Issue of  VMS TMT LIMITED - Allocation to Anchor Investors (Company Post Anchor Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-5a67076b71_dee4599caf.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-5a67076b71",
+      "sr_no": 1,
+      "investor_name": "SAINT CAPITAL FUND",
+      "normalized_investor_name": "SAINT CAPITAL FUND",
+      "shares_allocated": 606150.0,
+      "allocation_price": 99.0,
+      "allocation_amount": 60008850.0,
+      "percentage_of_anchor_portion": 22.45,
+      "anchor_bidding_date": "2025-09-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250916-28&attachedId=67d9c12c-c62b-4a74-8e5e-2be44f9d11fb",
+      "document_date": "2025-09-16"
+    },
+    {
+      "ipo_id": "hist-2025-5a67076b71",
+      "sr_no": 2,
+      "investor_name": "MAY BANK SECURITIES PTE",
+      "normalized_investor_name": "MAY BANK SECURITIES PTE",
+      "shares_allocated": 505200.0,
+      "allocation_price": 99.0,
+      "allocation_amount": 50014800.0,
+      "percentage_of_anchor_portion": 18.71,
+      "anchor_bidding_date": "2025-09-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250916-28&attachedId=67d9c12c-c62b-4a74-8e5e-2be44f9d11fb",
+      "document_date": "2025-09-16"
+    },
+    {
+      "ipo_id": "hist-2025-5a67076b71",
+      "sr_no": 3,
+      "investor_name": "A STORNE CAP IT A LVCC-ARVEN",
+      "normalized_investor_name": "A STORNE CAP IT A LVCC-ARVEN",
+      "shares_allocated": 505200.0,
+      "allocation_price": 99.0,
+      "allocation_amount": 50014800.0,
+      "percentage_of_anchor_portion": 18.71,
+      "anchor_bidding_date": "2025-09-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250916-28&attachedId=67d9c12c-c62b-4a74-8e5e-2be44f9d11fb",
+      "document_date": "2025-09-16"
+    },
+    {
+      "ipo_id": "hist-2025-5a67076b71",
+      "sr_no": 4,
+      "investor_name": "CHAN A KYA OPPORTUNITIES",
+      "normalized_investor_name": "CHAN A KYA OPPORTUNITIES",
+      "shares_allocated": 578250.0,
+      "allocation_price": 99.0,
+      "allocation_amount": 57246750.0,
+      "percentage_of_anchor_portion": 21.42,
+      "anchor_bidding_date": "2025-09-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250916-28&attachedId=67d9c12c-c62b-4a74-8e5e-2be44f9d11fb",
+      "document_date": "2025-09-16"
+    },
+    {
+      "ipo_id": "hist-2025-5a67076b71",
+      "sr_no": 5,
+      "investor_name": "V BCUBE VENTURES FUND",
+      "normalized_investor_name": "V BCUBE VENTURES FUND",
+      "shares_allocated": 505200.0,
+      "allocation_price": 99.0,
+      "allocation_amount": 50014800.0,
+      "percentage_of_anchor_portion": 18.71,
+      "anchor_bidding_date": "2025-09-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250916-28&attachedId=67d9c12c-c62b-4a74-8e5e-2be44f9d11fb",
+      "document_date": "2025-09-16"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-5a67076b71",
+      "company_name": "VMS TMT Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of  VMS TMT LIMITED - Allocation to Anchor Investors (Company Post Anchor Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250916-28&attachedId=67d9c12c-c62b-4a74-8e5e-2be44f9d11fb",
+      "notice_no": "20250916-28",
+      "document_date": "2025-09-16",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250916-28"
+    }
+  ],
+  "updated_at": "2026-12-23T06:19:44.897643+00:00"
+}

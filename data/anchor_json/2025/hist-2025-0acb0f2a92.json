@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-0acb0f2a92",
+    "company_name": "LUXURY TIME LIMITED",
+    "issue_year": 2025,
+    "isin": "INE1CJB01013",
+    "exchange_symbol": "4339",
+    "total_anchor_shares": 617600.0,
+    "total_anchor_amount": 50643200.0,
+    "anchor_allocation_price": 82.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2025-12-03",
+    "document_date": "2025-12-03",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251203-20&attachedId=0787a297-5034-4bc2-bea9-4be8a9738dfc",
+    "source_priority": 1,
+    "document_title": "Public Issue of LUXURY TIME LIMITED- Allocation to Anchor Investors (Anchor letter from Issuer.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-0acb0f2a92_55181de617.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-0acb0f2a92",
+      "sr_no": 1,
+      "investor_name": "VINEY GROWTH FUND 82/-",
+      "normalized_investor_name": "VINEY GROWTH FUND 82/-",
+      "shares_allocated": 123200.0,
+      "allocation_price": 6175.44,
+      "allocation_amount": 760814208.0,
+      "percentage_of_anchor_portion": 82.0,
+      "anchor_bidding_date": "2025-12-03",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251203-20&attachedId=0787a297-5034-4bc2-bea9-4be8a9738dfc",
+      "document_date": "2025-12-03"
+    },
+    {
+      "ipo_id": "hist-2025-0acb0f2a92",
+      "sr_no": 2,
+      "investor_name": "RAJAS THAN GLOBAL 82/-",
+      "normalized_investor_name": "RAJAS THAN GLOBAL 82/-",
+      "shares_allocated": 123200.0,
+      "allocation_price": 6175.44,
+      "allocation_amount": 760814208.0,
+      "percentage_of_anchor_portion": 82.0,
+      "anchor_bidding_date": "2025-12-03",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251203-20&attachedId=0787a297-5034-4bc2-bea9-4be8a9738dfc",
+      "document_date": "2025-12-03"
+    },
+    {
+      "ipo_id": "hist-2025-0acb0f2a92",
+      "sr_no": 3,
+      "investor_name": "LRSD SECURITIES PVT LTD 82/-",
+      "normalized_investor_name": "LRSD SECURITIES PVT LTD 82/-",
+      "shares_allocated": 371200.0,
+      "allocation_price": 6175.44,
+      "allocation_amount": 2292323328.0,
+      "percentage_of_anchor_portion": 82.0,
+      "anchor_bidding_date": "2025-12-03",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251203-20&attachedId=0787a297-5034-4bc2-bea9-4be8a9738dfc",
+      "document_date": "2025-12-03"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-0acb0f2a92",
+      "company_name": "LUXURY TIME LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of LUXURY TIME LIMITED- Allocation to Anchor Investors (Anchor letter from Issuer.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251203-20&attachedId=0787a297-5034-4bc2-bea9-4be8a9738dfc",
+      "notice_no": "20251203-20",
+      "document_date": "2025-12-03",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251203-20"
+    }
+  ],
+  "updated_at": "2026-12-23T06:45:44.400246+00:00"
+}

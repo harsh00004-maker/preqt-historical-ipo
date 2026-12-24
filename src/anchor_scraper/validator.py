@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+import re
 
 from .detector import AnchorDocumentAnalysis
 from .extractor import TableExtractionResult
@@ -32,13 +33,15 @@ def validate_anchor_extraction(
 
     # Check 1: Mandatory fields & shares_allocated * allocation_price ≈ allocation_amount
     missing_mandatory: list[str] = []
+    bad_names: list[str] = []
     mismatch_rows: list[str] = []
     for idx, inv in enumerate(investors, start=1):
         sh = inv.shares_allocated
         px = inv.allocation_price
         amt = inv.allocation_amount
+        nm = (inv.investor_name or "").strip()
         if (
-            not inv.investor_name
+            not nm
             or sh is None
             or px is None
             or amt is None
@@ -46,6 +49,8 @@ def validate_anchor_extraction(
             or not inv.document_date
         ):
             missing_mandatory.append(f"row {inv.sr_no or idx}")
+        elif re.fullmatch(r"[\d,.\s]+", nm) or nm.lower() in {"fund", "limited", "ltd", "india", "trust", "capital"}:
+            bad_names.append(f"row {inv.sr_no or idx} ({nm})")
         if sh is not None and px is not None and amt is not None and amt > 0:
             expected = sh * px
             tol = max(5.0, expected * 0.005)
@@ -58,6 +63,11 @@ def validate_anchor_extraction(
         reasons.append(
             f"Missing mandatory field(s) on {len(missing_mandatory)} row(s): "
             + ", ".join(missing_mandatory[:5])
+        )
+    if bad_names:
+        reasons.append(
+            f"Invalid/truncated investor name(s) on {len(bad_names)} row(s): "
+            + ", ".join(bad_names[:5])
         )
     if mismatch_rows:
         reasons.append(
@@ -105,7 +115,14 @@ def validate_anchor_extraction(
         seen_rows.add(key)
     if dup_sr:
         reasons.append(f"Duplicate Sr. No. detected: {dup_sr[:5]}")
-    if dup_names:
+    shares_match_total = (
+        len(shares_vals) == len(investors)
+        and summary.total_anchor_shares is not None
+        and summary.total_anchor_shares > 0
+        and abs(sum(shares_vals) - summary.total_anchor_shares)
+        <= max(5.0, summary.total_anchor_shares * 0.005)
+    )
+    if dup_names and (dup_sr or not shares_match_total):
         reasons.append(f"Duplicate investor record(s) detected: {dup_names[:3]}")
 
     # Check 5: Incomplete or truncated multi-page tables

@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-afe75ae997",
+    "company_name": "Mother Nutri Foods Limited",
+    "issue_year": 2025,
+    "isin": "INE0UH001016",
+    "exchange_symbol": "4320",
+    "total_anchor_shares": 939600.0,
+    "total_anchor_amount": 109933200.0,
+    "anchor_allocation_price": 117.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2025-11-25",
+    "document_date": "2025-11-25",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251125-34&attachedId=47a3c2ae-5824-4260-8108-5a9bb2346add",
+    "source_priority": 1,
+    "document_title": "Public Issue of MOTHER NUTRI FOODS LIMITED - Allocation to Anchor Investors (Intimation Anchor Letter-MNFL.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-afe75ae997_c12119ae43.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-afe75ae997",
+      "sr_no": 1,
+      "investor_name": "Vikasa India EIF I Fund - Incube Global Opportunities",
+      "normalized_investor_name": "Vikasa India EIF I Fund - Incube Global Opportunities",
+      "shares_allocated": 596400.0,
+      "allocation_price": 117.0,
+      "allocation_amount": 69778800.0,
+      "percentage_of_anchor_portion": 63.48,
+      "anchor_bidding_date": "2025-11-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251125-34&attachedId=47a3c2ae-5824-4260-8108-5a9bb2346add",
+      "document_date": "2025-11-25"
+    },
+    {
+      "ipo_id": "hist-2025-afe75ae997",
+      "sr_no": 2,
+      "investor_name": "Amicorp Capital (Mauritius) Limited",
+      "normalized_investor_name": "Amicorp Capital (Mauritius) Limited",
+      "shares_allocated": 171600.0,
+      "allocation_price": 117.0,
+      "allocation_amount": 20077200.0,
+      "percentage_of_anchor_portion": 18.26,
+      "anchor_bidding_date": "2025-11-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251125-34&attachedId=47a3c2ae-5824-4260-8108-5a9bb2346add",
+      "document_date": "2025-11-25"
+    },
+    {
+      "ipo_id": "hist-2025-afe75ae997",
+      "sr_no": 3,
+      "investor_name": "Radiant Global Fund - Class B Par tic i pat ing Shares",
+      "normalized_investor_name": "Radiant Global Fund - Class B Par tic i pat ing Shares",
+      "shares_allocated": 171600.0,
+      "allocation_price": 117.0,
+      "allocation_amount": 20077200.0,
+      "percentage_of_anchor_portion": 18.26,
+      "anchor_bidding_date": "2025-11-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251125-34&attachedId=47a3c2ae-5824-4260-8108-5a9bb2346add",
+      "document_date": "2025-11-25"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-afe75ae997",
+      "company_name": "Mother Nutri Foods Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of MOTHER NUTRI FOODS LIMITED - Allocation to Anchor Investors (Intimation Anchor Letter-MNFL.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251125-34&attachedId=47a3c2ae-5824-4260-8108-5a9bb2346add",
+      "notice_no": "20251125-34",
+      "document_date": "2025-11-25",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251125-34"
+    }
+  ],
+  "updated_at": "2026-12-23T07:16:42.484719+00:00"
+}

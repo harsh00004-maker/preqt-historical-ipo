@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-381e37792e",
+    "company_name": "Dachepalli Publishers Limited",
+    "issue_year": 2025,
+    "isin": "INE1F9M01018",
+    "exchange_symbol": "4370",
+    "total_anchor_shares": 1125600.0,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2025-12-19",
+    "document_date": "2025-12-19",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251219-33&attachedId=8968a933-ceed-405d-a3ab-a3eac1036d36",
+    "source_priority": 1,
+    "document_title": "Public Issue of DACHEPALLI PUBLISHERS LIMITED - Allocation to Anchor Investors. (Anchor Intimation Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-381e37792e_7a3a79713c.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-381e37792e",
+      "sr_no": 1,
+      "investor_name": "INTI Capital VCC-INT I CAPITAL 1",
+      "normalized_investor_name": "INTI Capital VCC-INT I CAPITAL 1",
+      "shares_allocated": 470400.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 47980800.0,
+      "percentage_of_anchor_portion": 41.79,
+      "anchor_bidding_date": "2025-12-19",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251219-33&attachedId=8968a933-ceed-405d-a3ab-a3eac1036d36",
+      "document_date": "2025-12-19"
+    },
+    {
+      "ipo_id": "hist-2025-381e37792e",
+      "sr_no": 2,
+      "investor_name": "Unicorn Fund",
+      "normalized_investor_name": "Unicorn Fund",
+      "shares_allocated": 147600.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 15055200.0,
+      "percentage_of_anchor_portion": 13.11,
+      "anchor_bidding_date": "2025-12-19",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251219-33&attachedId=8968a933-ceed-405d-a3ab-a3eac1036d36",
+      "document_date": "2025-12-19"
+    },
+    {
+      "ipo_id": "hist-2025-381e37792e",
+      "sr_no": 3,
+      "investor_name": "Rajas than Global Securities Private Limited",
+      "normalized_investor_name": "Rajas than Global Securities Private Limited",
+      "shares_allocated": 196800.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 20073600.0,
+      "percentage_of_anchor_portion": 17.48,
+      "anchor_bidding_date": "2025-12-19",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251219-33&attachedId=8968a933-ceed-405d-a3ab-a3eac1036d36",
+      "document_date": "2025-12-19"
+    },
+    {
+      "ipo_id": "hist-2025-381e37792e",
+      "sr_no": 4,
+      "investor_name": "Saint Capital Fund",
+      "normalized_investor_name": "Saint Capital Fund",
+      "shares_allocated": 196800.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 20073600.0,
+      "percentage_of_anchor_portion": 17.48,
+      "anchor_bidding_date": "2025-12-19",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251219-33&attachedId=8968a933-ceed-405d-a3ab-a3eac1036d36",
+      "document_date": "2025-12-19"
+    },
+    {
+      "ipo_id": "hist-2025-381e37792e",
+      "sr_no": 5,
+      "investor_name": "LRSD Securities Private Limited",
+      "normalized_investor_name": "LRSD Securities Private Limited",
+      "shares_allocated": 114000.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 11628000.0,
+      "percentage_of_anchor_portion": 10.13,
+      "anchor_bidding_date": "2025-12-19",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251219-33&attachedId=8968a933-ceed-405d-a3ab-a3eac1036d36",
+      "document_date": "2025-12-19"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-381e37792e",
+      "company_name": "Dachepalli Publishers Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of DACHEPALLI PUBLISHERS LIMITED - Allocation to Anchor Investors. (Anchor Intimation Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251219-33&attachedId=8968a933-ceed-405d-a3ab-a3eac1036d36",
+      "notice_no": "20251219-33",
+      "document_date": "2025-12-19",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251219-33"
+    }
+  ],
+  "updated_at": "2026-12-23T06:43:51.421329+00:00"
+}

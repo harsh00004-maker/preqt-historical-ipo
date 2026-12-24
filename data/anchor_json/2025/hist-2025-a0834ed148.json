@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-a0834ed148",
+    "company_name": "Unisem Agritech Limited",
+    "issue_year": 2025,
+    "isin": "INE1FHV01026",
+    "exchange_symbol": "4352",
+    "total_anchor_shares": 936000.0,
+    "total_anchor_amount": 60840000.0,
+    "anchor_allocation_price": 65.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2025-12-09",
+    "document_date": "2025-12-09",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251209-64&attachedId=3544ece5-f70e-46de-83a5-fb5fa98b2ce4",
+    "source_priority": 1,
+    "document_title": "Public Issue of UNISEM AGRITECH LIMITED- Allocation to Anchor Investors (Anchor_Allotment_Unisem.PDF)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-a0834ed148_29208ee9b4.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-a0834ed148",
+      "sr_no": 1,
+      "investor_name": "Universal Golden Fund",
+      "normalized_investor_name": "Universal Golden Fund",
+      "shares_allocated": 308000.0,
+      "allocation_price": 65.0,
+      "allocation_amount": 20020000.0,
+      "percentage_of_anchor_portion": 32.91,
+      "anchor_bidding_date": "2025-12-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251209-64&attachedId=3544ece5-f70e-46de-83a5-fb5fa98b2ce4",
+      "document_date": "2025-12-09"
+    },
+    {
+      "ipo_id": "hist-2025-a0834ed148",
+      "sr_no": 2,
+      "investor_name": "Resonance Opportunities Fund",
+      "normalized_investor_name": "Resonance Opportunities Fund",
+      "shares_allocated": 154000.0,
+      "allocation_price": 65.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": 16.45,
+      "anchor_bidding_date": "2025-12-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251209-64&attachedId=3544ece5-f70e-46de-83a5-fb5fa98b2ce4",
+      "document_date": "2025-12-09"
+    },
+    {
+      "ipo_id": "hist-2025-a0834ed148",
+      "sr_no": 3,
+      "investor_name": "J4S Venture Fund - I",
+      "normalized_investor_name": "J4S Venture Fund - I",
+      "shares_allocated": 154000.0,
+      "allocation_price": 65.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": 16.4501,
+      "anchor_bidding_date": "2025-12-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251209-64&attachedId=3544ece5-f70e-46de-83a5-fb5fa98b2ce4",
+      "document_date": "2025-12-09"
+    },
+    {
+      "ipo_id": "hist-2025-a0834ed148",
+      "sr_no": 4,
+      "investor_name": "Get five Opportunity Fund - I",
+      "normalized_investor_name": "Get five Opportunity Fund - I",
+      "shares_allocated": 320000.0,
+      "allocation_price": 65.0,
+      "allocation_amount": 20800000.0,
+      "percentage_of_anchor_portion": 34.1901,
+      "anchor_bidding_date": "2025-12-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251209-64&attachedId=3544ece5-f70e-46de-83a5-fb5fa98b2ce4",
+      "document_date": "2025-12-09"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-a0834ed148",
+      "company_name": "Unisem Agritech Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of UNISEM AGRITECH LIMITED- Allocation to Anchor Investors (Anchor_Allotment_Unisem.PDF)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251209-64&attachedId=3544ece5-f70e-46de-83a5-fb5fa98b2ce4",
+      "notice_no": "20251209-64",
+      "document_date": "2025-12-09",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251209-64"
+    }
+  ],
+  "updated_at": "2026-12-23T06:45:05.772246+00:00"
+}

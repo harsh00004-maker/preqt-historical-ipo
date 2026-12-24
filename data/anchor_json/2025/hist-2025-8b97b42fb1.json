@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-8b97b42fb1",
+    "company_name": "Helloji Holidays Limited",
+    "issue_year": 2025,
+    "isin": "INE1FJE01010",
+    "exchange_symbol": "4336",
+    "total_anchor_shares": 264000.0,
+    "total_anchor_amount": 31152000.0,
+    "anchor_allocation_price": 118.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2025-12-01",
+    "document_date": "2025-12-01",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251201-13&attachedId=39172fd4-1761-45f5-8344-3e01f26a5ba3",
+    "source_priority": 1,
+    "document_title": "Public Issue of HELLOJI HOLIDAYS LIMITED- Allocation to Anchor Investors (Company Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-8b97b42fb1_3fe3b94cab.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-8b97b42fb1",
+      "sr_no": 1,
+      "investor_name": "Rajas than Global Securities Private Limited",
+      "normalized_investor_name": "Rajas than Global Securities Private Limited",
+      "shares_allocated": 132000.0,
+      "allocation_price": 118.0,
+      "allocation_amount": 15576000.0,
+      "percentage_of_anchor_portion": 50.0,
+      "anchor_bidding_date": "2025-12-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251201-13&attachedId=39172fd4-1761-45f5-8344-3e01f26a5ba3",
+      "document_date": "2025-12-01"
+    },
+    {
+      "ipo_id": "hist-2025-8b97b42fb1",
+      "sr_no": 2,
+      "investor_name": "Long thrive Capital VCC-Trend view Capital Fund",
+      "normalized_investor_name": "Long thrive Capital VCC-Trend view Capital Fund",
+      "shares_allocated": 132000.0,
+      "allocation_price": 118.0,
+      "allocation_amount": 15576000.0,
+      "percentage_of_anchor_portion": 50.0,
+      "anchor_bidding_date": "2025-12-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251201-13&attachedId=39172fd4-1761-45f5-8344-3e01f26a5ba3",
+      "document_date": "2025-12-01"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-8b97b42fb1",
+      "company_name": "Helloji Holidays Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of HELLOJI HOLIDAYS LIMITED- Allocation to Anchor Investors (Company Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251201-13&attachedId=39172fd4-1761-45f5-8344-3e01f26a5ba3",
+      "notice_no": "20251201-13",
+      "document_date": "2025-12-01",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251201-13"
+    }
+  ],
+  "updated_at": "2026-12-23T06:46:36.032240+00:00"
+}

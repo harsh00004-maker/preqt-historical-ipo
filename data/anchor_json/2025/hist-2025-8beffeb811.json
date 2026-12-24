@@ -1,0 +1,97 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-8beffeb811",
+    "company_name": "Highway Infrastructure Limited",
+    "issue_year": 2025,
+    "isin": "INE00RL01028",
+    "exchange_symbol": "544477",
+    "total_anchor_shares": 3342856.0,
+    "total_anchor_amount": 233999920.0,
+    "anchor_allocation_price": 70.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2025-08-04",
+    "document_date": "2025-08-04",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250804-43&attachedId=1ec00261-c0e3-4c6d-8e82-c459d90bc4d8",
+    "source_priority": 1,
+    "document_title": "Public Issue of HIGHWAY INFRASTRUCTURE LIMITED Allocation to Anchor Investors (HIL - Anchor Intimation to SE (002).pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-8beffeb811_379d58574e.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-8beffeb811",
+      "sr_no": 1,
+      "investor_name": "A BANS FINANCE PRIVATE",
+      "normalized_investor_name": "A BANS FINANCE PRIVATE",
+      "shares_allocated": 714446.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 50011220.0,
+      "percentage_of_anchor_portion": 21.37,
+      "anchor_bidding_date": "2025-08-04",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250804-43&attachedId=1ec00261-c0e3-4c6d-8e82-c459d90bc4d8",
+      "document_date": "2025-08-04"
+    },
+    {
+      "ipo_id": "hist-2025-8beffeb811",
+      "sr_no": 2,
+      "investor_name": "LIMITED HDFC BANK LIMITED SUN RISE INVESTMENT",
+      "normalized_investor_name": "LIMITED HDFC BANK LIMITED SUN RISE INVESTMENT",
+      "shares_allocated": 714446.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 50011220.0,
+      "percentage_of_anchor_portion": 21.37,
+      "anchor_bidding_date": "2025-08-04",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250804-43&attachedId=1ec00261-c0e3-4c6d-8e82-c459d90bc4d8",
+      "document_date": "2025-08-04"
+    },
+    {
+      "ipo_id": "hist-2025-8beffeb811",
+      "sr_no": 4,
+      "investor_name": "OPPORTUNITIES FUND VPK GLOBAL VENTURES FUND-VPK GLOBAL VENTURES FUND-",
+      "normalized_investor_name": "OPPORTUNITIES FUND VPK GLOBAL VENTURES FUND-VPK GLOBAL VENTURES FUND-",
+      "shares_allocated": 1199518.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 83966260.0,
+      "percentage_of_anchor_portion": 35.88,
+      "anchor_bidding_date": "2025-08-04",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250804-43&attachedId=1ec00261-c0e3-4c6d-8e82-c459d90bc4d8",
+      "document_date": "2025-08-04"
+    },
+    {
+      "ipo_id": "hist-2025-8beffeb811",
+      "sr_no": null,
+      "investor_name": "SCHEME 1",
+      "normalized_investor_name": "SCHEME 1",
+      "shares_allocated": 3342856.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 233999920.0,
+      "percentage_of_anchor_portion": 100.0,
+      "anchor_bidding_date": "2025-08-04",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250804-43&attachedId=1ec00261-c0e3-4c6d-8e82-c459d90bc4d8",
+      "document_date": "2025-08-04"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Sum of shares (5,971,266) != reported total_anchor_shares (3,342,856)"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-8beffeb811",
+      "company_name": "Highway Infrastructure Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of HIGHWAY INFRASTRUCTURE LIMITED Allocation to Anchor Investors (HIL - Anchor Intimation to SE (002).pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250804-43&attachedId=1ec00261-c0e3-4c6d-8e82-c459d90bc4d8",
+      "notice_no": "20250804-43",
+      "document_date": "2025-08-04",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250804-43"
+    }
+  ],
+  "updated_at": "2026-12-23T06:31:15.228714+00:00"
+}

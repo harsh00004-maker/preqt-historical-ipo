@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-1df0d4c681",
+    "company_name": "LANDMARK IMMIGRATION CONSULTANTS LIMITED",
+    "issue_year": 2025,
+    "isin": "INE12QA01010",
+    "exchange_symbol": "3797",
+    "total_anchor_shares": 848000.0,
+    "total_anchor_amount": 61056000.0,
+    "anchor_allocation_price": 72.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2025-01-15",
+    "document_date": "2025-01-15",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250115-22&attachedId=fa43358f-c448-4b49-aa5e-0b434ab2bc0e",
+    "source_priority": 1,
+    "document_title": "Public Issue of LANDMARK IMMIGRATION CONSULTANTS LIMITED- Allocation to Anchor Investors (Anchor Intimation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-1df0d4c681_880fbfe9d8.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-1df0d4c681",
+      "sr_no": null,
+      "investor_name": "allocated Investor Portion No.",
+      "normalized_investor_name": "allocated Investor Portion No.",
+      "shares_allocated": 1978.0,
+      "allocation_price": 72.0,
+      "allocation_amount": 142400.0,
+      "percentage_of_anchor_portion": 16.79,
+      "anchor_bidding_date": "2025-01-15",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250115-22&attachedId=fa43358f-c448-4b49-aa5e-0b434ab2bc0e",
+      "document_date": "2025-01-15"
+    },
+    {
+      "ipo_id": "hist-2025-1df0d4c681",
+      "sr_no": 1,
+      "investor_name": "NEXT ORB IT VENTURES FUND 72/- LEADING LIGHT FUND VCC.THE",
+      "normalized_investor_name": "NEXT ORB IT VENTURES FUND 72/- LEADING LIGHT FUND VCC.THE",
+      "shares_allocated": 142400.0,
+      "allocation_price": 72.0,
+      "allocation_amount": 10252800.0,
+      "percentage_of_anchor_portion": 16.79,
+      "anchor_bidding_date": "2025-01-15",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250115-22&attachedId=fa43358f-c448-4b49-aa5e-0b434ab2bc0e",
+      "document_date": "2025-01-15"
+    },
+    {
+      "ipo_id": "hist-2025-1df0d4c681",
+      "sr_no": 2,
+      "investor_name": "TRIUMPH FUND CAPITAL VCC",
+      "normalized_investor_name": "TRIUMPH FUND CAPITAL VCC",
+      "shares_allocated": 3867.0,
+      "allocation_price": 72.0,
+      "allocation_amount": 278400.0,
+      "percentage_of_anchor_portion": 32.84,
+      "anchor_bidding_date": "2025-01-15",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250115-22&attachedId=fa43358f-c448-4b49-aa5e-0b434ab2bc0e",
+      "document_date": "2025-01-15"
+    },
+    {
+      "ipo_id": "hist-2025-1df0d4c681",
+      "sr_no": 3,
+      "investor_name": "BEACON STONE I PARADISE MOON INVESTMENT FUND I",
+      "normalized_investor_name": "BEACON STONE I PARADISE MOON INVESTMENT FUND I",
+      "shares_allocated": 1978.0,
+      "allocation_price": 72.0,
+      "allocation_amount": 142400.0,
+      "percentage_of_anchor_portion": 16.79,
+      "anchor_bidding_date": "2025-01-15",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250115-22&attachedId=fa43358f-c448-4b49-aa5e-0b434ab2bc0e",
+      "document_date": "2025-01-15"
+    },
+    {
+      "ipo_id": "hist-2025-1df0d4c681",
+      "sr_no": 4,
+      "investor_name": "16.79% 72/-",
+      "normalized_investor_name": "16.79% 72/-",
+      "shares_allocated": 142400.0,
+      "allocation_price": 72.0,
+      "allocation_amount": 10252800.0,
+      "percentage_of_anchor_portion": 48.66,
+      "anchor_bidding_date": "2025-01-15",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250115-22&attachedId=fa43358f-c448-4b49-aa5e-0b434ab2bc0e",
+      "document_date": "2025-01-15"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Sum of shares (292,623) != reported total_anchor_shares (848,000)"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-1df0d4c681",
+      "company_name": "LANDMARK IMMIGRATION CONSULTANTS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of LANDMARK IMMIGRATION CONSULTANTS LIMITED- Allocation to Anchor Investors (Anchor Intimation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250115-22&attachedId=fa43358f-c448-4b49-aa5e-0b434ab2bc0e",
+      "notice_no": "20250115-22",
+      "document_date": "2025-01-15",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250115-22"
+    }
+  ],
+  "updated_at": "2026-12-23T10:01:10.448713+00:00"
+}

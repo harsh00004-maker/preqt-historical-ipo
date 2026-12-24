@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-dc345398a4",
+    "company_name": "ASSTON PHARMACEUTICALS LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0SJX01015",
+    "exchange_symbol": "4015",
+    "total_anchor_shares": 635000.0,
+    "total_anchor_amount": 78105000.0,
+    "anchor_allocation_price": 123.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2025-07-08",
+    "document_date": "2025-07-08",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250708-18&attachedId=61fab135-5f8b-48c7-81e8-3defbd9fa790",
+    "source_priority": 1,
+    "document_title": "Public Issue of ASSTON PHARMACEUTICALS LIMITED Allocation to Anchor Investors (Company_Anchor Details.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-dc345398a4_438a9a8ca4.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-dc345398a4",
+      "sr_no": 1,
+      "investor_name": "V I KAS A INDIA EIF I FUND- IN CUBE GLOBAL OPPORTUNITIES",
+      "normalized_investor_name": "V I KAS A INDIA EIF I FUND- IN CUBE GLOBAL OPPORTUNITIES",
+      "shares_allocated": 114000.0,
+      "allocation_price": 123.0,
+      "allocation_amount": 14022000.0,
+      "percentage_of_anchor_portion": 17.95,
+      "anchor_bidding_date": "2025-07-08",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250708-18&attachedId=61fab135-5f8b-48c7-81e8-3defbd9fa790",
+      "document_date": "2025-07-08"
+    },
+    {
+      "ipo_id": "hist-2025-dc345398a4",
+      "sr_no": 2,
+      "investor_name": "KINGS MAN WEALTH FUND PCCKIF-LL",
+      "normalized_investor_name": "KINGS MAN WEALTH FUND PCCKIF-LL",
+      "shares_allocated": 115000.0,
+      "allocation_price": 123.0,
+      "allocation_amount": 14145000.0,
+      "percentage_of_anchor_portion": 18.11,
+      "anchor_bidding_date": "2025-07-08",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250708-18&attachedId=61fab135-5f8b-48c7-81e8-3defbd9fa790",
+      "document_date": "2025-07-08"
+    },
+    {
+      "ipo_id": "hist-2025-dc345398a4",
+      "sr_no": 3,
+      "investor_name": "MINER V A VENTURES FUND LIMITED",
+      "normalized_investor_name": "MINER V A VENTURES FUND LIMITED",
+      "shares_allocated": 163000.0,
+      "allocation_price": 123.0,
+      "allocation_amount": 20049000.0,
+      "percentage_of_anchor_portion": 25.67,
+      "anchor_bidding_date": "2025-07-08",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250708-18&attachedId=61fab135-5f8b-48c7-81e8-3defbd9fa790",
+      "document_date": "2025-07-08"
+    },
+    {
+      "ipo_id": "hist-2025-dc345398a4",
+      "sr_no": 4,
+      "investor_name": "ABUNDANT I A CAP IT A LVCC- ABUNDANT I A CAP IT A LLLL",
+      "normalized_investor_name": "ABUNDANT I A CAP IT A LVCC- ABUNDANT I A CAP IT A LLLL",
+      "shares_allocated": 243000.0,
+      "allocation_price": 123.0,
+      "allocation_amount": 29889000.0,
+      "percentage_of_anchor_portion": 38.27,
+      "anchor_bidding_date": "2025-07-08",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250708-18&attachedId=61fab135-5f8b-48c7-81e8-3defbd9fa790",
+      "document_date": "2025-07-08"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-dc345398a4",
+      "company_name": "ASSTON PHARMACEUTICALS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of ASSTON PHARMACEUTICALS LIMITED Allocation to Anchor Investors (Company_Anchor Details.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250708-18&attachedId=61fab135-5f8b-48c7-81e8-3defbd9fa790",
+      "notice_no": "20250708-18",
+      "document_date": "2025-07-08",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250708-18"
+    }
+  ],
+  "updated_at": "2026-12-23T07:45:20.060515+00:00"
+}

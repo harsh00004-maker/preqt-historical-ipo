@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-d7a7c0856a",
+    "company_name": "DESCO INFRATECH LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0TGG01014",
+    "exchange_symbol": "3867",
+    "total_anchor_shares": 577000.0,
+    "total_anchor_amount": 86550000.0,
+    "anchor_allocation_price": 150.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2025-03-21",
+    "document_date": "2025-03-21",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250321-12&attachedId=87c6091c-99cd-4e05-b739-c71ac6452836",
+    "source_priority": 1,
+    "document_title": "Public Issue of Desco Infratech Limited- Allocation to Anchor Investors (Company Anchor Letter.PDF)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-d7a7c0856a_5ceb772c37.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-d7a7c0856a",
+      "sr_no": 1,
+      "investor_name": "Chan a kya Opportunities Fund-I",
+      "normalized_investor_name": "Chan a kya Opportunities Fund-I",
+      "shares_allocated": 267000.0,
+      "allocation_price": 150.0,
+      "allocation_amount": 40050000.0,
+      "percentage_of_anchor_portion": 46.27,
+      "anchor_bidding_date": "2025-03-21",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250321-12&attachedId=87c6091c-99cd-4e05-b739-c71ac6452836",
+      "document_date": "2025-03-21"
+    },
+    {
+      "ipo_id": "hist-2025-d7a7c0856a",
+      "sr_no": 2,
+      "investor_name": "Beacon Stone Capital VCC-Beacon",
+      "normalized_investor_name": "Beacon Stone Capital VCC-Beacon",
+      "shares_allocated": 176000.0,
+      "allocation_price": 150.0,
+      "allocation_amount": 26400000.0,
+      "percentage_of_anchor_portion": 30.5,
+      "anchor_bidding_date": "2025-03-21",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250321-12&attachedId=87c6091c-99cd-4e05-b739-c71ac6452836",
+      "document_date": "2025-03-21"
+    },
+    {
+      "ipo_id": "hist-2025-d7a7c0856a",
+      "sr_no": 3,
+      "investor_name": "Nova Global Opportunities PCC-Touchstone",
+      "normalized_investor_name": "Nova Global Opportunities PCC-Touchstone",
+      "shares_allocated": 134000.0,
+      "allocation_price": 150.0,
+      "allocation_amount": 20100000.0,
+      "percentage_of_anchor_portion": 23.22,
+      "anchor_bidding_date": "2025-03-21",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250321-12&attachedId=87c6091c-99cd-4e05-b739-c71ac6452836",
+      "document_date": "2025-03-21"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-d7a7c0856a",
+      "company_name": "DESCO INFRATECH LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of Desco Infratech Limited- Allocation to Anchor Investors (Company Anchor Letter.PDF)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250321-12&attachedId=87c6091c-99cd-4e05-b739-c71ac6452836",
+      "notice_no": "20250321-12",
+      "document_date": "2025-03-21",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250321-12"
+    }
+  ],
+  "updated_at": "2026-12-23T09:57:09.887946+00:00"
+}

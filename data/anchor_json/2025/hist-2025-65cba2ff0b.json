@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-65cba2ff0b",
+    "company_name": "PARMESHWAR METAL LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0QQJ01021",
+    "exchange_symbol": "3774",
+    "total_anchor_shares": 1154000.0,
+    "total_anchor_amount": 70394000.0,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2025-01-01",
+    "document_date": "2025-01-01",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250101-14&attachedId=dcdde182-b8ef-4c77-9a40-8e844fcdf5a2",
+    "source_priority": 1,
+    "document_title": "Public Issue of PARMESHWAR METAL LIMITED- Allocation to Anchor Investors (Anchor Allocation Report.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-65cba2ff0b_8899425337.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-65cba2ff0b",
+      "sr_no": 1,
+      "investor_name": "NEXT ORB IT GROWTH FUND I I I",
+      "normalized_investor_name": "NEXT ORB IT GROWTH FUND I I I",
+      "shares_allocated": 328000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 20008000.0,
+      "percentage_of_anchor_portion": 28.42,
+      "anchor_bidding_date": "2025-01-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250101-14&attachedId=dcdde182-b8ef-4c77-9a40-8e844fcdf5a2",
+      "document_date": "2025-01-01"
+    },
+    {
+      "ipo_id": "hist-2025-65cba2ff0b",
+      "sr_no": 2,
+      "investor_name": "A LBUL A INVESTMENT FUND LIMITED",
+      "normalized_investor_name": "A LBUL A INVESTMENT FUND LIMITED",
+      "shares_allocated": 170000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 10370000.0,
+      "percentage_of_anchor_portion": 14.73,
+      "anchor_bidding_date": "2025-01-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250101-14&attachedId=dcdde182-b8ef-4c77-9a40-8e844fcdf5a2",
+      "document_date": "2025-01-01"
+    },
+    {
+      "ipo_id": "hist-2025-65cba2ff0b",
+      "sr_no": 3,
+      "investor_name": "J4S VENTURE FUND-I",
+      "normalized_investor_name": "J4S VENTURE FUND-I",
+      "shares_allocated": 164000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 10004000.0,
+      "percentage_of_anchor_portion": 14.21,
+      "anchor_bidding_date": "2025-01-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250101-14&attachedId=dcdde182-b8ef-4c77-9a40-8e844fcdf5a2",
+      "document_date": "2025-01-01"
+    },
+    {
+      "ipo_id": "hist-2025-65cba2ff0b",
+      "sr_no": 4,
+      "investor_name": "MATTERHORN INDIA FUND",
+      "normalized_investor_name": "MATTERHORN INDIA FUND",
+      "shares_allocated": 164000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 10004000.0,
+      "percentage_of_anchor_portion": 14.21,
+      "anchor_bidding_date": "2025-01-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250101-14&attachedId=dcdde182-b8ef-4c77-9a40-8e844fcdf5a2",
+      "document_date": "2025-01-01"
+    },
+    {
+      "ipo_id": "hist-2025-65cba2ff0b",
+      "sr_no": 5,
+      "investor_name": "SAINT CAPITAL FUND",
+      "normalized_investor_name": "SAINT CAPITAL FUND",
+      "shares_allocated": 164000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 10004000.0,
+      "percentage_of_anchor_portion": 14.21,
+      "anchor_bidding_date": "2025-01-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250101-14&attachedId=dcdde182-b8ef-4c77-9a40-8e844fcdf5a2",
+      "document_date": "2025-01-01"
+    },
+    {
+      "ipo_id": "hist-2025-65cba2ff0b",
+      "sr_no": 6,
+      "investor_name": "SHINE STAR BUILD CAP PVT LTD",
+      "normalized_investor_name": "SHINE STAR BUILD CAP PVT LTD",
+      "shares_allocated": 164000.0,
+      "allocation_price": 61.0,
+      "allocation_amount": 10004000.0,
+      "percentage_of_anchor_portion": 14.21,
+      "anchor_bidding_date": "2025-01-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250101-14&attachedId=dcdde182-b8ef-4c77-9a40-8e844fcdf5a2",
+      "document_date": "2025-01-01"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-65cba2ff0b",
+      "company_name": "PARMESHWAR METAL LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of PARMESHWAR METAL LIMITED- Allocation to Anchor Investors (Anchor Allocation Report.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250101-14&attachedId=dcdde182-b8ef-4c77-9a40-8e844fcdf5a2",
+      "notice_no": "20250101-14",
+      "document_date": "2025-01-01",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250101-14"
+    }
+  ],
+  "updated_at": "2026-12-23T10:02:56.550024+00:00"
+}

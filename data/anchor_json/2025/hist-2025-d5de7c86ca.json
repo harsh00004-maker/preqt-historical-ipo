@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-d5de7c86ca",
+    "company_name": "OVAL PROJECTS ENGINEERING LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0RTI01017",
+    "exchange_symbol": "4114",
+    "total_anchor_shares": 936000.0,
+    "total_anchor_amount": 79560000.0,
+    "anchor_allocation_price": 85.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2025-08-26",
+    "document_date": "2025-08-26",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250826-43&attachedId=c85d7159-37fc-4385-8d72-b65a331be59e",
+    "source_priority": 1,
+    "document_title": "Public Issue of OVAL PROJECTS ENGINEERING LIMITED- Allocation to Anchor Investors (Anchor Investors Allocation Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-d5de7c86ca_764b162b62.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-d5de7c86ca",
+      "sr_no": 1,
+      "investor_name": "RAJAS THAN GLOBAL SECURITIES",
+      "normalized_investor_name": "RAJAS THAN GLOBAL SECURITIES",
+      "shares_allocated": 236800.0,
+      "allocation_price": 85.0,
+      "allocation_amount": 20128000.0,
+      "percentage_of_anchor_portion": 25.3,
+      "anchor_bidding_date": "2025-08-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250826-43&attachedId=c85d7159-37fc-4385-8d72-b65a331be59e",
+      "document_date": "2025-08-26"
+    },
+    {
+      "ipo_id": "hist-2025-d5de7c86ca",
+      "sr_no": 2,
+      "investor_name": "PRIVATE LIMITED SB OPPORTUNITIES FUND I I",
+      "normalized_investor_name": "PRIVATE LIMITED SB OPPORTUNITIES FUND I I",
+      "shares_allocated": 169600.0,
+      "allocation_price": 85.0,
+      "allocation_amount": 14416000.0,
+      "percentage_of_anchor_portion": 18.12,
+      "anchor_bidding_date": "2025-08-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250826-43&attachedId=c85d7159-37fc-4385-8d72-b65a331be59e",
+      "document_date": "2025-08-26"
+    },
+    {
+      "ipo_id": "hist-2025-d5de7c86ca",
+      "sr_no": 3,
+      "investor_name": "Beacon Stone Capital VCC-Beacon",
+      "normalized_investor_name": "Beacon Stone Capital VCC-Beacon",
+      "shares_allocated": 169600.0,
+      "allocation_price": 85.0,
+      "allocation_amount": 14416000.0,
+      "percentage_of_anchor_portion": 18.12,
+      "anchor_bidding_date": "2025-08-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250826-43&attachedId=c85d7159-37fc-4385-8d72-b65a331be59e",
+      "document_date": "2025-08-26"
+    },
+    {
+      "ipo_id": "hist-2025-d5de7c86ca",
+      "sr_no": 4,
+      "investor_name": "Fin v est a First",
+      "normalized_investor_name": "Fin v est a First",
+      "shares_allocated": 120000.0,
+      "allocation_price": 85.0,
+      "allocation_amount": 10200000.0,
+      "percentage_of_anchor_portion": 12.82,
+      "anchor_bidding_date": "2025-08-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250826-43&attachedId=c85d7159-37fc-4385-8d72-b65a331be59e",
+      "document_date": "2025-08-26"
+    },
+    {
+      "ipo_id": "hist-2025-d5de7c86ca",
+      "sr_no": 5,
+      "investor_name": "RAG HUN ATH CAPITAL VISION",
+      "normalized_investor_name": "RAG HUN ATH CAPITAL VISION",
+      "shares_allocated": 120000.0,
+      "allocation_price": 85.0,
+      "allocation_amount": 10200000.0,
+      "percentage_of_anchor_portion": 12.82,
+      "anchor_bidding_date": "2025-08-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250826-43&attachedId=c85d7159-37fc-4385-8d72-b65a331be59e",
+      "document_date": "2025-08-26"
+    },
+    {
+      "ipo_id": "hist-2025-d5de7c86ca",
+      "sr_no": null,
+      "investor_name": "PERSISTENT GROWTH FUND-",
+      "normalized_investor_name": "PERSISTENT GROWTH FUND-",
+      "shares_allocated": 120000.0,
+      "allocation_price": 85.0,
+      "allocation_amount": 10200000.0,
+      "percentage_of_anchor_portion": 12.82,
+      "anchor_bidding_date": "2025-08-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250826-43&attachedId=c85d7159-37fc-4385-8d72-b65a331be59e",
+      "document_date": "2025-08-26"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-d5de7c86ca",
+      "company_name": "OVAL PROJECTS ENGINEERING LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of OVAL PROJECTS ENGINEERING LIMITED- Allocation to Anchor Investors (Anchor Investors Allocation Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250826-43&attachedId=c85d7159-37fc-4385-8d72-b65a331be59e",
+      "notice_no": "20250826-43",
+      "document_date": "2025-08-26",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250826-43"
+    }
+  ],
+  "updated_at": "2026-12-23T07:39:44.447766+00:00"
+}

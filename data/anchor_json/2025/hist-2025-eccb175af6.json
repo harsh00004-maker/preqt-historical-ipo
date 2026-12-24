@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-eccb175af6",
+    "company_name": "Laxmi India Finance Limited",
+    "issue_year": 2025,
+    "isin": "INE06WU01026",
+    "exchange_symbol": "544465",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": "2025-07-28",
+    "document_date": "2025-07-28",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250728-57&attachedId=4073d376-d320-4ef5-b493-53548bb7671f",
+    "source_priority": 1,
+    "document_title": "Public Issue of LAXMI INDIA FINANCE LIMITED - Allocation to Anchor Investors (Anchor Letter FInal.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-eccb175af6_ec70357b0f.pdf"
+  },
+  "investors": [],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Anchor allocation table detected but 0 investor rows extracted"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-eccb175af6",
+      "company_name": "Laxmi India Finance Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of LAXMI INDIA FINANCE LIMITED - Allocation to Anchor Investors (Anchor Letter FInal.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250728-57&attachedId=4073d376-d320-4ef5-b493-53548bb7671f",
+      "notice_no": "20250728-57",
+      "document_date": "2025-07-28",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250728-57"
+    }
+  ],
+  "updated_at": "2026-12-23T06:33:04.879684+00:00"
+}

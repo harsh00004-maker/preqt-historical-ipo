@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-0ca2515f71",
+    "company_name": "JAY AMBE SUPERMARKETS LIMITED",
+    "issue_year": 2025,
+    "isin": "INE1DRH01011",
+    "exchange_symbol": "4137",
+    "total_anchor_shares": 672000.0,
+    "total_anchor_amount": 52416000.0,
+    "anchor_allocation_price": 78.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2025-09-09",
+    "document_date": "2025-09-09",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250909-61&attachedId=190ec3c0-9e29-4737-8797-2c6271a281f9",
+    "source_priority": 1,
+    "document_title": "Public Issue of - JAY AMBE SUPERMARKETS LIMITED Allocation to Anchor Investors (Anchor Allocation Report_Signed.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-0ca2515f71_e4dc7fae7a.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-0ca2515f71",
+      "sr_no": 1,
+      "investor_name": "SHINE STAR BUILD-CAP PRIVATE LIMITED",
+      "normalized_investor_name": "SHINE STAR BUILD-CAP PRIVATE LIMITED",
+      "shares_allocated": 259200.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 20217600.0,
+      "percentage_of_anchor_portion": 38.57,
+      "anchor_bidding_date": "2025-09-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250909-61&attachedId=190ec3c0-9e29-4737-8797-2c6271a281f9",
+      "document_date": "2025-09-09"
+    },
+    {
+      "ipo_id": "hist-2025-0ca2515f71",
+      "sr_no": 2,
+      "investor_name": "NEXUS EQUITY GROWTH FUND - NEXUS EQUITY GROWTH FUND SCHEME-1",
+      "normalized_investor_name": "NEXUS EQUITY GROWTH FUND - NEXUS EQUITY GROWTH FUND SCHEME-1",
+      "shares_allocated": 259200.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 20217600.0,
+      "percentage_of_anchor_portion": 38.57,
+      "anchor_bidding_date": "2025-09-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250909-61&attachedId=190ec3c0-9e29-4737-8797-2c6271a281f9",
+      "document_date": "2025-09-09"
+    },
+    {
+      "ipo_id": "hist-2025-0ca2515f71",
+      "sr_no": 3,
+      "investor_name": "CRAFT EMERGING MARKET FUND PCC- ELITE CAPITAL FUND",
+      "normalized_investor_name": "CRAFT EMERGING MARKET FUND PCC- ELITE CAPITAL FUND",
+      "shares_allocated": 153600.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 11980800.0,
+      "percentage_of_anchor_portion": 22.86,
+      "anchor_bidding_date": "2025-09-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250909-61&attachedId=190ec3c0-9e29-4737-8797-2c6271a281f9",
+      "document_date": "2025-09-09"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-0ca2515f71",
+      "company_name": "JAY AMBE SUPERMARKETS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of - JAY AMBE SUPERMARKETS LIMITED Allocation to Anchor Investors (Anchor Allocation Report_Signed.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250909-61&attachedId=190ec3c0-9e29-4737-8797-2c6271a281f9",
+      "notice_no": "20250909-61",
+      "document_date": "2025-09-09",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250909-61"
+    }
+  ],
+  "updated_at": "2026-12-23T07:38:16.579037+00:00"
+}

@@ -1,0 +1,125 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-5395a51ab0",
+    "company_name": "GLOBAL OCEAN LOGISTICS INDIA LIMITED",
+    "issue_year": 2025,
+    "isin": "INE1ITY01011",
+    "exchange_symbol": "4364",
+    "total_anchor_shares": 10108800.0,
+    "total_anchor_amount": 788486400.0,
+    "anchor_allocation_price": 78.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2025-12-16",
+    "document_date": "2025-12-16",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251216-64&attachedId=c3acab61-40c9-4c53-b2f9-3b9cb895878f",
+    "source_priority": 1,
+    "document_title": "Public Issue of GLOBAL OCEAN LOGISTICS INDIA LIMITED - Allocation to Anchor Investors (Intimation letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-5395a51ab0_58d0705308.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-5395a51ab0",
+      "sr_no": 1,
+      "investor_name": "LRSD Securities Private Limited",
+      "normalized_investor_name": "LRSD Securities Private Limited",
+      "shares_allocated": 257600.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 20092800.0,
+      "percentage_of_anchor_portion": 30.4,
+      "anchor_bidding_date": "2025-12-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251216-64&attachedId=c3acab61-40c9-4c53-b2f9-3b9cb895878f",
+      "document_date": "2025-12-16"
+    },
+    {
+      "ipo_id": "hist-2025-5395a51ab0",
+      "sr_no": 2,
+      "investor_name": "Rajas than Global Securities Private",
+      "normalized_investor_name": "Rajas than Global Securities Private",
+      "shares_allocated": 257600.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 20092800.0,
+      "percentage_of_anchor_portion": 2.55,
+      "anchor_bidding_date": "2025-12-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251216-64&attachedId=c3acab61-40c9-4c53-b2f9-3b9cb895878f",
+      "document_date": "2025-12-16"
+    },
+    {
+      "ipo_id": "hist-2025-5395a51ab0",
+      "sr_no": 3,
+      "investor_name": "Krushnam Nexus Capital Scheme 1",
+      "normalized_investor_name": "Krushnam Nexus Capital Scheme 1",
+      "shares_allocated": 192000.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 14976000.0,
+      "percentage_of_anchor_portion": 17.32,
+      "anchor_bidding_date": "2025-12-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251216-64&attachedId=c3acab61-40c9-4c53-b2f9-3b9cb895878f",
+      "document_date": "2025-12-16"
+    },
+    {
+      "ipo_id": "hist-2025-5395a51ab0",
+      "sr_no": 4,
+      "investor_name": "Money wise Financial Services Private",
+      "normalized_investor_name": "Money wise Financial Services Private",
+      "shares_allocated": 192000.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 14976000.0,
+      "percentage_of_anchor_portion": 1.9,
+      "anchor_bidding_date": "2025-12-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251216-64&attachedId=c3acab61-40c9-4c53-b2f9-3b9cb895878f",
+      "document_date": "2025-12-16"
+    },
+    {
+      "ipo_id": "hist-2025-5395a51ab0",
+      "sr_no": 5,
+      "investor_name": "Craft Emerging Market Fund Pcc- Citadel Capital Fund",
+      "normalized_investor_name": "Craft Emerging Market Fund Pcc- Citadel Capital Fund",
+      "shares_allocated": 129600.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 10108800.0,
+      "percentage_of_anchor_portion": 11.69,
+      "anchor_bidding_date": "2025-12-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251216-64&attachedId=c3acab61-40c9-4c53-b2f9-3b9cb895878f",
+      "document_date": "2025-12-16"
+    },
+    {
+      "ipo_id": "hist-2025-5395a51ab0",
+      "sr_no": 6,
+      "investor_name": "Kings man Wealth fund PCCKIF-II",
+      "normalized_investor_name": "Kings man Wealth fund PCCKIF-II",
+      "shares_allocated": 129600.0,
+      "allocation_price": 78.0,
+      "allocation_amount": 10108800.0,
+      "percentage_of_anchor_portion": 11.69,
+      "anchor_bidding_date": "2025-12-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251216-64&attachedId=c3acab61-40c9-4c53-b2f9-3b9cb895878f",
+      "document_date": "2025-12-16"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Sum of shares (1,158,400) != reported total_anchor_shares (10,108,800)"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-5395a51ab0",
+      "company_name": "GLOBAL OCEAN LOGISTICS INDIA LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of GLOBAL OCEAN LOGISTICS INDIA LIMITED - Allocation to Anchor Investors (Intimation letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251216-64&attachedId=c3acab61-40c9-4c53-b2f9-3b9cb895878f",
+      "notice_no": "20251216-64",
+      "document_date": "2025-12-16",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251216-64"
+    }
+  ],
+  "updated_at": "2026-12-23T06:50:33.973928+00:00"
+}

@@ -110,8 +110,9 @@ def segment_concatenated_words(text: str) -> str:
     """Restore spaces in OCR-concatenated CamelCase or ALL-CAPS investor names."""
     if not text:
         return text
-    # 1. Split obvious CamelCase boundaries first (e.g. TataELSSTaxSaverFund)
-    s = re.sub(r"([a-z])([A-Z])", r"\1 \2", text)
+    # 1. Split obvious A/C prefix & CamelCase boundaries first
+    s = re.sub(r"\b(A/C)([A-Za-z])", r"\1 \2", text, flags=re.I)
+    s = re.sub(r"([a-z])([A-Z])", r"\1 \2", s)
     s = re.sub(r"([A-Z]{2,})([A-Z][a-z])", r"\1 \2", s)
 
     # 2. Segment any remaining long space-less tokens (e.g. 3PINDIAEQUITYFUND1M)

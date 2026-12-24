@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-fa8e226e5a",
+    "company_name": "OM FREIGHT FORWARDERS LIMITED",
+    "issue_year": 2025,
+    "isin": "INE1BZC01019",
+    "exchange_symbol": "4198",
+    "total_anchor_shares": 1177710.0,
+    "total_anchor_amount": 158990850.0,
+    "anchor_allocation_price": 135.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2025-09-26",
+    "document_date": "2025-09-26",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250926-48&attachedId=031efd40-e01d-48a4-96e8-c13b92833e66",
+    "source_priority": 1,
+    "document_title": "Public Issue of OM FREIGHT FORWARDERS LIMITED - Allocation to Anchor Investors (Anchor Intimation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-fa8e226e5a_aceecc74e2.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-fa8e226e5a",
+      "sr_no": 1,
+      "investor_name": "Craft Emerging Market Fund PCC - Citadel Capital Fund",
+      "normalized_investor_name": "Craft Emerging Market Fund PCC - Citadel Capital Fund",
+      "shares_allocated": 436896.0,
+      "allocation_price": 135.0,
+      "allocation_amount": 58980960.0,
+      "percentage_of_anchor_portion": 37.1,
+      "anchor_bidding_date": "2025-09-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250926-48&attachedId=031efd40-e01d-48a4-96e8-c13b92833e66",
+      "document_date": "2025-09-26"
+    },
+    {
+      "ipo_id": "hist-2025-fa8e226e5a",
+      "sr_no": 2,
+      "investor_name": "Rajas than Global Securities Private",
+      "normalized_investor_name": "Rajas than Global Securities Private",
+      "shares_allocated": 370407.0,
+      "allocation_price": 135.0,
+      "allocation_amount": 50004945.0,
+      "percentage_of_anchor_portion": 31.45,
+      "anchor_bidding_date": "2025-09-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250926-48&attachedId=031efd40-e01d-48a4-96e8-c13b92833e66",
+      "document_date": "2025-09-26"
+    },
+    {
+      "ipo_id": "hist-2025-fa8e226e5a",
+      "sr_no": 3,
+      "investor_name": "Abundant i a Capital VCC Abundant i a Capital Il",
+      "normalized_investor_name": "Abundant i a Capital VCC Abundant i a Capital Il",
+      "shares_allocated": 370407.0,
+      "allocation_price": 135.0,
+      "allocation_amount": 50004945.0,
+      "percentage_of_anchor_portion": 31.45,
+      "anchor_bidding_date": "2025-09-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250926-48&attachedId=031efd40-e01d-48a4-96e8-c13b92833e66",
+      "document_date": "2025-09-26"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-fa8e226e5a",
+      "company_name": "OM FREIGHT FORWARDERS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of OM FREIGHT FORWARDERS LIMITED - Allocation to Anchor Investors (Anchor Intimation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250926-48&attachedId=031efd40-e01d-48a4-96e8-c13b92833e66",
+      "notice_no": "20250926-48",
+      "document_date": "2025-09-26",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250926-48"
+    }
+  ],
+  "updated_at": "2026-12-23T07:20:14.092319+00:00"
+}

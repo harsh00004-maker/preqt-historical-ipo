@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-9060e272f0",
+    "company_name": "PRARUH TECHNOLOGIES LTD",
+    "issue_year": 2025,
+    "isin": "INE0TI501017",
+    "exchange_symbol": "4182",
+    "total_anchor_shares": 1062000.0,
+    "total_anchor_amount": 66906000.0,
+    "anchor_allocation_price": 63.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2016-09-23",
+    "document_date": "2025-09-23",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250923-79&attachedId=8ca92971-67a1-49cb-9391-822d1106694a",
+    "source_priority": 1,
+    "document_title": "Public Issue of PRARUH TECHNOLOGIES LIMITED - Allocation to Anchor Investors (Anchor Intimation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-9060e272f0_515ec057d3.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-9060e272f0",
+      "sr_no": 1,
+      "investor_name": "Persistent Growth Fund – Varsu India Growth Story Scheme - 1 Rs. 63/-",
+      "normalized_investor_name": "Persistent Growth Fund – Varsu India Growth Story Scheme - 1 Rs. 63/-",
+      "shares_allocated": 382000.0,
+      "allocation_price": 63.0,
+      "allocation_amount": 24066000.0,
+      "percentage_of_anchor_portion": 35.97,
+      "anchor_bidding_date": "2016-09-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250923-79&attachedId=8ca92971-67a1-49cb-9391-822d1106694a",
+      "document_date": "2025-09-23"
+    },
+    {
+      "ipo_id": "hist-2025-9060e272f0",
+      "sr_no": 2,
+      "investor_name": "Money wise Financial Services Private Limited Rs. 63/-",
+      "normalized_investor_name": "Money wise Financial Services Private Limited Rs. 63/-",
+      "shares_allocated": 480000.0,
+      "allocation_price": 63.0,
+      "allocation_amount": 30240000.0,
+      "percentage_of_anchor_portion": 45.2,
+      "anchor_bidding_date": "2016-09-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250923-79&attachedId=8ca92971-67a1-49cb-9391-822d1106694a",
+      "document_date": "2025-09-23"
+    },
+    {
+      "ipo_id": "hist-2025-9060e272f0",
+      "sr_no": 3,
+      "investor_name": "Viney Growth Fund Rs. 63/-",
+      "normalized_investor_name": "Viney Growth Fund Rs. 63/-",
+      "shares_allocated": 200000.0,
+      "allocation_price": 63.0,
+      "allocation_amount": 12600000.0,
+      "percentage_of_anchor_portion": 18.83,
+      "anchor_bidding_date": "2016-09-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250923-79&attachedId=8ca92971-67a1-49cb-9391-822d1106694a",
+      "document_date": "2025-09-23"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-9060e272f0",
+      "company_name": "PRARUH TECHNOLOGIES LTD",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of PRARUH TECHNOLOGIES LIMITED - Allocation to Anchor Investors (Anchor Intimation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250923-79&attachedId=8ca92971-67a1-49cb-9391-822d1106694a",
+      "notice_no": "20250923-79",
+      "document_date": "2025-09-23",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250923-79"
+    }
+  ],
+  "updated_at": "2026-12-23T07:22:00.932840+00:00"
+}

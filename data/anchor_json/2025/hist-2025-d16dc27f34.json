@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-d16dc27f34",
+    "company_name": "Globe Civil Projects Limited",
+    "issue_year": 2025,
+    "isin": "INE0V3U01015",
+    "exchange_symbol": "544424",
+    "total_anchor_shares": 5028168.0,
+    "total_anchor_amount": 356999928.0,
+    "anchor_allocation_price": 71.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2025-06-23",
+    "document_date": "2025-06-23",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250623-43&attachedId=90feabbb-dd36-41f7-8aec-393afd56ec08",
+    "source_priority": 1,
+    "document_title": "Public Issue of GLOBE CIVIL PROJECTS LIMITED - Allocation to Anchor Investors. (GCPL - Company  anchor intimation letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-d16dc27f34_46a399c176.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-d16dc27f34",
+      "sr_no": 1,
+      "investor_name": "CHAN A KYA OPPORTUNITIES FUND I",
+      "normalized_investor_name": "CHAN A KYA OPPORTUNITIES FUND I",
+      "shares_allocated": 1056336.0,
+      "allocation_price": 71.0,
+      "allocation_amount": 74999856.0,
+      "percentage_of_anchor_portion": 21.01,
+      "anchor_bidding_date": "2025-06-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250623-43&attachedId=90feabbb-dd36-41f7-8aec-393afd56ec08",
+      "document_date": "2025-06-23"
+    },
+    {
+      "ipo_id": "hist-2025-d16dc27f34",
+      "sr_no": 2,
+      "investor_name": "MAY BANK SECURITIES PTE LTD - ODI",
+      "normalized_investor_name": "MAY BANK SECURITIES PTE LTD - ODI",
+      "shares_allocated": 845069.0,
+      "allocation_price": 71.0,
+      "allocation_amount": 59999899.0,
+      "percentage_of_anchor_portion": 16.81,
+      "anchor_bidding_date": "2025-06-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250623-43&attachedId=90feabbb-dd36-41f7-8aec-393afd56ec08",
+      "document_date": "2025-06-23"
+    },
+    {
+      "ipo_id": "hist-2025-d16dc27f34",
+      "sr_no": 3,
+      "investor_name": "BENANI CAPITAL- BENANI CAPITAL SCHEME 1",
+      "normalized_investor_name": "BENANI CAPITAL- BENANI CAPITAL SCHEME 1",
+      "shares_allocated": 845069.0,
+      "allocation_price": 71.0,
+      "allocation_amount": 59999899.0,
+      "percentage_of_anchor_portion": 16.81,
+      "anchor_bidding_date": "2025-06-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250623-43&attachedId=90feabbb-dd36-41f7-8aec-393afd56ec08",
+      "document_date": "2025-06-23"
+    },
+    {
+      "ipo_id": "hist-2025-d16dc27f34",
+      "sr_no": 4,
+      "investor_name": "STEP TRADE REVOLUTION FUND",
+      "normalized_investor_name": "STEP TRADE REVOLUTION FUND",
+      "shares_allocated": 802729.0,
+      "allocation_price": 71.0,
+      "allocation_amount": 56993759.0,
+      "percentage_of_anchor_portion": 15.96,
+      "anchor_bidding_date": "2025-06-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250623-43&attachedId=90feabbb-dd36-41f7-8aec-393afd56ec08",
+      "document_date": "2025-06-23"
+    },
+    {
+      "ipo_id": "hist-2025-d16dc27f34",
+      "sr_no": 5,
+      "investor_name": "LORDS MULTI GROWTH FUND",
+      "normalized_investor_name": "LORDS MULTI GROWTH FUND",
+      "shares_allocated": 774647.0,
+      "allocation_price": 71.0,
+      "allocation_amount": 54999937.0,
+      "percentage_of_anchor_portion": 15.41,
+      "anchor_bidding_date": "2025-06-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250623-43&attachedId=90feabbb-dd36-41f7-8aec-393afd56ec08",
+      "document_date": "2025-06-23"
+    },
+    {
+      "ipo_id": "hist-2025-d16dc27f34",
+      "sr_no": 6,
+      "investor_name": "COMPACT STRUCTURE FUND",
+      "normalized_investor_name": "COMPACT STRUCTURE FUND",
+      "shares_allocated": 704318.0,
+      "allocation_price": 71.0,
+      "allocation_amount": 50006578.0,
+      "percentage_of_anchor_portion": 14.01,
+      "anchor_bidding_date": "2025-06-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250623-43&attachedId=90feabbb-dd36-41f7-8aec-393afd56ec08",
+      "document_date": "2025-06-23"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-d16dc27f34",
+      "company_name": "Globe Civil Projects Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of GLOBE CIVIL PROJECTS LIMITED - Allocation to Anchor Investors. (GCPL - Company  anchor intimation letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250623-43&attachedId=90feabbb-dd36-41f7-8aec-393afd56ec08",
+      "notice_no": "20250623-43",
+      "document_date": "2025-06-23",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250623-43"
+    }
+  ],
+  "updated_at": "2026-12-23T06:37:05.113165+00:00"
+}

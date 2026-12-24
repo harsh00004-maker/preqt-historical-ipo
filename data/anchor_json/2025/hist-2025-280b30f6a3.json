@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-280b30f6a3",
+    "company_name": "HRS Aluglaze Limited",
+    "issue_year": 2025,
+    "isin": "INE1E1V01017",
+    "exchange_symbol": "4354",
+    "total_anchor_shares": 1044000.0,
+    "total_anchor_amount": 1044000.0,
+    "anchor_allocation_price": 96.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2025-12-10",
+    "document_date": "2025-12-10",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251210-64&attachedId=c0628544-8394-46bc-81a6-6008025b5f6e",
+    "source_priority": 1,
+    "document_title": "Public Issue of HRS ALUGLAZE  LIMITED- Allocation to Anchor Investors (Signed_Anchor_letter_Company.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-280b30f6a3_1942dce5a0.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-280b30f6a3",
+      "sr_no": 1,
+      "investor_name": "A kalpy a India Investment A kalpy a India Equity Fund",
+      "normalized_investor_name": "A kalpy a India Investment A kalpy a India Equity Fund",
+      "shares_allocated": 522000.0,
+      "allocation_price": 96.0,
+      "allocation_amount": 50112000.0,
+      "percentage_of_anchor_portion": 50.0,
+      "anchor_bidding_date": "2025-12-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251210-64&attachedId=c0628544-8394-46bc-81a6-6008025b5f6e",
+      "document_date": "2025-12-10"
+    },
+    {
+      "ipo_id": "hist-2025-280b30f6a3",
+      "sr_no": 2,
+      "investor_name": "Magn i fica Global Opportunities VCC- MGO High Conviction In corpora ted VCC Sub-Fund",
+      "normalized_investor_name": "Magn i fica Global Opportunities VCC- MGO High Conviction In corpora ted VCC Sub-Fund",
+      "shares_allocated": 522000.0,
+      "allocation_price": 96.0,
+      "allocation_amount": 50112000.0,
+      "percentage_of_anchor_portion": 50.0,
+      "anchor_bidding_date": "2025-12-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251210-64&attachedId=c0628544-8394-46bc-81a6-6008025b5f6e",
+      "document_date": "2025-12-10"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-280b30f6a3",
+      "company_name": "HRS Aluglaze Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of HRS ALUGLAZE  LIMITED- Allocation to Anchor Investors (Signed_Anchor_letter_Company.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251210-64&attachedId=c0628544-8394-46bc-81a6-6008025b5f6e",
+      "notice_no": "20251210-64",
+      "document_date": "2025-12-10",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251210-64"
+    }
+  ],
+  "updated_at": "2026-12-23T06:44:27.261554+00:00"
+}

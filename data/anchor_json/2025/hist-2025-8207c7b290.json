@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-8207c7b290",
+    "company_name": "AJC JEWEL MANUFACTURERS LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0XRR01010",
+    "exchange_symbol": "3982",
+    "total_anchor_shares": 452400.0,
+    "total_anchor_amount": 42978000.0,
+    "anchor_allocation_price": 95.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2025-06-20",
+    "document_date": "2025-06-20",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250620-26&attachedId=42700cec-6c84-4483-844a-6783a2fbfa12",
+    "source_priority": 1,
+    "document_title": "Public Issue of AJC JEWEL MANUFACTURERS LIMITED Allocation to Anchor Investors (Company Anchor Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-8207c7b290_3841bf4877.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-8207c7b290",
+      "sr_no": 1,
+      "investor_name": "Yikasa India EIF I Fund - Onpor tun i ties",
+      "normalized_investor_name": "Yikasa India EIF I Fund - Onpor tun i ties",
+      "shares_allocated": 241200.0,
+      "allocation_price": 95.0,
+      "allocation_amount": 22914000.0,
+      "percentage_of_anchor_portion": 3.32,
+      "anchor_bidding_date": "2025-06-20",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250620-26&attachedId=42700cec-6c84-4483-844a-6783a2fbfa12",
+      "document_date": "2025-06-20"
+    },
+    {
+      "ipo_id": "hist-2025-8207c7b290",
+      "sr_no": 2,
+      "investor_name": "Viney Growth Fund",
+      "normalized_investor_name": "Viney Growth Fund",
+      "shares_allocated": 211200.0,
+      "allocation_price": 95.0,
+      "allocation_amount": 20064000.0,
+      "percentage_of_anchor_portion": 46.68,
+      "anchor_bidding_date": "2025-06-20",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250620-26&attachedId=42700cec-6c84-4483-844a-6783a2fbfa12",
+      "document_date": "2025-06-20"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-8207c7b290",
+      "company_name": "AJC JEWEL MANUFACTURERS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of AJC JEWEL MANUFACTURERS LIMITED Allocation to Anchor Investors (Company Anchor Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250620-26&attachedId=42700cec-6c84-4483-844a-6783a2fbfa12",
+      "notice_no": "20250620-26",
+      "document_date": "2025-06-20",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250620-26"
+    }
+  ],
+  "updated_at": "2026-12-23T09:54:29.834507+00:00"
+}

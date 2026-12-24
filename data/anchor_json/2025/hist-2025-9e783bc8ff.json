@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-9e783bc8ff",
+    "company_name": "INDOGULF CROPSCIENCES LIMITED",
+    "issue_year": 2025,
+    "isin": "INE05J901018",
+    "exchange_symbol": "544432",
+    "total_anchor_shares": 5243242.0,
+    "total_anchor_amount": 581999862.0,
+    "anchor_allocation_price": 111.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2025-06-25",
+    "document_date": "2025-06-25",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250625-37&attachedId=801307aa-6ce7-44f6-a265-f4a92e13ae38",
+    "source_priority": 1,
+    "document_title": "Public Issue of INDOGULF CROPSCIENCES LIMITED - Allocation to Anchor Investors (Anchor Investor Allocation_ICL.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-9e783bc8ff_0e789c2c67.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-9e783bc8ff",
+      "sr_no": 1,
+      "investor_name": "ABAKKUS DIVERSIFIED ALPHA FUND",
+      "normalized_investor_name": "ABAKKUS DIVERSIFIED ALPHA FUND",
+      "shares_allocated": 2540538.0,
+      "allocation_price": 111.0,
+      "allocation_amount": 281999718.0,
+      "percentage_of_anchor_portion": 48.45,
+      "anchor_bidding_date": "2025-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250625-37&attachedId=801307aa-6ce7-44f6-a265-f4a92e13ae38",
+      "document_date": "2025-06-25"
+    },
+    {
+      "ipo_id": "hist-2025-9e783bc8ff",
+      "sr_no": 2,
+      "investor_name": "VINEY GROWTH FUND",
+      "normalized_investor_name": "VINEY GROWTH FUND",
+      "shares_allocated": 1351351.0,
+      "allocation_price": 111.0,
+      "allocation_amount": 149999961.0,
+      "percentage_of_anchor_portion": 25.77,
+      "anchor_bidding_date": "2025-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250625-37&attachedId=801307aa-6ce7-44f6-a265-f4a92e13ae38",
+      "document_date": "2025-06-25"
+    },
+    {
+      "ipo_id": "hist-2025-9e783bc8ff",
+      "sr_no": 3,
+      "investor_name": "SWYOM INDIA ALPHA FUND",
+      "normalized_investor_name": "SWYOM INDIA ALPHA FUND",
+      "shares_allocated": 450451.0,
+      "allocation_price": 111.0,
+      "allocation_amount": 50000061.0,
+      "percentage_of_anchor_portion": 8.59,
+      "anchor_bidding_date": "2025-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250625-37&attachedId=801307aa-6ce7-44f6-a265-f4a92e13ae38",
+      "document_date": "2025-06-25"
+    },
+    {
+      "ipo_id": "hist-2025-9e783bc8ff",
+      "sr_no": 4,
+      "investor_name": "SUN RISE INVESTMENT TRUST- SUN RISE INVESTMENT OPPORTUNITIES FUND",
+      "normalized_investor_name": "SUN RISE INVESTMENT TRUST- SUN RISE INVESTMENT OPPORTUNITIES FUND",
+      "shares_allocated": 450451.0,
+      "allocation_price": 111.0,
+      "allocation_amount": 50000061.0,
+      "percentage_of_anchor_portion": 8.59,
+      "anchor_bidding_date": "2025-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250625-37&attachedId=801307aa-6ce7-44f6-a265-f4a92e13ae38",
+      "document_date": "2025-06-25"
+    },
+    {
+      "ipo_id": "hist-2025-9e783bc8ff",
+      "sr_no": 5,
+      "investor_name": "RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED",
+      "normalized_investor_name": "RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED",
+      "shares_allocated": 450451.0,
+      "allocation_price": 111.0,
+      "allocation_amount": 50000061.0,
+      "percentage_of_anchor_portion": 8.59,
+      "anchor_bidding_date": "2025-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250625-37&attachedId=801307aa-6ce7-44f6-a265-f4a92e13ae38",
+      "document_date": "2025-06-25"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-9e783bc8ff",
+      "company_name": "INDOGULF CROPSCIENCES LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of INDOGULF CROPSCIENCES LIMITED - Allocation to Anchor Investors (Anchor Investor Allocation_ICL.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250625-37&attachedId=801307aa-6ce7-44f6-a265-f4a92e13ae38",
+      "notice_no": "20250625-37",
+      "document_date": "2025-06-25",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250625-37"
+    }
+  ],
+  "updated_at": "2026-12-23T06:33:39.235325+00:00"
+}

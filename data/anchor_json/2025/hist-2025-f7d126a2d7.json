@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-f7d126a2d7",
+    "company_name": "Jinkushal Industries Limited",
+    "issue_year": 2025,
+    "isin": "INE1FF001016",
+    "exchange_symbol": "544547",
+    "total_anchor_shares": 2878500.0,
+    "total_anchor_amount": 348298500.0,
+    "anchor_allocation_price": 121.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2025-09-24",
+    "document_date": "2025-09-24",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-17&attachedId=0b08e5d3-2430-45ac-80cc-a939dd04d616",
+    "source_priority": 1,
+    "document_title": "Public Issue of JINKUSHAL INDUSTRIES LIMITED - Allocation to Anchor Investors (Company anchor allocation letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-f7d126a2d7_5fb1eed72e.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-f7d126a2d7",
+      "sr_no": 1,
+      "investor_name": "NOMURA SING A PORE LIMITED ODI",
+      "normalized_investor_name": "NOMURA SING A PORE LIMITED ODI",
+      "shares_allocated": 528060.0,
+      "allocation_price": 121.0,
+      "allocation_amount": 63895260.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-17&attachedId=0b08e5d3-2430-45ac-80cc-a939dd04d616",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-f7d126a2d7",
+      "sr_no": 2,
+      "investor_name": "V I NEY GROWTH FUND",
+      "normalized_investor_name": "V I NEY GROWTH FUND",
+      "shares_allocated": 513960.0,
+      "allocation_price": 121.0,
+      "allocation_amount": 62189160.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-17&attachedId=0b08e5d3-2430-45ac-80cc-a939dd04d616",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-f7d126a2d7",
+      "sr_no": 3,
+      "investor_name": "STEP TRADE REVOLUTION FUND",
+      "normalized_investor_name": "STEP TRADE REVOLUTION FUND",
+      "shares_allocated": 513960.0,
+      "allocation_price": 121.0,
+      "allocation_amount": 62189160.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-17&attachedId=0b08e5d3-2430-45ac-80cc-a939dd04d616",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-f7d126a2d7",
+      "sr_no": 4,
+      "investor_name": "SANTOS HINDUS TRIES LIMITED",
+      "normalized_investor_name": "SANTOS HINDUS TRIES LIMITED",
+      "shares_allocated": 495960.0,
+      "allocation_price": 121.0,
+      "allocation_amount": 60011160.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-17&attachedId=0b08e5d3-2430-45ac-80cc-a939dd04d616",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-f7d126a2d7",
+      "sr_no": 5,
+      "investor_name": "SWYO MIND I A ALPHA FUND",
+      "normalized_investor_name": "SWYO MIND I A ALPHA FUND",
+      "shares_allocated": 413280.0,
+      "allocation_price": 121.0,
+      "allocation_amount": 50006880.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-17&attachedId=0b08e5d3-2430-45ac-80cc-a939dd04d616",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-f7d126a2d7",
+      "sr_no": 6,
+      "investor_name": "HDFC BANK LTD",
+      "normalized_investor_name": "HDFC BANK LTD",
+      "shares_allocated": 413280.0,
+      "allocation_price": 121.0,
+      "allocation_amount": 50006880.0,
+      "percentage_of_anchor_portion": null,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-17&attachedId=0b08e5d3-2430-45ac-80cc-a939dd04d616",
+      "document_date": "2025-09-24"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-f7d126a2d7",
+      "company_name": "Jinkushal Industries Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of JINKUSHAL INDUSTRIES LIMITED - Allocation to Anchor Investors (Company anchor allocation letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-17&attachedId=0b08e5d3-2430-45ac-80cc-a939dd04d616",
+      "notice_no": "20250924-17",
+      "document_date": "2025-09-24",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250924-17"
+    }
+  ],
+  "updated_at": "2026-12-23T05:47:55.639729+00:00"
+}

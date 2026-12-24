@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-ebe3705998",
+    "company_name": "SK MINERALS AND ADDITIVES LIMITED",
+    "issue_year": 2025,
+    "isin": "INE13YH01017",
+    "exchange_symbol": "4237",
+    "total_anchor_shares": 923000.0,
+    "total_anchor_amount": 117221000.0,
+    "anchor_allocation_price": 127.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2025-10-09",
+    "document_date": "2025-10-09",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251009-69&attachedId=e35309b4-fd30-4b44-aafc-d2d86bab4824",
+    "source_priority": 1,
+    "document_title": "Public Issue of SK MINERALS & ADDITIVES LIMITED- Allocation to Anchor Investors (Company Anchor  Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-ebe3705998_7567da94df.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-ebe3705998",
+      "sr_no": 1,
+      "investor_name": "Chem i cal Industries Private",
+      "normalized_investor_name": "Chem i cal Industries Private",
+      "shares_allocated": 177000.0,
+      "allocation_price": 127.0,
+      "allocation_amount": 22479000.0,
+      "percentage_of_anchor_portion": 19.18,
+      "anchor_bidding_date": "2025-10-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251009-69&attachedId=e35309b4-fd30-4b44-aafc-d2d86bab4824",
+      "document_date": "2025-10-09"
+    },
+    {
+      "ipo_id": "hist-2025-ebe3705998",
+      "sr_no": 2,
+      "investor_name": "Global Opportunities Fund",
+      "normalized_investor_name": "Global Opportunities Fund",
+      "shares_allocated": 158000.0,
+      "allocation_price": 127.0,
+      "allocation_amount": 20066000.0,
+      "percentage_of_anchor_portion": 17.12,
+      "anchor_bidding_date": "2025-10-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251009-69&attachedId=e35309b4-fd30-4b44-aafc-d2d86bab4824",
+      "document_date": "2025-10-09"
+    },
+    {
+      "ipo_id": "hist-2025-ebe3705998",
+      "sr_no": 3,
+      "investor_name": "Rajas than Global Securities Private",
+      "normalized_investor_name": "Rajas than Global Securities Private",
+      "shares_allocated": 158000.0,
+      "allocation_price": 127.0,
+      "allocation_amount": 20066000.0,
+      "percentage_of_anchor_portion": 17.12,
+      "anchor_bidding_date": "2025-10-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251009-69&attachedId=e35309b4-fd30-4b44-aafc-d2d86bab4824",
+      "document_date": "2025-10-09"
+    },
+    {
+      "ipo_id": "hist-2025-ebe3705998",
+      "sr_no": 4,
+      "investor_name": "Securities Private Limited",
+      "normalized_investor_name": "Securities Private Limited",
+      "shares_allocated": 158000.0,
+      "allocation_price": 127.0,
+      "allocation_amount": 20066000.0,
+      "percentage_of_anchor_portion": 17.12,
+      "anchor_bidding_date": "2025-10-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251009-69&attachedId=e35309b4-fd30-4b44-aafc-d2d86bab4824",
+      "document_date": "2025-10-09"
+    },
+    {
+      "ipo_id": "hist-2025-ebe3705998",
+      "sr_no": 5,
+      "investor_name": "Miner v a Ventures Fund",
+      "normalized_investor_name": "Miner v a Ventures Fund",
+      "shares_allocated": 158000.0,
+      "allocation_price": 127.0,
+      "allocation_amount": 20066000.0,
+      "percentage_of_anchor_portion": 17.12,
+      "anchor_bidding_date": "2025-10-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251009-69&attachedId=e35309b4-fd30-4b44-aafc-d2d86bab4824",
+      "document_date": "2025-10-09"
+    },
+    {
+      "ipo_id": "hist-2025-ebe3705998",
+      "sr_no": 6,
+      "investor_name": "Chan a kya Opportunities Fund I",
+      "normalized_investor_name": "Chan a kya Opportunities Fund I",
+      "shares_allocated": 114000.0,
+      "allocation_price": 127.0,
+      "allocation_amount": 14478000.0,
+      "percentage_of_anchor_portion": 12.39,
+      "anchor_bidding_date": "2025-10-09",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251009-69&attachedId=e35309b4-fd30-4b44-aafc-d2d86bab4824",
+      "document_date": "2025-10-09"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-ebe3705998",
+      "company_name": "SK MINERALS AND ADDITIVES LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of SK MINERALS & ADDITIVES LIMITED- Allocation to Anchor Investors (Company Anchor  Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251009-69&attachedId=e35309b4-fd30-4b44-aafc-d2d86bab4824",
+      "notice_no": "20251009-69",
+      "document_date": "2025-10-09",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251009-69"
+    }
+  ],
+  "updated_at": "2026-12-23T07:19:45.457941+00:00"
+}

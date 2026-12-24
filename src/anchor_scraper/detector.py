@@ -49,7 +49,7 @@ _ALLOC_PRICE_RE = re.compile(
 
 _TOTAL_SHARES_RE = re.compile(
     r"(?:allocation\s*of\s*(?:an\s*)?aggregate\s*of|aggregate\s*allocation\s*of|"
-    r"finali[sz]ed\s*allocation\s*of(?:\s*an\s*aggregate\s*of)?)\s*"
+    r"finali[sz]ed\s*(?:the\s*)?allocation\s*of(?:\s*an\s*aggregate\s*of)?)\s*"
     r"([\d,.]+)\s*equity\s*shares",
     re.I,
 )
@@ -75,6 +75,26 @@ class AnchorDocumentAnalysis:
     reason: str = ""
 
 
+def _is_signature_only_page(text: str) -> bool:
+    """Return True when page text is only a digital-signature stamp over a scanned image."""
+    low = text.lower()
+    if "digitally signed by" not in low:
+        return False
+    if len(text.strip()) < 1200 and not any(k in low for k in ("anchor", "equity", "shares", "investor")):
+        return True
+    # Strip typical X.509 signature lines and check if real content remains
+    non_sig = [
+        ln
+        for ln in text.splitlines()
+        if ln.strip()
+        and not any(
+            k in ln.lower()
+            for k in ("digitally signed", "dn:", "serialnumber=", "postalcode=", "2.5.4.", "email=", "date:")
+        )
+    ]
+    return is_unreadable_text("\n".join(non_sig)) or len(" ".join(non_sig).strip()) < 150
+
+
 def read_pdf_pages(
     pdf_path: Path,
     *,
@@ -88,7 +108,11 @@ def read_pdf_pages(
         limit = min(total, max_pages)
         pages = [doc[i].get_text("text") or "" for i in range(limit)]
         pages_tsv: list[list[dict[str, Any]]] = [[] for _ in pages]
-        unreadable = [i for i, t in enumerate(pages) if is_unreadable_text(t) or "(cid:" in t]
+        unreadable = [
+            i
+            for i, t in enumerate(pages)
+            if is_unreadable_text(t) or "(cid:" in t or _is_signature_only_page(t)
+        ]
         # Populate TSV-format word boxes from PyMuPDF for readable pages (exact coords for hybrid/borderless PDFs)
         scale = 200.0 / 72.0
         for i in range(limit):

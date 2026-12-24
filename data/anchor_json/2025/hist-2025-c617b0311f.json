@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-c617b0311f",
+    "company_name": "INFINITY INFOWAY LIMITED",
+    "issue_year": 2025,
+    "isin": "INE16XA01017",
+    "exchange_symbol": "4209",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": null,
+    "document_date": null,
+    "source": "bse",
+    "source_url": null,
+    "source_priority": null,
+    "document_title": null,
+    "local_pdf_path": null
+  },
+  "investors": [],
+  "validation_status": "no_anchor_data",
+  "validation_reasons": [
+    "No final BSE Anchor Investor allocation document found"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-c617b0311f",
+      "company_name": "INFINITY INFOWAY LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of INFINITY INFOWAY LIMITED- Allocation to Anchor Investors (Company_Anchor Allocation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-44&attachedId=11358a65-e2ff-467c-bc52-b39b307614cb",
+      "notice_no": "20250929-44",
+      "document_date": "2025-09-29",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250929-44"
+    }
+  ],
+  "updated_at": "2026-12-23T07:19:58.751408+00:00"
+}

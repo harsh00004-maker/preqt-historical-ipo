@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-4a2a50a53e",
+    "company_name": "H M ELECTRO MECH LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0DZD01015",
+    "exchange_symbol": "3807",
+    "total_anchor_shares": 1052800.0,
+    "total_anchor_amount": 78960000.0,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2025-01-23",
+    "document_date": "2025-01-23",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-9&attachedId=fda265ef-9a61-40c4-8b71-0c8c8127921d",
+    "source_priority": 1,
+    "document_title": "Public Issue of H.M. ELECTRO MECH LIMITED- Allocation to Anchor Investors (Anchor Allocation Report-Issuer.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-4a2a50a53e_50c566adad.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-4a2a50a53e",
+      "sr_no": 1,
+      "investor_name": "INDIA MAX INVESTMENT FUND LIMITED",
+      "normalized_investor_name": "INDIA MAX INVESTMENT FUND LIMITED",
+      "shares_allocated": 507200.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 38040000.0,
+      "percentage_of_anchor_portion": 48.18,
+      "anchor_bidding_date": "2025-01-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-9&attachedId=fda265ef-9a61-40c4-8b71-0c8c8127921d",
+      "document_date": "2025-01-23"
+    },
+    {
+      "ipo_id": "hist-2025-4a2a50a53e",
+      "sr_no": 2,
+      "investor_name": "AARTH AIF",
+      "normalized_investor_name": "AARTH AIF",
+      "shares_allocated": 142400.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 10680000.0,
+      "percentage_of_anchor_portion": 13.53,
+      "anchor_bidding_date": "2025-01-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-9&attachedId=fda265ef-9a61-40c4-8b71-0c8c8127921d",
+      "document_date": "2025-01-23"
+    },
+    {
+      "ipo_id": "hist-2025-4a2a50a53e",
+      "sr_no": 3,
+      "investor_name": "MONEY WISE FINANCIAL SERVICES PRIVATE LIMITED",
+      "normalized_investor_name": "MONEY WISE FINANCIAL SERVICES PRIVATE LIMITED",
+      "shares_allocated": 134400.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 12.77,
+      "anchor_bidding_date": "2025-01-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-9&attachedId=fda265ef-9a61-40c4-8b71-0c8c8127921d",
+      "document_date": "2025-01-23"
+    },
+    {
+      "ipo_id": "hist-2025-4a2a50a53e",
+      "sr_no": 4,
+      "investor_name": "PINE OAK GLOBAL FUND",
+      "normalized_investor_name": "PINE OAK GLOBAL FUND",
+      "shares_allocated": 134400.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 12.77,
+      "anchor_bidding_date": "2025-01-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-9&attachedId=fda265ef-9a61-40c4-8b71-0c8c8127921d",
+      "document_date": "2025-01-23"
+    },
+    {
+      "ipo_id": "hist-2025-4a2a50a53e",
+      "sr_no": 5,
+      "investor_name": "SAINT CAPITAL FUND",
+      "normalized_investor_name": "SAINT CAPITAL FUND",
+      "shares_allocated": 134400.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 12.77,
+      "anchor_bidding_date": "2025-01-23",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-9&attachedId=fda265ef-9a61-40c4-8b71-0c8c8127921d",
+      "document_date": "2025-01-23"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-4a2a50a53e",
+      "company_name": "H M ELECTRO MECH LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of H.M. ELECTRO MECH LIMITED- Allocation to Anchor Investors (Anchor Allocation Report-Issuer.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250123-9&attachedId=fda265ef-9a61-40c4-8b71-0c8c8127921d",
+      "notice_no": "20250123-9",
+      "document_date": "2025-01-23",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250123-9"
+    }
+  ],
+  "updated_at": "2026-12-23T10:00:14.064369+00:00"
+}

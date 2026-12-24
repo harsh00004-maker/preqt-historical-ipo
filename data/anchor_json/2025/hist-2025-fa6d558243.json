@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-fa6d558243",
+    "company_name": "EXATO TECHNOLOGIES LIMITED",
+    "issue_year": 2025,
+    "isin": "INE1E4401010",
+    "exchange_symbol": "4324",
+    "total_anchor_shares": 761000.0,
+    "total_anchor_amount": 106540000.0,
+    "anchor_allocation_price": 140.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2025-11-27",
+    "document_date": "2025-11-27",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251127-22&attachedId=80f26f3a-8b04-4db8-b38c-ba705ce6f928",
+    "source_priority": 1,
+    "document_title": "Public Issue of EXATO TECHNOLOGIES LIMITED - Allocation to Anchor Investors (Anchor Intimation Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-fa6d558243_543a01ab0f.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-fa6d558243",
+      "sr_no": 1,
+      "investor_name": "Nine Alps Trust-Nine Alps Opportunity Fund",
+      "normalized_investor_name": "Nine Alps Trust-Nine Alps Opportunity Fund",
+      "shares_allocated": 603000.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 84420000.0,
+      "percentage_of_anchor_portion": 79.24,
+      "anchor_bidding_date": "2025-11-27",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251127-22&attachedId=80f26f3a-8b04-4db8-b38c-ba705ce6f928",
+      "document_date": "2025-11-27"
+    },
+    {
+      "ipo_id": "hist-2025-fa6d558243",
+      "sr_no": 2,
+      "investor_name": "Vira AIF Trust-Vira Bharat Opportunities Fund",
+      "normalized_investor_name": "Vira AIF Trust-Vira Bharat Opportunities Fund",
+      "shares_allocated": 83000.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 11620000.0,
+      "percentage_of_anchor_portion": 10.91,
+      "anchor_bidding_date": "2025-11-27",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251127-22&attachedId=80f26f3a-8b04-4db8-b38c-ba705ce6f928",
+      "document_date": "2025-11-27"
+    },
+    {
+      "ipo_id": "hist-2025-fa6d558243",
+      "sr_no": 3,
+      "investor_name": "Vikasa India EIFI Fund-Incube Global",
+      "normalized_investor_name": "Vikasa India EIFI Fund-Incube Global",
+      "shares_allocated": 75000.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 10500000.0,
+      "percentage_of_anchor_portion": 9.85,
+      "anchor_bidding_date": "2025-11-27",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251127-22&attachedId=80f26f3a-8b04-4db8-b38c-ba705ce6f928",
+      "document_date": "2025-11-27"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-fa6d558243",
+      "company_name": "EXATO TECHNOLOGIES LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of EXATO TECHNOLOGIES LIMITED - Allocation to Anchor Investors (Anchor Intimation Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251127-22&attachedId=80f26f3a-8b04-4db8-b38c-ba705ce6f928",
+      "notice_no": "20251127-22",
+      "document_date": "2025-11-27",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251127-22"
+    }
+  ],
+  "updated_at": "2026-12-23T07:16:22.319149+00:00"
+}

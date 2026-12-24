@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-e69242733e",
+    "company_name": "INDOBELL INSULATIONS LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0FK501019",
+    "exchange_symbol": "3781",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": null,
+    "document_date": null,
+    "source": "bse",
+    "source_url": null,
+    "source_priority": null,
+    "document_title": null,
+    "local_pdf_path": null
+  },
+  "investors": [],
+  "validation_status": "no_anchor_data",
+  "validation_reasons": [
+    "No final BSE Anchor Investor allocation document found"
+  ],
+  "discovered_documents": [],
+  "updated_at": "2026-12-23T10:02:34.356536+00:00"
+}

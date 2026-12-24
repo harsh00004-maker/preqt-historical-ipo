@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-3038e60b3c",
+    "company_name": "Purple wave Infocom Limited",
+    "issue_year": 2025,
+    "isin": "INE0VDK01019",
+    "exchange_symbol": "4327",
+    "total_anchor_shares": 634000.0,
+    "total_anchor_amount": 79884000.0,
+    "anchor_allocation_price": 126.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": "2025-11-27",
+    "document_date": "2025-11-27",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251127-50&attachedId=fd246113-dd7e-47b2-b1a6-875135914d4f",
+    "source_priority": 1,
+    "document_title": "Public Issue of PURPLE WAVE INFOCOM LIMITED - Allocation to Anchor Investors (Company Anchor Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-3038e60b3c_a820676a10.pdf"
+  },
+  "investors": [],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Anchor allocation table detected but 0 investor rows extracted"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-3038e60b3c",
+      "company_name": "Purple wave Infocom Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of PURPLE WAVE INFOCOM LIMITED - Allocation to Anchor Investors (Company Anchor Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251127-50&attachedId=fd246113-dd7e-47b2-b1a6-875135914d4f",
+      "notice_no": "20251127-50",
+      "document_date": "2025-11-27",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251127-50"
+    }
+  ],
+  "updated_at": "2026-12-23T07:16:38.798796+00:00"
+}

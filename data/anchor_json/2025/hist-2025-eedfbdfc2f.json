@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-eedfbdfc2f",
+    "company_name": "TELGE PROJECTS LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0SRP01014",
+    "exchange_symbol": "4189",
+    "total_anchor_shares": 733200.0,
+    "total_anchor_amount": 76986000.0,
+    "anchor_allocation_price": 105.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2025-09-24",
+    "document_date": "2025-09-24",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-40&attachedId=25e44a2e-05c9-4d04-a721-f184077e582f",
+    "source_priority": 1,
+    "document_title": "Public Issue of TELGE PROJECTS LIMITED - Allocation to Anchor Investors (Anchor Intimation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-eedfbdfc2f_3fc3c5a26d.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-eedfbdfc2f",
+      "sr_no": 1,
+      "investor_name": "Aarth AIF Growth Fund",
+      "normalized_investor_name": "Aarth AIF Growth Fund",
+      "shares_allocated": 96000.0,
+      "allocation_price": 105.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 13.09,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-40&attachedId=25e44a2e-05c9-4d04-a721-f184077e582f",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-eedfbdfc2f",
+      "sr_no": 2,
+      "investor_name": "In v i cta Continuum Fund I",
+      "normalized_investor_name": "In v i cta Continuum Fund I",
+      "shares_allocated": 96000.0,
+      "allocation_price": 105.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 13.09,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-40&attachedId=25e44a2e-05c9-4d04-a721-f184077e582f",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-eedfbdfc2f",
+      "sr_no": 3,
+      "investor_name": "Grobiz SME Opportunity Fund",
+      "normalized_investor_name": "Grobiz SME Opportunity Fund",
+      "shares_allocated": 192000.0,
+      "allocation_price": 105.0,
+      "allocation_amount": 20160000.0,
+      "percentage_of_anchor_portion": 26.19,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-40&attachedId=25e44a2e-05c9-4d04-a721-f184077e582f",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-eedfbdfc2f",
+      "sr_no": 4,
+      "investor_name": "Aanjay Ageless AIF Fund",
+      "normalized_investor_name": "Aanjay Ageless AIF Fund",
+      "shares_allocated": 96000.0,
+      "allocation_price": 105.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 13.09,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-40&attachedId=25e44a2e-05c9-4d04-a721-f184077e582f",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-eedfbdfc2f",
+      "sr_no": 5,
+      "investor_name": "Cull in an Opprts Fund Vcc-Cull in an Opportunities In corpora ted Vcc Sub Fund 1",
+      "normalized_investor_name": "Cull in an Opprts Fund Vcc-Cull in an Opportunities In corpora ted Vcc Sub Fund 1",
+      "shares_allocated": 96000.0,
+      "allocation_price": 105.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 13.09,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-40&attachedId=25e44a2e-05c9-4d04-a721-f184077e582f",
+      "document_date": "2025-09-24"
+    },
+    {
+      "ipo_id": "hist-2025-eedfbdfc2f",
+      "sr_no": 6,
+      "investor_name": "Silver Stride India Global Fund",
+      "normalized_investor_name": "Silver Stride India Global Fund",
+      "shares_allocated": 157200.0,
+      "allocation_price": 105.0,
+      "allocation_amount": 16506000.0,
+      "percentage_of_anchor_portion": 21.44,
+      "anchor_bidding_date": "2025-09-24",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-40&attachedId=25e44a2e-05c9-4d04-a721-f184077e582f",
+      "document_date": "2025-09-24"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-eedfbdfc2f",
+      "company_name": "TELGE PROJECTS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of TELGE PROJECTS LIMITED - Allocation to Anchor Investors (Anchor Intimation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250924-40&attachedId=25e44a2e-05c9-4d04-a721-f184077e582f",
+      "notice_no": "20250924-40",
+      "document_date": "2025-09-24",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250924-40"
+    }
+  ],
+  "updated_at": "2026-12-23T07:21:37.895344+00:00"
+}

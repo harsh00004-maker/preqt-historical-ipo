@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-4af8c3c840",
+    "company_name": "GALLARD STEEL LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0BUQ01012",
+    "exchange_symbol": "4304",
+    "total_anchor_shares": 709000.0,
+    "total_anchor_amount": 106350000.0,
+    "anchor_allocation_price": 150.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2025-11-18",
+    "document_date": "2025-11-18",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251118-27&attachedId=8633a280-0e82-4939-ad9f-aa9acc31e3eb",
+    "source_priority": 1,
+    "document_title": "Public Issue of GALLARD STEEL LIMITED- Allocation to Anchor Investors (Anchor letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-4af8c3c840_30013b53cf.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-4af8c3c840",
+      "sr_no": 1,
+      "investor_name": "Vikasa India EIFI Fund-Incube Global Opportunities",
+      "normalized_investor_name": "Vikasa India EIFI Fund-Incube Global Opportunities",
+      "shares_allocated": 209000.0,
+      "allocation_price": 150.0,
+      "allocation_amount": 31350000.0,
+      "percentage_of_anchor_portion": 29.48,
+      "anchor_bidding_date": "2025-11-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251118-27&attachedId=8633a280-0e82-4939-ad9f-aa9acc31e3eb",
+      "document_date": "2025-11-18"
+    },
+    {
+      "ipo_id": "hist-2025-4af8c3c840",
+      "sr_no": 2,
+      "investor_name": "Cognizant Capital Dynamic Opportunities Fund",
+      "normalized_investor_name": "Cognizant Capital Dynamic Opportunities Fund",
+      "shares_allocated": 200000.0,
+      "allocation_price": 150.0,
+      "allocation_amount": 30000000.0,
+      "percentage_of_anchor_portion": 28.21,
+      "anchor_bidding_date": "2025-11-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251118-27&attachedId=8633a280-0e82-4939-ad9f-aa9acc31e3eb",
+      "document_date": "2025-11-18"
+    },
+    {
+      "ipo_id": "hist-2025-4af8c3c840",
+      "sr_no": 3,
+      "investor_name": "Sage one-Flagship Growth OE Fund",
+      "normalized_investor_name": "Sage one-Flagship Growth OE Fund",
+      "shares_allocated": 166000.0,
+      "allocation_price": 150.0,
+      "allocation_amount": 24900000.0,
+      "percentage_of_anchor_portion": 23.41,
+      "anchor_bidding_date": "2025-11-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251118-27&attachedId=8633a280-0e82-4939-ad9f-aa9acc31e3eb",
+      "document_date": "2025-11-18"
+    },
+    {
+      "ipo_id": "hist-2025-4af8c3c840",
+      "sr_no": 4,
+      "investor_name": "Miner v a Ventures Fund",
+      "normalized_investor_name": "Miner v a Ventures Fund",
+      "shares_allocated": 134000.0,
+      "allocation_price": 150.0,
+      "allocation_amount": 20100000.0,
+      "percentage_of_anchor_portion": 18.9,
+      "anchor_bidding_date": "2025-11-18",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251118-27&attachedId=8633a280-0e82-4939-ad9f-aa9acc31e3eb",
+      "document_date": "2025-11-18"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-4af8c3c840",
+      "company_name": "GALLARD STEEL LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of GALLARD STEEL LIMITED- Allocation to Anchor Investors (Anchor letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251118-27&attachedId=8633a280-0e82-4939-ad9f-aa9acc31e3eb",
+      "notice_no": "20251118-27",
+      "document_date": "2025-11-18",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251118-27"
+    }
+  ],
+  "updated_at": "2026-12-23T07:16:52.966515+00:00"
+}

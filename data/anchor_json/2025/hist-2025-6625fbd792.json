@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-6625fbd792",
+    "company_name": "AMANTA HEALTHCARE LIMITED",
+    "issue_year": 2025,
+    "isin": "INE084K01015",
+    "exchange_symbol": "4118",
+    "total_anchor_shares": 3000000.0,
+    "total_anchor_amount": 378000000.0,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2025-08-29",
+    "document_date": "2025-08-29",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250829-34&attachedId=18965e6f-ddd8-494f-8b7e-2b2040f8b665",
+    "source_priority": 1,
+    "document_title": "Public Issue of AMANTA HEALTHCARE LIMITED- Allocation to Anchor Investors (Company Anchor intimation letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-6625fbd792_409d08d4f3.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-6625fbd792",
+      "sr_no": 1,
+      "investor_name": "Bandhan Small Cap Fund",
+      "normalized_investor_name": "Bandhan Small Cap Fund",
+      "shares_allocated": 793730.0,
+      "allocation_price": 126.0,
+      "allocation_amount": 100009980.0,
+      "percentage_of_anchor_portion": 26.46,
+      "anchor_bidding_date": "2025-08-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250829-34&attachedId=18965e6f-ddd8-494f-8b7e-2b2040f8b665",
+      "document_date": "2025-08-29"
+    },
+    {
+      "ipo_id": "hist-2025-6625fbd792",
+      "sr_no": 2,
+      "investor_name": "Sanshi Fund-1",
+      "normalized_investor_name": "Sanshi Fund-1",
+      "shares_allocated": 595010.0,
+      "allocation_price": 126.0,
+      "allocation_amount": 74971260.0,
+      "percentage_of_anchor_portion": 19.83,
+      "anchor_bidding_date": "2025-08-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250829-34&attachedId=18965e6f-ddd8-494f-8b7e-2b2040f8b665",
+      "document_date": "2025-08-29"
+    },
+    {
+      "ipo_id": "hist-2025-6625fbd792",
+      "sr_no": 3,
+      "investor_name": "Perpetuity Health to Wealth (H2W) Rising Fund",
+      "normalized_investor_name": "Perpetuity Health to Wealth (H2W) Rising Fund",
+      "shares_allocated": 420665.0,
+      "allocation_price": 126.0,
+      "allocation_amount": 53003790.0,
+      "percentage_of_anchor_portion": 14.02,
+      "anchor_bidding_date": "2025-08-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250829-34&attachedId=18965e6f-ddd8-494f-8b7e-2b2040f8b665",
+      "document_date": "2025-08-29"
+    },
+    {
+      "ipo_id": "hist-2025-6625fbd792",
+      "sr_no": 4,
+      "investor_name": "Aarth Growth Fund",
+      "normalized_investor_name": "Aarth Growth Fund",
+      "shares_allocated": 396865.0,
+      "allocation_price": 126.0,
+      "allocation_amount": 50004990.0,
+      "percentage_of_anchor_portion": 13.23,
+      "anchor_bidding_date": "2025-08-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250829-34&attachedId=18965e6f-ddd8-494f-8b7e-2b2040f8b665",
+      "document_date": "2025-08-29"
+    },
+    {
+      "ipo_id": "hist-2025-6625fbd792",
+      "sr_no": 5,
+      "investor_name": "Sun rise Investment Trust-Sun rise Investment Opportunities Fund",
+      "normalized_investor_name": "Sun rise Investment Trust-Sun rise Investment Opportunities Fund",
+      "shares_allocated": 396865.0,
+      "allocation_price": 126.0,
+      "allocation_amount": 50004990.0,
+      "percentage_of_anchor_portion": 13.23,
+      "anchor_bidding_date": "2025-08-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250829-34&attachedId=18965e6f-ddd8-494f-8b7e-2b2040f8b665",
+      "document_date": "2025-08-29"
+    },
+    {
+      "ipo_id": "hist-2025-6625fbd792",
+      "sr_no": 6,
+      "investor_name": "Fin a venue Capital Trust- Fin a venue Growth Fund",
+      "normalized_investor_name": "Fin a venue Capital Trust- Fin a venue Growth Fund",
+      "shares_allocated": 396865.0,
+      "allocation_price": 126.0,
+      "allocation_amount": 50004990.0,
+      "percentage_of_anchor_portion": 13.23,
+      "anchor_bidding_date": "2025-08-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250829-34&attachedId=18965e6f-ddd8-494f-8b7e-2b2040f8b665",
+      "document_date": "2025-08-29"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-6625fbd792",
+      "company_name": "AMANTA HEALTHCARE LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of AMANTA HEALTHCARE LIMITED- Allocation to Anchor Investors (Company Anchor intimation letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250829-34&attachedId=18965e6f-ddd8-494f-8b7e-2b2040f8b665",
+      "notice_no": "20250829-34",
+      "document_date": "2025-08-29",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250829-34"
+    }
+  ],
+  "updated_at": "2026-12-23T07:39:19.130718+00:00"
+}

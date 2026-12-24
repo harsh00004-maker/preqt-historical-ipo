@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-4215ca719b",
+    "company_name": "IDENTIXWEB LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0PA401012",
+    "exchange_symbol": "3869",
+    "total_anchor_shares": 876000.0,
+    "total_anchor_amount": 47304000.0,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2025-03-25",
+    "document_date": "2025-03-25",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250325-40&attachedId=9ca317c1-f340-4411-8217-9a5a08a1cc12",
+    "source_priority": 1,
+    "document_title": "Public Issue of IDENTIXWEB LIMITED- Allocation to Anchor Investors (Anchor Allocation Report - Issuer.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-4215ca719b_af23794e54.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-4215ca719b",
+      "sr_no": 1,
+      "investor_name": "CRAFT EMERGING MARKET FUND PCC- ELITE CAPITAL FUND",
+      "normalized_investor_name": "CRAFT EMERGING MARKET FUND PCC- ELITE CAPITAL FUND",
+      "shares_allocated": 336000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 18144000.0,
+      "percentage_of_anchor_portion": 38.36,
+      "anchor_bidding_date": "2025-03-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250325-40&attachedId=9ca317c1-f340-4411-8217-9a5a08a1cc12",
+      "document_date": "2025-03-25"
+    },
+    {
+      "ipo_id": "hist-2025-4215ca719b",
+      "sr_no": 2,
+      "investor_name": "M7 GLOBAL FUND PCC NOLANA",
+      "normalized_investor_name": "M7 GLOBAL FUND PCC NOLANA",
+      "shares_allocated": 540000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 29160000.0,
+      "percentage_of_anchor_portion": 61.64,
+      "anchor_bidding_date": "2025-03-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250325-40&attachedId=9ca317c1-f340-4411-8217-9a5a08a1cc12",
+      "document_date": "2025-03-25"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-4215ca719b",
+      "company_name": "IDENTIXWEB LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of IDENTIXWEB LIMITED- Allocation to Anchor Investors (Anchor Allocation Report - Issuer.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250325-40&attachedId=9ca317c1-f340-4411-8217-9a5a08a1cc12",
+      "notice_no": "20250325-40",
+      "document_date": "2025-03-25",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250325-40"
+    }
+  ],
+  "updated_at": "2026-12-23T09:56:53.074691+00:00"
+}

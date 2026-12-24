@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-02027310fd",
+    "company_name": "Wakefit Innovations Limited",
+    "issue_year": 2025,
+    "isin": "INE0E7301029",
+    "exchange_symbol": "544642",
+    "total_anchor_shares": 29743590.0,
+    "total_anchor_amount": 5800000050.0,
+    "anchor_allocation_price": 195.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2025-12-05",
+    "document_date": "2025-12-05",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251205-66&attachedId=5e97e7f1-be5b-4bd0-9b60-010aec43027f",
+    "source_priority": 1,
+    "document_title": "Public Issue of WAKEFIT INNOVATIONS LIMITED- Allocation to Anchor Investors (Anchor Allocation - SE Intimation Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-02027310fd_b8d2208663.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-02027310fd",
+      "sr_no": 1,
+      "investor_name": "CHILDRENS FUND",
+      "normalized_investor_name": "CHILDRENS FUND",
+      "shares_allocated": 2331680.0,
+      "allocation_price": 195.0,
+      "allocation_amount": 454677600.0,
+      "percentage_of_anchor_portion": 7.8,
+      "anchor_bidding_date": "2025-12-05",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251205-66&attachedId=5e97e7f1-be5b-4bd0-9b60-010aec43027f",
+      "document_date": "2025-12-05"
+    },
+    {
+      "ipo_id": "hist-2025-02027310fd",
+      "sr_no": 2,
+      "investor_name": "NON CYCLICAL CONSUMER FUND",
+      "normalized_investor_name": "NON CYCLICAL CONSUMER FUND",
+      "shares_allocated": 847856.0,
+      "allocation_price": 195.0,
+      "allocation_amount": 165331920.0,
+      "percentage_of_anchor_portion": 2.9,
+      "anchor_bidding_date": "2025-12-05",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251205-66&attachedId=5e97e7f1-be5b-4bd0-9b60-010aec43027f",
+      "document_date": "2025-12-05"
+    },
+    {
+      "ipo_id": "hist-2025-02027310fd",
+      "sr_no": 3,
+      "investor_name": "FUND A/C AXIS CONSUMPTION FUND",
+      "normalized_investor_name": "FUND A/C AXIS CONSUMPTION FUND",
+      "shares_allocated": 861536.0,
+      "allocation_price": 195.0,
+      "allocation_amount": 167999520.0,
+      "percentage_of_anchor_portion": 2.9,
+      "anchor_bidding_date": "2025-12-05",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251205-66&attachedId=5e97e7f1-be5b-4bd0-9b60-010aec43027f",
+      "document_date": "2025-12-05"
+    },
+    {
+      "ipo_id": "hist-2025-02027310fd",
+      "sr_no": 4,
+      "investor_name": "LTD A/C AXIS MUTUAL FUND A/C AXIS FLEXI CAP FUND",
+      "normalized_investor_name": "LTD A/C AXIS MUTUAL FUND A/C AXIS FLEXI CAP FUND",
+      "shares_allocated": 430920.0,
+      "allocation_price": 195.0,
+      "allocation_amount": 84029400.0,
+      "percentage_of_anchor_portion": 1.4,
+      "anchor_bidding_date": "2025-12-05",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251205-66&attachedId=5e97e7f1-be5b-4bd0-9b60-010aec43027f",
+      "document_date": "2025-12-05"
+    },
+    {
+      "ipo_id": "hist-2025-02027310fd",
+      "sr_no": 5,
+      "investor_name": "FUND A/C AXIS INNOVATION FUND",
+      "normalized_investor_name": "FUND A/C AXIS INNOVATION FUND",
+      "shares_allocated": 538460.0,
+      "allocation_price": 195.0,
+      "allocation_amount": 104999700.0,
+      "percentage_of_anchor_portion": 1.8,
+      "anchor_bidding_date": "2025-12-05",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251205-66&attachedId=5e97e7f1-be5b-4bd0-9b60-010aec43027f",
+      "document_date": "2025-12-05"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Sum of shares (5,010,452) != reported total_anchor_shares (29,743,590)"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-02027310fd",
+      "company_name": "Wakefit Innovations Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of WAKEFIT INNOVATIONS LIMITED- Allocation to Anchor Investors (Anchor Allocation - SE Intimation Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251205-66&attachedId=5e97e7f1-be5b-4bd0-9b60-010aec43027f",
+      "notice_no": "20251205-66",
+      "document_date": "2025-12-05",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251205-66"
+    }
+  ],
+  "updated_at": "2026-12-23T06:17:01.734939+00:00"
+}

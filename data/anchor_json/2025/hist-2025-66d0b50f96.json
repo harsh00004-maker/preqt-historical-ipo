@@ -1,0 +1,153 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-66d0b50f96",
+    "company_name": "Advance Agrolife Limited",
+    "issue_year": 2025,
+    "isin": "INE1B0W01010",
+    "exchange_symbol": "544562",
+    "total_anchor_shares": 5776716.0,
+    "total_anchor_amount": 577671600.0,
+    "anchor_allocation_price": 1.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 8,
+    "anchor_bidding_date": "2025-09-29",
+    "document_date": "2025-09-29",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-56&attachedId=6ed48515-dd2d-47bf-9888-7c6bca813693",
+    "source_priority": 1,
+    "document_title": "Public Issue of Advance Agrolife Limited - Allocation to Anchor Investors (AAL_anchorallocationletter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-66d0b50f96_7f1d37c027.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-66d0b50f96",
+      "sr_no": 1,
+      "investor_name": "TRUST-WEALTH WAVE",
+      "normalized_investor_name": "TRUST-WEALTH WAVE",
+      "shares_allocated": 1000050.0,
+      "allocation_price": 100.0,
+      "allocation_amount": 100005000.0,
+      "percentage_of_anchor_portion": 17.31,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-56&attachedId=6ed48515-dd2d-47bf-9888-7c6bca813693",
+      "document_date": "2025-09-29"
+    },
+    {
+      "ipo_id": "hist-2025-66d0b50f96",
+      "sr_no": 2,
+      "investor_name": "MERU INVESTMENT FUND",
+      "normalized_investor_name": "MERU INVESTMENT FUND",
+      "shares_allocated": 1000050.0,
+      "allocation_price": 100.0,
+      "allocation_amount": 100005000.0,
+      "percentage_of_anchor_portion": 17.31,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-56&attachedId=6ed48515-dd2d-47bf-9888-7c6bca813693",
+      "document_date": "2025-09-29"
+    },
+    {
+      "ipo_id": "hist-2025-66d0b50f96",
+      "sr_no": 3,
+      "investor_name": "A I DOS INDIA FUND LIMITED",
+      "normalized_investor_name": "A I DOS INDIA FUND LIMITED",
+      "shares_allocated": 500100.0,
+      "allocation_price": 100.0,
+      "allocation_amount": 50010000.0,
+      "percentage_of_anchor_portion": 8.66,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-56&attachedId=6ed48515-dd2d-47bf-9888-7c6bca813693",
+      "document_date": "2025-09-29"
+    },
+    {
+      "ipo_id": "hist-2025-66d0b50f96",
+      "sr_no": 4,
+      "investor_name": "A STORNE CAP IT A LVCC-",
+      "normalized_investor_name": "A STORNE CAP IT A LVCC-",
+      "shares_allocated": 500100.0,
+      "allocation_price": 100.0,
+      "allocation_amount": 50010000.0,
+      "percentage_of_anchor_portion": 8.66,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-56&attachedId=6ed48515-dd2d-47bf-9888-7c6bca813693",
+      "document_date": "2025-09-29"
+    },
+    {
+      "ipo_id": "hist-2025-66d0b50f96",
+      "sr_no": 5,
+      "investor_name": "PINE OAK GLOBAL FUND-",
+      "normalized_investor_name": "PINE OAK GLOBAL FUND-",
+      "shares_allocated": 500100.0,
+      "allocation_price": 100.0,
+      "allocation_amount": 50010000.0,
+      "percentage_of_anchor_portion": 8.66,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-56&attachedId=6ed48515-dd2d-47bf-9888-7c6bca813693",
+      "document_date": "2025-09-29"
+    },
+    {
+      "ipo_id": "hist-2025-66d0b50f96",
+      "sr_no": 6,
+      "investor_name": "SANTOS HINDUS TRIES LTD",
+      "normalized_investor_name": "SANTOS HINDUS TRIES LTD",
+      "shares_allocated": 500100.0,
+      "allocation_price": 100.0,
+      "allocation_amount": 50010000.0,
+      "percentage_of_anchor_portion": 8.66,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-56&attachedId=6ed48515-dd2d-47bf-9888-7c6bca813693",
+      "document_date": "2025-09-29"
+    },
+    {
+      "ipo_id": "hist-2025-66d0b50f96",
+      "sr_no": 7,
+      "investor_name": "SHINE STAR BUILD-CAP",
+      "normalized_investor_name": "SHINE STAR BUILD-CAP",
+      "shares_allocated": 776016.0,
+      "allocation_price": 100.0,
+      "allocation_amount": 77601600.0,
+      "percentage_of_anchor_portion": 13.43,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-56&attachedId=6ed48515-dd2d-47bf-9888-7c6bca813693",
+      "document_date": "2025-09-29"
+    },
+    {
+      "ipo_id": "hist-2025-66d0b50f96",
+      "sr_no": 8,
+      "investor_name": "VENUS INVESTMENTS VCC-",
+      "normalized_investor_name": "VENUS INVESTMENTS VCC-",
+      "shares_allocated": 500100.0,
+      "allocation_price": 100.0,
+      "allocation_amount": 50010000.0,
+      "percentage_of_anchor_portion": 8.66,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-56&attachedId=6ed48515-dd2d-47bf-9888-7c6bca813693",
+      "document_date": "2025-09-29"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Sum of shares (5,276,616) != reported total_anchor_shares (5,776,716)"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-66d0b50f96",
+      "company_name": "Advance Agrolife Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of Advance Agrolife Limited - Allocation to Anchor Investors (AAL_anchorallocationletter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-56&attachedId=6ed48515-dd2d-47bf-9888-7c6bca813693",
+      "notice_no": "20250929-56",
+      "document_date": "2025-09-29",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250929-56"
+    }
+  ],
+  "updated_at": "2026-12-23T06:20:01.386635+00:00"
+}

@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-a7921240a4",
+    "company_name": "WORKMATES CORE2CLOUD SOLUTION LIMITED",
+    "issue_year": 2025,
+    "isin": "INE1I1301016",
+    "exchange_symbol": "4291",
+    "total_anchor_shares": 960000.0,
+    "total_anchor_amount": 195840000.0,
+    "anchor_allocation_price": 204.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2025-11-10",
+    "document_date": "2025-11-10",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251110-41&attachedId=b77ed40e-dc13-48e2-a3cb-94b5604c0eeb",
+    "source_priority": 1,
+    "document_title": "Public Issue of WORKMATES CORE2CLOUD SOLUTION LIMITED- Allocation to Anchor Investors (Anchor Investor.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-a7921240a4_d0b6984c25.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-a7921240a4",
+      "sr_no": 1,
+      "investor_name": "Bharat Venture Opportunities Fund",
+      "normalized_investor_name": "Bharat Venture Opportunities Fund",
+      "shares_allocated": 294000.0,
+      "allocation_price": 204.0,
+      "allocation_amount": 59976000.0,
+      "percentage_of_anchor_portion": 30.63,
+      "anchor_bidding_date": "2025-11-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251110-41&attachedId=b77ed40e-dc13-48e2-a3cb-94b5604c0eeb",
+      "document_date": "2025-11-10"
+    },
+    {
+      "ipo_id": "hist-2025-a7921240a4",
+      "sr_no": 2,
+      "investor_name": "In v i cta Continuum Fund",
+      "normalized_investor_name": "In v i cta Continuum Fund",
+      "shares_allocated": 493200.0,
+      "allocation_price": 204.0,
+      "allocation_amount": 100612800.0,
+      "percentage_of_anchor_portion": 51.38,
+      "anchor_bidding_date": "2025-11-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251110-41&attachedId=b77ed40e-dc13-48e2-a3cb-94b5604c0eeb",
+      "document_date": "2025-11-10"
+    },
+    {
+      "ipo_id": "hist-2025-a7921240a4",
+      "sr_no": 3,
+      "investor_name": "Avora SME Fund1",
+      "normalized_investor_name": "Avora SME Fund1",
+      "shares_allocated": 49200.0,
+      "allocation_price": 204.0,
+      "allocation_amount": 10036800.0,
+      "percentage_of_anchor_portion": 5.12,
+      "anchor_bidding_date": "2025-11-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251110-41&attachedId=b77ed40e-dc13-48e2-a3cb-94b5604c0eeb",
+      "document_date": "2025-11-10"
+    },
+    {
+      "ipo_id": "hist-2025-a7921240a4",
+      "sr_no": 4,
+      "investor_name": "Visionary Value Fund",
+      "normalized_investor_name": "Visionary Value Fund",
+      "shares_allocated": 74400.0,
+      "allocation_price": 204.0,
+      "allocation_amount": 15177600.0,
+      "percentage_of_anchor_portion": 7.75,
+      "anchor_bidding_date": "2025-11-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251110-41&attachedId=b77ed40e-dc13-48e2-a3cb-94b5604c0eeb",
+      "document_date": "2025-11-10"
+    },
+    {
+      "ipo_id": "hist-2025-a7921240a4",
+      "sr_no": 5,
+      "investor_name": "Amicorp Capital (Mauritius) Limited",
+      "normalized_investor_name": "Amicorp Capital (Mauritius) Limited",
+      "shares_allocated": 49200.0,
+      "allocation_price": 204.0,
+      "allocation_amount": 10036800.0,
+      "percentage_of_anchor_portion": 5.12,
+      "anchor_bidding_date": "2025-11-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251110-41&attachedId=b77ed40e-dc13-48e2-a3cb-94b5604c0eeb",
+      "document_date": "2025-11-10"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-a7921240a4",
+      "company_name": "WORKMATES CORE2CLOUD SOLUTION LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of WORKMATES CORE2CLOUD SOLUTION LIMITED- Allocation to Anchor Investors (Anchor Investor.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20251110-41&attachedId=b77ed40e-dc13-48e2-a3cb-94b5604c0eeb",
+      "notice_no": "20251110-41",
+      "document_date": "2025-11-10",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251110-41"
+    }
+  ],
+  "updated_at": "2026-12-23T07:35:08.955830+00:00"
+}

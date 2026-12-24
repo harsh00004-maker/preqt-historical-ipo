@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-cb6df7307d",
+    "company_name": "ACE ALPHA TECH LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0S9X01011",
+    "exchange_symbol": "3995",
+    "total_anchor_shares": 1320000.0,
+    "total_anchor_amount": 91080000.0,
+    "anchor_allocation_price": 69.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2025-06-25",
+    "document_date": "2025-06-25",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250625-15&attachedId=00cbba0d-5bb8-4754-8618-ab0f131f6596",
+    "source_priority": 1,
+    "document_title": "Public Issue of Ace Alpha Tech Limited- Allocation to Anchor Investors (Company ANCHOR.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-cb6df7307d_158867ebe4.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-cb6df7307d",
+      "sr_no": 1,
+      "investor_name": "RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED",
+      "normalized_investor_name": "RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED",
+      "shares_allocated": 508000.0,
+      "allocation_price": 69.0,
+      "allocation_amount": 35052000.0,
+      "percentage_of_anchor_portion": 38.48,
+      "anchor_bidding_date": "2025-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250625-15&attachedId=00cbba0d-5bb8-4754-8618-ab0f131f6596",
+      "document_date": "2025-06-25"
+    },
+    {
+      "ipo_id": "hist-2025-cb6df7307d",
+      "sr_no": 2,
+      "investor_name": "LRSD SECURITIES PVT LTD",
+      "normalized_investor_name": "LRSD SECURITIES PVT LTD",
+      "shares_allocated": 506000.0,
+      "allocation_price": 69.0,
+      "allocation_amount": 34914000.0,
+      "percentage_of_anchor_portion": 38.33,
+      "anchor_bidding_date": "2025-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250625-15&attachedId=00cbba0d-5bb8-4754-8618-ab0f131f6596",
+      "document_date": "2025-06-25"
+    },
+    {
+      "ipo_id": "hist-2025-cb6df7307d",
+      "sr_no": 3,
+      "investor_name": "3 SIGMA GLOBAL FUND",
+      "normalized_investor_name": "3 SIGMA GLOBAL FUND",
+      "shares_allocated": 160000.0,
+      "allocation_price": 69.0,
+      "allocation_amount": 11040000.0,
+      "percentage_of_anchor_portion": 12.12,
+      "anchor_bidding_date": "2025-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250625-15&attachedId=00cbba0d-5bb8-4754-8618-ab0f131f6596",
+      "document_date": "2025-06-25"
+    },
+    {
+      "ipo_id": "hist-2025-cb6df7307d",
+      "sr_no": 4,
+      "investor_name": "AARTH AIF GROWTH FUND",
+      "normalized_investor_name": "AARTH AIF GROWTH FUND",
+      "shares_allocated": 146000.0,
+      "allocation_price": 69.0,
+      "allocation_amount": 10074000.0,
+      "percentage_of_anchor_portion": 11.06,
+      "anchor_bidding_date": "2025-06-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250625-15&attachedId=00cbba0d-5bb8-4754-8618-ab0f131f6596",
+      "document_date": "2025-06-25"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-cb6df7307d",
+      "company_name": "ACE ALPHA TECH LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of Ace Alpha Tech Limited- Allocation to Anchor Investors (Company ANCHOR.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250625-15&attachedId=00cbba0d-5bb8-4754-8618-ab0f131f6596",
+      "notice_no": "20250625-15",
+      "document_date": "2025-06-25",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250625-15"
+    }
+  ],
+  "updated_at": "2026-12-23T09:54:15.843398+00:00"
+}

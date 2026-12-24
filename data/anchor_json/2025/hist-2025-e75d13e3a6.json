@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-e75d13e3a6",
+    "company_name": "VALPLAST TECHNOLOIGES LIMITED",
+    "issue_year": 2025,
+    "isin": "INE0QP701017",
+    "exchange_symbol": "4210",
+    "total_anchor_shares": 1470000.0,
+    "total_anchor_amount": 79380000.0,
+    "anchor_allocation_price": 54.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2025-09-29",
+    "document_date": "2025-09-29",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-38&attachedId=98dfa259-875a-4ebc-b1fa-bba0665b6573",
+    "source_priority": 1,
+    "document_title": "Public Issue of VALPLAST TECHNOLOGIES LIMITED - Allocation to Anchor Investors (Anchor allocation_company.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-e75d13e3a6_f439a2816e.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-e75d13e3a6",
+      "sr_no": 1,
+      "investor_name": "Rajas than Global Securities Private Limited",
+      "normalized_investor_name": "Rajas than Global Securities Private Limited",
+      "shares_allocated": 372000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 20088000.0,
+      "percentage_of_anchor_portion": 25.31,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-38&attachedId=98dfa259-875a-4ebc-b1fa-bba0665b6573",
+      "document_date": "2025-09-29"
+    },
+    {
+      "ipo_id": "hist-2025-e75d13e3a6",
+      "sr_no": 2,
+      "investor_name": "Strategic Sixth Sense Capital Fund",
+      "normalized_investor_name": "Strategic Sixth Sense Capital Fund",
+      "shares_allocated": 278000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 15012000.0,
+      "percentage_of_anchor_portion": 18.91,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-38&attachedId=98dfa259-875a-4ebc-b1fa-bba0665b6573",
+      "document_date": "2025-09-29"
+    },
+    {
+      "ipo_id": "hist-2025-e75d13e3a6",
+      "sr_no": 3,
+      "investor_name": "Viney Growth Fund",
+      "normalized_investor_name": "Viney Growth Fund",
+      "shares_allocated": 230000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 12420000.0,
+      "percentage_of_anchor_portion": 15.65,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-38&attachedId=98dfa259-875a-4ebc-b1fa-bba0665b6573",
+      "document_date": "2025-09-29"
+    },
+    {
+      "ipo_id": "hist-2025-e75d13e3a6",
+      "sr_no": 4,
+      "investor_name": "Money wise Financial Services Private Limited",
+      "normalized_investor_name": "Money wise Financial Services Private Limited",
+      "shares_allocated": 198000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 10692000.0,
+      "percentage_of_anchor_portion": 13.47,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-38&attachedId=98dfa259-875a-4ebc-b1fa-bba0665b6573",
+      "document_date": "2025-09-29"
+    },
+    {
+      "ipo_id": "hist-2025-e75d13e3a6",
+      "sr_no": 5,
+      "investor_name": "Vikasa India EIF I Fund - Incube Global Opportunities",
+      "normalized_investor_name": "Vikasa India EIF I Fund - Incube Global Opportunities",
+      "shares_allocated": 196000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 10584000.0,
+      "percentage_of_anchor_portion": 13.33,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-38&attachedId=98dfa259-875a-4ebc-b1fa-bba0665b6573",
+      "document_date": "2025-09-29"
+    },
+    {
+      "ipo_id": "hist-2025-e75d13e3a6",
+      "sr_no": 6,
+      "investor_name": "Step trade Revolution Fund",
+      "normalized_investor_name": "Step trade Revolution Fund",
+      "shares_allocated": 196000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 10584000.0,
+      "percentage_of_anchor_portion": 13.33,
+      "anchor_bidding_date": "2025-09-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-38&attachedId=98dfa259-875a-4ebc-b1fa-bba0665b6573",
+      "document_date": "2025-09-29"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-e75d13e3a6",
+      "company_name": "VALPLAST TECHNOLOIGES LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of VALPLAST TECHNOLOGIES LIMITED - Allocation to Anchor Investors (Anchor allocation_company.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250929-38&attachedId=98dfa259-875a-4ebc-b1fa-bba0665b6573",
+      "notice_no": "20250929-38",
+      "document_date": "2025-09-29",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250929-38"
+    }
+  ],
+  "updated_at": "2026-12-23T07:20:17.890809+00:00"
+}

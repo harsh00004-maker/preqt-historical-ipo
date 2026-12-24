@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2025-4eadce5a99",
+    "company_name": "B D INDUSTRIES (PUNE) LIMITED",
+    "issue_year": 2025,
+    "isin": "INE1LJ801017",
+    "exchange_symbol": "4062",
+    "total_anchor_shares": 1195200.0,
+    "total_anchor_amount": 129081600.0,
+    "anchor_allocation_price": 108.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2025-07-29",
+    "document_date": "2025-07-29",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-20&attachedId=4e6bf112-e997-4cf2-96b4-7a8426a72d0e",
+    "source_priority": 1,
+    "document_title": "Public Issue of B. D. INDUSTRIES (PUNE) LIMITED - Allocation to Anchor Investors (Anchor Allocation Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2025/hist-2025-4eadce5a99_cbe185a40a.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2025-4eadce5a99",
+      "sr_no": 1,
+      "investor_name": "Negen Undiscovered Value Fund",
+      "normalized_investor_name": "Negen Undiscovered Value Fund",
+      "shares_allocated": 417600.0,
+      "allocation_price": 108.0,
+      "allocation_amount": 45100800.0,
+      "percentage_of_anchor_portion": 34.94,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-20&attachedId=4e6bf112-e997-4cf2-96b4-7a8426a72d0e",
+      "document_date": "2025-07-29"
+    },
+    {
+      "ipo_id": "hist-2025-4eadce5a99",
+      "sr_no": 2,
+      "investor_name": "Abans Finance Private Limited",
+      "normalized_investor_name": "Abans Finance Private Limited",
+      "shares_allocated": 404400.0,
+      "allocation_price": 108.0,
+      "allocation_amount": 43675200.0,
+      "percentage_of_anchor_portion": 33.84,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-20&attachedId=4e6bf112-e997-4cf2-96b4-7a8426a72d0e",
+      "document_date": "2025-07-29"
+    },
+    {
+      "ipo_id": "hist-2025-4eadce5a99",
+      "sr_no": 3,
+      "investor_name": "YR Investment Opportunities Fund",
+      "normalized_investor_name": "YR Investment Opportunities Fund",
+      "shares_allocated": 186000.0,
+      "allocation_price": 108.0,
+      "allocation_amount": 20088000.0,
+      "percentage_of_anchor_portion": 15.56,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-20&attachedId=4e6bf112-e997-4cf2-96b4-7a8426a72d0e",
+      "document_date": "2025-07-29"
+    },
+    {
+      "ipo_id": "hist-2025-4eadce5a99",
+      "sr_no": 4,
+      "investor_name": "Saint Capital Fund",
+      "normalized_investor_name": "Saint Capital Fund",
+      "shares_allocated": 93600.0,
+      "allocation_price": 108.0,
+      "allocation_amount": 10108800.0,
+      "percentage_of_anchor_portion": 7.83,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-20&attachedId=4e6bf112-e997-4cf2-96b4-7a8426a72d0e",
+      "document_date": "2025-07-29"
+    },
+    {
+      "ipo_id": "hist-2025-4eadce5a99",
+      "sr_no": 5,
+      "investor_name": "Ekamya Pragati Scheme-1",
+      "normalized_investor_name": "Ekamya Pragati Scheme-1",
+      "shares_allocated": 93600.0,
+      "allocation_price": 108.0,
+      "allocation_amount": 10108800.0,
+      "percentage_of_anchor_portion": 7.83,
+      "anchor_bidding_date": "2025-07-29",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-20&attachedId=4e6bf112-e997-4cf2-96b4-7a8426a72d0e",
+      "document_date": "2025-07-29"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2025-4eadce5a99",
+      "company_name": "B D INDUSTRIES (PUNE) LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of B. D. INDUSTRIES (PUNE) LIMITED - Allocation to Anchor Investors (Anchor Allocation Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20250729-20&attachedId=4e6bf112-e997-4cf2-96b4-7a8426a72d0e",
+      "notice_no": "20250729-20",
+      "document_date": "2025-07-29",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20250729-20"
+    }
+  ],
+  "updated_at": "2026-12-23T07:41:55.377000+00:00"
+}
