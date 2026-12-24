@@ -1,0 +1,447 @@
+{
+  "ipo_id": "hist-INE0OJM01017",
+  "company_name": "Master Components",
+  "slug": "master-components",
+  "detail_url": "https://www.chittorgarh.com/ipo/master-components-ipo/1516/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-09-18",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-21",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-09-26",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "refund_date": {
+    "value": "2023-09-27",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-09-28",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "listing_date": {
+    "value": "2023-09-29",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 42,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 154300000.0,
+      "raw": "₹15.43 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 98000000.0,
+      "raw": "₹9.8 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 56280000.0,
+      "raw": "₹5.628 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Mudduraj Kulkarni",
+      "Shrikant Joshi",
+      "Rajeshwari Kulkarni",
+      "Anagha Joshi"
+    ],
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 89.99,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "32 Our business requires funding for capital expenditure and working capital requirements. The actual amount and timing of future capital expenditure may depend on several factors, among others, new opportunities, availability of land, regulatory approvals, regulatory changes, economic conditions, technological changes and market developments in our industry. Our sources of additional funding, if required, to meet our capital expenditure may include the incurrence of debt or the issue of equity or debt securities or a combination of both. If we decide to raise additional funds through the incurrence of debt, our interest and debt repayment obligations will increase, and could have a significant effect on our profitability and cash flows and we may be subject to additional covenants, which could limit our ability to access cash flows from operations. In case there is insufficient cash flow to meet our working capital requirement or we are unable to arrange the same from other sources or there is delay in disbursement of arranged funds, or there is any increase in interest rate on our borrowings, it may adversely affect our operations and profitability. These factors may result in an",
+    "source": "rhp",
+    "source_page": 35,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1999,
+    "source": "rhp",
+    "source_page": 140,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Master Components Limited",
+    "source": "rhp",
+    "source_page": 47,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.master-group.in",
+    "source": "rhp",
+    "source_page": 47,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing moulded items",
+    "source": "rhp",
+    "source_page": 29,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 207026000.0,
+        "raw": "2,070.26"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 182378000.0,
+        "raw": "1,823.78"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 132528000.0,
+        "raw": "1,325.28"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "EBITDA",
+        "value": 33404000.0,
+        "raw": "334.04"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "EBITDA",
+        "value": 23151000.0,
+        "raw": "231.51"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "EBITDA",
+        "value": 22292000.0,
+        "raw": "222.92"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 17054000.0,
+        "raw": "170.54"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 9373000.0,
+        "raw": "93.73"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 7718000.0,
+        "raw": "77.18"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Aryaman Financial"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "ARYAMAN FINANCIAL SERVICES LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 140.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/MasterComponentsLtd_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0OJM01017",
+  "exchange_symbol": "MASTER",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/master-components-ipo/1516/",
+      "source_identifier": "ch-INE0OJM01017",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0OJM01017.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Aryaman Financial",
+      "normalized_name": "Aryaman Financial",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011344",
+      "website": "https://www.afsl.co.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/master-components-ipo/1516/",
+      "source_identifier": "ch-INE0OJM01017",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "140.0",
+    "roe": "14.63",
+    "roce": "59.24",
+    "merchant_banker_sebi_reg": "INM000011344",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.afsl.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "20.7",
+    "ebitda_in_cr": "3.34",
+    "pat_in_cr": "1.71",
+    "pat_margin": "8.24"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2023-09-21",
+      "drhp_value": "2023-09-18",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=154300000.0 raw='₹15.43 Cr'",
+      "drhp_value": "amount=98000000.0 raw='₹9.8 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Aryaman Financial']",
+      "drhp_value": "['ARYAMAN FINANCIAL SERVICES LIMITED', 'MASTER COMPONENTS LIMITED', 'Our Company was incorporated as Master Components Private Limited']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "25ede79787cfb7cd30b3d11808f1a063fd17321ff482dd962da12513768f020c",
+  "valid": true,
+  "validation_errors": []
+}

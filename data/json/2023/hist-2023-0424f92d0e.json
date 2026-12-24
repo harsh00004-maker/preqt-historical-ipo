@@ -1,0 +1,474 @@
+{
+  "ipo_id": "hist-2023-0424f92d0e",
+  "company_name": "SAMHI HOTELS LIMITED",
+  "slug": "samhi-hotels-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6279",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-09-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-09-22",
+    "source": "rhp",
+    "source_page": 516,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-09-25",
+    "source": "rhp",
+    "source_page": 516,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-09-26",
+    "source": "rhp",
+    "source_page": 516,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-09-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 119.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 126.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 119,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 7878800000.0,
+      "raw": "₹787.88 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 12000000000.0,
+      "raw": "₹1200.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and financial performance. These Non-GAAP financial measures are supplemental measures of our performance",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2011,
+    "source": "rhp",
+    "source_page": 110,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate Matters” on page 225.",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.samhi.co.in",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information contained in this section is derived from a report titled",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": -8714330000.0,
+        "raw": "(8,714.33)"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": -7026270000.0,
+        "raw": "(7,026.27)"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": -2592760000.0,
+        "raw": "(2,592.76)"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 7614200000.0,
+        "raw": "7,614.20"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 3331040000.0,
+        "raw": "3,331.04"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 1792500000.0,
+        "raw": "1,792.50"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 27875400000.0,
+        "raw": "27,875.40"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 25976890000.0,
+        "raw": "25,976.89"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 24244010000.0,
+        "raw": "24,244.01"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "Kotak Mahindra Capital Company Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 99,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 126.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 17.55,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 143.55,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID and RHP_120920231250.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3149",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6279",
+      "source_identifier": "3149",
+      "raw_payload_path": "data/raw/bse/2023/3149.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "543984",
+      "raw_payload_path": "data/raw/bse/2023/543984.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "samhi-hotels-limited",
+      "raw_payload_path": "data/raw/bse/2023/samhi-hotels-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6279",
+      "source_identifier": "3149",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6279",
+      "source_identifier": "3149",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "75.26",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "-871.43",
+    "revenue_in_cr": "761.42"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=7878800000.0 raw='₹787.88 Cr'",
+      "drhp_value": "amount=12000000000.0 raw='₹1200.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and financial performance. These Non-GAAP financial measures are supplemental measures of our performance",
+      "drhp_value": "requirements, fund requirements in the operations of our Subsidiaries, competitive landscape as well as general",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'Kotak Mahindra Capital Company Limited']",
+      "drhp_value": "['REGISTRAR TO THE OFFER JM Financial Limited', 'Kotak Mahindra Capital Company Limited', 'KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-09-22",
+      "drhp_value": "2023-09-27",
+      "note": "source=rhp page=516"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "126.0",
+      "drhp_value": "45.23",
+      "note": "source=rhp page=232"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "5e2ed2868510e9b7d178e7a4e08e57b2c79249d5652473b6dddab87522004c1f",
+  "valid": true,
+  "validation_errors": []
+}

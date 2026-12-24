@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0P7201019",
+    "company_name": "Drone Destination",
+    "issue_year": 2023,
+    "isin": "INE0P7201019",
+    "exchange_symbol": "DRONE",
+    "total_anchor_shares": 1888000.0,
+    "total_anchor_amount": 122720000.0,
+    "anchor_allocation_price": 65.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2023-07-06",
+    "document_date": "2023-07-06",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_DRONE.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (DRONE)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0P7201019_94d9c975d3.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0P7201019",
+      "sr_no": 1,
+      "investor_name": "Rajas than Global Securities Limited",
+      "normalized_investor_name": "Rajas than Global Securities Limited",
+      "shares_allocated": 600000.0,
+      "allocation_price": 65.0,
+      "allocation_amount": 39000000.0,
+      "percentage_of_anchor_portion": 31.78,
+      "anchor_bidding_date": "2023-07-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_DRONE.zip",
+      "document_date": "2023-07-06"
+    },
+    {
+      "ipo_id": "hist-INE0P7201019",
+      "sr_no": 2,
+      "investor_name": "NAY Capital YCC - NAY Emerging Star Fund",
+      "normalized_investor_name": "NAY Capital YCC - NAY Emerging Star Fund",
+      "shares_allocated": 500000.0,
+      "allocation_price": 65.0,
+      "allocation_amount": 32500000.0,
+      "percentage_of_anchor_portion": 26.48,
+      "anchor_bidding_date": "2023-07-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_DRONE.zip",
+      "document_date": "2023-07-06"
+    },
+    {
+      "ipo_id": "hist-INE0P7201019",
+      "sr_no": 3,
+      "investor_name": "Resonance Opportunities Fund",
+      "normalized_investor_name": "Resonance Opportunities Fund",
+      "shares_allocated": 476000.0,
+      "allocation_price": 65.0,
+      "allocation_amount": 30940000.0,
+      "percentage_of_anchor_portion": 25.21,
+      "anchor_bidding_date": "2023-07-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_DRONE.zip",
+      "document_date": "2023-07-06"
+    },
+    {
+      "ipo_id": "hist-INE0P7201019",
+      "sr_no": 4,
+      "investor_name": "Neo mile Growth Fund - Series I",
+      "normalized_investor_name": "Neo mile Growth Fund - Series I",
+      "shares_allocated": 156000.0,
+      "allocation_price": 65.0,
+      "allocation_amount": 10140000.0,
+      "percentage_of_anchor_portion": 8.26,
+      "anchor_bidding_date": "2023-07-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_DRONE.zip",
+      "document_date": "2023-07-06"
+    },
+    {
+      "ipo_id": "hist-INE0P7201019",
+      "sr_no": 5,
+      "investor_name": "Chhatisgarh Investments Limited",
+      "normalized_investor_name": "Chhatisgarh Investments Limited",
+      "shares_allocated": 156000.0,
+      "allocation_price": 65.0,
+      "allocation_amount": 10140000.0,
+      "percentage_of_anchor_portion": 8.26,
+      "anchor_bidding_date": "2023-07-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_DRONE.zip",
+      "document_date": "2023-07-06"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0P7201019",
+      "company_name": "Drone Destination",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (DRONE)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_DRONE.zip",
+      "notice_no": null,
+      "document_date": "2023-07-07",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=DRONE&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T08:13:40.093845+00:00"
+}

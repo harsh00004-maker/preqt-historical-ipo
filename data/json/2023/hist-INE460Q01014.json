@@ -1,0 +1,469 @@
+{
+  "ipo_id": "hist-INE460Q01014",
+  "company_name": "Sharp Chucks & Machines",
+  "slug": "sharp-chucks-machines",
+  "detail_url": "https://www.chittorgarh.com/ipo/sharp-chucks-and-machines-ipo/1532/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-09-29",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-10-05",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-10-09",
+    "source": "rhp",
+    "source_page": 253,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-10-10",
+    "source": "rhp",
+    "source_page": 253,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-10-11",
+    "source": "rhp",
+    "source_page": 253,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-10-12",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 168400000.0,
+      "raw": "₹16.84 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 56600000.0,
+      "raw": "₹5.66 Cr"
+    },
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 111900000.0,
+      "raw": "₹11.19 Cr"
+    },
+    "source": "rhp",
+    "source_page": 9,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "AS FOLLOWS:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "are amended, we may incur increased costs, be subject to penalties, have our approvals and permits revoked or",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to chapter titled “History and Certain Corporate Matters” on page 159",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.sharpchucks.com",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing of machine tools",
+    "source": "rhp",
+    "source_page": 27,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 1764497000.0,
+        "raw": "17644.97"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 1519078000.0,
+        "raw": "15190.78"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 1354594000.0,
+        "raw": "13545.94"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 185233000.0,
+        "raw": "1852.33"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 171042000.0,
+        "raw": "1710.42"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "EBITDA",
+        "value": 147202000.0,
+        "raw": "1472.02"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 50650000.0,
+        "raw": "506.50"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 45262000.0,
+        "raw": "452.62"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 33096000.0,
+        "raw": "330.96"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 523479000.0,
+        "raw": "5234.79"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 472829000.0,
+        "raw": "4728.29"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 427567000.0,
+        "raw": "4275.67"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Fedex Securities"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SKYLINE FINANCIAL SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 58.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/SharpChucks_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE460Q01014",
+  "exchange_symbol": "SCML",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/sharp-chucks-and-machines-ipo/1532/",
+      "source_identifier": "ch-INE460Q01014",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE460Q01014.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Fedex Securities",
+      "normalized_name": "Fedex Securities",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010163",
+      "website": "https://www.fedsec.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/sharp-chucks-and-machines-ipo/1532/",
+      "source_identifier": "ch-INE460Q01014",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "58.0",
+    "roe": "9.68",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000010163",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.fedsec.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "176.45",
+    "ebitda_in_cr": "18.52",
+    "pat_in_cr": "5.07",
+    "net_worth_in_cr": "52.35",
+    "pat_margin": "2.87"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=168400000.0 raw='₹16.84 Cr'",
+      "drhp_value": "amount=56578000.0 raw='₹5.6578 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Fedex Securities']",
+      "drhp_value": "['FEDEX SECURITIES PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2023-10-05",
+      "drhp_value": "2023-10-04",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-10-12",
+      "drhp_value": "2023-03-28",
+      "note": "source=rhp page=177"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "91ce04f1d200bd309296849959011e74d071b25a24717089dbb1f63e6ea8a664",
+  "valid": true,
+  "validation_errors": []
+}

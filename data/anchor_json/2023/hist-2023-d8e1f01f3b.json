@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-d8e1f01f3b",
+    "company_name": "VIVAA TRADECOM LIMITD",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "3170",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": null,
+    "document_date": null,
+    "source": "bse",
+    "source_url": null,
+    "source_priority": null,
+    "document_title": null,
+    "local_pdf_path": null
+  },
+  "investors": [],
+  "validation_status": "no_anchor_data",
+  "validation_reasons": [
+    "No final BSE Anchor Investor allocation document found"
+  ],
+  "discovered_documents": [],
+  "updated_at": "2026-12-24T07:40:51.979295+00:00"
+}

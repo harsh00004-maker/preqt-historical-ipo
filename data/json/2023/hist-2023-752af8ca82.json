@@ -1,0 +1,453 @@
+{
+  "ipo_id": "hist-2023-752af8ca82",
+  "company_name": "JUPITER LIFE LINE HOSPITALS LIMITED",
+  "slug": "jupiter-life-line-hospitals-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6262",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-09-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-09-13",
+    "source": "rhp",
+    "source_page": 367,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-09-15",
+    "source": "rhp",
+    "source_page": 368,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-09-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 695.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 735.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 20,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 6245400000.0,
+      "raw": "₹624.54 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 5420010000.0,
+      "raw": "₹542.001 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "pledged as on the date of this Red Herring Prospectus"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and prospects may be adversely affected. The qualifications and practice of our healthcare professionals is",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "Jupiter Life Line Hospitals Limited",
+    "source": "rhp",
+    "source_page": 77,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.icicisecurities.com",
+    "source": "rhp",
+    "source_page": 79,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "same region as us",
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 20000000.0,
+        "raw": "2"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 10000000.0,
+        "raw": "1"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI Securities Limited",
+      "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "JM Financial Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 735.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 340.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 1075.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID AND KID_050920231144.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3136",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6262",
+      "source_identifier": "3136",
+      "raw_payload_path": "data/raw/bse/2023/3136.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "543980",
+      "raw_payload_path": "data/raw/bse/2023/543980.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "jupiter-life-line-hospitals-limited",
+      "raw_payload_path": "data/raw/bse/2023/jupiter-life-line-hospitals-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6262",
+      "source_identifier": "3136",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "normalized_name": "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6262",
+      "source_identifier": "3136",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6262",
+      "source_identifier": "3136",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "84.64",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "2.0",
+    "net_worth_in_cr": "1.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "735.0",
+      "drhp_value": "63.27",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=6245400000.0 raw='₹624.54 Cr'",
+      "drhp_value": "amount=5420010000.0 raw='₹542.001 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['pledged as on the date of this Red Herring Prospectus']",
+      "drhp_value": "['interested in our Company: (i) to the extent that they have promoted our Company;', '(ii) to']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)', 'JM Financial Limited']",
+      "drhp_value": "['ICICI Securities Limited', 'JM Financial Limited', 'REGISTRAR TO THE OFFER KFin Technologies Limited', 'of Edelweiss Financial Services Limited', 'JUPITER LIFE LINE HOSPITALS LIMITED', 'OUR PROMOTERS: DR. AJAY THAKKER, DR. ANKIT THAKKER AND WESTERN MEDICAL SOLUTIONS LLP', 'KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and prospects may be adversely affected. The qualifications and practice of our healthcare professionals is",
+      "drhp_value": "32 We may incur substantial costs in order to comply with current or future laws, rules and regulations, and we may not be able to maintain, at all times, full compliance with such laws, regulations, policies and guidelines. These current or future laws, rules and regulations may also impede our operations and impact our continued growth. Any non-compliance with the applicable laws, rules and regulations may subject us to regulatory action, including penalties and other civil or criminal proceedings, which may materially and adversely affect our business, prospects and reputation. There is no assurance that we will not be subject to such actions in the future, which could materially and adversely affect our business and reputation. 4. We incur high expenses in relation to medical equipment cost, manpower cost, infrastructure maintenance and repair costs, ancillary items and pharmaceuticals. If we are unable to obtain favourable pricing from suppliers or negotiate compensation of our healthcare professionals effectively, it could affect our profitability. Any inability to pass on such costs to our patients, may have an adverse impact on our business, financial condition and results ",
+      "note": "source=rhp page=37"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2021', metric='Revenue', value=20000000.0, raw='2'), FinancialRow(period='March 31, 2021', metric='Net Worth', value=10000000.0, raw='1')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2021', metric='Revenue', value=48616400000.0, raw='4,861.64'), FinancialRow(period='March 31, 2022', metric='Revenue', value=73312300000.0, raw='7,331.23'), FinancialRow(period='March 31, 2023', metric='Revenue', value=89254300000.0, raw='8,925.43'), FinancialRow(period='March 31, 2021', metric='EBITDA', value=7126800000.0, raw='712.68'), FinancialRow(period='March 31, 2022', metric='EBITDA', value=15740900000.0, raw='1,574.09'), FinancialRow(period='March 31, 2023', metric='EBITDA', value=21174000000.0, raw='2,117.40'), FinancialRow(period='March 31, 2021', metric='PAT', value=-4700000.0, raw='(0.47)'), FinancialRow(period='March 31, 2022', metric='PAT', value=69400000.0, raw='6.94'), FinancialRow(period='March 31, 2023', metric='PAT', value=80700000.0, raw='8.07')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "185bf2ebfd9a203c8513251f5ee83192f668730970b1ca0ae63b4dcc2f6d8d75",
+  "valid": true,
+  "validation_errors": []
+}

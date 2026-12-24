@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0QFE01017",
+    "company_name": "Goyal Salt",
+    "issue_year": 2023,
+    "isin": "INE0QFE01017",
+    "exchange_symbol": "GOYALSALT",
+    "total_anchor_shares": 1317000.0,
+    "total_anchor_amount": 50046000.0,
+    "anchor_allocation_price": 38.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2023-09-26",
+    "document_date": "2023-09-26",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_GOYALSALT.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (GOYALSALT)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0QFE01017_75d5cc635d.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0QFE01017",
+      "sr_no": 1,
+      "investor_name": "MERU INVESTMENT FUND PCC-CELL1",
+      "normalized_investor_name": "MERU INVESTMENT FUND PCC-CELL1",
+      "shares_allocated": 654000.0,
+      "allocation_price": 38.0,
+      "allocation_amount": 24852000.0,
+      "percentage_of_anchor_portion": 49.66,
+      "anchor_bidding_date": "2023-09-26",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_GOYALSALT.zip",
+      "document_date": "2023-09-26"
+    },
+    {
+      "ipo_id": "hist-INE0QFE01017",
+      "sr_no": 2,
+      "investor_name": "TRY ROCK CAPITAL TRUST I",
+      "normalized_investor_name": "TRY ROCK CAPITAL TRUST I",
+      "shares_allocated": 663000.0,
+      "allocation_price": 38.0,
+      "allocation_amount": 25194000.0,
+      "percentage_of_anchor_portion": 50.34,
+      "anchor_bidding_date": "2023-09-26",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_GOYALSALT.zip",
+      "document_date": "2023-09-26"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0QFE01017",
+      "company_name": "Goyal Salt",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (GOYALSALT)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_GOYALSALT.zip",
+      "notice_no": null,
+      "document_date": "2023-09-26",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=GOYALSALT&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T08:07:21.467892+00:00"
+}

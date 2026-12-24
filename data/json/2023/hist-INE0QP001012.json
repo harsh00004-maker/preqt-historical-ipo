@@ -1,0 +1,405 @@
+{
+  "ipo_id": "hist-INE0QP001012",
+  "company_name": "Marco Cables & Conductors",
+  "slug": "marco-cables-conductors",
+  "detail_url": "https://www.chittorgarh.com/ipo/marco-cables-conductors-ipo/1518/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-09-21",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-25",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-09-28",
+    "source": "rhp",
+    "source_page": 264,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-09-29",
+    "source": "rhp",
+    "source_page": 264,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-10-03",
+    "source": "rhp",
+    "source_page": 264,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-09-28",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 23,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 187300000.0,
+      "raw": "₹18.73 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 93600000.0,
+      "raw": "₹9.36 Cr"
+    },
+    "source": "rhp",
+    "source_page": 23,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 10368000.0,
+      "raw": "₹1.0368 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 273,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "requires. Because of these factors, there is no assurance that we can effectively attract and retain sufficient number of skilled",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1989,
+    "source": "rhp",
+    "source_page": 127,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our company, please refer to the chapter titled “History",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.marcocables.com",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing",
+    "source": "rhp",
+    "source_page": 23,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 567679000.0,
+        "raw": "5,676.79"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 564100000.0,
+        "raw": "5,641.00"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 28071000.0,
+        "raw": "280.71"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 3349000.0,
+        "raw": "33.49"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Shreni Shares"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 36.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/MarcoCables_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0QP001012",
+  "exchange_symbol": "MARCO",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/marco-cables-conductors-ipo/1518/",
+      "source_identifier": "ch-INE0QP001012",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0QP001012.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Shreni Shares",
+      "normalized_name": "Shreni Shares Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012759",
+      "website": "https://www.marcocables.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/marco-cables-conductors-ipo/1518/",
+      "source_identifier": "ch-INE0QP001012",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "ofs_only",
+    "pe_ratio": "36.0",
+    "roe": "17.98",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012759",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.marcocables.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "56.77",
+    "pat_in_cr": "2.81",
+    "pat_margin": "4.94"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=187300000.0 raw='₹18.73 Cr'",
+      "drhp_value": "amount=93636000.0 raw='₹9.3636 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-09-28",
+      "drhp_value": "2023-10-04",
+      "note": "source=rhp page=264"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "c495af3b1b762973f67f2bb30c9e98e1c5e093e957e1bd8a248bf2dd96412ef5",
+  "valid": true,
+  "validation_errors": []
+}

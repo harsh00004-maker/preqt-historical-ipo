@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0KFF01017",
+    "company_name": "E Factor Experiences",
+    "issue_year": 2023,
+    "isin": "INE0KFF01017",
+    "exchange_symbol": "EFACTOR",
+    "total_anchor_shares": 984000.0,
+    "total_anchor_amount": 73800000.0,
+    "anchor_allocation_price": 75.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2023-09-27",
+    "document_date": "2023-09-27",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_EFACTOR.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (EFACTOR)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0KFF01017_04e6954e6f.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0KFF01017",
+      "sr_no": 1,
+      "investor_name": "Rajas than Global Securities Private",
+      "normalized_investor_name": "Rajas than Global Securities Private",
+      "shares_allocated": 134400.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 13.66,
+      "anchor_bidding_date": "2023-09-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_EFACTOR.zip",
+      "document_date": "2023-09-27"
+    },
+    {
+      "ipo_id": "hist-INE0KFF01017",
+      "sr_no": 2,
+      "investor_name": "India-Ahead Vcnture Fund",
+      "normalized_investor_name": "India-Ahead Vcnture Fund",
+      "shares_allocated": 400000.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 30000000.0,
+      "percentage_of_anchor_portion": 40.65,
+      "anchor_bidding_date": "2023-09-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_EFACTOR.zip",
+      "document_date": "2023-09-27"
+    },
+    {
+      "ipo_id": "hist-INE0KFF01017",
+      "sr_no": 3,
+      "investor_name": "Meru Investment Fund PCC-Cell 1 Global Fund PCC-Cell",
+      "normalized_investor_name": "Meru Investment Fund PCC-Cell 1 Global Fund PCC-Cell",
+      "shares_allocated": 224000.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 16800000.0,
+      "percentage_of_anchor_portion": 22.76,
+      "anchor_bidding_date": "2023-09-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_EFACTOR.zip",
+      "document_date": "2023-09-27"
+    },
+    {
+      "ipo_id": "hist-INE0KFF01017",
+      "sr_no": null,
+      "investor_name": "Dewcap Fund",
+      "normalized_investor_name": "Dewcap Fund",
+      "shares_allocated": 225600.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 16920000.0,
+      "percentage_of_anchor_portion": 22.93,
+      "anchor_bidding_date": "2023-09-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_EFACTOR.zip",
+      "document_date": "2023-09-27"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0KFF01017",
+      "company_name": "E Factor Experiences",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (EFACTOR)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_EFACTOR.zip",
+      "notice_no": null,
+      "document_date": "2023-09-27",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=EFACTOR&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T08:06:25.302149+00:00"
+}

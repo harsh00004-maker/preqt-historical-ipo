@@ -1,0 +1,424 @@
+{
+  "ipo_id": "hist-2023-d8e1f01f3b",
+  "company_name": "VIVAA TRADECOM LIMITD",
+  "slug": "vivaa-tradecom-limitd",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6300",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-09-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-10-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2023-01-30",
+    "source": "rhp",
+    "source_page": 226,
+    "confidence": 0.75
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 51.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 79900000.0,
+      "raw": "₹7.99 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "MITESH ADANI"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "strategies, please see the section titled “Risk Factors” beginning on page. 17 of this Prospectus.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2010,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registered_office": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_website": {
+    "value": "https://www.vivaatrade.com",
+    "source": "rhp",
+    "source_page": 34,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "rejuvenating textile waste into virgin grade products",
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 121170000.0,
+        "raw": "1,211.7"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 116297000.0,
+        "raw": "1,162.97"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 111858000.0,
+        "raw": "1,118.58"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 2548000.0,
+        "raw": "25.48"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 4439000.0,
+        "raw": "44.39"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": -648000.0,
+        "raw": "(6.48)"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 45736000.0,
+        "raw": "457.36"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 111305000.0,
+        "raw": "1113.05"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 135491000.0,
+        "raw": "1354.91"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "INTERACTIVE FINANCIAL SERVICES LTD"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 51.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GIDandRHP_260920231821.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3170",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6300",
+      "source_identifier": "3170",
+      "raw_payload_path": "data/raw/bse/2023/3170.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "INTERACTIVE FINANCIAL SERVICES LTD",
+      "normalized_name": "INTERACTIVE FINANCIAL SERVICES Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012856",
+      "website": "https://www.ifinservices.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6300",
+      "source_identifier": "3170",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "51.0",
+    "roe": "2.1",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012856",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.ifinservices.in",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "net_worth_in_cr": "12.12",
+    "pat_in_cr": "0.25"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['INTERACTIVE FINANCIAL SERVICES LTD']",
+      "drhp_value": "['INTERACTIVE FINANCIAL SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "0f2d737e7003384f97aec6f4d775be1472bdeb25e5c743fb18d8b04e47e89910",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-1c050f2646",
+    "company_name": "COMRADE APPLIANCES LIMITED",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "3025",
+    "total_anchor_shares": 648000.0,
+    "total_anchor_amount": 34992000.0,
+    "anchor_allocation_price": 54.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2023-05-30",
+    "document_date": "2023-05-30",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230530-10&attachedId=4d55c6ac-bf79-40a7-b134-959df840a71d",
+    "source_priority": 1,
+    "document_title": "Public SME Issue of COMRADE APPLIANCES LIMITED - Allocation to Anchor Investors (Company Intimation letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-1c050f2646_9c3d53987b.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-1c050f2646",
+      "sr_no": null,
+      "investor_name": "Shares allocated Investor Portion Equity Share) Ativir Alternate Investment Fund",
+      "normalized_investor_name": "Shares allocated Investor Portion Equity Share) Ativir Alternate Investment Fund",
+      "shares_allocated": 186000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 10044000.0,
+      "percentage_of_anchor_portion": 28.7,
+      "anchor_bidding_date": "2023-05-30",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230530-10&attachedId=4d55c6ac-bf79-40a7-b134-959df840a71d",
+      "document_date": "2023-05-30"
+    },
+    {
+      "ipo_id": "hist-2023-1c050f2646",
+      "sr_no": null,
+      "investor_name": "Saint Capital Fund",
+      "normalized_investor_name": "Saint Capital Fund",
+      "shares_allocated": 462000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 24948000.0,
+      "percentage_of_anchor_portion": 71.3,
+      "anchor_bidding_date": "2023-05-30",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230530-10&attachedId=4d55c6ac-bf79-40a7-b134-959df840a71d",
+      "document_date": "2023-05-30"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-1c050f2646",
+      "company_name": "COMRADE APPLIANCES LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public SME Issue of COMRADE APPLIANCES LIMITED - Allocation to Anchor Investors (Company Intimation letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230530-10&attachedId=4d55c6ac-bf79-40a7-b134-959df840a71d",
+      "notice_no": "20230530-10",
+      "document_date": "2023-05-30",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230530-10"
+    }
+  ],
+  "updated_at": "2026-12-24T09:53:55.612749+00:00"
+}

@@ -1,0 +1,449 @@
+{
+  "ipo_id": "hist-INE0Q1W01012",
+  "company_name": "Electro Force (India)",
+  "slug": "electro-force-india",
+  "detail_url": "https://www.chittorgarh.com/ipo/electro-force-india-ipo/1596/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-12-19",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-12-21",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-12-22",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-12-26",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-12-26",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-12-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 43,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 806800000.0000001,
+      "raw": "₹80.68 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 558000000.0,
+      "raw": "₹55.8 Cr"
+    },
+    "source": "rhp",
+    "source_page": 8,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 248800000.0,
+      "raw": "₹24.88 Cr"
+    },
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "AYESSPEA HOLDINGS AND INVESTMENTS PRIVATE LIMITED",
+      "GARUDA TELEVISION PRIVATE LIMITED"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "36 51. Political instability, changes in economic policy, changing laws, rules and regulations and legal uncertainties, including adverse application of tax laws and regulations, may adversely affect our business, financial condition and results of operations. Any political instability in India, such as corruption, scandals and protests against certain economic reforms, which have occurred in the past, could slow the pace of liberalization and deregulation. The rate of economic liberalisation could change, and specific laws and policies affecting foreign investment, currency exchange rates and other matters affecting investment in India could change as well. Our business and financial performance could be adversely affected by unfavorable changes in or interpretations of existing, or the promulgation of new, laws, rules and regulations applicable to us and our business. For further details of the laws currently applicable to us, please refer the chapter titled “Key Industrial Regulations and Policies” on page no. 102. There can be no assurance that the Government of India will not implement new regulations and policies that would require us to obtain approvals and licences from the",
+    "source": "rhp",
+    "source_page": 39,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2010,
+    "source": "rhp",
+    "source_page": 193,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "from 11.00 a.m. to 5.00 p.m.",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.electroforceindia.com",
+    "source": "rhp",
+    "source_page": 48,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "designing & manufacturing of precision sheet metal components",
+    "source": "rhp",
+    "source_page": 19,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2023",
+        "metric": "Revenue",
+        "value": 23104300000.0,
+        "raw": "2,310.43"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 30250400000.0,
+        "raw": "3025.04"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 34396500000.0,
+        "raw": "3,439.65"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 15742800000.0,
+        "raw": "1,574.28"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "EBITDA",
+        "value": 9793100000.0,
+        "raw": "979.31"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 11348200000.0,
+        "raw": "1134.82"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 11406500000.0,
+        "raw": "1140.65"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "EBITDA",
+        "value": -1546300000.0,
+        "raw": "(154.63)"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Net Worth",
+        "value": 25464100000.0,
+        "raw": "2546.41"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 18353300000.0,
+        "raw": "1835.33"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 10357300000.0,
+        "raw": "1035.73"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 1714700000.0,
+        "raw": "171.47"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "First Overseas"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SKYLINE FINANCIAL SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 49,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 93.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/ElectroForce_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0Q1W01012",
+  "exchange_symbol": "EFORCE",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/electro-force-india-ipo/1596/",
+      "source_identifier": "ch-INE0Q1W01012",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0Q1W01012.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "First Overseas",
+      "normalized_name": "First Overseas",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003671",
+      "website": "https://www.focl.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/electro-force-india-ipo/1596/",
+      "source_identifier": "ch-INE0Q1W01012",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "93.0",
+    "roce": "37.35",
+    "merchant_banker_sebi_reg": "INM000003671",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.focl.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "3025.04",
+    "ebitda_in_cr": "1134.82",
+    "net_worth_in_cr": "1835.33"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=806800000.0000001 raw='₹80.68 Cr'",
+      "drhp_value": "amount=558000000.0 raw='₹55.8 Cr'",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "775b2d1be60d1721e82bb963af42059af43ccf1d999163f152ee0465429d6272",
+  "valid": true,
+  "validation_errors": []
+}

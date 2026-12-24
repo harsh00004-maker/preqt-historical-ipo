@@ -1,0 +1,447 @@
+{
+  "ipo_id": "hist-2023-6644f8c64b",
+  "company_name": "CYIENT DLM LIMITED",
+  "slug": "cyient-dlm-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6176",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-06-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-06-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-07-05",
+    "source": "rhp",
+    "source_page": 338,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-07-06",
+    "source": "rhp",
+    "source_page": 338,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-07-07",
+    "source": "rhp",
+    "source_page": 338,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-07-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 250.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 265.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 56,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 3533100000.0,
+      "raw": "₹353.31 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 59200000000.0,
+      "raw": "₹5920.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 343,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "sue Related Terms"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and the terms of the Issue including the merits and risks involved. Prospective investors should consult their tax, financial and",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1993,
+    "source": "rhp",
+    "source_page": 23,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Cyient DLM Limited",
+    "source": "rhp",
+    "source_page": 76,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.axiscapital.co.in",
+    "source": "rhp",
+    "source_page": 77,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "wise revenue from operations",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 3172700000.0,
+        "raw": "317.27"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "AXIS CAPITAL LIMITED",
+      "JM Financial Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 77,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 265.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 155.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 420.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP and GID_230620231947.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3052",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6176",
+      "source_identifier": "3052",
+      "raw_payload_path": "data/raw/bse/2023/3052.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "543933",
+      "raw_payload_path": "data/raw/bse/2023/543933.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "cyient-dlm-limited",
+      "raw_payload_path": "data/raw/bse/2023/cyient-dlm-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "AXIS CAPITAL LIMITED",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6176",
+      "source_identifier": "3052",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6176",
+      "source_identifier": "3052",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "71.45",
+    "roe": "13.14",
+    "roce": "14.45",
+    "merchant_banker_sebi_reg": "INM000012029",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.axiscapital.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "pat_in_cr": "317.27"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "265.0",
+      "drhp_value": "380.73",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=3533100000.0 raw='₹353.31 Cr'",
+      "drhp_value": "amount=5920000000.0 raw='₹592.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "fresh_issue_size",
+      "detail_page_value": "amount=59200000000.0 raw='₹5920.0 Cr'",
+      "drhp_value": "amount=5920000000.0 raw='₹592.0 Cr'",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['sue Related Terms']",
+      "drhp_value": "['pledged']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and the terms of the Issue including the merits and risks involved. Prospective investors should consult their tax, financial and",
+      "drhp_value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "wise revenue from operations",
+      "drhp_value": "wise",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['AXIS CAPITAL LIMITED', 'JM Financial Limited']",
+      "drhp_value": "['Axis Capital Limited', 'JM Financial Limited', 'KFin Technologies Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2022', metric='PAT', value=3172700000.0, raw='317.27')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2023', metric='Revenue', value=83203300000.0, raw='8,320.33'), FinancialRow(period='March 31, 2022', metric='Revenue', value=72053300000.0, raw='7,205.33'), FinancialRow(period='March 31, 2021', metric='Revenue', value=62802800000.0, raw='6,280.28'), FinancialRow(period='March 31, 2023', metric='EBITDA', value=8778000000.0, raw='877.80'), FinancialRow(period='March 31, 2022', metric='EBITDA', value=8404000000.0, raw='840.40'), FinancialRow(period='March 31, 2021', metric='EBITDA', value=4594400000.0, raw='459.44'), FinancialRow(period='March 31, 2023', metric='PAT', value=3172700000.0, raw='317.27'), FinancialRow(period='March 31, 2022', metric='PAT', value=3979500000.0, raw='397.95'), FinancialRow(period='March 31, 2021', metric='PAT', value=1181400000.0, raw='118.14')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "1c1c1042cc4538ebb517586e8c8d26c043638f73527460f492824b171cc83e1b",
+  "valid": true,
+  "validation_errors": []
+}

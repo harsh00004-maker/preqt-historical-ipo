@@ -1,0 +1,420 @@
+{
+  "ipo_id": "hist-2023-7f92f02115",
+  "company_name": "NETWEB TECHNOLOGIES INDIA LIMITED",
+  "slug": "netweb-technologies-india-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6203",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-07-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-07-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-07-24",
+    "source": "rhp",
+    "source_page": 430,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-07-26",
+    "source": "rhp",
+    "source_page": 430,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-07-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 475.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 500.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 30,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4429300000.0,
+      "raw": "₹442.93 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 2060000000.0,
+      "raw": "₹206.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "also the directors of Corporate Selling"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 94.89,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations including reputational harm;",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "of our Company and details in relation to the acquisition",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.netwebindia.com",
+    "source": "rhp",
+    "source_page": 80,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing",
+    "source": "rhp",
+    "source_page": 319,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "EQUIRUS CAPITAL PRIVATE LIMITED",
+      "IIFL Securities Ltd"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 500.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 410.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 910.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID and RHP_130720231331.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3077",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6203",
+      "source_identifier": "3077",
+      "raw_payload_path": "data/raw/bse/2023/3077.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "543945",
+      "raw_payload_path": "data/raw/bse/2023/543945.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "netweb-technologies-india-limited",
+      "raw_payload_path": "data/raw/bse/2023/netweb-technologies-india-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "EQUIRUS CAPITAL PRIVATE LIMITED",
+      "normalized_name": "EQUIRUS CAPITAL PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6203",
+      "source_identifier": "3077",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "IIFL Securities Ltd",
+      "normalized_name": "IIFL Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6203",
+      "source_identifier": "3077",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "102.97",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000011286",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.equirus.com",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=4429300000.0 raw='₹442.93 Cr'",
+      "drhp_value": "amount=2060000000.0 raw='₹206.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['also the directors of Corporate Selling']",
+      "drhp_value": "['interested in our Company to the extent: (a) that they have promoted our Company;', '(b) of']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['EQUIRUS CAPITAL PRIVATE LIMITED', 'IIFL Securities Ltd']",
+      "drhp_value": "['Equirus Capital Private Limited', 'IIFL Securities Limited', 'NETWEB TECHNOLOGIES INDIA LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "operations including reputational harm;",
+      "drhp_value": "59 involve conflicts of interest which may be detrimental to our Company and which our Company will endeavour to duly address as and when they may arise. We cannot assure you that such transactions, individually or in the aggregate, will always be in the best interests of our Company and, or, that it will not have an adverse effect on our business and our results of operations. In addition, while there were no loans / advances by our Company to related parties in Fiscal 2023, Fiscal 2022 and Fiscal 2021, we cannot assure you that there will not be any default in recovery of loans / advances by our Company to related parties in future, and default, if any, will not be material. 44. We have incurred indebtedness which exposes us to various risks which may have an adverse effect on our business, results of operations and financial conditions. Conditions and restrictions imposed on us by the agreements governing our indebtedness could adversely affect our ability to operate our business. As of June 26, 2023, our total sanctioned and outstanding indebtedness was ₹ 994.55 million and ₹ 713.04 million, respectively. The level of our indebtedness could have several important consequences, ",
+      "note": "source=rhp page=59"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2023', metric='Revenue', value=20230000000.0, raw='2023')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2023', metric='PAT', value=4693600000.0, raw='469.36'), FinancialRow(period='Fiscal 2022', metric='PAT', value=2245300000.0, raw='224.53'), FinancialRow(period='Fiscal 2021', metric='PAT', value=823000000.0, raw='82.3'), FinancialRow(period='Fiscal 2023', metric='EBITDA', value=7069300000.0, raw='706.93'), FinancialRow(period='Fiscal 2022', metric='EBITDA', value=3550700000.0, raw='355.07'), FinancialRow(period='Fiscal 2021', metric='EBITDA', value=1588600000.0, raw='158.86'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=44497200000.0, raw='4,449.72'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=24703300000.0, raw='2,470.33'), FinancialRow(period='Fiscal 2021', metric='Revenue', value=14278700000.0, raw='1,427.87')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "c0e2cf29338b6b453d06b7af3852c8836073b9e7699d1c496797ccf362e93ce9",
+  "valid": true,
+  "validation_errors": []
+}

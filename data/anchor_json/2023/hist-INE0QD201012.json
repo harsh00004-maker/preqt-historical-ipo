@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0QD201012",
+    "company_name": "Trident Techlabs",
+    "issue_year": 2023,
+    "isin": "INE0QD201012",
+    "exchange_symbol": "TECHLABS",
+    "total_anchor_shares": 1204000.0,
+    "total_anchor_amount": 42140000.0,
+    "anchor_allocation_price": 35.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2023-12-21",
+    "document_date": "2023-12-21",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TECHLABS.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (TECHLABS)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0QD201012_9f9b427910.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0QD201012",
+      "sr_no": null,
+      "investor_name": "NO Shares Allocated Portion Share)",
+      "normalized_investor_name": "NO Shares Allocated Portion Share)",
+      "shares_allocated": 772000.0,
+      "allocation_price": 35.0,
+      "allocation_amount": 27020000.0,
+      "percentage_of_anchor_portion": 64.12,
+      "anchor_bidding_date": "2023-12-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TECHLABS.zip",
+      "document_date": "2023-12-21"
+    },
+    {
+      "ipo_id": "hist-INE0QD201012",
+      "sr_no": null,
+      "investor_name": "Chhattisgarh Investments Limited Rs.35/-",
+      "normalized_investor_name": "Chhattisgarh Investments Limited Rs.35/-",
+      "shares_allocated": 432000.0,
+      "allocation_price": 35.0,
+      "allocation_amount": 15120000.0,
+      "percentage_of_anchor_portion": 35.88,
+      "anchor_bidding_date": "2023-12-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TECHLABS.zip",
+      "document_date": "2023-12-21"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0QD201012",
+      "company_name": "Trident Techlabs",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (TECHLABS)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_TECHLABS.zip",
+      "notice_no": null,
+      "document_date": "2023-12-21",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=TECHLABS&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T09:54:18.480641+00:00"
+}

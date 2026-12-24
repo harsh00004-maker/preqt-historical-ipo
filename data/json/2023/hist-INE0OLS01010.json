@@ -1,0 +1,451 @@
+{
+  "ipo_id": "hist-INE0OLS01010",
+  "company_name": "Vinyas Innovative Technologies",
+  "slug": "vinyas-innovative-technologies",
+  "detail_url": "https://www.chittorgarh.com/ipo/vinyas-innovative-technologies-ipo/1534/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-09-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-10-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-10-04",
+    "source": "rhp",
+    "source_page": 217,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-10-05",
+    "source": "rhp",
+    "source_page": 217,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-10-06",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 162.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 165.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 800,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 546600000.0,
+      "raw": "₹54.66 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 226,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Page 34 of 241 contracts provide for liquidated damages for late delivery. In the past, we have been required to re-negotiate some of the terms, such as price, date of delivery, scope of work, due to a delay in delivery of the products owing to a combination of internal as well as external factors beyond our control. This may also have an impact on our reputation, which could have a material adverse effect on our business, financial condition and results of operations. 15) Our success depends significantly on our Promoters, Key Management Personnel and other senior management and skilled personnel. The loss of their services may have a material adverse effect on our business, financial condition and results of operations Our performance depends largely on the efforts and abilities of our Promoters, Key Management Personnel, and other senior management and skilled personnel. We believe that their inputs and experience in the fields of, inter alia, design and development, project management, operations management and manufacturing technologies along with their past experience in the defence sector are valuable for the development of business and operations and the strategic steps tak",
+    "source": "rhp",
+    "source_page": 39,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2001,
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": ", India from 11.00 a.m. to 5.00 p.m. on working days.",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.vinyasit.com",
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing products that are used in applications for Medical",
+    "source": "rhp",
+    "source_page": 107,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 234524000000.0,
+        "raw": "23,452.40"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 207737600000.0,
+        "raw": "20,773.76"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 205029100000.0,
+        "raw": "20,502.91"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 24904100000.0,
+        "raw": "2,490.41"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 16307400000.0,
+        "raw": "1,630.74"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "EBITDA",
+        "value": 13332100000.0,
+        "raw": "1,333.21"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 7343400000.0,
+        "raw": "734.34"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 1008800000.0,
+        "raw": "100.88"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 1231500000.0,
+        "raw": "123.15"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 45529900000.0,
+        "raw": "4,552.99"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 31447400000.0,
+        "raw": "3,144.74"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 30693800000.0,
+        "raw": "3,069.38"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Sarthi Capital Advisors"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Skyline Financial Services Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 165.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://archives.nseindia.com/emerge/corporates/content/Vinyas_RHP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0OLS01010",
+  "exchange_symbol": "VINYAS",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/vinyas-innovative-technologies-ipo/1534/",
+      "source_identifier": "ch-INE0OLS01010",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0OLS01010.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Sarthi Capital Advisors",
+      "normalized_name": "Sarthi Capital Advisors",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012011",
+      "website": "https://www.sarthi.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/vinyas-innovative-technologies-ipo/1534/",
+      "source_identifier": "ch-INE0OLS01010",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "14.39",
+    "roe": "16.13",
+    "roce": "35.2",
+    "merchant_banker_sebi_reg": "INM000012011",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.sarthi.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "23452.4",
+    "ebitda_in_cr": "2490.41",
+    "pat_in_cr": "734.34",
+    "net_worth_in_cr": "4552.99",
+    "pat_margin": "3.13"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Sarthi Capital Advisors']",
+      "drhp_value": "['Sarthi Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-10-06",
+      "drhp_value": "2023-09-13",
+      "note": "source=rhp page=207"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "3de941a8af1720234a47176bfc20e5cfffc089fea377cff966ed9d67bc3d0304",
+  "valid": true,
+  "validation_errors": []
+}

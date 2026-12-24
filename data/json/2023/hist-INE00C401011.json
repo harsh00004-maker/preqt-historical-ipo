@@ -1,0 +1,393 @@
+{
+  "ipo_id": "hist-INE00C401011",
+  "company_name": "Mangalam Alloys",
+  "slug": "mangalam-alloys",
+  "detail_url": "https://www.chittorgarh.com/ipo/mangalam-alloys-ipo/1517/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-09-21",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-25",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "refund_date": {
+    "value": "2023-10-03",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-10-04",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-10-04",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 549100000.0,
+      "raw": "₹54.91 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 61300000.0,
+      "raw": "₹6.13 Cr"
+    },
+    "source": "rhp",
+    "source_page": 277,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 291,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "co-applicant"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "We are engaged in the business of manufacturing of Stainless Steel, Special Steel, Alloys Steel Melting and further processing unit i.e.",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1995,
+    "source": "rhp",
+    "source_page": 154,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of Our Company Since Inception",
+    "source": "rhp",
+    "source_page": 133,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mangalamalloys.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing of Stainless Steel",
+    "source": "rhp",
+    "source_page": 19,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2021-22",
+        "metric": "Revenue",
+        "value": 302922500000.0,
+        "raw": "30,292.25"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "Net Worth",
+        "value": 79031100000.0,
+        "raw": "7,903.11"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "Expert Global"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Skyline Financial Services Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 80.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://archives.nseindia.com/emerge/corporates/content/MangalamAlloys_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE00C401011",
+  "exchange_symbol": "MAL",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/mangalam-alloys-ipo/1517/",
+      "source_identifier": "ch-INE00C401011",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE00C401011.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Expert Global",
+      "normalized_name": "Expert Global",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/mangalam-alloys-ipo/1517/",
+      "source_identifier": "ch-INE00C401011",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "80.0",
+    "roe": "2.43",
+    "roce": "50.0",
+    "revenue_in_cr": "30292.25",
+    "net_worth_in_cr": "7903.11"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=549100000.0 raw='₹54.91 Cr'",
+      "drhp_value": "amount=490112000.0 raw='₹49.0112 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Expert Global']",
+      "drhp_value": "['Expert Global Consultants Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-10-04",
+      "drhp_value": "2023-10-05",
+      "note": "source=rhp page=53"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "9235dced0be633de4adf1c47911a5240ee93f55d7aae7da7b07bb4369f759d67",
+  "valid": true,
+  "validation_errors": []
+}

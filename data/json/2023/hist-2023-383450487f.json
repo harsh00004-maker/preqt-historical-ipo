@@ -1,0 +1,453 @@
+{
+  "ipo_id": "hist-2023-383450487f",
+  "company_name": "INDIAN RENEWABLE ENERGY DEVELOPMENT AGENCY LIMITED",
+  "slug": "indian-renewable-energy-development-agency-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6335",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-11-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-11-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-11-28",
+    "source": "rhp",
+    "source_page": 622,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-11-29",
+    "source": "rhp",
+    "source_page": 622,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-11-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 30.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 32.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 460,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 15009500000.0,
+      "raw": "₹1500.95 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "the President of India",
+      "acting through the Ministry of New",
+      "Renewable Energy",
+      "Government"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "India Habitat Centre, East Court",
+    "source": "rhp",
+    "source_page": 93,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.idbicapital.com",
+    "source": "rhp",
+    "source_page": 94,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "delivering credit to a wide variety of specific segments",
+    "source": "rhp",
+    "source_page": 203,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 34638100000.0,
+        "raw": "3,463.81"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 63352800000.0,
+        "raw": "6,335.28"
+      },
+      {
+        "period": "September 30, 2021",
+        "metric": "PAT",
+        "value": 86462800000.0,
+        "raw": "8,646.28"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "IDBI Capital Markets & Securities Limited",
+      "BOB Capital Markets Limited",
+      "SBI Capital Markets Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 32.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 27.99,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 59.99,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Indian Renewable Energy Development Agency Limited - RHP_171120231916.ZIP"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3203",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6335",
+      "source_identifier": "3203",
+      "raw_payload_path": "data/raw/bse/2023/3203.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544026",
+      "raw_payload_path": "data/raw/bse/2023/544026.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "indian-renewable-energy-development-agency-limited",
+      "raw_payload_path": "data/raw/bse/2023/indian-renewable-energy-development-agency-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "IDBI Capital Markets & Securities Limited",
+      "normalized_name": "IDBI Capital Markets & Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6335",
+      "source_identifier": "3203",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "BOB Capital Markets Limited",
+      "normalized_name": "BOB Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6335",
+      "source_identifier": "3203",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6335",
+      "source_identifier": "3203",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "7.71",
+    "roe": "12.56",
+    "merchant_banker_sebi_reg": "INM000010866",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.idbicapital.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "pat_in_cr": "6335.28"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+      "drhp_value": "and operations. In addition, as of September 30, 2023, 29.98% of our Term Loans Outstanding were to the Solar",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['IDBI Capital Markets & Securities Limited', 'BOB Capital Markets Limited', 'SBI Capital Markets Limited']",
+      "drhp_value": "['IDBI CAPITAL MARKETS & SECURITIES LIMITED', 'BOB CAPITAL MARKETS LIMITED', 'SBI CAPITAL MARKETS LIMITED', 'INDIAN RENEWABLE ENERGY DEVELOPMENT AGENCY LIMITED', 'IDBI Capital Markets & Securities Limited', 'BOB Capital Markets Limited', 'SBI Capital Markets Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-11-29",
+      "drhp_value": "2023-12-01",
+      "note": "source=rhp page=622"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=15009500000.0 raw='₹1500.95 Cr'",
+      "drhp_value": "amount=100000000.0 raw='₹10.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['the President of India', 'acting through the Ministry of New', 'Renewable Energy', 'Government']",
+      "drhp_value": "['THE PRESIDENT OF INDIA', 'ACTING THROUGH THE MINISTRY OF NEW AND RENEWABLE ENERGY', 'GOVERNMENT OF INDIA']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "41a827371691812d90aff4c7c859e136137bb5260c8ad736fb3bb8ef7a528feb",
+  "valid": true,
+  "validation_errors": []
+}

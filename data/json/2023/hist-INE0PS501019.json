@@ -1,0 +1,407 @@
+{
+  "ipo_id": "hist-INE0PS501019",
+  "company_name": "Global Pet Industries",
+  "slug": "global-pet-industries",
+  "detail_url": "https://www.chittorgarh.com/ipo/global-pet-industries-ipo/1449/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-06-28",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-07-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-07-06",
+    "source": "rhp",
+    "source_page": 231,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-07-07",
+    "source": "rhp",
+    "source_page": 231,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-07-10",
+    "source": "rhp",
+    "source_page": 231,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-07-10",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 132300000.0,
+      "raw": "₹13.23 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 132300000.0,
+      "raw": "₹13.23 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 98.97,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "This chapter should be read in conjunction with, and is qualified in its entirety by, the more detailed information about",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2013,
+    "source": "rhp",
+    "source_page": 219,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our company, please refer to the chapter titled",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.globalpetind.com",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing of pet machines",
+    "source": "rhp",
+    "source_page": 108,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 28004500000.0,
+        "raw": "2,800.45"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 22858300000.0,
+        "raw": "2,285.83"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 1159600000.0,
+        "raw": "115.96"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 1424900000.0,
+        "raw": "142.49"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Shreni Shares"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PVT LTD",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 49.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/GPIL_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0PS501019",
+  "exchange_symbol": "GLOBALPET",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/global-pet-industries-ipo/1449/",
+      "source_identifier": "ch-INE0PS501019",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0PS501019.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Shreni Shares",
+      "normalized_name": "Shreni Shares Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012759",
+      "website": "https://www.shreni.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/global-pet-industries-ipo/1449/",
+      "source_identifier": "ch-INE0PS501019",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "49.0",
+    "roce": "14.43",
+    "merchant_banker_sebi_reg": "INM000012759",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.shreni.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "2800.45",
+    "pat_in_cr": "115.96",
+    "pat_margin": "4.14"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Shreni Shares']",
+      "drhp_value": "['SHRENI SHARES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "open_date",
+      "detail_page_value": "2023-06-28",
+      "drhp_value": "2023-06-29",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-07-10",
+      "drhp_value": "2023-07-11",
+      "note": "source=rhp page=231"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "3713d656d40b0997ac6ba976ef3ddd96ea1271c6df5eaa478d7115a14b3dcbc8",
+  "valid": true,
+  "validation_errors": []
+}

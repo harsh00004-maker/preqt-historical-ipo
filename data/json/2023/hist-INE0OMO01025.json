@@ -1,0 +1,431 @@
+{
+  "ipo_id": "hist-INE0OMO01025",
+  "company_name": "Cellecor Gadgets",
+  "slug": "cellecor-gadgets",
+  "detail_url": "https://www.chittorgarh.com/ipo/cellecor-gadgets-ipo/1504/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-09-15",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-20",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-09-25",
+    "source": "rhp",
+    "source_page": 243,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-09-26",
+    "source": "rhp",
+    "source_page": 243,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-09-27",
+    "source": "rhp",
+    "source_page": 243,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-09-28",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 269,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 269,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "rhp",
+    "source_page": 9,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 507700000.00000006,
+      "raw": "₹50.77 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "under pledged"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "26 of 350 Our business is dependent upon our ability to manage our manufacturing facilities, which are subject to various operating risks, including productivity of our workforce, compliance with regulatory requirements and those beyond our control, such as the breakdown and failure of equipment or industrial accidents, severe weather conditions, natural disasters, as well as loss of licenses, certifications and permits, regulatory changes and government imposition of closure or lockdown. Any significant malfunction or breakdown of our machinery may entail significant repair and maintenance costs, difficulties with production costs, product quality issues, disruption in electrical power or water resources and could cause disruptions in our operations or shut down the affected manufacturing facility. Our inability to effectively respond to any shutdown or slowdown and rectify any disruption, in a timely manner and at an acceptable cost, could result in us being unable to satisfy our contractual commitments, which could have an adverse effect on our business, financial condition and results of operations. Further, although we have not experienced any strikes or labor unrest in the pa",
+    "source": "rhp",
+    "source_page": 29,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2020,
+    "source": "rhp",
+    "source_page": 76,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Unit No. 703, 7th Floor, Jaksons Crown Heights Plot No. 3BI Twin District",
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.cellecor.com",
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 264352000000.0,
+        "raw": "26435.20"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 121289900000.0,
+        "raw": "12128.99"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 0.0,
+        "raw": "0.00"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "EBITDA",
+        "value": 12876900000.0,
+        "raw": "1,287.69"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "EBITDA",
+        "value": 3006700000.0,
+        "raw": "300.67"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "EBITDA",
+        "value": -24200000.0,
+        "raw": "-2.42"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 7970700000.0,
+        "raw": "797.07"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 2135500000.0,
+        "raw": "213.55"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": -24200000.0,
+        "raw": "-2.42"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Narnolia Financial"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "NARNOLIA FINANCIAL SERVICES LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 92.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/CellecorGadgets_RHP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0OMO01025",
+  "exchange_symbol": "CELLECOR",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/cellecor-gadgets-ipo/1504/",
+      "source_identifier": "ch-INE0OMO01025",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0OMO01025.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Narnolia Financial",
+      "normalized_name": "Narnolia Financial",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010791",
+      "website": "https://www.narnolia.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/cellecor-gadgets-ipo/1504/",
+      "source_identifier": "ch-INE0OMO01025",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "31.0",
+    "roce": "63.88",
+    "merchant_banker_sebi_reg": "INM000010791",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.narnolia.com",
+    "merchant_banker_headquarters": "Kolkata",
+    "revenue_in_cr": "26435.2",
+    "ebitda_in_cr": "1287.69",
+    "pat_in_cr": "797.07",
+    "pat_margin": "3.02"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Narnolia Financial']",
+      "drhp_value": "['NARNOLIA FINANCIAL SERVICES LIMITED', 'CELLECOR GADGETS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=507700000.00000006 raw='₹50.77 Cr'",
+      "drhp_value": "amount=1400000.0 raw='₹0.14 Cr'",
+      "note": "source=rhp page=79"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "0e80ed5de1a0bc6cede698cc81ae5d9055c4f449c2eff63ac09de3b56b66fcaa",
+  "valid": true,
+  "validation_errors": []
+}

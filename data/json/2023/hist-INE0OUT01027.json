@@ -1,0 +1,429 @@
+{
+  "ipo_id": "hist-INE0OUT01027",
+  "company_name": "Oriana Power",
+  "slug": "oriana-power",
+  "detail_url": "https://www.chittorgarh.com/ipo/oriana-power-ipo/1468/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-08-01",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-08-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-08-08",
+    "source": "rhp",
+    "source_page": 298,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-08-09",
+    "source": "rhp",
+    "source_page": 298,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-08-10",
+    "source": "rhp",
+    "source_page": 298,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-08-11",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 115.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 118.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "rhp",
+    "source_page": 7,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 596600000.0,
+      "raw": "₹59.66 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 596560000.0,
+      "raw": "₹59.656 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "not under any Pledge"
+    ],
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our plans and strategies, contain forward-",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2013,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to section titled ‘Our History and Certain Other Corporate Matters’ beginning on",
+    "source": "rhp",
+    "source_page": 43,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 43,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing solar energy solutions to industrial",
+    "source": "rhp",
+    "source_page": 93,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 513400000.0,
+        "raw": "51.34"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 503500000.0,
+        "raw": "50.35"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 23600000.0,
+        "raw": "2.36"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": -61900000.0,
+        "raw": "(6.19)"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": -102100000.0,
+        "raw": "(10.21)"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 905200000.0,
+        "raw": "90.52"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 881500000.0,
+        "raw": "88.15"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 943500000.0,
+        "raw": "94.35"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Corporate Capitalventures"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SKYLINE FINANCIAL SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 118.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.chittorgarh.net/reports/ipo_notes/oriana-power-prospectus.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0OUT01027",
+  "exchange_symbol": "ORIANA",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/oriana-power-ipo/1468/",
+      "source_identifier": "ch-INE0OUT01027",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0OUT01027.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Corporate Capitalventures",
+      "normalized_name": "Corporate CapitalVentures Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012276",
+      "website": "https://www.ccvindia.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/oriana-power-ipo/1468/",
+      "source_identifier": "ch-INE0OUT01027",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "115.0",
+    "roe": "35.02",
+    "roce": "25.0",
+    "merchant_banker_sebi_reg": "INM000012276",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.ccvindia.com",
+    "merchant_banker_headquarters": "New Delhi",
+    "revenue_in_cr": "51.34",
+    "pat_in_cr": "2.36",
+    "net_worth_in_cr": "90.52",
+    "pat_margin": "4.6"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=596600000.0 raw='₹59.66 Cr'",
+      "drhp_value": "amount=596560000.0 raw='₹59.656 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Corporate Capitalventures']",
+      "drhp_value": "['CORPORATE CAPITALVENTURES PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "0bc3ff90e364efcedbd4d1ab1602f5b0436ed5ddedb9c2b4d88f2a3bec99f8b2",
+  "valid": true,
+  "validation_errors": []
+}

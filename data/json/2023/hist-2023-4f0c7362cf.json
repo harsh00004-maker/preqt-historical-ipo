@@ -1,0 +1,483 @@
+{
+  "ipo_id": "hist-2023-4f0c7362cf",
+  "company_name": "IRM ENERGY LIMITED",
+  "slug": "irm-energy-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6310",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-10-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-10-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-10-26",
+    "source": "rhp",
+    "source_page": 421,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-10-30",
+    "source": "rhp",
+    "source_page": 421,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-10-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 480.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 505.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 29,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 3850500000.0,
+      "raw": "₹385.05 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "pledged or otherwise"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and operations. For details, please see “Key Regulations and Policies” on page 218. Further, to operate our business,",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2019,
+    "source": "rhp",
+    "source_page": 193,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "The address and certain other details of our Registered and Corporate office are as follows:",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 83,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "laying",
+    "source": "rhp",
+    "source_page": 200,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 72762520000000.0,
+        "raw": "72,76,252"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 963400000.0,
+        "raw": "96.34"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 75124070000000.0,
+        "raw": "75,12,407"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 60147670000000.0,
+        "raw": "60,14,767"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 997000000.0,
+        "raw": "99.70"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 60326480000000.0,
+        "raw": "60,32,648"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 24387570000000.0,
+        "raw": "24,38,757"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 949300000.0000001,
+        "raw": "94.93"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Net Worth",
+        "value": 25693450000000.0,
+        "raw": "25,69,345"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "HDFC BANK LTD.",
+      "BOB Capital Markets Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 505.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": -32.05,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 472.95,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP_161020231528.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3180",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6310",
+      "source_identifier": "3180",
+      "raw_payload_path": "data/raw/bse/2023/3180.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544004",
+      "raw_payload_path": "data/raw/bse/2023/544004.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "irm-energy-limited",
+      "raw_payload_path": "data/raw/bse/2023/irm-energy-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "HDFC BANK LTD.",
+      "normalized_name": "HDFC BANK Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6310",
+      "source_identifier": "3180",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "BOB Capital Markets Limited",
+      "normalized_name": "BOB Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6310",
+      "source_identifier": "3180",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "125.18",
+    "roe": "7.21",
+    "roce": "4.93",
+    "merchant_banker_sebi_reg": "INM000011252",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.hdfcbank.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "7276252.0",
+    "pat_in_cr": "96.34",
+    "net_worth_in_cr": "7512407.0",
+    "pat_margin": "0.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['pledged or otherwise']",
+      "drhp_value": "['ACGPM3768F']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and operations. For details, please see “Key Regulations and Policies” on page 218. Further, to operate our business,",
+      "drhp_value": "Some of the information in this section, including information with respect to our business plans and strategies, contain",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['HDFC BANK LTD.', 'BOB Capital Markets Limited']",
+      "drhp_value": "['HDFC Bank Limited', 'BOB Capital Markets Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2023', metric='Revenue', value=72762520000000.0, raw='72,76,252'), FinancialRow(period='Fiscal 2023', metric='PAT', value=963400000.0, raw='96.34'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=75124070000000.0, raw='75,12,407'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=60147670000000.0, raw='60,14,767'), FinancialRow(period='Fiscal 2022', metric='PAT', value=997000000.0, raw='99.70'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=60326480000000.0, raw='60,32,648'), FinancialRow(period='Fiscal 2021', metric='Revenue', value=24387570000000.0, raw='24,38,757'), FinancialRow(period='Fiscal 2021', metric='PAT', value=949300000.0000001, raw='94.93'), FinancialRow(period='Fiscal 2021', metric='Net Worth', value=25693450000000.0, raw='25,69,345')]",
+      "drhp_value": "[FinancialRow(period='Fiscal 2023', metric='Revenue', value=32686500000.0, raw='3,268.65'), FinancialRow(period='Fiscal 2023', metric='PAT', value=3933399999.9999995, raw='393.34'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=4943300000.0, raw='494.33'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=21259800000.0, raw='2,125.98'), FinancialRow(period='Fiscal 2022', metric='PAT', value=1967100000.0, raw='196.71'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=2372300000.0, raw='237.23'), FinancialRow(period='Fiscal 2021', metric='Revenue', value=12131400000.000002, raw='1,213.14'), FinancialRow(period='Fiscal 2021', metric='PAT', value=1370900000.0, raw='137.09'), FinancialRow(period='Fiscal 2021', metric='Net Worth', value=1173600000.0, raw='117.36')]",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-10-26",
+      "drhp_value": "2023-10-31",
+      "note": "source=rhp page=421"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=3850500000.0 raw='₹385.05 Cr'",
+      "drhp_value": "amount=20000000.0 raw='₹2.0 Cr'",
+      "note": "source=rhp page=91"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "495c893c8cafd172d531e6c11383cff2d099b17abbfc68209cdae1c306c843ca",
+  "valid": true,
+  "validation_errors": []
+}

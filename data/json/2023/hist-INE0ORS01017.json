@@ -1,0 +1,423 @@
+{
+  "ipo_id": "hist-INE0ORS01017",
+  "company_name": "Pentagon Rubber",
+  "slug": "pentagon-rubber",
+  "detail_url": "https://www.chittorgarh.com/ipo/pentagon-rubber-ipo/1441/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-06-26",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-06-30",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-07-05",
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-07-06",
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-07-07",
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-07-07",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 21,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 161700000.00000003,
+      "raw": "₹16.17 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in the Company in the following manner:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "has grown over the years and we have become a well-known name in the industry. Our management team is familiar with our business",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2004,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Gulabgarh Road, Village Behra Dist. S.A.S. Nagar, Derabassi, Mohali, Punjab- 140507, India",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.pentagonrubber.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific expertise to provide tailored solutions to our customers across",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2022",
+        "metric": "EBITDA",
+        "value": 3810500000.0,
+        "raw": "381.05"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 4213000000.0,
+        "raw": "421.30"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "EBITDA",
+        "value": 2300700000.0,
+        "raw": "230.07"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "EBITDA",
+        "value": 2057300000.0,
+        "raw": "205.73"
+      },
+      {
+        "period": "December 31, 2022",
+        "metric": "PAT",
+        "value": 2158600000.0,
+        "raw": "215.86"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 3086600000.0,
+        "raw": "308.66"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 1103000000.0,
+        "raw": "110.30"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "PAT",
+        "value": 938100000.0,
+        "raw": "93.81"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Beeline Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 70.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/PentagonRubber_RHP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0ORS01017",
+  "exchange_symbol": "PENTAGON",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/pentagon-rubber-ipo/1441/",
+      "source_identifier": "ch-INE0ORS01017",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0ORS01017.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Beeline Capital",
+      "normalized_name": "Beeline Capital",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012917",
+      "website": "https://www.beelinemb.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/pentagon-rubber-ipo/1441/",
+      "source_identifier": "ch-INE0ORS01017",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "1.0",
+    "roce": "70.0",
+    "merchant_banker_sebi_reg": "INM000012917",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.beelinemb.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "ebitda_in_cr": "421.3",
+    "pat_in_cr": "308.66"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Beeline Capital']",
+      "drhp_value": "['Beeline Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-07-07",
+      "drhp_value": "2023-07-10",
+      "note": "source=rhp page=58"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "b52e9ba6c445ef6164458e7caf07b9ab69c415d27039d2fae1c82a155f2a625c",
+  "valid": true,
+  "validation_errors": []
+}

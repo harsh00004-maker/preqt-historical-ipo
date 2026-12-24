@@ -1,0 +1,518 @@
+{
+  "ipo_id": "hist-2023-77966d72f1",
+  "company_name": "JSW INFRASTRUCTURE LIMITED",
+  "slug": "jsw-infrastructure-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6288",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-09-25",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-10-03",
+    "source": "rhp",
+    "source_page": 511,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2023-10-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 113.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 119.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 126,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 16217700000.0,
+      "raw": "₹1621.77 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "in dematerialized form as on the date of this Red Herring"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "– Description of the portfolio of our assets” on pages 209 and 201, respectively. We are subject to several",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2006,
+    "source": "rhp",
+    "source_page": 100,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is situated) at least two Working Days",
+    "source": "rhp",
+    "source_page": 12,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.jsw.in",
+    "source": "rhp",
+    "source_page": 20,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "steel",
+    "source": "rhp",
+    "source_page": 26,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2025",
+        "metric": "Revenue",
+        "value": 87810300000.0,
+        "raw": "8,781.03"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "AXIS CAPITAL LIMITED",
+      "Credit Suisse Securities(India) Private Ltd",
+      "DAM Capital Advisors Limited",
+      "HSBC Securities and Capital Markets (India) Private Limited",
+      "ICICI Securities Limited",
+      "Kotak Mahindra Capital Company Limited",
+      "SBI Capital Markets Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 119.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 38.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 157.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID and RHP_220920231241.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3165",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6288",
+      "source_identifier": "3165",
+      "raw_payload_path": "data/raw/bse/2023/3165.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "543994",
+      "raw_payload_path": "data/raw/bse/2023/543994.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "jsw-infrastructure-limited",
+      "raw_payload_path": "data/raw/bse/2023/jsw-infrastructure-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6288",
+      "source_identifier": "3165",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "AXIS CAPITAL LIMITED",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6288",
+      "source_identifier": "3165",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Credit Suisse Securities(India) Private Ltd",
+      "normalized_name": "Credit Suisse Securities(India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6288",
+      "source_identifier": "3165",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "DAM Capital Advisors Limited",
+      "normalized_name": "DAM Capital Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012476",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6288",
+      "source_identifier": "3165",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "normalized_name": "HSBC Securities and Capital Markets (India) Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010353",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6288",
+      "source_identifier": "3165",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6288",
+      "source_identifier": "3165",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6288",
+      "source_identifier": "3165",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "SBI Capital Markets Limited",
+      "normalized_name": "SBI Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003531",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6288",
+      "source_identifier": "3165",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "35.95",
+    "roe": "7.32",
+    "roce": "5.68",
+    "revenue_in_cr": "8781.03"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=16217700000.0 raw='₹1621.77 Cr'",
+      "drhp_value": "amount=28000000000.0 raw='₹2800.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'AXIS CAPITAL LIMITED', 'Credit Suisse Securities(India) Private Ltd', 'DAM Capital Advisors Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'ICICI Securities Limited', 'Kotak Mahindra Capital Company Limited', 'SBI Capital Markets Limited']",
+      "drhp_value": "['JM Financial Limited', 'Axis Capital Limited', 'Credit Suisse Securities (India) Private Limited', 'HSBC Securities and Capital Markets (India) Private Limited', 'ICICI Securities Limited', 'Kotak Mahindra Capital Company Limited', 'SBI Capital Markets Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-10-03",
+      "drhp_value": "2023-10-06",
+      "note": "source=rhp page=511"
+    },
+    {
+      "field": "face_value",
+      "detail_page_value": "2.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=81"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "119.0",
+      "drhp_value": "630.0",
+      "note": "source=rhp page=502"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['in dematerialized form as on the date of this Red Herring']",
+      "drhp_value": "['SAJJAN JINDAL AND SAJJAN JINDAL FAMILY TRUST']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "– Description of the portfolio of our assets” on pages 209 and 201, respectively. We are subject to several",
+      "drhp_value": "64 focus (Source: CRISIL Report). We cannot assure you that the road, rail and general transportation infrastructure will improve to a level or be maintained at such level that would result in improvement in our business or that the planned improvements to such infrastructure will be completed in a timely manner, or at all. Moreover, as we continue to expand our operations, we cannot assure you that our evacuation infrastructure will be able to accommodate increase in the volume of cargo handled. We have made, and will continue to make, transportation and infrastructure investments to improve the connectivity of our ports with the inland regions of India. However, our or the Government’s investments in improving the connectivity between our ports/ port terminals and the inland regions of India may not be successful or be completed in a timely manner, which could have an adverse effect on our business and results of operations. 50. Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including prior Shareholders’ approval. While we intend to utilize a portion of the Net Proceeds for: (i) prepayment or repayment, in full or part, o",
+      "note": "source=rhp page=68"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2025', metric='Revenue', value=87810300000.0, raw='8,781.03')]",
+      "drhp_value": "[FinancialRow(period='June 30, 2023', metric='Revenue', value=87810300000.0, raw='8,781.03'), FinancialRow(period='June 30, 2022', metric='Revenue', value=81970400000.0, raw='8,197.04'), FinancialRow(period='March 31, 2023', metric='Revenue', value=319474000000.0, raw='31,947.40'), FinancialRow(period='March 31, 2022', metric='Revenue', value=227305900000.0, raw='22,730.59'), FinancialRow(period='June 30, 2023', metric='PAT', value=32220400000.0, raw='3,222.04'), FinancialRow(period='June 30, 2022', metric='PAT', value=19255100000.0, raw='1,925.51'), FinancialRow(period='March 31, 2023', metric='PAT', value=74951300000.0, raw='7,495.13'), FinancialRow(period='March 31, 2022', metric='PAT', value=33043700000.0, raw='3,304.37')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "43d5a05b2f4c90b7365584fa9668647156d939dfc5c403501a690c63d06ff38a",
+  "valid": true,
+  "validation_errors": []
+}

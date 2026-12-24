@@ -1,0 +1,494 @@
+{
+  "ipo_id": "hist-2023-0548d25b06",
+  "company_name": "SUNITA TOOLS LIMITED",
+  "slug": "sunita-tools-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6297",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-09-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-10-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-10-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "refund_date": {
+    "value": "2023-10-05",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-10-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_date": {
+    "value": "2023-10-11",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 145.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 220400000.0,
+      "raw": "₹22.04 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 191400000.0,
+      "raw": "₹19.14 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 29000000.0,
+      "raw": "₹2.9 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "provided below:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 96.47,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations and financial condition could be adversely affected.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1988,
+    "source": "rhp",
+    "source_page": 144,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Sunita Tools Limited",
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.sunitatools.com",
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing mould base & machining part items",
+    "source": "rhp",
+    "source_page": 32,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 138444000.0,
+        "raw": "1,384.44"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 87347000.0,
+        "raw": "873.47"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 66636000.0,
+        "raw": "666.36"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "EBITDA",
+        "value": 52669000.0,
+        "raw": "526.69"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "EBITDA",
+        "value": 22687000.0,
+        "raw": "226.87"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "EBITDA",
+        "value": 19212000.0,
+        "raw": "192.12"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 33771000.0,
+        "raw": "337.71"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 8099000.0,
+        "raw": "80.99"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 2666000.0,
+        "raw": "26.66"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "ARYAMAN FINANCIAL SERVICES LIMITED",
+      "Aryaman Financial"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "ARYAMAN FINANCIAL SERVICES LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": "SME Platform of BSE Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_price_final": {
+    "value": 145.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 2.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 147.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID and Prospectus_250920231832.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/corporates/download/314979/SME_IPO%20Open/Prospectus%20of%20Sunita%20Tools%20Limited_20230921182201.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0Q1S01010",
+  "exchange_symbol": "3167",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6297",
+      "source_identifier": "3167",
+      "raw_payload_path": "data/raw/bse/2023/3167.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "sunita-tools-limited",
+      "raw_payload_path": "data/raw/bse/2023/sunita-tools-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/sunita-tools-ipo/1519/",
+      "source_identifier": "ch-INE0Q1S01010",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0Q1S01010.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ARYAMAN FINANCIAL SERVICES LIMITED",
+      "normalized_name": "ARYAMAN FINANCIAL SERVICES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011344",
+      "website": "https://www.afsl.co.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6297",
+      "source_identifier": "3167",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Aryaman Financial",
+      "normalized_name": "Aryaman Financial",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011344",
+      "website": "https://www.afsl.co.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/sunita-tools-ipo/1519/",
+      "source_identifier": "ch-INE0Q1S01010",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "145.0",
+    "roe": "105.31",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000011344",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.afsl.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "13.84",
+    "ebitda_in_cr": "5.27",
+    "pat_in_cr": "3.38",
+    "pat_margin": "24.39"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2023-10-03",
+      "drhp_value": "2023-09-26",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=220400000.0 raw='₹22.04 Cr'",
+      "drhp_value": "amount=191400000.0 raw='₹19.14 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "operations and financial condition could be adversely affected.",
+      "drhp_value": "and results of operations. We may also be unable to obtain future financing to fund our operations, expected",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ARYAMAN FINANCIAL SERVICES LIMITED']",
+      "drhp_value": "['ARYAMAN FINANCIAL SERVICES LIMITED', 'KFIN TECHNOLOGIES LIMITED', 'SUNITA TOOLS LIMITED', 'Our Company was incorporated as Sunita Tools Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-10-11",
+      "drhp_value": "2023-10-09",
+      "note": "source=rhp page=56"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['provided below:']",
+      "drhp_value": "['Sangeeta Pandey', 'Sanjay Kumar Pandey', 'Satish Kumar Pandey', 'Ragini Pandey']",
+      "note": "source=rhp page=2"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "858f5616626185146c0d4e0556e31402f5921e2fcc0a4b812b1e501cac9583f7",
+  "valid": true,
+  "validation_errors": []
+}

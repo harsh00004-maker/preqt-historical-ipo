@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0PUC01020",
+    "company_name": "SAR Televenture",
+    "issue_year": 2023,
+    "isin": "INE0PUC01020",
+    "exchange_symbol": "SARTELE",
+    "total_anchor_shares": 1272000.0,
+    "total_anchor_amount": 69960000.0,
+    "anchor_allocation_price": 55.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2023-10-31",
+    "document_date": "2023-10-31",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SARTELE.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (SARTELE)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0PUC01020_644112ed6d.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0PUC01020",
+      "sr_no": 1,
+      "investor_name": "Winro Commercial (India)",
+      "normalized_investor_name": "Winro Commercial (India)",
+      "shares_allocated": 364000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 20020000.0,
+      "percentage_of_anchor_portion": 28.62,
+      "anchor_bidding_date": "2023-10-31",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SARTELE.zip",
+      "document_date": "2023-10-31"
+    },
+    {
+      "ipo_id": "hist-INE0PUC01020",
+      "sr_no": 2,
+      "investor_name": "India Inflection Opportunity Trust-India Inflection Opportunity Fund",
+      "normalized_investor_name": "India Inflection Opportunity Trust-India Inflection Opportunity Fund",
+      "shares_allocated": 362000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 19910000.0,
+      "percentage_of_anchor_portion": 28.46,
+      "anchor_bidding_date": "2023-10-31",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SARTELE.zip",
+      "document_date": "2023-10-31"
+    },
+    {
+      "ipo_id": "hist-INE0PUC01020",
+      "sr_no": 3,
+      "investor_name": "Chan a kya Opportunities",
+      "normalized_investor_name": "Chan a kya Opportunities",
+      "shares_allocated": 182000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": 14.31,
+      "anchor_bidding_date": "2023-10-31",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SARTELE.zip",
+      "document_date": "2023-10-31"
+    },
+    {
+      "ipo_id": "hist-INE0PUC01020",
+      "sr_no": 4,
+      "investor_name": "Maiq Growth Scheme- Long Only",
+      "normalized_investor_name": "Maiq Growth Scheme- Long Only",
+      "shares_allocated": 182000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": 14.31,
+      "anchor_bidding_date": "2023-10-31",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SARTELE.zip",
+      "document_date": "2023-10-31"
+    },
+    {
+      "ipo_id": "hist-INE0PUC01020",
+      "sr_no": 5,
+      "investor_name": "Mincr v a Emcrging Opportunities Fund Limited",
+      "normalized_investor_name": "Mincr v a Emcrging Opportunities Fund Limited",
+      "shares_allocated": 182000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 10010000.0,
+      "percentage_of_anchor_portion": 14.31,
+      "anchor_bidding_date": "2023-10-31",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SARTELE.zip",
+      "document_date": "2023-10-31"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0PUC01020",
+      "company_name": "SAR Televenture",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (SARTELE)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_SARTELE.zip",
+      "notice_no": null,
+      "document_date": "2023-11-01",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=SARTELE&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T08:03:33.561045+00:00"
+}

@@ -1,0 +1,393 @@
+{
+  "ipo_id": "hist-INE0NDX01019",
+  "company_name": "Inspire Films",
+  "slug": "inspire-films",
+  "detail_url": "https://www.chittorgarh.com/ipo/inspire-films-ipo/1523/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-09-25",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-10-04",
+    "source": "rhp",
+    "source_page": 290,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-10-05",
+    "source": "rhp",
+    "source_page": 290,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-10-06",
+    "source": "rhp",
+    "source_page": 290,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-10-05",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "rhp",
+    "source_page": 10,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 212300000.0,
+      "raw": "₹21.23 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "under pledged"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Page 17 of 350 Although our Company believes that industry data used in the Prospectus is reliable, it has not been independently verified. Further, the extent to which the industry and market data presented in the Prospectus is meaningful depends on the reader's familiarity with and understanding of the methodologies used in compiling such data. There are no standard data gathering methodologies in the industry in which we conduct our business, and methodologies and assumptions may vary widely among different industry sources. This space has been left blank intentionally.",
+    "source": "rhp",
+    "source_page": 21,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2012,
+    "source": "rhp",
+    "source_page": 227,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "111, 1st Floor, Shree Kamdhenu Estate, Chincholi Off Link Road, Bhd",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.inspirefilms.in",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "creating",
+    "source": "rhp",
+    "source_page": 138,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 22-23",
+        "metric": "EBITDA",
+        "value": 7135800000.0,
+        "raw": "713.58"
+      },
+      {
+        "period": "FY 21-22",
+        "metric": "EBITDA",
+        "value": 1326000000.0,
+        "raw": "132.60"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Narnolia Financial"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Narnolia Financial Services Limited",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 59.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/INSPIREFILMS_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0NDX01019",
+  "exchange_symbol": "INSPIRE",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/inspire-films-ipo/1523/",
+      "source_identifier": "ch-INE0NDX01019",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0NDX01019.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Narnolia Financial",
+      "normalized_name": "Narnolia Financial",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010791",
+      "website": "https://www.narnolia.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/inspire-films-ipo/1523/",
+      "source_identifier": "ch-INE0NDX01019",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "59.0",
+    "roe": "30.87",
+    "roce": "32.0",
+    "merchant_banker_sebi_reg": "INM000010791",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.narnolia.com",
+    "merchant_banker_headquarters": "Kolkata",
+    "ebitda_in_cr": "132.6"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=212300000.0 raw='₹21.23 Cr'",
+      "drhp_value": "amount=212282000.0 raw='₹21.2282 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Narnolia Financial']",
+      "drhp_value": "['NARNOLIA FINANCIAL SERVICES LIMITED', 'MAASHITLA SECURITIES PRIVATE LIMITED', 'Please read Section 26 and 32 of Companies Act, 2013 INSPIRE FILMS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-10-05",
+      "drhp_value": "2023-10-09",
+      "note": "source=rhp page=290"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "1a5d591197d82bbbda25e1e17a34ed5b8f065d8995e98620676f0dbb2d79bbba",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,449 @@
+{
+  "ipo_id": "hist-INE0N4G01012",
+  "company_name": "Paragon Fine & Speciality Chemical",
+  "slug": "paragon-fine-speciality-chemical",
+  "detail_url": "https://www.chittorgarh.com/ipo/paragon-fine-and-speciality-chemicals-ipo/1548/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-10-26",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-10-30",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-11-02",
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-11-03",
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-11-06",
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-11-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 274,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 274,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 48,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 516599999.99999994,
+      "raw": "₹51.66 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "lower than the face value of Equity Share"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information contained in the following discussion, including information with respect to our plans and",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2018,
+    "source": "rhp",
+    "source_page": 171,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Paragon Fine And Speciality Chemical Limited",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "www.paragonind.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "custom synthesis",
+    "source": "rhp",
+    "source_page": 111,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 223352000.0,
+        "raw": "2,233.52"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 124431000.0,
+        "raw": "1,244.31"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 79529000.0,
+        "raw": "795.29"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 1050119000.0,
+        "raw": "10,501.19"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 845792000.0,
+        "raw": "8,457.92"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 843694000.0,
+        "raw": "8,436.94"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 98921000.0,
+        "raw": "989.21"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 44902000.0,
+        "raw": "449.02"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 43977000.0,
+        "raw": "439.77"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 252103000.0,
+        "raw": "2,521.03"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 206816000.0,
+        "raw": "2,068.16"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 219300000.0,
+        "raw": "2,193.00"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Hem Securities"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 100.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/ParagonFine_RHP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0N4G01012",
+  "exchange_symbol": "PARAGON",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/paragon-fine-and-speciality-chemicals-ipo/1548/",
+      "source_identifier": "ch-INE0N4G01012",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0N4G01012.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Hem Securities",
+      "normalized_name": "Hem Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010981",
+      "website": "https://www.hemsecurities.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/paragon-fine-and-speciality-chemicals-ipo/1548/",
+      "source_identifier": "ch-INE0N4G01012",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "roe": "13.95",
+    "roce": "12.25",
+    "merchant_banker_sebi_reg": "INM000010981",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.hemsecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "22.34",
+    "revenue_in_cr": "105.01",
+    "pat_in_cr": "9.89",
+    "pat_margin": "9.42"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Hem Securities']",
+      "drhp_value": "['HEM SECURITIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=516599999.99999994 raw='₹51.66 Cr'",
+      "drhp_value": "amount=19566000000.0 raw='₹1956.6 Cr'",
+      "note": "source=rhp page=234"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "5b2e2bc6cfd84ff925541e026bbb5259a01dcdc1167cd23733229070acca530e",
+  "valid": true,
+  "validation_errors": []
+}

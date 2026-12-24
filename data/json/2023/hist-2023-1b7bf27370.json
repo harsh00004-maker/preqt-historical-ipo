@@ -1,0 +1,457 @@
+{
+  "ipo_id": "hist-2023-1b7bf27370",
+  "company_name": "ORGANIC RECYCLING SYSTEMS LIMITED",
+  "slug": "organic-recycling-systems-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6291",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-09-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-10-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "refund_date": {
+    "value": "2023-10-04",
+    "source": "rhp",
+    "source_page": 260,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-10-05",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_date": {
+    "value": "2023-10-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 200.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 500000000.0,
+      "raw": "₹50.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 34,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table below:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations could materially and adversely affect our business, prospects, results of operations and financial",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2008,
+    "source": "rhp",
+    "source_page": 90,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Office No. 1003, 10th Floor, The Affaires Plot No. 9, Sector-17, Sanpada, Navi Mumbai-",
+    "source": "rhp",
+    "source_page": 43,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 43,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "reports/india-waste-management-market",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2022-23",
+        "metric": "Revenue",
+        "value": 24719300000.0,
+        "raw": "2,471.93"
+      },
+      {
+        "period": "FY 2020-2021",
+        "metric": "Revenue",
+        "value": 12523800000.0,
+        "raw": "1,252.38"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "EBITDA",
+        "value": 11494500000.0,
+        "raw": "1,149.45"
+      },
+      {
+        "period": "FY 2020-2021",
+        "metric": "EBITDA",
+        "value": 3268900000.0,
+        "raw": "326.89"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "PAT",
+        "value": 3653800000.0,
+        "raw": "365.38"
+      },
+      {
+        "period": "FY 2020-2021",
+        "metric": "PAT",
+        "value": -4492200000.0,
+        "raw": "(449.22)"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Arihant Capital Markets Limited",
+      "Arihant Capital"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Arihant Capital Markets Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 200.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 25.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 225.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GIDandRHP_200920231320.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/328938/SME_IPO%20Open/1.ORS%20Prospectus%20-%20Clean%20version_20230916145227.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0MIO01019",
+  "exchange_symbol": "3160",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6291",
+      "source_identifier": "3160",
+      "raw_payload_path": "data/raw/bse/2023/3160.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "organic-recycling-systems-limited",
+      "raw_payload_path": "data/raw/bse/2023/organic-recycling-systems-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/organic-recycling-systems-ipo/1520/",
+      "source_identifier": "ch-INE0MIO01019",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0MIO01019.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Arihant Capital Markets Limited",
+      "normalized_name": "Arihant Capital Markets Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6291",
+      "source_identifier": "3160",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Arihant Capital",
+      "normalized_name": "Arihant Capital",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/organic-recycling-systems-ipo/1520/",
+      "source_identifier": "ch-INE0MIO01019",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "200.0",
+    "roe": "21.76",
+    "roce": "13.06",
+    "revenue_in_cr": "2471.93",
+    "ebitda_in_cr": "1149.45",
+    "pat_in_cr": "365.38",
+    "pat_margin": "14.78"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2023-09-26",
+      "drhp_value": "2023-09-21",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=500000000.0 raw='₹50.0 Cr'",
+      "drhp_value": "amount=500040000.0 raw='₹50.004 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Arihant Capital Markets Limited']",
+      "drhp_value": "['Arihant Capital Markets Limited', 'Maashitla Securities Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "operations could materially and adversely affect our business, prospects, results of operations and financial",
+      "drhp_value": "86 BUSINESS OVERVIEW Some of the information contained in the following discussion, including information with respect to our business plans and strategies, contains forward-looking statements that involve risks and uncertainties. You should read the chapter titled “Forward-Looking Statements” beginning on 10 of this Prospectus, for a discussion of the risks and uncertainties related to those statements and also the section ― for a discussion of certain factors that may affect our business, financial condition or results of operations. Our actual results may differ materially from those expressed in or implied by these forward-looking statements. Our fiscal year is ending on March 31st of each year, so all references to a particular fiscal are to the twelve-month period ended March 31st of that year. The financial information used in this section, unless otherwise stated, is derived from our Consolidated Financial Information, prepared in accordance with Indian GAAP and Companies Act and restated in accordance with the SEBI Regulations. Unless otherwise stated, reference to this section to “ORS”, “the Company”, or “our Company” are to “ ”, and references to “we”, “ ” or “us” are to",
+      "note": "source=rhp page=90"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "1dcd950cfdab418160b970a224c83f8ca4810ce170b63e381bee094036ca3957",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-46ae69680d",
+    "company_name": "PYRAMID TECHNOPLAST LIMITED",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "3113",
+    "total_anchor_shares": 1659600.0,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2023-08-17",
+    "document_date": "2023-08-17",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230817-16&attachedId=9e30da3a-7b45-4551-b349-8dac69adb1dd",
+    "source_priority": 1,
+    "document_title": "Public Issue of Pyramid Technoplast Limited-Allocation to Anchor Investors (Company Intimation Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-46ae69680d_50403b3530.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-46ae69680d",
+      "sr_no": null,
+      "investor_name": "Car nel i an Structural Shift Fund 1 Investment Account",
+      "normalized_investor_name": "Car nel i an Structural Shift Fund 1 Investment Account",
+      "shares_allocated": 755910.0,
+      "allocation_price": 166.0,
+      "allocation_amount": 125481060.0,
+      "percentage_of_anchor_portion": 45.55,
+      "anchor_bidding_date": "2023-08-17",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230817-16&attachedId=9e30da3a-7b45-4551-b349-8dac69adb1dd",
+      "document_date": "2023-08-17"
+    },
+    {
+      "ipo_id": "hist-2023-46ae69680d",
+      "sr_no": null,
+      "investor_name": "2. Alchemie Ventures Fund-Scheme I",
+      "normalized_investor_name": "2. Alchemie Ventures Fund-Scheme I",
+      "shares_allocated": 301230.0,
+      "allocation_price": 166.0,
+      "allocation_amount": 50004180.0,
+      "percentage_of_anchor_portion": 18.15,
+      "anchor_bidding_date": "2023-08-17",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230817-16&attachedId=9e30da3a-7b45-4551-b349-8dac69adb1dd",
+      "document_date": "2023-08-17"
+    },
+    {
+      "ipo_id": "hist-2023-46ae69680d",
+      "sr_no": null,
+      "investor_name": "3. Pluris Fund Limited",
+      "normalized_investor_name": "3. Pluris Fund Limited",
+      "shares_allocated": 301230.0,
+      "allocation_price": 166.0,
+      "allocation_amount": 50004180.0,
+      "percentage_of_anchor_portion": 18.15,
+      "anchor_bidding_date": "2023-08-17",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230817-16&attachedId=9e30da3a-7b45-4551-b349-8dac69adb1dd",
+      "document_date": "2023-08-17"
+    },
+    {
+      "ipo_id": "hist-2023-46ae69680d",
+      "sr_no": null,
+      "investor_name": "4. Resonance Opportunities Fund",
+      "normalized_investor_name": "4. Resonance Opportunities Fund",
+      "shares_allocated": 301230.0,
+      "allocation_price": 166.0,
+      "allocation_amount": 50004180.0,
+      "percentage_of_anchor_portion": 18.15,
+      "anchor_bidding_date": "2023-08-17",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230817-16&attachedId=9e30da3a-7b45-4551-b349-8dac69adb1dd",
+      "document_date": "2023-08-17"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-46ae69680d",
+      "company_name": "PYRAMID TECHNOPLAST LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of Pyramid Technoplast Limited-Allocation to Anchor Investors (Company Intimation Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230817-16&attachedId=9e30da3a-7b45-4551-b349-8dac69adb1dd",
+      "notice_no": "20230817-16",
+      "document_date": "2023-08-17",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230817-16"
+    }
+  ],
+  "updated_at": "2026-12-24T07:48:13.051792+00:00"
+}

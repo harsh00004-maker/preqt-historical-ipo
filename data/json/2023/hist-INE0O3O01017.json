@@ -1,0 +1,412 @@
+{
+  "ipo_id": "hist-INE0O3O01017",
+  "company_name": "Sungarner Energies",
+  "slug": "sungarner-energies",
+  "detail_url": "https://www.chittorgarh.com/ipo/sungarner-energies-ipo/1486/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-08-21",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-08-23",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-08-28",
+    "source": "rhp",
+    "source_page": 235,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-08-29",
+    "source": "rhp",
+    "source_page": 235,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-08-30",
+    "source": "rhp",
+    "source_page": 235,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-08-31",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 53099999.99999999,
+      "raw": "₹5.31 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "under pledged"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "24 INTERNAL & BUSINESS RISK FACTORS 1. We do not have long term contracts with our suppliers and therefore, there may be potential unavailability of raw materials in future which may adversely affect our business operations. There are various raw materials which is essential for manufacturing of Solar inverters and batteries, which is supplied through short term contracts. We procure all the raw material on need basis, after considering quotations from different suppliers, quality of raw material and other relevant factors. Our business largely depends on the availability of raw material and any shortage of it may adversely affect our financial condition and business operations. If we fail to procure good quality raw material, we may not be able to maintain our production and our business operations and financial results may be adversely affected. 2. Our present promoters of the Company are first generation entrepreneurs. Our present promoters are first generation entrepreneurs. Their experience in managing and being instrumental in the growth of our Company is limited to the extent of their knowledge and experience and we cannot assure that this will not affect our business growth",
+    "source": "rhp",
+    "source_page": 28,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2015,
+    "source": "rhp",
+    "source_page": 176,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "1/5322, S/F, Plot No. 19A, Gali No.13, Balbir Nagar Ext., New Delhi- 110032,",
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.sungarner.com",
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing of the solar inventor",
+    "source": "rhp",
+    "source_page": 30,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2022",
+        "metric": "PAT",
+        "value": -58620000000.0,
+        "raw": "(5,862)"
+      },
+      {
+        "period": "FY 2021",
+        "metric": "PAT",
+        "value": -793320000000.0,
+        "raw": "(79,332)"
+      },
+      {
+        "period": "FY 2020",
+        "metric": "PAT",
+        "value": -280520000000.0,
+        "raw": "(28,052)"
+      },
+      {
+        "period": "FY 2022",
+        "metric": "Net Worth",
+        "value": -132350000000.0,
+        "raw": "(13,235)"
+      },
+      {
+        "period": "FY 2021",
+        "metric": "Net Worth",
+        "value": -73740000000.0,
+        "raw": "(7,374)"
+      },
+      {
+        "period": "FY 2020",
+        "metric": "Net Worth",
+        "value": 719420000000.0,
+        "raw": "71,942"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Novus Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "SKYLINE FINANCIAL SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 83.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/Sungarner_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0O3O01017",
+  "exchange_symbol": "SEL",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/sungarner-energies-ipo/1486/",
+      "source_identifier": "ch-INE0O3O01017",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0O3O01017.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Novus Capital",
+      "normalized_name": "Novus Capital",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012500",
+      "website": "https://www.ftfinsec.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/sungarner-energies-ipo/1486/",
+      "source_identifier": "ch-INE0O3O01017",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "83.0",
+    "roe": "23.18",
+    "roce": "25.28",
+    "merchant_banker_sebi_reg": "INM000012500",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.ftfinsec.com",
+    "merchant_banker_headquarters": "New Delhi",
+    "pat_in_cr": "-5862.0",
+    "net_worth_in_cr": "-13235.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=53099999.99999999 raw='₹5.31 Cr'",
+      "drhp_value": "amount=53120000.0 raw='₹5.312 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Novus Capital']",
+      "drhp_value": "['FAST TRACK FINSEC PRIVATE LIMITED', 'SUNGARNER ENERGIES LIMITED']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "7e563df3f7df762d22f798e87a5e03da530d03fbd42f267ac4ef06e5413fb219",
+  "valid": true,
+  "validation_errors": []
+}

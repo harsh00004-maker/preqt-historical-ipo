@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-969df829c4",
+    "company_name": "RATNAVEER PRECISION ENGINEERING LIMITED",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "3131",
+    "total_anchor_shares": 5052000.0,
+    "total_anchor_amount": 495096000.0,
+    "anchor_allocation_price": 98.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2023-09-01",
+    "document_date": "2023-09-01",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230901-38&attachedId=675c244c-5ed2-4385-b26d-b1946e6a378b",
+    "source_priority": 1,
+    "document_title": "Public Issue Of Ratnaveer Precision Engineering Limited-Allocation to Anchor Investors (Company intimation letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-969df829c4_b21b1539c6.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-969df829c4",
+      "sr_no": 1,
+      "investor_name": "Coeus Global Opportunities Fund",
+      "normalized_investor_name": "Coeus Global Opportunities Fund",
+      "shares_allocated": 1020450.0,
+      "allocation_price": 98.0,
+      "allocation_amount": 100004100.0,
+      "percentage_of_anchor_portion": 20.2,
+      "anchor_bidding_date": "2023-09-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230901-38&attachedId=675c244c-5ed2-4385-b26d-b1946e6a378b",
+      "document_date": "2023-09-01"
+    },
+    {
+      "ipo_id": "hist-2023-969df829c4",
+      "sr_no": 2,
+      "investor_name": "Leading Light Fund VCC -The Triumph Fund",
+      "normalized_investor_name": "Leading Light Fund VCC -The Triumph Fund",
+      "shares_allocated": 1020450.0,
+      "allocation_price": 98.0,
+      "allocation_amount": 100004100.0,
+      "percentage_of_anchor_portion": 20.2,
+      "anchor_bidding_date": "2023-09-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230901-38&attachedId=675c244c-5ed2-4385-b26d-b1946e6a378b",
+      "document_date": "2023-09-01"
+    },
+    {
+      "ipo_id": "hist-2023-969df829c4",
+      "sr_no": 3,
+      "investor_name": "Saint Capital Fund",
+      "normalized_investor_name": "Saint Capital Fund",
+      "shares_allocated": 1020450.0,
+      "allocation_price": 98.0,
+      "allocation_amount": 100004100.0,
+      "percentage_of_anchor_portion": 20.2,
+      "anchor_bidding_date": "2023-09-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230901-38&attachedId=675c244c-5ed2-4385-b26d-b1946e6a378b",
+      "document_date": "2023-09-01"
+    },
+    {
+      "ipo_id": "hist-2023-969df829c4",
+      "sr_no": 4,
+      "investor_name": "Six tee nth Street Asian Gems Fund",
+      "normalized_investor_name": "Six tee nth Street Asian Gems Fund",
+      "shares_allocated": 765300.0,
+      "allocation_price": 98.0,
+      "allocation_amount": 74999400.0,
+      "percentage_of_anchor_portion": 15.15,
+      "anchor_bidding_date": "2023-09-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230901-38&attachedId=675c244c-5ed2-4385-b26d-b1946e6a378b",
+      "document_date": "2023-09-01"
+    },
+    {
+      "ipo_id": "hist-2023-969df829c4",
+      "sr_no": 5,
+      "investor_name": "Societe Generale ODI",
+      "normalized_investor_name": "Societe Generale ODI",
+      "shares_allocated": 715050.0,
+      "allocation_price": 98.0,
+      "allocation_amount": 70074900.0,
+      "percentage_of_anchor_portion": 14.15,
+      "anchor_bidding_date": "2023-09-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230901-38&attachedId=675c244c-5ed2-4385-b26d-b1946e6a378b",
+      "document_date": "2023-09-01"
+    },
+    {
+      "ipo_id": "hist-2023-969df829c4",
+      "sr_no": 6,
+      "investor_name": "Societe Generale",
+      "normalized_investor_name": "Societe Generale",
+      "shares_allocated": 510300.0,
+      "allocation_price": 98.0,
+      "allocation_amount": 50009400.0,
+      "percentage_of_anchor_portion": 10.1,
+      "anchor_bidding_date": "2023-09-01",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230901-38&attachedId=675c244c-5ed2-4385-b26d-b1946e6a378b",
+      "document_date": "2023-09-01"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-969df829c4",
+      "company_name": "RATNAVEER PRECISION ENGINEERING LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue Of Ratnaveer Precision Engineering Limited-Allocation to Anchor Investors (Company intimation letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230901-38&attachedId=675c244c-5ed2-4385-b26d-b1946e6a378b",
+      "notice_no": "20230901-38",
+      "document_date": "2023-09-01",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230901-38"
+    }
+  ],
+  "updated_at": "2026-12-24T07:46:10.643646+00:00"
+}

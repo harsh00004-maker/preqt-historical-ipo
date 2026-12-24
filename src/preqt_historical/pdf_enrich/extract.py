@@ -830,14 +830,18 @@ def extract_extras(pp: ParsedProspectus) -> dict[str, str]:
         extras["roce"] = str(roce)
 
     # Cash flow summary (best effort)
-    fin_txt = pp.section_text("restated_financial", max_pages=15) or pp.full_text(0, 60)
+    fin_txt = (
+        pp.section_text("cash_flow", max_pages=10)
+        or pp.section_text("restated_financial", max_pages=35)
+        or pp.full_text(0, 60)
+    )
     cf: dict[str, Any] = {}
     for key, label in (
-        ("operating_in_cr", r"net\s+cash\s+(?:generated\s+from|used\s+in)\s+operating\s+activities"),
-        ("investing_in_cr", r"net\s+cash\s+(?:generated\s+from|used\s+in)\s+investing\s+activities"),
-        ("financing_in_cr", r"net\s+cash\s+(?:generated\s+from|used\s+in)\s+financing\s+activities"),
+        ("operating_in_cr", r"net\s+cash\s+(?:flow\s+)?(?:generated\s+from|from|used\s+in|\(used\s+in\))\s+operating\s+activities"),
+        ("investing_in_cr", r"net\s+cash\s+(?:flow\s+)?(?:generated\s+from|from|used\s+in|\(used\s+in\))\s+investing\s+activities"),
+        ("financing_in_cr", r"net\s+cash\s+(?:flow\s+)?(?:generated\s+from|from|used\s+in|\(used\s+in\))\s+financing\s+activities"),
     ):
-        m = re.search(label + r"[^\d\-(\n]{0,40}(\(?-?\d[\d,]*(?:\.\d+)?\)?)", fin_txt, re.I)
+        m = re.search(label + r"[\s\S]{0,60}?(\(?-?\d[\d,]*(?:\.\d+)?\)?)", fin_txt, re.I)
         if m:
             v = _to_float(m.group(1))
             if v is not None:

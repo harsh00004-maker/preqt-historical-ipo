@@ -1,0 +1,477 @@
+{
+  "ipo_id": "hist-INE0QW501012",
+  "company_name": "Baba Food Processing (India)",
+  "slug": "baba-food-processing-india",
+  "detail_url": "https://www.chittorgarh.com/ipo/baba-food-processing-ipo/1561/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-11-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-11-07",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-11-10",
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-11-13",
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-11-15",
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-11-15",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 328800000.0,
+      "raw": "₹32.88 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 330000000.0,
+      "raw": "₹33.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 10,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 2.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 69.0,
+    "source": "rhp",
+    "source_page": 68,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 69.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "YOGESH KUMAR SAHU"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, especially information with respect to our plans and strategies, contain",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2015,
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to the chapter titled, “History and",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.babafood.in",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information disclosed in this section",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2023",
+        "metric": "Net Worth",
+        "value": 269236000.0,
+        "raw": "2,692.36"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 249997000.0,
+        "raw": "2,499.97"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 199653000.0,
+        "raw": "1,996.53"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 164895000.0,
+        "raw": "1,648.95"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "Revenue",
+        "value": 413463000.0,
+        "raw": "4,134.63"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 1895395000.0,
+        "raw": "18,953.95"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 971110000.0,
+        "raw": "9,711.10"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 1065510000.0,
+        "raw": "10,655.10"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "PAT",
+        "value": 19229000.0,
+        "raw": "192.29"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 50344000.0,
+        "raw": "503.44"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 20126000.0,
+        "raw": "201.26"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 19814000.0,
+        "raw": "198.14"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "Total Borrowings",
+        "value": 325094000.0,
+        "raw": "3,250.94"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 326654000.0,
+        "raw": "3,266.54"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 276660000.0,
+        "raw": "2,766.60"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 232545000.0,
+        "raw": "2,325.45"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Horizon Management"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "MAS Services Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 76.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/BabaFood_RHP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0QW501012",
+  "exchange_symbol": "BABAFP",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/baba-food-processing-ipo/1561/",
+      "source_identifier": "ch-INE0QW501012",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0QW501012.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Horizon Management",
+      "normalized_name": "Horizon Management",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012926",
+      "website": "https://www.horizonmanagement.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/baba-food-processing-ipo/1561/",
+      "source_identifier": "ch-INE0QW501012",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "30.62",
+    "roe": "7.14",
+    "roce": "32.0",
+    "merchant_banker_sebi_reg": "INM000012926",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.horizonmanagement.in",
+    "merchant_banker_headquarters": "Kolkata",
+    "net_worth_in_cr": "25.0",
+    "revenue_in_cr": "189.54",
+    "pat_in_cr": "5.03",
+    "pat_margin": "2.66"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=328800000.0 raw='₹32.88 Cr'",
+      "drhp_value": "amount=330000000.0 raw='₹33.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Horizon Management']",
+      "drhp_value": "['Horizon Management Private Limited']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "46fe780a7813ff6a30161d88119cf64a53f4921e8f2ed1e2f20c345452453512",
+  "valid": true,
+  "validation_errors": []
+}

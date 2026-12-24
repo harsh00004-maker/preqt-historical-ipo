@@ -1,0 +1,513 @@
+{
+  "ipo_id": "hist-2023-10b842bcd2",
+  "company_name": "HAPPY FORGINGS LIMITED",
+  "slug": "happy-forgings-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6369",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-12-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-12-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-12-22",
+    "source": "rhp",
+    "source_page": 467,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-12-26",
+    "source": "rhp",
+    "source_page": 467,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-12-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 808.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 850.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 17,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 7110800000.0,
+      "raw": "₹711.08 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 4000000000.0,
+      "raw": "₹400.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Paritosh Kumar",
+      "Ashish Garg",
+      "Megha Garg",
+      "Ayush"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": [
+      {
+        "purpose": "Garg Family Trust",
+        "amount": null
+      },
+      {
+        "purpose": "Ashish Garg",
+        "amount": null
+      },
+      {
+        "purpose": "Ayush Capital & Financial",
+        "amount": null
+      },
+      {
+        "purpose": "Paritosh Kumar",
+        "amount": null
+      },
+      {
+        "purpose": "Paritosh",
+        "amount": null
+      },
+      {
+        "purpose": "Megha Garg",
+        "amount": null
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate Matters” on page 269.",
+    "source": "rhp",
+    "source_page": 87,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.happyforgingsltd.com",
+    "source": "rhp",
+    "source_page": 87,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related terms",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 98830600000.0,
+        "raw": "9,883.06"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 78762400000.0,
+        "raw": "7,876.24"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 64515900000.0,
+        "raw": "6,451.59"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 119653000000.0,
+        "raw": "11,965.30"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 86004600000.0,
+        "raw": "8,600.46"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 58495800000.0,
+        "raw": "5,849.58"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "AXIS CAPITAL LIMITED",
+      "EQUIRUS CAPITAL PRIVATE LIMITED",
+      "Motilal Oswal Investment Advisors Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 850.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 179.8,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 1029.8,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_181220231846.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3237",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6369",
+      "source_identifier": "3237",
+      "raw_payload_path": "data/raw/bse/2023/3237.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544057",
+      "raw_payload_path": "data/raw/bse/2023/544057.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "happy-forgings-limited",
+      "raw_payload_path": "data/raw/bse/2023/happy-forgings-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6369",
+      "source_identifier": "3237",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "AXIS CAPITAL LIMITED",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6369",
+      "source_identifier": "3237",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "EQUIRUS CAPITAL PRIVATE LIMITED",
+      "normalized_name": "EQUIRUS CAPITAL PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6369",
+      "source_identifier": "3237",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6369",
+      "source_identifier": "3237",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "roe": "10.81",
+    "roce": "12.21",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "9883.06",
+    "revenue_in_cr": "11965.3"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=7110800000.0 raw='₹711.08 Cr'",
+      "drhp_value": "amount=4000000000.0 raw='₹400.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Paritosh Kumar', 'Ashish Garg', 'Megha Garg', 'Ayush']",
+      "drhp_value": "['in dematerialized form as on the date of this Red Herring']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'AXIS CAPITAL LIMITED', 'EQUIRUS CAPITAL PRIVATE LIMITED', 'Motilal Oswal Investment Advisors Limited']",
+      "drhp_value": "['JM Financial Limited', 'Axis Capital Limited', 'Equirus Capital Private Limited', 'HAPPY FORGINGS LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies,",
+      "drhp_value": "41 6. Our business is dependent on the performance of certain industries particularly commercial vehicles, farm equipment and off-highway vehicles both in the Indian and overseas markets. Any adverse changes in the conditions affecting these industries can adversely impact our business, results of operations, cash flows and financial condition. In the automotive sector, we primarily cater to domestic and global original equipment manufacturers which manufacture commercial vehicles. In the non-automotive sector, we cater to manufacturers of farm equipment, off- highway vehicles and industrial equipment and machinery for oil and gas, power generation, railways and wind turbine industries. We are exposed to fluctuations in the performance of these industries. In India, these industries may perform differently and be subject to market and regulatory developments that are dissimilar to such industries in other parts of the world. Our sales are directly dependent on the production level of these industries domestically and globally, and are affected by inventory levels of manufacturers operating in these industries. The tables below set out the revenues generated from various end-use ind",
+      "note": "source=rhp page=41"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related terms",
+      "drhp_value": "upsetter forging or press forging of auto components",
+      "note": "source=rhp page=70"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "c1b20dd90c7c51920b86e264be7016b47a3ffede8434ff461d056e0b38911e59",
+  "valid": true,
+  "validation_errors": []
+}

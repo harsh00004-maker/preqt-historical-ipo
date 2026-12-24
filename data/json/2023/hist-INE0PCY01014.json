@@ -1,0 +1,380 @@
+{
+  "ipo_id": "hist-INE0PCY01014",
+  "company_name": "Akanksha Power & Infrastructure",
+  "slug": "akanksha-power-infrastructure",
+  "detail_url": "https://www.chittorgarh.com/ipo/akanksha-power-and-infrastructure-ipo/1608/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-12-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-12-29",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-01-01",
+    "source": "rhp",
+    "source_page": 284,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-01-02",
+    "source": "rhp",
+    "source_page": 284,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-01-02",
+    "source": "rhp",
+    "source_page": 284,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-01-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 309,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 309,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "rhp",
+    "source_page": 10,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 274900000.0,
+      "raw": "₹27.49 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "under pledged"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Page 17 of 370 independently verified. Further, the extent to which the industry and market data presented in the Red Herring Prospectus is meaningful depends on the reader's familiarity with and understanding of, the methodologies used in compiling such data. There are no standard data gathering methodologies in the industry in which we conduct our business, and methodologies and assumptions may vary widely among different industry sources. This space is left blank intentionally.",
+    "source": "rhp",
+    "source_page": 21,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2008,
+    "source": "rhp",
+    "source_page": 270,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Plot No. 87/4, MIDC, Satpur, Nashik- 422007, Maharashtra, India",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.apil.co.in",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing of electric equipments",
+    "source": "rhp",
+    "source_page": 24,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2021",
+        "metric": "Revenue",
+        "value": 20743300000.0,
+        "raw": "2,074.33"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "lead_managers": {
+    "value": [
+      "Narnolia Financial"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "LINK INTIME INDIA PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 55.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/AkankshaPowerandInfra_RHP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0PCY01014",
+  "exchange_symbol": "AKANKSHA",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/akanksha-power-and-infrastructure-ipo/1608/",
+      "source_identifier": "ch-INE0PCY01014",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0PCY01014.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Narnolia Financial",
+      "normalized_name": "Narnolia Financial",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010791",
+      "website": "https://www.narnolia.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/akanksha-power-and-infrastructure-ipo/1608/",
+      "source_identifier": "ch-INE0PCY01014",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "319.76",
+    "roce": "4.31",
+    "merchant_banker_sebi_reg": "INM000010791",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.narnolia.com",
+    "merchant_banker_headquarters": "Kolkata",
+    "revenue_in_cr": "2074.33"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=274900000.0 raw='₹27.49 Cr'",
+      "drhp_value": "amount=50000000.0 raw='₹5.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Narnolia Financial']",
+      "drhp_value": "['NARNOLIA FINANCIAL SERVICES LIMITED', 'Please read Section 26 and 32 of Companies Act, 2013 AKANKSHA POWER AND INFRASTRUCTURE LIMITED']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "990be23c6e6a6b5e986eff1249b90dd724ebd204a5091bc401ddc9c9ce9ddcdf",
+  "valid": true,
+  "validation_errors": []
+}

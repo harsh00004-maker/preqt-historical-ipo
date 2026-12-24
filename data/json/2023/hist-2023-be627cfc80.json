@@ -1,0 +1,478 @@
+{
+  "ipo_id": "hist-2023-be627cfc80",
+  "company_name": "KK SHAH HOSPITALS LTD",
+  "slug": "kk-shah-hospitals-ltd",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6320",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-10-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-10-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-11-03",
+    "source": "rhp",
+    "source_page": 236,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-11-06",
+    "source": "rhp",
+    "source_page": 236,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-11-07",
+    "source": "rhp",
+    "source_page": 236,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-11-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 0.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 45.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 3000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 87800000.0,
+      "raw": "₹8.78 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "also the directors of our Company"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "or that we will implement such systems effectively. Our failure to source business opportunities",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2022,
+    "source": "rhp",
+    "source_page": 24,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "from 11.00 a.m. to 5.00 p.m.",
+    "source": "rhp",
+    "source_page": 65,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.shahhospitalratlam.com",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing healthcare services",
+    "source": "rhp",
+    "source_page": 24,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2023",
+        "metric": "Revenue",
+        "value": 16185000.0,
+        "raw": "161.85"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 21186000.0,
+        "raw": "211.86"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "EBITDA",
+        "value": 2158000.0,
+        "raw": "21.58"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 3659000.0,
+        "raw": "36.59"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "PAT",
+        "value": 953000.0,
+        "raw": "9.53"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 2181000.0,
+        "raw": "21.81"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "Net Worth",
+        "value": 51874000.0,
+        "raw": "518.74"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 50921000.0,
+        "raw": "509.21"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Fedex Securities Limited",
+      "SHRENI SHARES PRIVATE LTD",
+      "Fedex Securities"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PVT LTD",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 45.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 13.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 58.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID & PROSPECTUS_261020231833.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/339129/SME_IPO%20Open/1.%20Prospectus%20KKSHAHHOSPITAL_20231023230521.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0OH401016",
+  "exchange_symbol": "3190",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6320",
+      "source_identifier": "3190",
+      "raw_payload_path": "data/raw/bse/2023/3190.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "kk-shah-hospitals-limited",
+      "raw_payload_path": "data/raw/bse/2023/kk-shah-hospitals-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/kk-shah-hospitals-ipo/1556/",
+      "source_identifier": "ch-INE0OH401016",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0OH401016.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Fedex Securities Limited",
+      "normalized_name": "Fedex Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6320",
+      "source_identifier": "3190",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "SHRENI SHARES PRIVATE LTD",
+      "normalized_name": "SHRENI SHARES PRIVATE Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6320",
+      "source_identifier": "3190",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Fedex Securities",
+      "normalized_name": "Fedex Securities",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010163",
+      "website": "https://www.fedsec.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/kk-shah-hospitals-ipo/1556/",
+      "source_identifier": "ch-INE0OH401016",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "45.0",
+    "roe": "1.84",
+    "roce": "4.16",
+    "merchant_banker_sebi_reg": "INM000010163",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.fedsec.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "2.12",
+    "ebitda_in_cr": "0.37",
+    "pat_in_cr": "0.22",
+    "net_worth_in_cr": "5.09",
+    "pat_margin": "10.29"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=87800000.0 raw='₹8.78 Cr'",
+      "drhp_value": "amount=87750000.0 raw='₹8.775 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Fedex Securities Limited', 'SHRENI SHARES PRIVATE LTD']",
+      "drhp_value": "['FEDEX SECURITIES PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-11-06",
+      "drhp_value": "2023-02-28",
+      "note": "source=rhp page=162"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "cc02013fd093c12021e13e937a2b95739127c0c28baa1a4884fb700cc3656bf8",
+  "valid": true,
+  "validation_errors": []
+}

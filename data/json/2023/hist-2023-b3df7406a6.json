@@ -1,0 +1,466 @@
+{
+  "ipo_id": "hist-2023-b3df7406a6",
+  "company_name": "TATA TECHNOLOGIES LIMITED",
+  "slug": "tata-technologies-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6334",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-11-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-11-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-11-30",
+    "source": "rhp",
+    "source_page": 458,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-12-04",
+    "source": "rhp",
+    "source_page": 458,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-11-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 475.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 500.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 30,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 22514600000.0,
+      "raw": "₹2251.46 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "TATA MOTORS LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Unless otherwise stated, references in this section to “we”, “our” or “us” (including in the context of any financial information)",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1986,
+    "source": "rhp",
+    "source_page": 222,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "address, see “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "global engineering",
+    "source": "rhp",
+    "source_page": 20,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2023",
+        "metric": "Net Worth",
+        "value": 285312700000.0,
+        "raw": "28,531.27"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "Net Worth",
+        "value": 248188400000.0,
+        "raw": "24,818.84"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Revenue",
+        "value": 258742400000.0,
+        "raw": "25,874.24"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "Revenue",
+        "value": 191039000000.0,
+        "raw": "19,103.90"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "PAT",
+        "value": 35190100000.0,
+        "raw": "3,519.01"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "PAT",
+        "value": 25906100000.0,
+        "raw": "2,590.61"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "Citigroup Global Markets India Private Limited",
+      "BofA Securities India Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "REGISTRAR TO THE OFFER Link Intime India Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 500.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 814.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 1314.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP &GID_211120231207.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3202",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6334",
+      "source_identifier": "3202",
+      "raw_payload_path": "data/raw/bse/2023/3202.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544028",
+      "raw_payload_path": "data/raw/bse/2023/544028.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "tata-technologies-limited",
+      "raw_payload_path": "data/raw/bse/2023/tata-technologies-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6334",
+      "source_identifier": "3202",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Citigroup Global Markets India Private Limited",
+      "normalized_name": "Citigroup Global Markets India Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010718",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6334",
+      "source_identifier": "3202",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BofA Securities India Limited",
+      "normalized_name": "BofA Securities India Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011625",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6334",
+      "source_identifier": "3202",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "80.31",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Pune",
+    "net_worth_in_cr": "28531.27",
+    "revenue_in_cr": "25874.24",
+    "pat_in_cr": "3519.01",
+    "pat_margin": "13.6",
+    "roe": "12.33"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'Citigroup Global Markets India Private Limited', 'BofA Securities India Limited']",
+      "drhp_value": "['JM Financial Limited', 'Citigroup Global Markets India Private Limited', 'BofA Securities India Limited', 'TATA TECHNOLOGIES LIMITED', 'companies, namely, Tata Industries Limited, Sheba Properties Limited, Ewart Investments Limited', 'PROMOTER OF OUR COMPANY: TATA MOTORS LIMITED', 'Link Intime India Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-11-30",
+      "drhp_value": "2023-12-05",
+      "note": "source=rhp page=458"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=22514600000.0 raw='₹2251.46 Cr'",
+      "drhp_value": "amount=74000000.0 raw='₹7.4 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Unless otherwise stated, references in this section to “we”, “our” or “us” (including in the context of any financial information)",
+      "drhp_value": "13 Term Description “SDN/ NFV” Software defined networking/ network function virtualization “SDV” Software defined vehicle “Services segment” Our business vertical which includes providing outsourced engineering and designing services and digital transformation services to global manufacturing clients “Services” Include outsourced engineering services and digital transformation services to global manufacturing clients “SEZ” Special economic zone “SIS” Safety instrumented system “SMEs” Subject matter experts “SRE” Site reliability engineering “STEM” Science, technology, engineering and mathematics “SV” Special vehicle “Tata Motors” TML and certain of its subsidiaries (other than JLR) “TBEM” Tata Business Excellence Model “TCHM” Transportation and construction heavy machinery “TDBM” Tear down and benchmarking “Technology Solutions segment” Our business vertical which comprises of our Products business and Education business “Technology Solutions” Includes the products and education businesses “Top 5 Clients” Top 5 clients by revenue generated in each of the six-months period ended September 30, 2023 and September 30, 2022 and for Fiscals 2023, 2022 and 2021 “TRACE” Tata Technologies ",
+      "note": "source=rhp page=16"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "29982e586b3f0a693ff9046f6a49b6337980c72b889b0d697f3cc06a5bb2d6dc",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-e17a34eb76",
+    "company_name": "EMS LIMITED",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "3139",
+    "total_anchor_shares": 4567476.0,
+    "total_anchor_amount": 963737436.0,
+    "anchor_allocation_price": 211.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2023-09-07",
+    "document_date": "2023-09-07",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230907-55&attachedId=a4de7874-bcef-4960-bab4-5421f33a3f12",
+    "source_priority": 1,
+    "document_title": "Public Issue Of EMS Limited-Allocation to Anchor Investors (Company intimation letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-e17a34eb76_34694a8f99.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-e17a34eb76",
+      "sr_no": 1,
+      "investor_name": "CAPITAL VCC-NAV CAPITAL EMERGING STAR FUND",
+      "normalized_investor_name": "CAPITAL VCC-NAV CAPITAL EMERGING STAR FUND",
+      "shares_allocated": 1106420.0,
+      "allocation_price": 211.0,
+      "allocation_amount": 233454620.0,
+      "percentage_of_anchor_portion": 24.22,
+      "anchor_bidding_date": "2023-09-07",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230907-55&attachedId=a4de7874-bcef-4960-bab4-5421f33a3f12",
+      "document_date": "2023-09-07"
+    },
+    {
+      "ipo_id": "hist-2023-e17a34eb76",
+      "sr_no": 2,
+      "investor_name": "ABAKKUS DIVERSIFIED ALPHA",
+      "normalized_investor_name": "ABAKKUS DIVERSIFIED ALPHA",
+      "shares_allocated": 947940.0,
+      "allocation_price": 211.0,
+      "allocation_amount": 200015340.0,
+      "percentage_of_anchor_portion": 20.75,
+      "anchor_bidding_date": "2023-09-07",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230907-55&attachedId=a4de7874-bcef-4960-bab4-5421f33a3f12",
+      "document_date": "2023-09-07"
+    },
+    {
+      "ipo_id": "hist-2023-e17a34eb76",
+      "sr_no": 3,
+      "investor_name": "SAINT CAPITAL FUND",
+      "normalized_investor_name": "SAINT CAPITAL FUND",
+      "shares_allocated": 711176.0,
+      "allocation_price": 211.0,
+      "allocation_amount": 150058136.0,
+      "percentage_of_anchor_portion": 15.57,
+      "anchor_bidding_date": "2023-09-07",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230907-55&attachedId=a4de7874-bcef-4960-bab4-5421f33a3f12",
+      "document_date": "2023-09-07"
+    },
+    {
+      "ipo_id": "hist-2023-e17a34eb76",
+      "sr_no": 4,
+      "investor_name": "MERU INVESTMENT FUND PCC-",
+      "normalized_investor_name": "MERU INVESTMENT FUND PCC-",
+      "shares_allocated": 710990.0,
+      "allocation_price": 211.0,
+      "allocation_amount": 150018890.0,
+      "percentage_of_anchor_portion": 15.57,
+      "anchor_bidding_date": "2023-09-07",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230907-55&attachedId=a4de7874-bcef-4960-bab4-5421f33a3f12",
+      "document_date": "2023-09-07"
+    },
+    {
+      "ipo_id": "hist-2023-e17a34eb76",
+      "sr_no": 5,
+      "investor_name": "BOFA SECURITIES EURO PES A-",
+      "normalized_investor_name": "BOFA SECURITIES EURO PES A-",
+      "shares_allocated": 710990.0,
+      "allocation_price": 211.0,
+      "allocation_amount": 150018890.0,
+      "percentage_of_anchor_portion": 15.57,
+      "anchor_bidding_date": "2023-09-07",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230907-55&attachedId=a4de7874-bcef-4960-bab4-5421f33a3f12",
+      "document_date": "2023-09-07"
+    },
+    {
+      "ipo_id": "hist-2023-e17a34eb76",
+      "sr_no": 6,
+      "investor_name": "MORGAN STANLEY (SINGAPORE)PTE",
+      "normalized_investor_name": "MORGAN STANLEY (SINGAPORE)PTE",
+      "shares_allocated": 379960.0,
+      "allocation_price": 211.0,
+      "allocation_amount": 80171560.0,
+      "percentage_of_anchor_portion": 8.32,
+      "anchor_bidding_date": "2023-09-07",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230907-55&attachedId=a4de7874-bcef-4960-bab4-5421f33a3f12",
+      "document_date": "2023-09-07"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-e17a34eb76",
+      "company_name": "EMS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue Of EMS Limited-Allocation to Anchor Investors (Company intimation letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230907-55&attachedId=a4de7874-bcef-4960-bab4-5421f33a3f12",
+      "notice_no": "20230907-55",
+      "document_date": "2023-09-07",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230907-55"
+    }
+  ],
+  "updated_at": "2026-12-24T07:45:46.251609+00:00"
+}

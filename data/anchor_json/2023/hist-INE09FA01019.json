@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE09FA01019",
+    "company_name": "Yudiz Solutions",
+    "issue_year": 2023,
+    "isin": "INE09FA01019",
+    "exchange_symbol": "YUDIZ",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": null,
+    "document_date": null,
+    "source": "bse",
+    "source_url": null,
+    "source_priority": null,
+    "document_title": null,
+    "local_pdf_path": null
+  },
+  "investors": [],
+  "validation_status": "no_anchor_data",
+  "validation_reasons": [
+    "No final BSE Anchor Investor allocation document found"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE09FA01019",
+      "company_name": "Yudiz Solutions",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (YUDIZ)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_YUDIZ.zip",
+      "notice_no": null,
+      "document_date": "2023-08-04",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=YUDIZ&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T08:12:09.992531+00:00"
+}

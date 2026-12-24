@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0PCY01014",
+    "company_name": "Akanksha Power & Infrastructure",
+    "issue_year": 2023,
+    "isin": "INE0PCY01014",
+    "exchange_symbol": "AKANKSHA",
+    "total_anchor_shares": 1418000.0,
+    "total_anchor_amount": 77990000.0,
+    "anchor_allocation_price": 55.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2023-12-26",
+    "document_date": "2023-12-27",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_AKANKSHA.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (AKANKSHA)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0PCY01014_74bb4fdf28.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0PCY01014",
+      "sr_no": 1,
+      "investor_name": "LC Radiance Fund VCC 55/-",
+      "normalized_investor_name": "LC Radiance Fund VCC 55/-",
+      "shares_allocated": 400000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 22000000.0,
+      "percentage_of_anchor_portion": 28.21,
+      "anchor_bidding_date": "2023-12-26",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_AKANKSHA.zip",
+      "document_date": "2023-12-27"
+    },
+    {
+      "ipo_id": "hist-INE0PCY01014",
+      "sr_no": 2,
+      "investor_name": "Resonance Opportunities Fund 55/-",
+      "normalized_investor_name": "Resonance Opportunities Fund 55/-",
+      "shares_allocated": 364000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 20020000.0,
+      "percentage_of_anchor_portion": 25.67,
+      "anchor_bidding_date": "2023-12-26",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_AKANKSHA.zip",
+      "document_date": "2023-12-27"
+    },
+    {
+      "ipo_id": "hist-INE0PCY01014",
+      "sr_no": 3,
+      "investor_name": "Money wise Financial Services Private Limited 55/-",
+      "normalized_investor_name": "Money wise Financial Services Private Limited 55/-",
+      "shares_allocated": 354000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 19470000.0,
+      "percentage_of_anchor_portion": 24.96,
+      "anchor_bidding_date": "2023-12-26",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_AKANKSHA.zip",
+      "document_date": "2023-12-27"
+    },
+    {
+      "ipo_id": "hist-INE0PCY01014",
+      "sr_no": 4,
+      "investor_name": "Nexus Global Opportunities Fund 55/-",
+      "normalized_investor_name": "Nexus Global Opportunities Fund 55/-",
+      "shares_allocated": 300000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 16500000.0,
+      "percentage_of_anchor_portion": 21.16,
+      "anchor_bidding_date": "2023-12-26",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_AKANKSHA.zip",
+      "document_date": "2023-12-27"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0PCY01014",
+      "company_name": "Akanksha Power & Infrastructure",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (AKANKSHA)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_AKANKSHA.zip",
+      "notice_no": null,
+      "document_date": "2023-12-27",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=AKANKSHA&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T07:59:20.256050+00:00"
+}

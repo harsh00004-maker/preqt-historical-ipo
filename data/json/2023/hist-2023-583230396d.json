@@ -1,0 +1,479 @@
+{
+  "ipo_id": "hist-2023-583230396d",
+  "company_name": "GANDHAR OIL REFINERY (INDIA) LIMITED",
+  "slug": "gandhar-oil-refinery-india-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6336",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-11-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-11-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-11-30",
+    "source": "rhp",
+    "source_page": 565,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-12-04",
+    "source": "rhp",
+    "source_page": 565,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-11-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 160.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 169.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 88,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 3590200000.0,
+      "raw": "₹359.02 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 3020000000.0,
+      "raw": "₹302.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "in dematerialized form as on the date of this Red"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "plan and growth strategy, including in relation to the expansion of our manufacturing plants, could have",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1992,
+    "source": "rhp",
+    "source_page": 3,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Gandhar Oil Refinery (India) Limited",
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 97,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "trading of non-coking coal",
+    "source": "rhp",
+    "source_page": 254,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2023",
+        "metric": "Revenue",
+        "value": 107033500000.0,
+        "raw": "10,703.35"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 407944100000.0,
+        "raw": "40,794.41"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 354337400000.0,
+        "raw": "35,433.74"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 222100100000.0,
+        "raw": "22,210.01"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "PAT",
+        "value": 5428400000.0,
+        "raw": "542.84"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 21317500000.0,
+        "raw": "2,131.75"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 16358400000.0,
+        "raw": "1,635.84"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 10032200000.0,
+        "raw": "1,003.22"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "ICICI Securities Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 169.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 132.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 301.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_211120232041.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3204",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6336",
+      "source_identifier": "3204",
+      "raw_payload_path": "data/raw/bse/2023/3204.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544029",
+      "raw_payload_path": "data/raw/bse/2023/544029.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "gandhar-oil-refinery-(india)-limited",
+      "raw_payload_path": "data/raw/bse/2023/gandhar-oil-refinery-_india_-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "normalized_name": "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6336",
+      "source_identifier": "3204",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6336",
+      "source_identifier": "3204",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "222.13",
+    "roe": "6.91",
+    "roce": "9.3",
+    "merchant_banker_sebi_reg": "INM000013004",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.mca.gov.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "40794.41",
+    "pat_in_cr": "2131.75",
+    "pat_margin": "5.23"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=3590200000.0 raw='₹359.02 Cr'",
+      "drhp_value": "amount=3020000000.0 raw='₹302.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['in dematerialized form as on the date of this Red']",
+      "drhp_value": "['not promoters', 'directors or persons in control of any other company which is prohibited from']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "plan and growth strategy, including in relation to the expansion of our manufacturing plants, could have",
+      "drhp_value": "and operations, including temporary or permanent shut-down of our facilities.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)', 'ICICI Securities Limited']",
+      "drhp_value": "['Nuvama Wealth Management Limited', 'ICICI Securities Limited', 'Limited', 'has demerged and now transferred to Nuvama Wealth Management Limited', 'GANDHAR OIL REFINERY (INDIA) LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-11-30",
+      "drhp_value": "2023-12-05",
+      "note": "source=rhp page=565"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "169.0",
+      "drhp_value": "60.0",
+      "note": "source=rhp page=557"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "22223f3615f0bc5f29f0a4923afc9c022715cb33ba3580c7a9e0e7ba40cf56f5",
+  "valid": true,
+  "validation_errors": []
+}

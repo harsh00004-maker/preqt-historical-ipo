@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-61d1e1b031",
+    "company_name": "VALIANT LABORATORIES LIMITED",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "3168",
+    "total_anchor_shares": 3266970.0,
+    "total_anchor_amount": 457375800.0,
+    "anchor_allocation_price": 140.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2023-09-26",
+    "document_date": "2023-09-26",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230926-43&attachedId=be60fa1a-aed1-4f01-a3e4-4c3ab0710233",
+    "source_priority": 1,
+    "document_title": "Public Issue of VALIANT LABORATORIES LIMITED- Allocation to Anchor Investors (INTIMATION LETTER.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-61d1e1b031_a3b7579b5e.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-61d1e1b031",
+      "sr_no": 1,
+      "investor_name": "Leading Light Fund VCC-The",
+      "normalized_investor_name": "Leading Light Fund VCC-The",
+      "shares_allocated": 1481130.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 207358200.0,
+      "percentage_of_anchor_portion": 45.34,
+      "anchor_bidding_date": "2023-09-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230926-43&attachedId=be60fa1a-aed1-4f01-a3e4-4c3ab0710233",
+      "document_date": "2023-09-26"
+    },
+    {
+      "ipo_id": "hist-2023-61d1e1b031",
+      "sr_no": 2,
+      "investor_name": "Triumph Fund Saint Capital Fund",
+      "normalized_investor_name": "Triumph Fund Saint Capital Fund",
+      "shares_allocated": 714315.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 100004100.0,
+      "percentage_of_anchor_portion": 21.86,
+      "anchor_bidding_date": "2023-09-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230926-43&attachedId=be60fa1a-aed1-4f01-a3e4-4c3ab0710233",
+      "document_date": "2023-09-26"
+    },
+    {
+      "ipo_id": "hist-2023-61d1e1b031",
+      "sr_no": 3,
+      "investor_name": "Astorne Capital VCC-Arven",
+      "normalized_investor_name": "Astorne Capital VCC-Arven",
+      "shares_allocated": 714315.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 100004100.0,
+      "percentage_of_anchor_portion": 21.86,
+      "anchor_bidding_date": "2023-09-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230926-43&attachedId=be60fa1a-aed1-4f01-a3e4-4c3ab0710233",
+      "document_date": "2023-09-26"
+    },
+    {
+      "ipo_id": "hist-2023-61d1e1b031",
+      "sr_no": 4,
+      "investor_name": "Negen Undiscovered Value Fund",
+      "normalized_investor_name": "Negen Undiscovered Value Fund",
+      "shares_allocated": 357210.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 50009400.0,
+      "percentage_of_anchor_portion": 10.93,
+      "anchor_bidding_date": "2023-09-26",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230926-43&attachedId=be60fa1a-aed1-4f01-a3e4-4c3ab0710233",
+      "document_date": "2023-09-26"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-61d1e1b031",
+      "company_name": "VALIANT LABORATORIES LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of VALIANT LABORATORIES LIMITED- Allocation to Anchor Investors (INTIMATION LETTER.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230926-43&attachedId=be60fa1a-aed1-4f01-a3e4-4c3ab0710233",
+      "notice_no": "20230926-43",
+      "document_date": "2023-09-26",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230926-43"
+    }
+  ],
+  "updated_at": "2026-12-24T07:41:03.725757+00:00"
+}

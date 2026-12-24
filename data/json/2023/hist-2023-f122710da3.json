@@ -1,0 +1,458 @@
+{
+  "ipo_id": "hist-2023-f122710da3",
+  "company_name": "SHOORA DESIGNS LIMITED",
+  "slug": "shoora-designs-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6236",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-08-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-08-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-08-24",
+    "source": "rhp",
+    "source_page": 55,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-08-25",
+    "source": "rhp",
+    "source_page": 55,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-08-28",
+    "source": "rhp",
+    "source_page": 55,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-08-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 48.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 3000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 20299999.999999996,
+      "raw": "₹2.03 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 47,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table below:"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and affect our ability to maintain our credit ratings. Accordingly, any adverse impact on our brand and business reputation",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "s of our Company, please refer to the section titled ‘History and Certain",
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.shooradesigns.com",
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "procuring rough diamonds through suppliers",
+    "source": "rhp",
+    "source_page": 20,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 210594600000.0,
+        "raw": "21059.46"
+      },
+      {
+        "period": "March 31 2022",
+        "metric": "Revenue",
+        "value": 16257800000.0,
+        "raw": "1,625.78"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 16405500000.0,
+        "raw": "1640.55"
+      },
+      {
+        "period": "March 31 2022",
+        "metric": "EBITDA",
+        "value": 5196900000.0,
+        "raw": "519.69"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 11456300000.0,
+        "raw": "1145.63"
+      },
+      {
+        "period": "March 31 2022",
+        "metric": "PAT",
+        "value": 3913900000.0,
+        "raw": "391.39"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "SWARAJ SHARES AND SECURITIES PRIVATE LTD",
+      "Swaraj Shares"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 48.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 47.76,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 95.76,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID and Prospectus_100820231600.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/394556/SME_IPO%20Open/Shoora%20Designs%20Limited_Prospectus_20230809183327.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0OJZ01019",
+  "exchange_symbol": "3111",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6236",
+      "source_identifier": "3111",
+      "raw_payload_path": "data/raw/bse/2023/3111.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "shoora-designs-limited",
+      "raw_payload_path": "data/raw/bse/2023/shoora-designs-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/shoora-designs-ipo/1483/",
+      "source_identifier": "ch-INE0OJZ01019",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0OJZ01019.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SWARAJ SHARES AND SECURITIES PRIVATE LTD",
+      "normalized_name": "SWARAJ SHARES AND SECURITIES PRIVATE Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012980",
+      "website": "https://www.swarajshares.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6236",
+      "source_identifier": "3111",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Swaraj Shares",
+      "normalized_name": "Swaraj Shares",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012980",
+      "website": "https://www.swarajshares.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/shoora-designs-ipo/1483/",
+      "source_identifier": "ch-INE0OJZ01019",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "48.0",
+    "roe": "14.06",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012980",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.swarajshares.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "21059.46",
+    "ebitda_in_cr": "1640.55",
+    "pat_in_cr": "1145.63",
+    "pat_margin": "5.44"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=20299999.999999996 raw='₹2.03 Cr'",
+      "drhp_value": "amount=20160000.0 raw='₹2.016 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and affect our ability to maintain our credit ratings. Accordingly, any adverse impact on our brand and business reputation",
+      "drhp_value": "The following information is qualified in its entirety by, and should be read together with, the detailed information about",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SWARAJ SHARES AND SECURITIES PRIVATE LTD']",
+      "drhp_value": "['SWARAJ SHARES AND SECURITIES PRIVATE LIMITED', 'KFIN TECHNOLOGIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2023-08-21",
+      "drhp_value": "2023-08-17",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "753a7003acc67ae463becf7e95c53dcb7e19eb12f4281714a2a53aad176daaa3",
+  "valid": true,
+  "validation_errors": []
+}

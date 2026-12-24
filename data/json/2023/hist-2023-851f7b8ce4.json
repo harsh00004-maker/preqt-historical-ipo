@@ -1,0 +1,451 @@
+{
+  "ipo_id": "hist-2023-851f7b8ce4",
+  "company_name": "AMIC FORGING LIMITED",
+  "slug": "amic-forging-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6346",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-11-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-12-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-12-06",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-12-07",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-12-08",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-12-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 121.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 126.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 249000000.0,
+      "raw": "₹24.9 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 88,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "responsible for the execution of our day-to-"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "The following information is qualified in its entirety by, and should be read together with, the detailed financial and other",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2007,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to section titled ‘Our History and Certain Other Corporate Matters’ beginning on page 134 of this Red Herring Prospectus.",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "industry": {
+    "value": "specific",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2023",
+        "metric": "Net Worth",
+        "value": 233843000.0,
+        "raw": "2,338.43"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "Revenue",
+        "value": 297932000.0,
+        "raw": "2,979.32"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "PAT",
+        "value": 35969000.0,
+        "raw": "359.69"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "Total Borrowings",
+        "value": 28737000.0,
+        "raw": "287.37"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Gretex Corporate Services Pvt Ltd",
+      "Gretex Corporate"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 126.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 125.35,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 251.35,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Prospectus & GID_281120231235.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/corporates/download/396567/SME_IPO%20BasisOfAllotment/Prospectus_Amic_20231204120204.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0P9J01013",
+  "exchange_symbol": "3214",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6346",
+      "source_identifier": "3214",
+      "raw_payload_path": "data/raw/bse/2023/3214.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "amic-forging-limited",
+      "raw_payload_path": "data/raw/bse/2023/amic-forging-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/amic-forging-ipo/1576/",
+      "source_identifier": "ch-INE0P9J01013",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0P9J01013.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Gretex Corporate Services Pvt Ltd",
+      "normalized_name": "Gretex Corporate Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6346",
+      "source_identifier": "3214",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Gretex Corporate",
+      "normalized_name": "Gretex Corporate",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/amic-forging-ipo/1576/",
+      "source_identifier": "ch-INE0P9J01013",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "121.0",
+    "roe": "15.39",
+    "roce": "50.0",
+    "net_worth_in_cr": "23.38",
+    "revenue_in_cr": "29.79",
+    "pat_in_cr": "3.6",
+    "pat_margin": "12.07"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['responsible for the execution of our day-to-']",
+      "drhp_value": "['interested in our Company to the extent (i) that they have promoted our Company', 'and (ii) to the extent']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Gretex Corporate Services Pvt Ltd']",
+      "drhp_value": "['GRETEX CORPORATE SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-12-06",
+      "drhp_value": "2023-12-11",
+      "note": "source=rhp page=60"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=249000000.0 raw='₹24.9 Cr'",
+      "drhp_value": "amount=10000000.0 raw='₹1.0 Cr'",
+      "note": "source=rhp page=87"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "specific",
+      "drhp_value": "manufacturing a wide range of open forgings",
+      "note": "source=rhp page=113"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "7fac3cdeac2c342685b346399b358b876bae86e1b4513bb96f39a755f48a9f96",
+  "valid": true,
+  "validation_errors": []
+}

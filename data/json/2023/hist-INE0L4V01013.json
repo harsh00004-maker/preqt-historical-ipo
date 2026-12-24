@@ -1,0 +1,444 @@
+{
+  "ipo_id": "hist-INE0L4V01013",
+  "company_name": "Vilin Bio Med",
+  "slug": "vilin-bio-med",
+  "detail_url": "https://www.chittorgarh.com/ipo/vilin-bio-med-ipo/1437/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-06-16",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-06-21",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-06-26",
+    "source": "rhp",
+    "source_page": 178,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-06-27",
+    "source": "rhp",
+    "source_page": 178,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-06-29",
+    "source": "rhp",
+    "source_page": 178,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-06-30",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 120000000.0,
+      "raw": "₹12.0 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "pledged"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "is subject to various operating and business risks common to the industry, including the impact of secrecy and security of",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2007,
+    "source": "rhp",
+    "source_page": 121,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and other details, please refer “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.vilinbiomed.co.in",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing & trading of Aluminium coated foils based in Delhi",
+    "source": "rhp",
+    "source_page": 22,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 112149000.0,
+        "raw": "1,121.49"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 117152000.0,
+        "raw": "1,171.52"
+      },
+      {
+        "period": "Fiscal 2020",
+        "metric": "Revenue",
+        "value": 168129000.0,
+        "raw": "1,681.29"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "EBITDA",
+        "value": 7701000.0,
+        "raw": "77.01"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "EBITDA",
+        "value": 8602000.0,
+        "raw": "86.02"
+      },
+      {
+        "period": "Fiscal 2020",
+        "metric": "EBITDA",
+        "value": 9105000.0,
+        "raw": "91.05"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 335000.0,
+        "raw": "3.35"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 1213000.0,
+        "raw": "12.13"
+      },
+      {
+        "period": "Fiscal 2020",
+        "metric": "PAT",
+        "value": 1622000.0,
+        "raw": "16.22"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 73961000.0,
+        "raw": "739.61"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Net Worth",
+        "value": 73626000.0,
+        "raw": "736.26"
+      },
+      {
+        "period": "Fiscal 2020",
+        "metric": "Net Worth",
+        "value": 72413000.0,
+        "raw": "724.13"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Inventure Merchant Banker"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 30.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/VilinBio_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0L4V01013",
+  "exchange_symbol": "VILINBIO",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/vilin-bio-med-ipo/1437/",
+      "source_identifier": "ch-INE0L4V01013",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0L4V01013.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Inventure Merchant Banker",
+      "normalized_name": "Inventure Merchant Banker",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012003",
+      "website": "https://www.inventuremerchantbanker.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/vilin-bio-med-ipo/1437/",
+      "source_identifier": "ch-INE0L4V01013",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "30.0",
+    "roe": "14.76",
+    "merchant_banker_sebi_reg": "INM000012003",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.inventuremerchantbanker.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "11.21",
+    "ebitda_in_cr": "0.77",
+    "pat_in_cr": "0.03",
+    "net_worth_in_cr": "7.4",
+    "pat_margin": "0.3"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Inventure Merchant Banker']",
+      "drhp_value": "['Inventure Merchant Banker Services Private Limited']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "25698eb18694a88c295dfa433a2cbe087df448f9a829547ec6b3fb361551aae9",
+  "valid": true,
+  "validation_errors": []
+}

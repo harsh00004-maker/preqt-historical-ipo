@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-cdbdb1fb94",
+    "company_name": "MANOJ VAIBHAV GEMS N JEWELLERS LIMITED",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "3161",
+    "total_anchor_shares": 3770160.0,
+    "total_anchor_amount": 810584400.0,
+    "anchor_allocation_price": 215.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 0,
+    "anchor_bidding_date": "2023-09-21",
+    "document_date": "2023-09-21",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230921-56&attachedId=c9c4efca-426c-450b-af01-c87cb9af9575",
+    "source_priority": 1,
+    "document_title": "Public Issue of MANOJ VAIBHAV GEMS 'N' JEWELLERS LIMITED-Allocation to Anchor Investors (Anchor Intimation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-cdbdb1fb94_b397ac889a.pdf"
+  },
+  "investors": [],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Anchor allocation table detected but 0 investor rows extracted"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-cdbdb1fb94",
+      "company_name": "MANOJ VAIBHAV GEMS N JEWELLERS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of MANOJ VAIBHAV GEMS 'N' JEWELLERS LIMITED-Allocation to Anchor Investors (Anchor Intimation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230921-56&attachedId=c9c4efca-426c-450b-af01-c87cb9af9575",
+      "notice_no": "20230921-56",
+      "document_date": "2023-09-21",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230921-56"
+    }
+  ],
+  "updated_at": "2026-12-24T07:42:31.063739+00:00"
+}

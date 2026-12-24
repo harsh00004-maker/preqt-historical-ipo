@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0PTR01012",
+    "company_name": "Rockingdeals Circular Economy",
+    "issue_year": 2023,
+    "isin": "INE0PTR01012",
+    "exchange_symbol": "ROCKINGDCE",
+    "total_anchor_shares": null,
+    "total_anchor_amount": 420000.0,
+    "anchor_allocation_price": 140.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2023-11-21",
+    "document_date": "2023-11-21",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ROCKINGDCE.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (ROCKINGDCE)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0PTR01012_9fa3764602.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0PTR01012",
+      "sr_no": 1,
+      "investor_name": "Varsu India Growth Story Schemel (Persistent Growth Fund)",
+      "normalized_investor_name": "Varsu India Growth Story Schemel (Persistent Growth Fund)",
+      "shares_allocated": 138000.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 19320000.0,
+      "percentage_of_anchor_portion": 32.86,
+      "anchor_bidding_date": "2023-11-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ROCKINGDCE.zip",
+      "document_date": "2023-11-21"
+    },
+    {
+      "ipo_id": "hist-INE0PTR01012",
+      "sr_no": 2,
+      "investor_name": "Astorne Capital Vc CArven",
+      "normalized_investor_name": "Astorne Capital Vc CArven",
+      "shares_allocated": 138000.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 19320000.0,
+      "percentage_of_anchor_portion": 32.86,
+      "anchor_bidding_date": "2023-11-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ROCKINGDCE.zip",
+      "document_date": "2023-11-21"
+    },
+    {
+      "ipo_id": "hist-INE0PTR01012",
+      "sr_no": 3,
+      "investor_name": "Nova Global Opportunities Fund PCC- Touchstone",
+      "normalized_investor_name": "Nova Global Opportunities Fund PCC- Touchstone",
+      "shares_allocated": 72000.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 17.14,
+      "anchor_bidding_date": "2023-11-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ROCKINGDCE.zip",
+      "document_date": "2023-11-21"
+    },
+    {
+      "ipo_id": "hist-INE0PTR01012",
+      "sr_no": 4,
+      "investor_name": "Next Orbit Ventures Fund",
+      "normalized_investor_name": "Next Orbit Ventures Fund",
+      "shares_allocated": 72000.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 17.14,
+      "anchor_bidding_date": "2023-11-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ROCKINGDCE.zip",
+      "document_date": "2023-11-21"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0PTR01012",
+      "company_name": "Rockingdeals Circular Economy",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (ROCKINGDCE)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_ROCKINGDCE.zip",
+      "notice_no": null,
+      "document_date": "2023-11-22",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=ROCKINGDCE&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T08:02:36.692482+00:00"
+}

@@ -1,0 +1,454 @@
+{
+  "ipo_id": "hist-2023-3d4b93b1c8",
+  "company_name": "DOMS INDUSTRIES LIMITED",
+  "slug": "doms-industries-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6360",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-12-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-12-15",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-12-18",
+    "source": "rhp",
+    "source_page": 428,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-12-19",
+    "source": "rhp",
+    "source_page": 429,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-12-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 750.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 790.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 18,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 6981600000.0,
+      "raw": "₹698.16 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 8500000000.0,
+      "raw": "₹850.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 8500000000.0,
+      "raw": "₹850.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "SANTOSH RASIKLAL RAVESHIA",
+      "SANJAY MANSUKHLAL RAJANI",
+      "KETAN"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "1. Product concentration risk - We derived a significant portion amounting to 60.23%, 59.06%, 59.54% and",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2006,
+    "source": "rhp",
+    "source_page": 92,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see the section titled “History",
+    "source": "rhp",
+    "source_page": 81,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.jmfl.com",
+    "source": "rhp",
+    "source_page": 83,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "report/",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 40281700000.0,
+        "raw": "4,028.17"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "JM Financial Limited",
+      "BNP Paribas",
+      "ICICI Securities Limited",
+      "IIFL Securities Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 790.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 540.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 1330.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/DOMS_RHP & GID_111220231650.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3228",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6360",
+      "source_identifier": "3228",
+      "raw_payload_path": "data/raw/bse/2023/3228.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544045",
+      "raw_payload_path": "data/raw/bse/2023/544045.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "doms-industries-limited",
+      "raw_payload_path": "data/raw/bse/2023/doms-industries-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6360",
+      "source_identifier": "3228",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "BNP Paribas",
+      "normalized_name": "BNP Paribas",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6360",
+      "source_identifier": "3228",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6360",
+      "source_identifier": "3228",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Securities Limited",
+      "normalized_name": "IIFL Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6360",
+      "source_identifier": "3228",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "64.14",
+    "roe": "6.86",
+    "roce": "0.36",
+    "merchant_banker_sebi_reg": "INM000010361",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.jmfl.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "4028.17"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=6981600000.0 raw='₹698.16 Cr'",
+      "drhp_value": "amount=3500000000.0 raw='₹350.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['JM Financial Limited', 'BNP Paribas', 'ICICI Securities Limited', 'IIFL Securities Limited']",
+      "drhp_value": "['JM Financial Limited', 'BNP Paribas', 'ICICI Securities Limited', 'IIFL Securities Limited', 'DOMS INDUSTRIES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "790.0",
+      "drhp_value": "230.0",
+      "note": "source=rhp page=419"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2021', metric='Revenue', value=40281700000.0, raw='4,028.17')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2021', metric='Net Worth', value=23361100000.0, raw='2,336.11'), FinancialRow(period='March 31, 2022', metric='Net Worth', value=24724700000.0, raw='2,472.47'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=33743200000.0, raw='3,374.32'), FinancialRow(period='March 31, 2021', metric='Revenue', value=40281700000.0, raw='4,028.17'), FinancialRow(period='March 31, 2022', metric='Revenue', value=68360100000.0, raw='6,836.01'), FinancialRow(period='March 31, 2023', metric='Revenue', value=121189000000.0, raw='12,118.90'), FinancialRow(period='March 31, 2021', metric='EBITDA', value=3002500000.0, raw='300.25'), FinancialRow(period='March 31, 2022', metric='EBITDA', value=6971300000.0, raw='697.13'), FinancialRow(period='March 31, 2023', metric='EBITDA', value=18666000000.0, raw='1,866.60'), FinancialRow(period='March 31, 2021', metric='PAT', value=-602600000.0, raw='(60.26)'), FinancialRow(period='March 31, 2022', metric='PAT', value=1714000000.0, raw='171.40'), FinancialRow(period='March 31, 2023', metric='PAT', value=10287100000.0, raw='1,028.71'), FinancialRow(period='March 31, 2021', metric='Total Borrowings', value=9727400000.0, raw='972.74'), FinancialRow(period='March 31, 2022', metric='Total Borrowings', value=8490400000.0, raw='849.04'), FinancialRow(period='March 31, 2023', metric='Total Borrowings', value=10006500000.0, raw='1,000.65')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "d22b6059b50f51c169300902862a356ee9f88e8aa66e433d1407f811dbec960c",
+  "valid": true,
+  "validation_errors": []
+}

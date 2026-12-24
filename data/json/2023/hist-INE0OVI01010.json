@@ -1,0 +1,376 @@
+{
+  "ipo_id": "hist-INE0OVI01010",
+  "company_name": "Sangani Hospitals",
+  "slug": "sangani-hospitals",
+  "detail_url": "https://www.chittorgarh.com/ipo/sangani-hospitals-ipo/1473/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-08-04",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-08-08",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-08-11",
+    "source": "rhp",
+    "source_page": 221,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-08-14",
+    "source": "rhp",
+    "source_page": 221,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-08-16",
+    "source": "rhp",
+    "source_page": 221,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-08-17",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 37.0,
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.8
+  },
+  "price_band_high": {
+    "value": 40.0,
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.8
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 3000,
+    "source": "rhp",
+    "source_page": 9,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 151700000.0,
+      "raw": "₹15.17 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 151700000.0,
+      "raw": "₹15.17 Cr"
+    },
+    "source": "rhp",
+    "source_page": 11,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 45.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 45.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "subject to any pledge"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following section, especially information with respect to our plans and",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 70,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located) , each with wide circulation, at",
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.sanganihospitals.com",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing routine laboratory investigations 7",
+    "source": "rhp",
+    "source_page": 110,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "lead_managers": {
+    "value": [
+      "Unistone Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 40.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/Sangani_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0OVI01010",
+  "exchange_symbol": "SANGANI",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/sangani-hospitals-ipo/1473/",
+      "source_identifier": "ch-INE0OVI01010",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0OVI01010.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Unistone Capital",
+      "normalized_name": "Unistone Capital Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012449",
+      "website": "https://www.unistonecapital.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/sangani-hospitals-ipo/1473/",
+      "source_identifier": "ch-INE0OVI01010",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "37.0",
+    "roe": "8.26",
+    "roce": "11.26",
+    "merchant_banker_sebi_reg": "INM000012449",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.unistonecapital.com",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=151700000.0 raw='₹15.17 Cr'",
+      "drhp_value": "amount=151680000.0 raw='₹15.168 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Unistone Capital']",
+      "drhp_value": "['UNISTONE CAPITAL PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "eab66496d5b5f92f27e7a1852e2764a7fd90e24ef01a1620726c24bad5d10a91",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,467 @@
+{
+  "ipo_id": "hist-2023-026ccb817b",
+  "company_name": "COMMAND POLYMERS LTD",
+  "slug": "command-polymers-ltd",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6085",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-03-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-03-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-03-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "refund_date": {
+    "value": "2023-03-27",
+    "source": "rhp",
+    "source_page": 49,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-03-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_date": {
+    "value": "2023-03-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 28.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 4000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 70900000.0,
+      "raw": "₹7.09 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 48,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "provided below:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations could be construed as an event of default by our secured lenders as per the loan agreements executed by",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2007,
+    "source": "rhp",
+    "source_page": 118,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": ", please refer the chapter “History and Certain Corporate Matters” on page no. 100 of this Prospectus.",
+    "source": "rhp",
+    "source_page": 44,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.commandpolymers.com",
+    "source": "rhp",
+    "source_page": 44,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "analysis/global-plastics-market)",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 194748000.0,
+        "raw": "1,947.48"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 163476000.0,
+        "raw": "1,634.76"
+      },
+      {
+        "period": "Fiscal 2020",
+        "metric": "Revenue",
+        "value": 108939000.0,
+        "raw": "1,089.39"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "EBITDA",
+        "value": 14132000.0,
+        "raw": "141.32"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "EBITDA",
+        "value": 9387000.0,
+        "raw": "93.87"
+      },
+      {
+        "period": "Fiscal 2020",
+        "metric": "EBITDA",
+        "value": 6584000.0,
+        "raw": "65.84"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 3002000.0,
+        "raw": "30.02"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 1964000.0,
+        "raw": "19.64"
+      },
+      {
+        "period": "Fiscal 2020",
+        "metric": "PAT",
+        "value": 943000.0,
+        "raw": "9.43"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "ARYAMAN FINANCIAL SERVICES LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "ARYAMAN FINANCIAL SERVICES LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": "SME Platform of BSE Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_price_final": {
+    "value": 28.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": -1.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 26.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Prospectus and GID_160320231012.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "2963",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6085",
+      "source_identifier": "2963",
+      "raw_payload_path": "data/raw/bse/2023/2963.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "command-polymers-limited",
+      "raw_payload_path": "data/raw/bse/2023/command-polymers-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ARYAMAN FINANCIAL SERVICES LIMITED",
+      "normalized_name": "ARYAMAN FINANCIAL SERVICES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011344",
+      "website": "https://www.afsl.co.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6085",
+      "source_identifier": "2963",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "28.0",
+    "roe": "1.65",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000011344",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.afsl.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "19.47",
+    "ebitda_in_cr": "1.41",
+    "pat_in_cr": "0.3",
+    "pat_margin": "1.54"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2023-03-21",
+      "drhp_value": "2023-03-17",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "allotment_date",
+      "detail_page_value": "2023-03-27",
+      "drhp_value": "2023-03-24",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=70900000.0 raw='₹7.09 Cr'",
+      "drhp_value": "amount=70896000.0 raw='₹7.0896 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "operations could be construed as an event of default by our secured lenders as per the loan agreements executed by",
+      "drhp_value": "or the regulator enforcing them in any one of those countries may adversely affect our results of operations.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ARYAMAN FINANCIAL SERVICES LIMITED']",
+      "drhp_value": "['ARYAMAN FINANCIAL SERVICES LIMITED', 'KFIN TECHNOLOGIES LIMITED', 'COMMAND POLYMERS LIMITED', 'Our Company was incorporated as Command Polymers Private Limited', 'and Ridhi Sidhi Advisory Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "analysis/global-plastics-market)",
+      "drhp_value": "Manufacturing Polymer based products primarily Polythene LF Tube",
+      "note": "source=rhp page=25"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "dbd1f5aba96850e2ed1a89123d46f6e898a291e4cef7dd41593b5ba285e3a6dd",
+  "valid": true,
+  "validation_errors": []
+}

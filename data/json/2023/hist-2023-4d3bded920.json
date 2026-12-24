@@ -1,0 +1,433 @@
+{
+  "ipo_id": "hist-2023-4d3bded920",
+  "company_name": "SHRI BALAJI VALVE COMPONENTS LIMITED",
+  "slug": "shri-balaji-valve-components-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6384",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-12-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-12-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-01-01",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-01-02",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2024-01-02",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2024-01-03",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.75
+  },
+  "price_band_low": {
+    "value": 95.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 100.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 154700000.0,
+      "raw": "₹15.47 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Laxmikant Sadashiv Kole",
+      "Madhuri Laxmikant Kole",
+      "Shrinivas Laxmikant Kole"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "prospects, reputation and goodwill. Our efforts to protect our intellectual property may not be adequate and may lead to erosion of our",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2011,
+    "source": "rhp",
+    "source_page": 47,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Address of the RoC",
+    "source": "rhp",
+    "source_page": 47,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.balajivalvecomponents.com",
+    "source": "rhp",
+    "source_page": 47,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 16546400000.000002,
+        "raw": "1654.64"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 9756600000.0,
+        "raw": "975.66"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "HEM SECURITIES LIMITED",
+      "Hem Securities"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 100.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_261220231815.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/corporates/download/382759/SME_IPO%20Open/RHP%20-%20Shri%20Balaji%20Valve_20231221160919.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0RNZ01014",
+  "exchange_symbol": "3252",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6384",
+      "source_identifier": "3252",
+      "raw_payload_path": "data/raw/bse/2023/3252.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/balaji-valve-components-ipo/1604/",
+      "source_identifier": "ch-INE0RNZ01014",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0RNZ01014.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "HEM SECURITIES LIMITED",
+      "normalized_name": "Hem Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010981",
+      "website": "https://www.vedantalawchambers.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6384",
+      "source_identifier": "3252",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Hem Securities",
+      "normalized_name": "Hem Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010981",
+      "website": "https://www.vedantalawchambers.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/balaji-valve-components-ipo/1604/",
+      "source_identifier": "ch-INE0RNZ01014",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "roe": "18.95",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000010981",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.vedantalawchambers.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "1654.64",
+    "net_worth_in_cr": "975.66",
+    "pat_in_cr": "6.43",
+    "pat_margin": "10.22"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "95.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "100.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "prospects, reputation and goodwill. Our efforts to protect our intellectual property may not be adequate and may lead to erosion of our",
+      "drhp_value": "Further, we also export our valve components across different countries in the world, in case of any reduction in demand from the",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=154700000.0 raw='₹15.47 Cr'",
+      "drhp_value": "amount=81600000.0 raw='₹8.16 Cr'",
+      "note": "source=rhp page=197"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2022', metric='Revenue', value=16546400000.000002, raw='1654.64'), FinancialRow(period='March 31, 2022', metric='Net Worth', value=9756600000.0, raw='975.66')]",
+      "drhp_value": "[FinancialRow(period='June 30, 2023', metric='Revenue', value=165464000.0, raw='1654.64'), FinancialRow(period='March 31, 2023', metric='Revenue', value=629410000.0, raw='6294.10'), FinancialRow(period='March 31, 2022', metric='Revenue', value=390605000.0, raw='3,906.05'), FinancialRow(period='March 31, 2021', metric='Revenue', value=161649000.0, raw='1,616.49'), FinancialRow(period='June 30, 2023', metric='PAT', value=18484000.0, raw='184.84'), FinancialRow(period='March 31, 2023', metric='PAT', value=64315000.0, raw='643.15'), FinancialRow(period='March 31, 2022', metric='PAT', value=15347000.0, raw='153.47'), FinancialRow(period='March 31, 2021', metric='PAT', value=-322000.0, raw='(3.22)')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "b41b33fa72c45f3d385ac14679544cf65604fb032461e9f55a35ee50a65ec695",
+  "valid": true,
+  "validation_errors": []
+}

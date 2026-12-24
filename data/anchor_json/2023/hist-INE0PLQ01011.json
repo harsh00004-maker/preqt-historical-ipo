@@ -1,0 +1,97 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0PLQ01011",
+    "company_name": "Maitreya Medicare",
+    "issue_year": 2023,
+    "isin": "INE0PLQ01011",
+    "exchange_symbol": "MAITREYA",
+    "total_anchor_shares": 494400.0,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2023-10-27",
+    "document_date": "2023-10-27",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_MAITREYA.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (MAITREYA)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0PLQ01011_458e81ee36.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0PLQ01011",
+      "sr_no": 1,
+      "investor_name": "Negen Undiscovered Value Fund",
+      "normalized_investor_name": "Negen Undiscovered Value Fund",
+      "shares_allocated": 124800.0,
+      "allocation_price": null,
+      "allocation_amount": null,
+      "percentage_of_anchor_portion": 25.24,
+      "anchor_bidding_date": "2023-10-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_MAITREYA.zip",
+      "document_date": "2023-10-27"
+    },
+    {
+      "ipo_id": "hist-INE0PLQ01011",
+      "sr_no": 2,
+      "investor_name": "Absolute Returns Scheme",
+      "normalized_investor_name": "Absolute Returns Scheme",
+      "shares_allocated": 123200.0,
+      "allocation_price": null,
+      "allocation_amount": null,
+      "percentage_of_anchor_portion": 24.92,
+      "anchor_bidding_date": "2023-10-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_MAITREYA.zip",
+      "document_date": "2023-10-27"
+    },
+    {
+      "ipo_id": "hist-INE0PLQ01011",
+      "sr_no": 3,
+      "investor_name": "Swyom India Alpha Fund",
+      "normalized_investor_name": "Swyom India Alpha Fund",
+      "shares_allocated": 123200.0,
+      "allocation_price": null,
+      "allocation_amount": null,
+      "percentage_of_anchor_portion": 24.92,
+      "anchor_bidding_date": "2023-10-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_MAITREYA.zip",
+      "document_date": "2023-10-27"
+    },
+    {
+      "ipo_id": "hist-INE0PLQ01011",
+      "sr_no": 4,
+      "investor_name": "Fin a venue Capital Trust-Fin a venue Growth Fund",
+      "normalized_investor_name": "Fin a venue Capital Trust-Fin a venue Growth Fund",
+      "shares_allocated": 123200.0,
+      "allocation_price": null,
+      "allocation_amount": null,
+      "percentage_of_anchor_portion": 24.92,
+      "anchor_bidding_date": "2023-10-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_MAITREYA.zip",
+      "document_date": "2023-10-27"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Missing mandatory field(s) on 4 row(s): row 1, row 2, row 3, row 4"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0PLQ01011",
+      "company_name": "Maitreya Medicare",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (MAITREYA)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_MAITREYA.zip",
+      "notice_no": null,
+      "document_date": "2023-10-27",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=MAITREYA&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T08:03:58.913792+00:00"
+}

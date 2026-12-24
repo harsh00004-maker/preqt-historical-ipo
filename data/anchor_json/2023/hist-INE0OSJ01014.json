@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0OSJ01014",
+    "company_name": "Vinsys IT Services India",
+    "issue_year": 2023,
+    "isin": "INE0OSJ01014",
+    "exchange_symbol": "VINSYS",
+    "total_anchor_shares": 1108000.0,
+    "total_anchor_amount": 141824000.0,
+    "anchor_allocation_price": 128.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 6,
+    "anchor_bidding_date": "2023-08-01",
+    "document_date": "2023-08-01",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_VINSYS.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (VINSYS)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0OSJ01014_1476797ffd.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0OSJ01014",
+      "sr_no": 1,
+      "investor_name": "Zinnia Global Fund PCC-Cell",
+      "normalized_investor_name": "Zinnia Global Fund PCC-Cell",
+      "shares_allocated": 400000.0,
+      "allocation_price": 128.0,
+      "allocation_amount": 51200000.0,
+      "percentage_of_anchor_portion": 36.1,
+      "anchor_bidding_date": "2023-08-01",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_VINSYS.zip",
+      "document_date": "2023-08-01"
+    },
+    {
+      "ipo_id": "hist-INE0OSJ01014",
+      "sr_no": 2,
+      "investor_name": "Dewcap Fund Rajas than Global Securities Private",
+      "normalized_investor_name": "Dewcap Fund Rajas than Global Securities Private",
+      "shares_allocated": 101000.0,
+      "allocation_price": 128.0,
+      "allocation_amount": 12928000.0,
+      "percentage_of_anchor_portion": 9.12,
+      "anchor_bidding_date": "2023-08-01",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_VINSYS.zip",
+      "document_date": "2023-08-01"
+    },
+    {
+      "ipo_id": "hist-INE0OSJ01014",
+      "sr_no": 3,
+      "investor_name": "VPK Global Ventures Fund-VPK Global Ventures Fund-Scheme 1",
+      "normalized_investor_name": "VPK Global Ventures Fund-VPK Global Ventures Fund-Scheme 1",
+      "shares_allocated": 80000.0,
+      "allocation_price": 128.0,
+      "allocation_amount": 10240000.0,
+      "percentage_of_anchor_portion": 7.22,
+      "anchor_bidding_date": "2023-08-01",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_VINSYS.zip",
+      "document_date": "2023-08-01"
+    },
+    {
+      "ipo_id": "hist-INE0OSJ01014",
+      "sr_no": 4,
+      "investor_name": "Negen Undiscovered Value Fund",
+      "normalized_investor_name": "Negen Undiscovered Value Fund",
+      "shares_allocated": 80000.0,
+      "allocation_price": 128.0,
+      "allocation_amount": 10240000.0,
+      "percentage_of_anchor_portion": 7.22,
+      "anchor_bidding_date": "2023-08-01",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_VINSYS.zip",
+      "document_date": "2023-08-01"
+    },
+    {
+      "ipo_id": "hist-INE0OSJ01014",
+      "sr_no": 5,
+      "investor_name": "Miner v a Venture Funds",
+      "normalized_investor_name": "Miner v a Venture Funds",
+      "shares_allocated": 252000.0,
+      "allocation_price": 128.0,
+      "allocation_amount": 32256000.0,
+      "percentage_of_anchor_portion": 22.74,
+      "anchor_bidding_date": "2023-08-01",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_VINSYS.zip",
+      "document_date": "2023-08-01"
+    },
+    {
+      "ipo_id": "hist-INE0OSJ01014",
+      "sr_no": 6,
+      "investor_name": "LRSD Securities Private Limited",
+      "normalized_investor_name": "LRSD Securities Private Limited",
+      "shares_allocated": 195000.0,
+      "allocation_price": 128.0,
+      "allocation_amount": 24960000.0,
+      "percentage_of_anchor_portion": 17.6,
+      "anchor_bidding_date": "2023-08-01",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_VINSYS.zip",
+      "document_date": "2023-08-01"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0OSJ01014",
+      "company_name": "Vinsys IT Services India",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (VINSYS)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_VINSYS.zip",
+      "notice_no": null,
+      "document_date": "2023-08-01",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=VINSYS&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T09:55:34.626522+00:00"
+}

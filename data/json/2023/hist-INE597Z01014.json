@@ -1,0 +1,459 @@
+{
+  "ipo_id": "hist-INE597Z01014",
+  "company_name": "Committed Cargo Care",
+  "slug": "committed-cargo-care",
+  "detail_url": "https://www.chittorgarh.com/ipo/committed-cargo-care-ipo/1462/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-10-06",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-10-10",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-10-13",
+    "source": "rhp",
+    "source_page": 196,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-10-16",
+    "source": "rhp",
+    "source_page": 196,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-10-17",
+    "source": "rhp",
+    "source_page": 196,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-10-18",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 249500000.0,
+      "raw": "₹24.95 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 249480000.0,
+      "raw": "₹24.948 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "AS FOLLOWS:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and prospects may be materially and adversely affected.",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2001,
+    "source": "rhp",
+    "source_page": 133,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "from 11.00 a.m. to 5.00 p.m. on",
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.committedgroup.com",
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Heavy Lift Transportation",
+    "source": "rhp",
+    "source_page": 29,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 293886000.0,
+        "raw": "2,938.86"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 288479000.0,
+        "raw": "2,884.79"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 235163000.0,
+        "raw": "2,351.63"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 95924000.0,
+        "raw": "959.24"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 1224277000.0,
+        "raw": "12,242.77"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 1461216000.0,
+        "raw": "14,612.16"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 5407000.0,
+        "raw": "54.07"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 53317000.0,
+        "raw": "533.17"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 30872000.0,
+        "raw": "308.72"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 1625000.0,
+        "raw": "16.25"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 6734000.0,
+        "raw": "67.34"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 1469000.0,
+        "raw": "14.69"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Fedex Securities"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 77.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/CommittedCCL_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE597Z01014",
+  "exchange_symbol": "COMMITTED",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/committed-cargo-care-ipo/1462/",
+      "source_identifier": "ch-INE597Z01014",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE597Z01014.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Fedex Securities",
+      "normalized_name": "Fedex Securities",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010163",
+      "website": "https://www.fedsec.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/committed-cargo-care-ipo/1462/",
+      "source_identifier": "ch-INE597Z01014",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "77.0",
+    "roe": "1.84",
+    "roce": "2.43",
+    "merchant_banker_sebi_reg": "INM000010163",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.fedsec.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "29.39",
+    "revenue_in_cr": "9.59",
+    "pat_in_cr": "0.54",
+    "pat_margin": "5.64"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=249500000.0 raw='₹24.95 Cr'",
+      "drhp_value": "amount=249480000.0 raw='₹24.948 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Fedex Securities']",
+      "drhp_value": "['FEDEX SECURITIES PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-10-18",
+      "drhp_value": "2023-03-02",
+      "note": "source=rhp page=123"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "b1285c71dfb40bbcd57a7e8b1b1339a67e45565a8c23c9008ed1453cf3d34ed7",
+  "valid": true,
+  "validation_errors": []
+}

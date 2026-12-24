@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0PDJ01013",
+    "company_name": "ROX Hi-Tech",
+    "issue_year": 2023,
+    "isin": "INE0PDJ01013",
+    "exchange_symbol": "ROXHITECH",
+    "total_anchor_shares": 1576000.0,
+    "total_anchor_amount": 130808000.0,
+    "anchor_allocation_price": 83.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2023-11-06",
+    "document_date": "2023-11-06",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ROXHITECH_2023.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (ROXHITECH)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0PDJ01013_15b139912e.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0PDJ01013",
+      "sr_no": 1,
+      "investor_name": "NAV Capital VCC NAV Capital Emerging Star Fund Rs.83.00/- Rs.7,06,49,600.00/-",
+      "normalized_investor_name": "NAV Capital VCC NAV Capital Emerging Star Fund Rs.83.00/- Rs.7,06,49,600.00/-",
+      "shares_allocated": 851200.0,
+      "allocation_price": 83.0,
+      "allocation_amount": 70649600.0,
+      "percentage_of_anchor_portion": 54.01,
+      "anchor_bidding_date": "2023-11-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ROXHITECH_2023.zip",
+      "document_date": "2023-11-06"
+    },
+    {
+      "ipo_id": "hist-INE0PDJ01013",
+      "sr_no": 2,
+      "investor_name": "Zeal Global Opport unites Fund Rs.83.00/- Rs. 2,00,52,800.00/-",
+      "normalized_investor_name": "Zeal Global Opport unites Fund Rs.83.00/- Rs. 2,00,52,800.00/-",
+      "shares_allocated": 241600.0,
+      "allocation_price": 83.0,
+      "allocation_amount": 20052800.0,
+      "percentage_of_anchor_portion": 15.33,
+      "anchor_bidding_date": "2023-11-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ROXHITECH_2023.zip",
+      "document_date": "2023-11-06"
+    },
+    {
+      "ipo_id": "hist-INE0PDJ01013",
+      "sr_no": 3,
+      "investor_name": "Chhattisgarh Investments Limited Rs.83.00/- Rs. 2,00,52,800.00/-",
+      "normalized_investor_name": "Chhattisgarh Investments Limited Rs.83.00/- Rs. 2,00,52,800.00/-",
+      "shares_allocated": 241600.0,
+      "allocation_price": 83.0,
+      "allocation_amount": 20052800.0,
+      "percentage_of_anchor_portion": 15.33,
+      "anchor_bidding_date": "2023-11-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ROXHITECH_2023.zip",
+      "document_date": "2023-11-06"
+    },
+    {
+      "ipo_id": "hist-INE0PDJ01013",
+      "sr_no": 4,
+      "investor_name": "Zinnia global fund PCC cell dewcap Rs.83.00/- Rs. 2,00,52,800.00/-",
+      "normalized_investor_name": "Zinnia global fund PCC cell dewcap Rs.83.00/- Rs. 2,00,52,800.00/-",
+      "shares_allocated": 241600.0,
+      "allocation_price": 83.0,
+      "allocation_amount": 20052800.0,
+      "percentage_of_anchor_portion": 15.33,
+      "anchor_bidding_date": "2023-11-06",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ROXHITECH_2023.zip",
+      "document_date": "2023-11-06"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0PDJ01013",
+      "company_name": "ROX Hi-Tech",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (ROXHITECH)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_ROXHITECH_2023.zip",
+      "notice_no": null,
+      "document_date": "2023-11-07",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=ROXHITECH&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T08:02:55.394877+00:00"
+}

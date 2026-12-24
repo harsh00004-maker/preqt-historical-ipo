@@ -1,0 +1,483 @@
+{
+  "ipo_id": "hist-INE08S201019",
+  "company_name": "Yasons Chemex Care",
+  "slug": "yasons-chemex-care",
+  "detail_url": "https://www.chittorgarh.com/ipo/yasons-chemex-care-ipo/1463/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-07-24",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-07-26",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-07-31",
+    "source": "rhp",
+    "source_page": 296,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-08-01",
+    "source": "rhp",
+    "source_page": 296,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-08-02",
+    "source": "rhp",
+    "source_page": 296,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-08-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 205700000.0,
+      "raw": "₹20.57 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 205680000.0,
+      "raw": "₹20.568 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "engaged in the same line of business similar to our Company"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations and affect our results of operations & financial conditions",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2017,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "registered_office": {
+    "value": "4th floor, 412 Sigma Icon-1, 132ft Ring Road, Opp. Medilink Hospital, Satellite, Ahmedabad, Gujarat-380015 India.",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "company_website": {
+    "value": "www.yasonschemexcare.com",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing dyes",
+    "source": "rhp",
+    "source_page": 39,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 207204000.0,
+        "raw": "2,072.04"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 172857000.0,
+        "raw": "1,728.57"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 153294000.0,
+        "raw": "1,532.94"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "Net Worth",
+        "value": 140714000.0,
+        "raw": "1407.14"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 410064000.0,
+        "raw": "4,100.64"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 261701000.0,
+        "raw": "2,617.01"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 180479000.0,
+        "raw": "1,804.79"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "Revenue",
+        "value": 196155000.0,
+        "raw": "1961.55"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 34316000.0,
+        "raw": "343.16"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 19541000.0,
+        "raw": "195.41"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 12535000.0,
+        "raw": "125.35"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "PAT",
+        "value": 11551000.0,
+        "raw": "115.51"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 34640000.0,
+        "raw": "346.40"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 28140000.0,
+        "raw": "281.40"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 26904000.0,
+        "raw": "269.04"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "Total Borrowings",
+        "value": 4616000.0,
+        "raw": "46.16"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Fedex Securities"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KARVY FINTECH LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 40.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/YasonsChemex_Prosp.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE08S201019",
+  "exchange_symbol": "YCCL",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/yasons-chemex-care-ipo/1463/",
+      "source_identifier": "ch-INE08S201019",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE08S201019.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Fedex Securities",
+      "normalized_name": "Fedex Securities",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010163",
+      "website": "https://www.fedsec.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/yasons-chemex-care-ipo/1463/",
+      "source_identifier": "ch-INE08S201019",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "40.0",
+    "roe": "16.56",
+    "roce": "10.0",
+    "merchant_banker_sebi_reg": "INM000010163",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.fedsec.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "20.72",
+    "revenue_in_cr": "41.01",
+    "pat_in_cr": "3.43",
+    "pat_margin": "8.37"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=205700000.0 raw='₹20.57 Cr'",
+      "drhp_value": "amount=205680000.0 raw='₹20.568 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Fedex Securities']",
+      "drhp_value": "['FEDEX SECURITIES PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-08-03",
+      "drhp_value": "2022-12-09",
+      "note": "source=rhp page=183"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "2ace653953a2610b823d0b24205acab60ee10cf6e18e45713af8ffa26e7dad60",
+  "valid": true,
+  "validation_errors": []
+}

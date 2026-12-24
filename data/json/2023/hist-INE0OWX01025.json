@@ -1,0 +1,459 @@
+{
+  "ipo_id": "hist-INE0OWX01025",
+  "company_name": "Kundan Edifice",
+  "slug": "kundan-edifice",
+  "detail_url": "https://www.chittorgarh.com/ipo/kundan-edifice-ipo/1501/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-09-12",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-15",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-09-21",
+    "source": "rhp",
+    "source_page": 267,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-09-22",
+    "source": "rhp",
+    "source_page": 267,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-09-25",
+    "source": "rhp",
+    "source_page": 267,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-09-26",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 252300000.0,
+      "raw": "₹25.23 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 252252000.0,
+      "raw": "₹25.2252 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "AS FOLLOWS:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "34 13. Our insurance coverage may not adequately protect us against all material hazards. We procure insurance for our operations against stock insurance and standard coverage for manufacturing facilities. Our existing insurance coverage may be insufficient to cover all the risks associated with our business and operations. We also cannot assure you that we will renew our existing insurance policies in a timely manner or at all. In the case of an uninsured loss, a loss in excess of insured limits or a loss for which we do not have coverage or coverage is prohibitively expensive, including those caused by natural disasters and other events beyond our control, we may be required to pay for losses, damages and liabilities out of our own funds, which could materially and adversely affect our business, financial condition and results of operations. Even if our insurance coverage is adequate to cover our direct losses, we may not be able to take remedial actions or other appropriate measures. Furthermore, our claim records may affect the premiums which insurance companies may charge us in the future. Our Company has covered itself against certain risks. The insurance policies obtained by",
+    "source": "rhp",
+    "source_page": 36,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 36,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "from 11.00 a.m. to 5.00 p.m. on working days.",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.kundanedifice.com",
+    "source": "rhp",
+    "source_page": 55,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing",
+    "source": "rhp",
+    "source_page": 30,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 81081000.0,
+        "raw": "810.81"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 29772000.0,
+        "raw": "297.72"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 12990000.0,
+        "raw": "129.90"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 604636000.0,
+        "raw": "6,046.36"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 325060000.0,
+        "raw": "3,250.60"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 152243000.0,
+        "raw": "1,522.43"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 51309000.0,
+        "raw": "513.09"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 16782000.0,
+        "raw": "167.82"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 7722000.0,
+        "raw": "77.22"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 145061000.0,
+        "raw": "1,450.61"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 90503000.0,
+        "raw": "905.03"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 72865000.0,
+        "raw": "728.65"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Fedex Securities"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "CAMEO CORPORATE SERVICES LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 91.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/KundanEdifice_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0OWX01025",
+  "exchange_symbol": "VISDEM",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/kundan-edifice-ipo/1501/",
+      "source_identifier": "ch-INE0OWX01025",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0OWX01025.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Fedex Securities",
+      "normalized_name": "Fedex Securities",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010163",
+      "website": "https://www.fedsec.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/kundan-edifice-ipo/1501/",
+      "source_identifier": "ch-INE0OWX01025",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "91.0",
+    "roe": "63.28",
+    "roce": "43.69",
+    "merchant_banker_sebi_reg": "INM000010163",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.fedsec.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "8.11",
+    "revenue_in_cr": "60.46",
+    "pat_in_cr": "5.13",
+    "pat_margin": "8.49"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=252300000.0 raw='₹25.23 Cr'",
+      "drhp_value": "amount=252252000.0 raw='₹25.2252 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Fedex Securities']",
+      "drhp_value": "['FEDEX SECURITIES PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-09-26",
+      "drhp_value": "2023-05-09",
+      "note": "source=rhp page=163"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "67e0f8aadc0ca349877e49318ec7ae3d5ae6693d1da2f7d498af69a270ed93dd",
+  "valid": true,
+  "validation_errors": []
+}

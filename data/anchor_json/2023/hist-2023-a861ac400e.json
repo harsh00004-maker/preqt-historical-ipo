@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-a861ac400e",
+    "company_name": "DEEPAK CHEMTEX LIMITED",
+    "issue_year": 2023,
+    "isin": "INE0RDM01013",
+    "exchange_symbol": "3213",
+    "total_anchor_shares": 817600.0,
+    "total_anchor_amount": 65408000.0,
+    "anchor_allocation_price": 80.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2023-11-28",
+    "document_date": "2023-11-28",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231128-35&attachedId=e0e79e4c-9144-4444-a4d2-9f40dd6c8fba",
+    "source_priority": 1,
+    "document_title": "Public Issue of DEEPAK CHEMTEX LIMITED -Allocation to Anchor Investors (ANCHOR_ALLOCATION.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-a861ac400e_b5e091f3f6.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-a861ac400e",
+      "sr_no": 1,
+      "investor_name": "WINROCOMMERCIAL(INDIA)",
+      "normalized_investor_name": "WINRO COMMERCIAL (INDIA)",
+      "shares_allocated": 219200.0,
+      "allocation_price": 80.0,
+      "allocation_amount": 17536000.0,
+      "percentage_of_anchor_portion": 26.81,
+      "anchor_bidding_date": "2023-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231128-35&attachedId=e0e79e4c-9144-4444-a4d2-9f40dd6c8fba",
+      "document_date": "2023-11-28"
+    },
+    {
+      "ipo_id": "hist-2023-a861ac400e",
+      "sr_no": 2,
+      "investor_name": "MERU INVESTMENT FUND PCC-",
+      "normalized_investor_name": "MERU INVESTMENT FUND PCC-",
+      "shares_allocated": 219200.0,
+      "allocation_price": 80.0,
+      "allocation_amount": 17536000.0,
+      "percentage_of_anchor_portion": 26.81,
+      "anchor_bidding_date": "2023-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231128-35&attachedId=e0e79e4c-9144-4444-a4d2-9f40dd6c8fba",
+      "document_date": "2023-11-28"
+    },
+    {
+      "ipo_id": "hist-2023-a861ac400e",
+      "sr_no": 3,
+      "investor_name": "FIN A VENUE GROWTH FUND",
+      "normalized_investor_name": "FIN A VENUE GROWTH FUND",
+      "shares_allocated": 126400.0,
+      "allocation_price": 80.0,
+      "allocation_amount": 10112000.0,
+      "percentage_of_anchor_portion": 15.46,
+      "anchor_bidding_date": "2023-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231128-35&attachedId=e0e79e4c-9144-4444-a4d2-9f40dd6c8fba",
+      "document_date": "2023-11-28"
+    },
+    {
+      "ipo_id": "hist-2023-a861ac400e",
+      "sr_no": 4,
+      "investor_name": "ABSOLUTE RETURNS SCHEME",
+      "normalized_investor_name": "ABSOLUTE RETURNS SCHEME",
+      "shares_allocated": 126400.0,
+      "allocation_price": 80.0,
+      "allocation_amount": 10112000.0,
+      "percentage_of_anchor_portion": 15.46,
+      "anchor_bidding_date": "2023-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231128-35&attachedId=e0e79e4c-9144-4444-a4d2-9f40dd6c8fba",
+      "document_date": "2023-11-28"
+    },
+    {
+      "ipo_id": "hist-2023-a861ac400e",
+      "sr_no": 5,
+      "investor_name": "MATTERHORN INDIA FUND",
+      "normalized_investor_name": "MATTERHORN INDIA FUND",
+      "shares_allocated": 126400.0,
+      "allocation_price": 80.0,
+      "allocation_amount": 10112000.0,
+      "percentage_of_anchor_portion": 15.46,
+      "anchor_bidding_date": "2023-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231128-35&attachedId=e0e79e4c-9144-4444-a4d2-9f40dd6c8fba",
+      "document_date": "2023-11-28"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-a861ac400e",
+      "company_name": "DEEPAK CHEMTEX LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of DEEPAK CHEMTEX LIMITED -Allocation to Anchor Investors (ANCHOR_ALLOCATION.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231128-35&attachedId=e0e79e4c-9144-4444-a4d2-9f40dd6c8fba",
+      "notice_no": "20231128-35",
+      "document_date": "2023-11-28",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20231128-35"
+    }
+  ],
+  "updated_at": "2026-12-24T07:37:05.204715+00:00"
+}

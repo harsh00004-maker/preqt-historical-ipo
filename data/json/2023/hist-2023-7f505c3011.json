@@ -1,0 +1,511 @@
+{
+  "ipo_id": "hist-2023-7f505c3011",
+  "company_name": "ZAGGLE PREPAID OCEAN SERVICES LIMITED",
+  "slug": "zaggle-prepaid-ocean-services-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6277",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-09-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-09-22",
+    "source": "rhp",
+    "source_page": 311,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-09-26",
+    "source": "rhp",
+    "source_page": 311,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-09-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 156.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 164.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 90,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 3169600000.0,
+      "raw": "₹316.96 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 3920000000.0,
+      "raw": "₹392.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 320,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Raj P Narayanam",
+      "Avinash Ramesh Godkhindi"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "may be materially and adversely affected and it could damage our reputation, and limit our growth, business",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2023,
+    "source": "rhp",
+    "source_page": 179,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain Corporate",
+    "source": "rhp",
+    "source_page": 81,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "same industry as us",
+    "source": "rhp",
+    "source_page": 42,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 24110000000.0,
+        "raw": "2,411"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 22741380000000.0,
+        "raw": "2,274,138"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 15400000.0,
+        "raw": "1.54"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 17530000000.0,
+        "raw": "1,753"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 17233500000000.0,
+        "raw": "1,723,350"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 3700000.0,
+        "raw": "0.37"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 10920000000.0,
+        "raw": "1,092"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 9047130000000.0,
+        "raw": "904,713"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Net Worth",
+        "value": 11700000.0,
+        "raw": "1.17"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI Securities Limited",
+      "EQUIRUS CAPITAL PRIVATE LIMITED",
+      "IIFL Securities Ltd",
+      "JM Financial Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 164.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": -5.7,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 158.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID and RHP_120920231615.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3147",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6277",
+      "source_identifier": "3147",
+      "raw_payload_path": "data/raw/bse/2023/3147.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "543985",
+      "raw_payload_path": "data/raw/bse/2023/543985.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "zaggle-prepaid-ocean-services-limited",
+      "raw_payload_path": "data/raw/bse/2023/zaggle-prepaid-ocean-services-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6277",
+      "source_identifier": "3147",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "EQUIRUS CAPITAL PRIVATE LIMITED",
+      "normalized_name": "EQUIRUS CAPITAL PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6277",
+      "source_identifier": "3147",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "IIFL Securities Ltd",
+      "normalized_name": "IIFL Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6277",
+      "source_identifier": "3147",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6277",
+      "source_identifier": "3147",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.mca.gov.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "2411.0",
+    "pat_in_cr": "2274138.0",
+    "net_worth_in_cr": "1.54",
+    "pat_margin": "94323.43",
+    "roe": "147671298.7"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=3169600000.0 raw='₹316.96 Cr'",
+      "drhp_value": "amount=3920000000.0 raw='₹392.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Raj P Narayanam', 'Avinash Ramesh Godkhindi']",
+      "drhp_value": "['pledged']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "may be materially and adversely affected and it could damage our reputation, and limit our growth, business",
+      "drhp_value": "operations. For details of historically incurred expenditure, see “—B. Computer systems and equipment expenditure”",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'EQUIRUS CAPITAL PRIVATE LIMITED', 'IIFL Securities Ltd', 'JM Financial Limited']",
+      "drhp_value": "['ICICI Securities Limited', 'Equirus Capital Private Limited', 'IIFL Securities Limited', 'JM Financial Limited', 'ZAGGLE PREPAID OCEAN SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2023', metric='Revenue', value=24110000000.0, raw='2,411'), FinancialRow(period='Fiscal 2023', metric='PAT', value=22741380000000.0, raw='2,274,138'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=15400000.0, raw='1.54'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=17530000000.0, raw='1,753'), FinancialRow(period='Fiscal 2022', metric='PAT', value=17233500000000.0, raw='1,723,350'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=3700000.0, raw='0.37'), FinancialRow(period='Fiscal 2021', metric='Revenue', value=10920000000.0, raw='1,092'), FinancialRow(period='Fiscal 2021', metric='PAT', value=9047130000000.0, raw='904,713'), FinancialRow(period='Fiscal 2021', metric='Net Worth', value=11700000.0, raw='1.17')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2022', metric='Net Worth', value=4875100000.0, raw='487.51')]",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-09-22",
+      "drhp_value": "2023-09-27",
+      "note": "source=rhp page=311"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "c5843a451001cca9743570259fc371dccf34caa3b4eb4509b6032b464f71ebf0",
+  "valid": true,
+  "validation_errors": []
+}

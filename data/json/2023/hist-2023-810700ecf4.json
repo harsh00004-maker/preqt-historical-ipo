@@ -1,0 +1,483 @@
+{
+  "ipo_id": "hist-2023-810700ecf4",
+  "company_name": "HMA AGRO INDUSTRIES LTD",
+  "slug": "hma-agro-industries-ltd",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6167",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-06-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-06-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-06-29",
+    "source": "rhp",
+    "source_page": 335,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-07-03",
+    "source": "rhp",
+    "source_page": 335,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-07-04",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 555.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 585.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 3541600000.0000005,
+      "raw": "₹354.16 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1500000000.0,
+      "raw": "₹150.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 3300000000.0,
+      "raw": "₹330.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 343,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "WAJID AHMED",
+      "GULZAR AHMAD",
+      "MOHAMMAD MEHMOOD QURESHI"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "prospects and future financial performance.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2005,
+    "source": "rhp",
+    "source_page": 128,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "HMA AGRO INDUSTRIES LIMITED",
+    "source": "rhp",
+    "source_page": 69,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.hmagroup.co",
+    "source": "rhp",
+    "source_page": 69,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "in-India-Final-21032022-1",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 3746530000.0,
+        "raw": "3,746.53"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 2586940000.0,
+        "raw": "2,586.94"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "Net Worth",
+        "value": 1870480000.0,
+        "raw": "1,870.48"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 31389760000.0,
+        "raw": "3,1389.76"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 17203960000.0,
+        "raw": "1,7203.96"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "Revenue",
+        "value": 24166130000.0,
+        "raw": "2,4166.13"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 1176200000.0,
+        "raw": "1,176.20"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 715970000.0,
+        "raw": "715.97"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "PAT",
+        "value": 458980000.0,
+        "raw": "458.98"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 3300170000.0,
+        "raw": "3,300.17"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 1813350000.0,
+        "raw": "1,813.35"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "Total Borrowings",
+        "value": 1691770000.0,
+        "raw": "1,691.77"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "ARYAMAN FINANCIAL SERVICES LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 585.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": -0.25,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 584.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP and GID_140620231451.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3043",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6167",
+      "source_identifier": "3043",
+      "raw_payload_path": "data/raw/bse/2023/3043.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "543929",
+      "raw_payload_path": "data/raw/bse/2023/543929.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "hma-agro-industries-limited",
+      "raw_payload_path": "data/raw/bse/2023/hma-agro-industries-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ARYAMAN FINANCIAL SERVICES LIMITED",
+      "normalized_name": "ARYAMAN FINANCIAL SERVICES LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011344",
+      "website": "https://www.afsl.co.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6167",
+      "source_identifier": "3043",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "roe": "32.11",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000011344",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.afsl.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "374.65",
+    "revenue_in_cr": "3138.98",
+    "pat_in_cr": "117.62",
+    "pat_margin": "3.75"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=3541600000.0000005 raw='₹354.16 Cr'",
+      "drhp_value": "amount=1500000000.0 raw='₹150.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ARYAMAN FINANCIAL SERVICES LIMITED']",
+      "drhp_value": "['Aryaman Financial Services Limited', 'HMA AGRO INDUSTRIES LIMITED', 'ARYAMAN FINANCIAL SERVICES LIMITED', 'BIGSHARE SERVICES PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "prospects and future financial performance.",
+      "drhp_value": "31 These past actions taken against our processing units have been properly dealt with and relevant compliance standards are being maintained at our active units. However, any failure to comply with statutory requirements may lead to penalties, fines and/or imprisonment. Our inability to manage statutory requirement and keep our processing units operational could affect our business including future results of operations, reputation and financial condition. 5. We do not have material experience in some of the new business ventures which have been recently started by our company and are proposed to be started shortly and our lack of business experience in these new ventures could reduce our investment returns and cause financial loss., which could in turn have a material adverse effect on our business, financial condition, results of operations and cash flows. We have been in the business of packaged frozen meat products since over 4 decades. We are currently among the largest exporters of frozen buffalo meat products from India and we account for more than 10% of India’s total export of frozen buffalo meat (Source: Brickworks Analytics Report). Further in order to diversify our bus",
+      "note": "source=rhp page=34"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "in-India-Final-21032022-1",
+      "drhp_value": "processing of meat products",
+      "note": "source=rhp page=160"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "0e7748bbff4ef3b317b4b523fb686a99218851374cf385555844812169faa50d",
+  "valid": true,
+  "validation_errors": []
+}

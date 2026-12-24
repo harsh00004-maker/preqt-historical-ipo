@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0Q5D01013",
+    "company_name": "Accent Microcell",
+    "issue_year": 2023,
+    "isin": "INE0Q5D01013",
+    "exchange_symbol": "ACCENTMIC",
+    "total_anchor_shares": 1596000.0,
+    "total_anchor_amount": 1596000.0,
+    "anchor_allocation_price": 140.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2023-12-07",
+    "document_date": "2023-12-07",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ACCENTMIC.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (ACCENTMIC)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0Q5D01013_1f26d05b3e.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0Q5D01013",
+      "sr_no": 1,
+      "investor_name": "MERU INVESTMENT FUND PCC-CELL1",
+      "normalized_investor_name": "MERU INVESTMENT FUND PCC-CELL1",
+      "shares_allocated": 715000.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 100100000.0,
+      "percentage_of_anchor_portion": 44.8,
+      "anchor_bidding_date": "2023-12-07",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ACCENTMIC.zip",
+      "document_date": "2023-12-07"
+    },
+    {
+      "ipo_id": "hist-INE0Q5D01013",
+      "sr_no": 2,
+      "investor_name": "NEGEN UNDISCOVERED VALUE FUND",
+      "normalized_investor_name": "NEGEN UNDISCOVERED VALUE FUND",
+      "shares_allocated": 300000.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 42000000.0,
+      "percentage_of_anchor_portion": 18.8,
+      "anchor_bidding_date": "2023-12-07",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ACCENTMIC.zip",
+      "document_date": "2023-12-07"
+    },
+    {
+      "ipo_id": "hist-INE0Q5D01013",
+      "sr_no": 3,
+      "investor_name": "ZINNIA GLOBAL FUND PCC- CELL DEW CAP FUND",
+      "normalized_investor_name": "ZINNIA GLOBAL FUND PCC- CELL DEW CAP FUND",
+      "shares_allocated": 250000.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 35000000.0,
+      "percentage_of_anchor_portion": 15.66,
+      "anchor_bidding_date": "2023-12-07",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ACCENTMIC.zip",
+      "document_date": "2023-12-07"
+    },
+    {
+      "ipo_id": "hist-INE0Q5D01013",
+      "sr_no": 4,
+      "investor_name": "SILVER STALLION LIMITED",
+      "normalized_investor_name": "SILVER STALLION LIMITED",
+      "shares_allocated": 170000.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 23800000.0,
+      "percentage_of_anchor_portion": 10.65,
+      "anchor_bidding_date": "2023-12-07",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ACCENTMIC.zip",
+      "document_date": "2023-12-07"
+    },
+    {
+      "ipo_id": "hist-INE0Q5D01013",
+      "sr_no": 5,
+      "investor_name": "V I KAS A INDIA EIF I FUND- INCUBE GLOBAL OPPORTUNITIES",
+      "normalized_investor_name": "V I KAS A INDIA EIF I FUND- INCUBE GLOBAL OPPORTUNITIES",
+      "shares_allocated": 161000.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 22540000.0,
+      "percentage_of_anchor_portion": 10.09,
+      "anchor_bidding_date": "2023-12-07",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_ACCENTMIC.zip",
+      "document_date": "2023-12-07"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0Q5D01013",
+      "company_name": "Accent Microcell",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (ACCENTMIC)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_ACCENTMIC.zip",
+      "notice_no": null,
+      "document_date": "2023-12-08",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=ACCENTMIC&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T09:53:01.477713+00:00"
+}

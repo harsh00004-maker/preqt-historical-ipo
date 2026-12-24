@@ -1,0 +1,525 @@
+{
+  "ipo_id": "hist-2023-e07f952b4c",
+  "company_name": "CELLO WORLD LIMITED",
+  "slug": "cello-world-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6319",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-10-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-11-01",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-11-06",
+    "source": "rhp",
+    "source_page": 529,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-11-08",
+    "source": "rhp",
+    "source_page": 529,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-11-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 617.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 648.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 23,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 14296099999.999998,
+      "raw": "₹1429.61 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 19000000000.0,
+      "raw": "₹1900.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "PRADEEP GHISULAL RATHOD",
+      "PANKAJ GHISULAL RATHOD AND"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2018,
+    "source": "rhp",
+    "source_page": 96,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company was changed from the State of Maharashtra",
+    "source": "rhp",
+    "source_page": 83,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information contained in this section is derived from the industry",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 26613200000.0,
+        "raw": "2,661.32"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 20400100000.0,
+        "raw": "2,040.01"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 15120100000.0,
+        "raw": "1,512.01"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "EBITDA",
+        "value": 43727800000.0,
+        "raw": "4,372.78"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 34950400000.0,
+        "raw": "3,495.04"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "EBITDA",
+        "value": 28687000000.0,
+        "raw": "2,868.70"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 179669500000.0,
+        "raw": "17,966.95"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 135917600000.0,
+        "raw": "13,591.76"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 104945500000.0,
+        "raw": "10,494.55"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Kotak Mahindra Capital Company Limited",
+      "ICICI Securities Limited",
+      "IIFL Securities Ltd",
+      "JM Financial Limited",
+      "Motilal Oswal Investment Advisors Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 648.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 143.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 791.9,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP_GID_261020231521.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3189",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6319",
+      "source_identifier": "3189",
+      "raw_payload_path": "data/raw/bse/2023/3189.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544012",
+      "raw_payload_path": "data/raw/bse/2023/544012.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "cello-world-limited",
+      "raw_payload_path": "data/raw/bse/2023/cello-world-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6319",
+      "source_identifier": "3189",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6319",
+      "source_identifier": "3189",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "IIFL Securities Ltd",
+      "normalized_name": "IIFL Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010940",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6319",
+      "source_identifier": "3189",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6319",
+      "source_identifier": "3189",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6319",
+      "source_identifier": "3189",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "57.97",
+    "roce": "58.73",
+    "merchant_banker_sebi_reg": "INM000008704",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "pat_in_cr": "2661.32",
+    "ebitda_in_cr": "4372.78",
+    "revenue_in_cr": "17966.95",
+    "pat_margin": "14.81"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=14296099999.999998 raw='₹1429.61 Cr'",
+      "drhp_value": "amount=19000000000.0 raw='₹1900.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Kotak Mahindra Capital Company Limited', 'ICICI Securities Limited', 'IIFL Securities Ltd', 'JM Financial Limited', 'Motilal Oswal Investment Advisors Limited']",
+      "drhp_value": "['Kotak Mahindra Capital Company Limited', 'ICICI Securities Limited', 'IIFL Securities Limited', 'JM Financial Limited', 'Motilal Oswal Investment Advisors Limited', 'CELLO WORLD LIMITED', 'Our Company was incorporated as “Cello World Private Limited”, as a private limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-11-06",
+      "drhp_value": "2023-11-09",
+      "note": "source=rhp page=529"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "648.0",
+      "drhp_value": "660.77",
+      "note": "source=rhp page=121"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+      "drhp_value": "45 Our business is subject to seasonality as we see higher demand of our products from our customers during the festive seasons. Further, our products also face varied demand based on weather conditions across the seasonal cycles. Accordingly, our results of operations and financial condition in one quarter may not accurately reflect the trends for the entire financial year and may not be comparable with our results of operations and financial condition for other quarters. Additionally, any significant event such as unforeseen economic slowdown, political instabilities or epidemics during these peak seasons may adversely affect our business and results of operations. 12. We may encounter delays in the construction of our glassware manufacturing facility in Rajasthan, which is currently under construction (“Rajasthan Glassware Unit”). Further, upon construction of our Rajasthan Glassware Unit, we may also not be able to ramp up production in a timely manner and maintain good quality control standards at our Rajasthan Glassware Unit. Our Rajasthan Glassware Unit is currently under construction and is estimated to be completed in Financial Year 2025. In establishing our Rajasthan Glas",
+      "note": "source=rhp page=50"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related information contained in this section is derived from the industry",
+      "drhp_value": "manufacturing",
+      "note": "source=rhp page=45"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "f8f446841f6877e86b1ce098b838c8aed65d6fd7de3e0b46b133dccd22bcee8a",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,494 @@
+{
+  "ipo_id": "hist-2023-5f1397aad8",
+  "company_name": "MOTISONS JEWELLERS LIMITED",
+  "slug": "motisons-jewellers-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6372",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-12-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-12-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-12-21",
+    "source": "rhp",
+    "source_page": 411,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-12-22",
+    "source": "rhp",
+    "source_page": 411,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-12-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 52.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 55.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 250,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 1147900000.0,
+      "raw": "₹114.79 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "in breach of law",
+      "SEBI may initiate regulatory proceedings"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our plans and strategies,",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2007,
+    "source": "rhp",
+    "source_page": 270,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see the chapter",
+    "source": "rhp",
+    "source_page": 102,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "www.motisonsjewellers.com",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "industry": {
+    "value": "related information contained in this section is derived from the Dun and Bradst",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2023",
+        "metric": "Net Worth",
+        "value": 1428055000.0,
+        "raw": "14,280.55"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 1373998000.0,
+        "raw": "13,739.98"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 1154528000.0,
+        "raw": "11,545.28"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 1009629000.0,
+        "raw": "10,096.29"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "Revenue",
+        "value": 867283000.0,
+        "raw": "8,672.83"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 3661961000.0,
+        "raw": "36,619.61"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 3143301000.0,
+        "raw": "31,433.01"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 2130401000.0,
+        "raw": "21,304.01"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "PAT",
+        "value": 54776000.0,
+        "raw": "547.76"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 221958000.0,
+        "raw": "2,219.58"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 147472000.0,
+        "raw": "1,474.72"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 96717000.0,
+        "raw": "967.17"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "Total Borrowings",
+        "value": 1660320000.0,
+        "raw": "16,603.20"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 1645384000.0,
+        "raw": "16,453.84"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 1516045000.0,
+        "raw": "15,160.45"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 1414348000.0,
+        "raw": "14,143.48"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Holani Consultants Pvt Ltd"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "LINK INTIME INDIA PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 55.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 46.18,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 101.18,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_151220231706.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3240",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6372",
+      "source_identifier": "3240",
+      "raw_payload_path": "data/raw/bse/2023/3240.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544053",
+      "raw_payload_path": "data/raw/bse/2023/544053.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "motisons-jewellers-limited",
+      "raw_payload_path": "data/raw/bse/2023/motisons-jewellers-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Holani Consultants Pvt Ltd",
+      "normalized_name": "Holani Consultants Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012467",
+      "website": "https://www.holaniconsultants.co.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6372",
+      "source_identifier": "3240",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "48.0",
+    "roe": "17.56",
+    "roce": "5.0",
+    "merchant_banker_sebi_reg": "INM000012467",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.holaniconsultants.co.in",
+    "net_worth_in_cr": "137.4",
+    "revenue_in_cr": "366.2",
+    "pat_in_cr": "22.2",
+    "pat_margin": "6.06"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "55.0",
+      "drhp_value": "10.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=1147900000.0 raw='₹114.79 Cr'",
+      "drhp_value": "amount=330000000.0 raw='₹33.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Holani Consultants Pvt Ltd']",
+      "drhp_value": "['HOLANI CONSULTANTS PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "690cde4cde18fe5121c4609c7f16230576008610b8eb834c474dc284ec8a04fa",
+  "valid": true,
+  "validation_errors": []
+}

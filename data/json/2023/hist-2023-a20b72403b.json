@@ -1,0 +1,460 @@
+{
+  "ipo_id": "hist-2023-a20b72403b",
+  "company_name": "SAI SILKS KALAMANDIR LTD",
+  "slug": "sai-silks-kalamandir-ltd",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6284",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-09-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-09-27",
+    "source": "rhp",
+    "source_page": 399,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2023-09-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 210.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 222.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 67,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 8544000000.0,
+      "raw": "₹854.4 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 6000000000.0,
+      "raw": "₹600.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 406,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 406,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "NAGAKANAKA DURGA PRASAD CHALAVADI AND JHANSI RANI CHALAVADI"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "can be affected by dramatic movements in prices of raw materials.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2013,
+    "source": "rhp",
+    "source_page": 238,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "The address and certain other details of our Registered and Corporate Office are as follows:",
+    "source": "rhp",
+    "source_page": 74,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.motilaloswalgroup.com",
+    "source": "rhp",
+    "source_page": 75,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Value-segment offering catering to a larger customer base",
+    "source": "rhp",
+    "source_page": 149,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 135146900000.0,
+        "raw": "13,514.69"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 112932300000.0,
+        "raw": "11,293.23"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 67724800000.0,
+        "raw": "6,772.48"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Motilal Oswal Investment Advisors Limited",
+      "HDFC BANK LTD.",
+      "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 222.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 22.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 244.85,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GIDandRHP_200920231608.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3153",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6284",
+      "source_identifier": "3153",
+      "raw_payload_path": "data/raw/bse/2023/3153.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "543989",
+      "raw_payload_path": "data/raw/bse/2023/543989.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "sai-silks-(kalamandir)-limited",
+      "raw_payload_path": "data/raw/bse/2023/sai-silks-_kalamandir_-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6284",
+      "source_identifier": "3153",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "HDFC BANK LTD.",
+      "normalized_name": "HDFC BANK Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6284",
+      "source_identifier": "3153",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "normalized_name": "Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6284",
+      "source_identifier": "3153",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "163.76",
+    "roe": "2.16",
+    "roce": "8.51",
+    "merchant_banker_sebi_reg": "INM000011005",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.motilaloswalgroup.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "13514.69"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=8544000000.0 raw='₹854.4 Cr'",
+      "drhp_value": "amount=6000000000.0 raw='₹600.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Motilal Oswal Investment Advisors Limited', 'HDFC BANK LTD.', 'Nuvama Wealth Management Limited (formerly known as Edelweiss Securities Limited)']",
+      "drhp_value": "['Motilal Oswal Investment Advisors Limited', 'HDFC Bank Limited', 'Nuvama Wealth Management Limited', 'has demerged and now transferred to Nuvama Wealth Management Limited', 'SAI SILKS (KALAMANDIR) LIMITED', 'BOOK RUNNING LEAD MANAGERS REGISTRAR TO THE OFFER Motilal Oswal Investment Advisors Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2023-09-22",
+      "drhp_value": "2023-09-18",
+      "note": "source=rhp page=2"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-09-27",
+      "drhp_value": "2023-10-04",
+      "note": "source=rhp page=399"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "222.0",
+      "drhp_value": "531.0",
+      "note": "source=rhp page=393"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "can be affected by dramatic movements in prices of raw materials.",
+      "drhp_value": "51 39. Our business is subject to seasonality. Lower revenues in the festive period of any Fiscal may adversely affect our business, financial condition, results of operations and prospects. We are impacted by seasonal variations in sales volumes, which may cause our revenues to vary significantly between different quarters in a Fiscal. Typically, we see an increase in our business before Diwali and during end of season sales. Our sales also typically experience a surge ahead of festivals that are significant in South India. Therefore, our results of operations and cash flows across quarters in a Fiscal may not be comparable and any such comparisons may not be meaningful or may not be indicative of our annual financial results or our results in any future quarters or periods. 40. Our Company has provided loans amounting to ₹ 326.13 million to certain of our employees as of July 31, 2023. In the event, such employees default in their payments, our cash flows and financial condition may be impacted. As of July 31, 2023, our Company has provided loans to certain of our employees out of which ₹ 326.13 million remains outstanding as of July 31, 2023. Our Company, may in the future conti",
+      "note": "source=rhp page=56"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "b8e935d7c19b9d5ad1de08fa55a73400d45e9b5d93b1f814a70929fdf952b47d",
+  "valid": true,
+  "validation_errors": []
+}

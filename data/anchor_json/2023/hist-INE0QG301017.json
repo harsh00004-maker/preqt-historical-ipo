@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0QG301017",
+    "company_name": "Canarys Automations",
+    "issue_year": 2023,
+    "isin": "INE0QG301017",
+    "exchange_symbol": "CANARYS",
+    "total_anchor_shares": 3232000.0,
+    "total_anchor_amount": 100192000.0,
+    "anchor_allocation_price": 31.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 1,
+    "anchor_bidding_date": "2023-09-26",
+    "document_date": "2023-09-26",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_CANARYS.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (CANARYS)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0QG301017_989b30e327.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0QG301017",
+      "sr_no": null,
+      "investor_name": "Shares as a % of Anchor Share) Allocated Investor Portion",
+      "normalized_investor_name": "Shares as a % of Anchor Share) Allocated Investor Portion",
+      "shares_allocated": 1292000.0,
+      "allocation_price": 31.0,
+      "allocation_amount": 40052000.0,
+      "percentage_of_anchor_portion": 39.98,
+      "anchor_bidding_date": "2023-09-26",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_CANARYS.zip",
+      "document_date": "2023-09-26"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "Sum of shares (1,292,000) != reported total_anchor_shares (3,232,000)"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0QG301017",
+      "company_name": "Canarys Automations",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (CANARYS)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_CANARYS.zip",
+      "notice_no": null,
+      "document_date": "2023-09-27",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=CANARYS&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T09:54:09.890247+00:00"
+}

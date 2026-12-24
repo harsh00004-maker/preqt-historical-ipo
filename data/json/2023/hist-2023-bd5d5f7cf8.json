@@ -1,0 +1,456 @@
+{
+  "ipo_id": "hist-2023-bd5d5f7cf8",
+  "company_name": "INNOVA CAPTAB LIMITED",
+  "slug": "innova-captab-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6379",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-12-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-12-26",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-12-27",
+    "source": "rhp",
+    "source_page": 464,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-12-28",
+    "source": "rhp",
+    "source_page": 464,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-12-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 426.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 448.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 33,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 5865300000.0,
+      "raw": "₹586.53 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 3200000000.0,
+      "raw": "₹320.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "MANOJ KUMAR LOHARIWALA AND VINAY KUMAR LOHARIWALA"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and reputation. Further, such information of our performance is not required by Ind AS.” on page 58.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 275,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, see “History and Certain",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.innovacaptab.com",
+    "source": "rhp",
+    "source_page": 82,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related terms",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 10000000.0,
+        "raw": "1"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 10010400000.0,
+        "raw": "1,001.04"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 20000000.0,
+        "raw": "2"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI Securities Limited",
+      "JM Financial Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 83,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 354.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 97.15,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 545.15,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_191220232010.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3247",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6379",
+      "source_identifier": "3247",
+      "raw_payload_path": "data/raw/bse/2023/3247.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "544067",
+      "raw_payload_path": "data/raw/bse/2023/544067.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "innova-captab-limited",
+      "raw_payload_path": "data/raw/bse/2023/innova-captab-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6379",
+      "source_identifier": "3247",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "JM Financial Limited",
+      "normalized_name": "JM Financial Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010361",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6379",
+      "source_identifier": "3247",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "57.61",
+    "roe": "5.98",
+    "roce": "31.37",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.kfintech.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "1.0",
+    "pat_in_cr": "1001.04",
+    "net_worth_in_cr": "2.0",
+    "pat_margin": "100104.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "354.0",
+      "drhp_value": "[bse] 448.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "354.0",
+      "drhp_value": "[bse] 448.0",
+      "note": "Cross-source disagreement on issue_price_final"
+    },
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=5865300000.0 raw='₹586.53 Cr'",
+      "drhp_value": "amount=3200000000.0 raw='₹320.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'JM Financial Limited']",
+      "drhp_value": "['ICICI Securities Limited', 'JM Financial Limited', 'KFin Technologies Limited', 'INNOVA CAPTAB LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and reputation. Further, such information of our performance is not required by Ind AS.” on page 58.",
+      "drhp_value": "49 Capacity Utilization” on page 204. 22. We rely on our distributors and stockists for the sale and distribution of our products. A termination of our sales arrangements or if our distributors and stockists do not effectively sell or market our products, our business, results of operations and financial condition may be adversely affected. Our domestic branded generic products are distributed through distributors, stockists, and retail pharmacies, as well as the online channel including various e-commerce platforms. Accordingly, we rely on our distributors and stockists to sell our branded generic products. In Fiscal 2023 and in the three months ended June 30, 2023, we had a developed network of approximately 5,000 distributors and stockists and over 150,000 retail pharmacies. Our ability to expand and grow our branded generics brands reach significantly depends on the reach and effective management of our distributors and stockists’ network. As we sell and distribute our products through such distributors or stockists, any one of the following events could cause fluctuations or declines in our revenue and could have an adverse effect on our financial condition, cash flows and res",
+      "note": "source=rhp page=49"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "related terms",
+      "drhp_value": "manufacturing of intermediates",
+      "note": "source=rhp page=36"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2023', metric='Revenue', value=10000000.0, raw='1'), FinancialRow(period='Fiscal 2023', metric='PAT', value=10010400000.0, raw='1,001.04'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=20000000.0, raw='2')]",
+      "drhp_value": "[FinancialRow(period='June 30, 2023', metric='Net Worth', value=36550600000.0, raw='3,655.06'), FinancialRow(period='March 31, 2023', metric='Net Worth', value=27650600000.0, raw='2,765.06'), FinancialRow(period='March 31, 2022', metric='Net Worth', value=20860600000.0, raw='2,086.06'), FinancialRow(period='June 30, 2023', metric='Revenue', value=23324300000.0, raw='2,332.43'), FinancialRow(period='March 31, 2023', metric='Revenue', value=92638000000.0, raw='9,263.80'), FinancialRow(period='March 31, 2022', metric='Revenue', value=80052600000.0, raw='8,005.26'), FinancialRow(period='June 30, 2023', metric='PAT', value=1759300000.0, raw='175.93'), FinancialRow(period='March 31, 2023', metric='PAT', value=6795400000.0, raw='679.54'), FinancialRow(period='March 31, 2022', metric='PAT', value=6395300000.0, raw='639.53'), FinancialRow(period='June 30, 2023', metric='Total Borrowings', value=44190000000.0, raw='4,419.00'), FinancialRow(period='March 31, 2023', metric='Total Borrowings', value=23519200000.0, raw='2,351.92'), FinancialRow(period='March 31, 2022', metric='Total Borrowings', value=19818200000.0, raw='1,981.82')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "c5ef907b9d6c219328150b06d9ff6678c312ffb746b4c75b1b029a0df8b8ab69",
+  "valid": true,
+  "validation_errors": []
+}

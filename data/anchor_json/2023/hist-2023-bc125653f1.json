@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-bc125653f1",
+    "company_name": "GLOBAL SURFACES LIMITED",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "2955",
+    "total_anchor_shares": 3321000.0,
+    "total_anchor_amount": 464940000.0,
+    "anchor_allocation_price": 140.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2023-03-10",
+    "document_date": "2023-03-10",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230310-66&attachedId=9fda3d2d-d847-4a24-91aa-ce2556e90121",
+    "source_priority": 1,
+    "document_title": "Public Issue of GLOBAL SURFACES LIMITED-Allocation to Anchor Investors (Company Intimation Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-bc125653f1_b342e59977.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-bc125653f1",
+      "sr_no": 1,
+      "investor_name": "Leading Light Fund VCC-The Triumph",
+      "normalized_investor_name": "Leading Light Fund VCC-The Triumph",
+      "shares_allocated": 1928600.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 270004000.0,
+      "percentage_of_anchor_portion": 58.07,
+      "anchor_bidding_date": "2023-03-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230310-66&attachedId=9fda3d2d-d847-4a24-91aa-ce2556e90121",
+      "document_date": "2023-03-10"
+    },
+    {
+      "ipo_id": "hist-2023-bc125653f1",
+      "sr_no": 2,
+      "investor_name": "Saint Capital Fund",
+      "normalized_investor_name": "Saint Capital Fund",
+      "shares_allocated": 1035200.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 144928000.0,
+      "percentage_of_anchor_portion": 31.17,
+      "anchor_bidding_date": "2023-03-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230310-66&attachedId=9fda3d2d-d847-4a24-91aa-ce2556e90121",
+      "document_date": "2023-03-10"
+    },
+    {
+      "ipo_id": "hist-2023-bc125653f1",
+      "sr_no": 3,
+      "investor_name": "VPK Global Ventures Fund- Scheme 1",
+      "normalized_investor_name": "VPK Global Ventures Fund- Scheme 1",
+      "shares_allocated": 357200.0,
+      "allocation_price": 140.0,
+      "allocation_amount": 50008000.0,
+      "percentage_of_anchor_portion": 10.76,
+      "anchor_bidding_date": "2023-03-10",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230310-66&attachedId=9fda3d2d-d847-4a24-91aa-ce2556e90121",
+      "document_date": "2023-03-10"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-bc125653f1",
+      "company_name": "GLOBAL SURFACES LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of GLOBAL SURFACES LIMITED-Allocation to Anchor Investors (Company Intimation Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230310-66&attachedId=9fda3d2d-d847-4a24-91aa-ce2556e90121",
+      "notice_no": "20230310-66",
+      "document_date": "2023-03-10",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230310-66"
+    }
+  ],
+  "updated_at": "2026-12-24T07:56:05.959962+00:00"
+}

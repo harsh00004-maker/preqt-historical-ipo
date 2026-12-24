@@ -1,0 +1,69 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-e2e5fb07d6",
+    "company_name": "SUDARSHAN PHARMA INDUSTRIES LIMITED",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "2953",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": 73.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2023-03-08",
+    "document_date": "2023-03-08",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230308-39&attachedId=efe04883-bca0-4e6c-9ac8-c95dfb81b8a5",
+    "source_priority": 1,
+    "document_title": "Public SME Issue of Sudarshan Pharma Industries Limited - Allocation to Anchor Investors (Company Intimation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-e2e5fb07d6_46666b828b.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-e2e5fb07d6",
+      "sr_no": 1,
+      "investor_name": "Maven India Fund",
+      "normalized_investor_name": "Maven India Fund",
+      "shares_allocated": 236800.0,
+      "allocation_price": 73.0,
+      "allocation_amount": 17286400.0,
+      "percentage_of_anchor_portion": 30.33,
+      "anchor_bidding_date": "2023-03-08",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230308-39&attachedId=efe04883-bca0-4e6c-9ac8-c95dfb81b8a5",
+      "document_date": "2023-03-08"
+    },
+    {
+      "ipo_id": "hist-2023-e2e5fb07d6",
+      "sr_no": 2,
+      "investor_name": "Saint Capital Fund",
+      "normalized_investor_name": "Saint Capital Fund",
+      "shares_allocated": 544000.0,
+      "allocation_price": 73.0,
+      "allocation_amount": 39712000.0,
+      "percentage_of_anchor_portion": 69.67,
+      "anchor_bidding_date": "2023-03-08",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230308-39&attachedId=efe04883-bca0-4e6c-9ac8-c95dfb81b8a5",
+      "document_date": "2023-03-08"
+    }
+  ],
+  "validation_status": "review_required",
+  "validation_reasons": [
+    "No TOTAL row or reported total_anchor_shares found to verify completeness"
+  ],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-e2e5fb07d6",
+      "company_name": "SUDARSHAN PHARMA INDUSTRIES LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public SME Issue of Sudarshan Pharma Industries Limited - Allocation to Anchor Investors (Company Intimation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230308-39&attachedId=efe04883-bca0-4e6c-9ac8-c95dfb81b8a5",
+      "notice_no": "20230308-39",
+      "document_date": "2023-03-08",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230308-39"
+    }
+  ],
+  "updated_at": "2026-12-24T07:56:21.204816+00:00"
+}

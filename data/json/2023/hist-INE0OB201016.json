@@ -1,0 +1,423 @@
+{
+  "ipo_id": "hist-INE0OB201016",
+  "company_name": "Aatmaj Healthcare",
+  "slug": "aatmaj-healthcare",
+  "detail_url": "https://www.chittorgarh.com/ipo/aatmaj-healthcare-ipo/1439/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-06-19",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-06-21",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-06-26",
+    "source": "rhp",
+    "source_page": 314,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-06-27",
+    "source": "rhp",
+    "source_page": 314,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-06-29",
+    "source": "rhp",
+    "source_page": 314,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-06-30",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 5.0,
+    "source": "rhp",
+    "source_page": 26,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 384000000.0,
+      "raw": "₹38.4 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 109,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table below:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and our Company, we may have to revise the estimates from time to time on account of various factors beyond our",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2014,
+    "source": "rhp",
+    "source_page": 111,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please refer chapter titled “History and Certain",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.jupiterhospitalvadodara.com",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "treatment of all the general surgeries which includes minor",
+    "source": "rhp",
+    "source_page": 145,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 31, 2022",
+        "metric": "Net Worth",
+        "value": 138840000.0,
+        "raw": "1,388.40"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 81062000.0,
+        "raw": "810.62"
+      },
+      {
+        "period": "December 31, 2022",
+        "metric": "Revenue",
+        "value": 204773000.0,
+        "raw": "2,047.73"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 218088000.0,
+        "raw": "2,180.88"
+      },
+      {
+        "period": "December 31, 2022",
+        "metric": "PAT",
+        "value": 57749000.0,
+        "raw": "577.49"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 49207000.0,
+        "raw": "492.07"
+      },
+      {
+        "period": "December 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 121840000.0,
+        "raw": "1,218.40"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 51752000.0,
+        "raw": "517.52"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Nirbhay Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 60.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/AatmajHealthcare_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0OB201016",
+  "exchange_symbol": "AATMAJ",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/aatmaj-healthcare-ipo/1439/",
+      "source_identifier": "ch-INE0OB201016",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0OB201016.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Nirbhay Capital",
+      "normalized_name": "Nirbhay Capital",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011393",
+      "website": "https://www.nirbhaycapital.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/aatmaj-healthcare-ipo/1439/",
+      "source_identifier": "ch-INE0OB201016",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "60.0",
+    "roce": "25.5",
+    "merchant_banker_sebi_reg": "INM000011393",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.nirbhaycapital.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "net_worth_in_cr": "8.11",
+    "revenue_in_cr": "21.81",
+    "pat_in_cr": "4.92",
+    "pat_margin": "22.56",
+    "roe": "60.7"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Nirbhay Capital']",
+      "drhp_value": "['Nirbhay Capital Services Private Limited']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "dec581b89dc60761af6634e4a9067e9a521c15118ec379c0aa60f5761ad729d8",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0LWY01029",
+    "company_name": "Tridhya Tech",
+    "issue_year": 2023,
+    "isin": "INE0LWY01029",
+    "exchange_symbol": "TRIDHYA",
+    "total_anchor_shares": 1431000.0,
+    "total_anchor_amount": 60102000.0,
+    "anchor_allocation_price": 42.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2023-06-27",
+    "document_date": "2023-06-27",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TRIDHYA.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (TRIDHYA)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0LWY01029_a6f8b77de6.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0LWY01029",
+      "sr_no": 1,
+      "investor_name": "CRAFT EMERGING",
+      "normalized_investor_name": "CRAFT EMERGING",
+      "shares_allocated": 954000.0,
+      "allocation_price": 42.0,
+      "allocation_amount": 40068000.0,
+      "percentage_of_anchor_portion": 66.67,
+      "anchor_bidding_date": "2023-06-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TRIDHYA.zip",
+      "document_date": "2023-06-27"
+    },
+    {
+      "ipo_id": "hist-INE0LWY01029",
+      "sr_no": 2,
+      "investor_name": "MARKET FUND ELITE CAPITAL FUND CRAFT",
+      "normalized_investor_name": "MARKET FUND ELITE CAPITAL FUND CRAFT",
+      "shares_allocated": 477000.0,
+      "allocation_price": 42.0,
+      "allocation_amount": 20034000.0,
+      "percentage_of_anchor_portion": 33.33,
+      "anchor_bidding_date": "2023-06-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TRIDHYA.zip",
+      "document_date": "2023-06-27"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0LWY01029",
+      "company_name": "Tridhya Tech",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (TRIDHYA)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_TRIDHYA.zip",
+      "notice_no": null,
+      "document_date": "2023-06-30",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=TRIDHYA&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T08:13:56.465772+00:00"
+}

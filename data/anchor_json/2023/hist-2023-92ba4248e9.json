@@ -1,0 +1,53 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-92ba4248e9",
+    "company_name": "ADANI ENTERPRISES LTD",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "2902",
+    "total_anchor_shares": null,
+    "total_anchor_amount": null,
+    "anchor_allocation_price": null,
+    "reported_investor_count": null,
+    "extracted_investor_count": 1,
+    "anchor_bidding_date": "2023-01-25",
+    "document_date": "2023-01-25",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230125-37&attachedId=e371f725-ad7d-4d0d-be9f-d63baa277f1d",
+    "source_priority": 1,
+    "document_title": "Further Public Issue of Adani Enterprises Limited- Allocation to Anchor Investors (Anchor-SE Intimation Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-92ba4248e9_b41136b238.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-92ba4248e9",
+      "sr_no": 1,
+      "investor_name": "May bank Securities Pte Ltd 62,27,108",
+      "normalized_investor_name": "May bank Securities Pte Ltd 62,27,108",
+      "shares_allocated": 3276.0,
+      "allocation_price": 50.01,
+      "allocation_amount": 163834.09,
+      "percentage_of_anchor_portion": 100.0,
+      "anchor_bidding_date": "2023-01-25",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230125-37&attachedId=e371f725-ad7d-4d0d-be9f-d63baa277f1d",
+      "document_date": "2023-01-25"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-92ba4248e9",
+      "company_name": "ADANI ENTERPRISES LTD",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Further Public Issue of Adani Enterprises Limited- Allocation to Anchor Investors (Anchor-SE Intimation Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230125-37&attachedId=e371f725-ad7d-4d0d-be9f-d63baa277f1d",
+      "notice_no": "20230125-37",
+      "document_date": "2023-01-25",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230125-37"
+    }
+  ],
+  "updated_at": "2026-12-24T07:58:29.337175+00:00"
+}

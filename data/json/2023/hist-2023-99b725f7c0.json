@@ -1,0 +1,443 @@
+{
+  "ipo_id": "hist-2023-99b725f7c0",
+  "company_name": "S V J ENTERPRISES LIMITED",
+  "slug": "s-v-j-enterprises-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6062",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-02-23",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-02-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-03-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "refund_date": {
+    "value": "2023-03-06",
+    "source": "rhp",
+    "source_page": 179,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-03-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_date": {
+    "value": "2023-03-09",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 36.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 3000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 61200000.0,
+      "raw": "₹6.12 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 67,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "subject to any pledge"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations and affect our ability to continue to manage and expand our business. Moreover, we do not maintain",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2009,
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to section",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.svjenterprises.co.in",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific trends, mergers and acquisitions activity, legislation and regulations",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2021-22",
+        "metric": "Revenue",
+        "value": 49750000.0,
+        "raw": "497.50"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "Revenue",
+        "value": 14775000.0,
+        "raw": "147.75"
+      },
+      {
+        "period": "FY 2019-20",
+        "metric": "Revenue",
+        "value": 7982000.0,
+        "raw": "79.82"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "EBITDA",
+        "value": 9908000.0,
+        "raw": "99.08"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "EBITDA",
+        "value": 3043000.0,
+        "raw": "30.43"
+      },
+      {
+        "period": "FY 2019-20",
+        "metric": "EBITDA",
+        "value": -22000.0,
+        "raw": "(0.22)"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "PAT",
+        "value": 7152000.0,
+        "raw": "71.52"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "PAT",
+        "value": 2294000.0,
+        "raw": "22.94"
+      },
+      {
+        "period": "FY 2019-20",
+        "metric": "PAT",
+        "value": -16000.0,
+        "raw": "(0.16)"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "First Overseas Capital Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 36.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 0.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 36.1,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GIDP_220220231125.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "2940",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6062",
+      "source_identifier": "2940",
+      "raw_payload_path": "data/raw/bse/2023/2940.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "s.v.j.enterprises-limited",
+      "raw_payload_path": "data/raw/bse/2023/s.v.j.enterprises-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "First Overseas Capital Limited",
+      "normalized_name": "First Overseas Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003671",
+      "website": "https://www.focl.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6062",
+      "source_identifier": "2940",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "36.0",
+    "roe": "9.18",
+    "roce": "20.0",
+    "merchant_banker_sebi_reg": "INM000003671",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.focl.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "4.97",
+    "ebitda_in_cr": "0.99",
+    "pat_in_cr": "0.72",
+    "pat_margin": "14.38"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=61200000.0 raw='₹6.12 Cr'",
+      "drhp_value": "amount=61236000.0 raw='₹6.1236 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['First Overseas Capital Limited']",
+      "drhp_value": "['FIRST OVERSEAS CAPITAL LIMITED']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "4c7899657f77f136e47e1d22add6db24ebc413ef4aaaec8bc1419b82fce04570",
+  "valid": true,
+  "validation_errors": []
+}

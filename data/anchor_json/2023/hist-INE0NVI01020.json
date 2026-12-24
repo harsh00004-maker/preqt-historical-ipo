@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0NVI01020",
+    "company_name": "Transteel Seating Technologies",
+    "issue_year": 2023,
+    "isin": "INE0NVI01020",
+    "exchange_symbol": "TRANSTEEL",
+    "total_anchor_shares": 1860000.0,
+    "total_anchor_amount": 1860000.0,
+    "anchor_allocation_price": 70.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2023-10-27",
+    "document_date": "2023-10-27",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TRANSTEEL.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (TRANSTEEL)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0NVI01020_18984df742.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0NVI01020",
+      "sr_no": 1,
+      "investor_name": "Chan a kya Opportunities Fund I",
+      "normalized_investor_name": "Chan a kya Opportunities Fund I",
+      "shares_allocated": 286000.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 20020000.0,
+      "percentage_of_anchor_portion": 15.38,
+      "anchor_bidding_date": "2023-10-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TRANSTEEL.zip",
+      "document_date": "2023-10-27"
+    },
+    {
+      "ipo_id": "hist-INE0NVI01020",
+      "sr_no": 2,
+      "investor_name": "Nav Capital Vcc - Nav Capital Emerging Star Fund",
+      "normalized_investor_name": "Nav Capital Vcc - Nav Capital Emerging Star Fund",
+      "shares_allocated": 714000.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 49980000.0,
+      "percentage_of_anchor_portion": 38.39,
+      "anchor_bidding_date": "2023-10-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TRANSTEEL.zip",
+      "document_date": "2023-10-27"
+    },
+    {
+      "ipo_id": "hist-INE0NVI01020",
+      "sr_no": 3,
+      "investor_name": "VPK Global Ventures Fund - VPK Global Ventures Fund - Scheme 1",
+      "normalized_investor_name": "VPK Global Ventures Fund - VPK Global Ventures Fund - Scheme 1",
+      "shares_allocated": 288000.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 20160000.0,
+      "percentage_of_anchor_portion": 15.48,
+      "anchor_bidding_date": "2023-10-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TRANSTEEL.zip",
+      "document_date": "2023-10-27"
+    },
+    {
+      "ipo_id": "hist-INE0NVI01020",
+      "sr_no": 4,
+      "investor_name": "Money wise Financial Services Private Limited",
+      "normalized_investor_name": "Money wise Financial Services Private Limited",
+      "shares_allocated": 286000.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 20020000.0,
+      "percentage_of_anchor_portion": 15.38,
+      "anchor_bidding_date": "2023-10-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TRANSTEEL.zip",
+      "document_date": "2023-10-27"
+    },
+    {
+      "ipo_id": "hist-INE0NVI01020",
+      "sr_no": 5,
+      "investor_name": "Nexus Global Opportunities Fund",
+      "normalized_investor_name": "Nexus Global Opportunities Fund",
+      "shares_allocated": 286000.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 20020000.0,
+      "percentage_of_anchor_portion": 15.38,
+      "anchor_bidding_date": "2023-10-27",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_TRANSTEEL.zip",
+      "document_date": "2023-10-27"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0NVI01020",
+      "company_name": "Transteel Seating Technologies",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (TRANSTEEL)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_TRANSTEEL.zip",
+      "notice_no": null,
+      "document_date": "2023-10-30",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=TRANSTEEL&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T08:03:43.084332+00:00"
+}

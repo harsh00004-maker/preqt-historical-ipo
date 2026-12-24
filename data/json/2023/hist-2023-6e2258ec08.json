@@ -1,0 +1,418 @@
+{
+  "ipo_id": "hist-2023-6e2258ec08",
+  "company_name": "MANOJ CERAMIC LTD",
+  "slug": "manoj-ceramic-ltd",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6385",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-12-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-12-29",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2024-01-01",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2024-01-02",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_date": {
+    "value": "2024-01-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 62.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 2000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 144700000.0,
+      "raw": "₹14.47 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 89,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 53,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "presently"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and operations, please read this section in conjunction with, ‘Industry Overview’, ‘Our Business’, ‘Key Regulations and",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2006,
+    "source": "rhp",
+    "source_page": 109,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "s of our Company, please refer to the section titled ‘History and Certain",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mcplworld.com",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "the trading of tiles",
+    "source": "rhp",
+    "source_page": 114,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "lead_managers": {
+    "value": [
+      "SWARAJ SHARES AND SECURITIES PRIVATE LTD",
+      "Swaraj Shares"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "PURVA SHAREGISTRY (INDIA) PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 62.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP & GID_261220231547.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/346458/SME_IPO%20Open/1.MCL_Prospectus_Final_20231221174626.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0A6N01026",
+  "exchange_symbol": "3253",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6385",
+      "source_identifier": "3253",
+      "raw_payload_path": "data/raw/bse/2023/3253.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/manoj-ceramic-ipo/1606/",
+      "source_identifier": "ch-INE0A6N01026",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0A6N01026.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SWARAJ SHARES AND SECURITIES PRIVATE LTD",
+      "normalized_name": "SWARAJ SHARES AND SECURITIES PRIVATE Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012980",
+      "website": "https://www.swarajshares.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6385",
+      "source_identifier": "3253",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Swaraj Shares",
+      "normalized_name": "Swaraj Shares",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012980",
+      "website": "https://www.swarajshares.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/manoj-ceramic-ipo/1606/",
+      "source_identifier": "ch-INE0A6N01026",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "62.0",
+    "roe": "10.94",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012980",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.swarajshares.com",
+    "merchant_banker_headquarters": "Mumbai"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=144700000.0 raw='₹14.47 Cr'",
+      "drhp_value": "amount=144708000.0 raw='₹14.4708 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['presently']",
+      "drhp_value": "['lower than the Issue price']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SWARAJ SHARES AND SECURITIES PRIVATE LTD']",
+      "drhp_value": "['SWARAJ SHARES AND SECURITIES PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2023-12-29",
+      "drhp_value": "2023-12-27",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and operations, please read this section in conjunction with, ‘Industry Overview’, ‘Our Business’, ‘Key Regulations and",
+      "drhp_value": "Page 33 of 283 Includes undisputed trade receivables which are considered good, and which are either unbilled, not due or outstanding for less than six months since due date of payment For information on the ageing of our trade receivables, “Restated Financial Information –– Trade Receivables ageing schedule” on page Error! Bookmark not defined. of this Prospectus. Our business depends on our ability to successfully obtain payments from our customers for products provided. There is no guarantee that we will accurately assess the creditworthiness of our customers, and actual losses on amounts due to us from customer could differ from those that we currently anticipate. 17. We have incurred significant indebtedness, and an inability to comply with repayment and other covenants in our financing agreements could adversely affect our business and financial condition. As of March 31, 2023, we had aggregate outstanding borrowings (including current borrowings and non-current borrowings) of ₹5054.97 Lakhs. For further details on the nature of our outstanding borrowings, see ‘Financial Indebtedness’ on page 167 of this Prospectus. The table below sets forth certain information on our total ",
+      "note": "source=rhp page=37"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "581e93b5209ec2dcf8add8b9eb5942922c25abdcc1a2e20395ecd92ed2f04d03",
+  "valid": true,
+  "validation_errors": []
+}

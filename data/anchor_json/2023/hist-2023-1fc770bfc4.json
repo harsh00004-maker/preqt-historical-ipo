@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-1fc770bfc4",
+    "company_name": "KALYANI CAST TECH LIMITED",
+    "issue_year": 2023,
+    "isin": "INE0N6U01018",
+    "exchange_symbol": "3197",
+    "total_anchor_shares": 540000.0,
+    "total_anchor_amount": 75060000.0,
+    "anchor_allocation_price": 139.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2023-11-07",
+    "document_date": "2023-11-07",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231107-33&attachedId=c2a6fa5b-2f9e-42b3-9c7d-0d48ccf4e6ed",
+    "source_priority": 1,
+    "document_title": "Public Issue of Kalyani Cast-Tech Limited-Allocation to Anchor Investors (Anchor Intimation Letter_Kalyani.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-1fc770bfc4_f383502163.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-1fc770bfc4",
+      "sr_no": 1,
+      "investor_name": "Zeal Global Opportunities",
+      "normalized_investor_name": "Zeal Global Opportunities",
+      "shares_allocated": 72000.0,
+      "allocation_price": 139.0,
+      "allocation_amount": 10008000.0,
+      "percentage_of_anchor_portion": 13.33,
+      "anchor_bidding_date": "2023-11-07",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231107-33&attachedId=c2a6fa5b-2f9e-42b3-9c7d-0d48ccf4e6ed",
+      "document_date": "2023-11-07"
+    },
+    {
+      "ipo_id": "hist-2023-1fc770bfc4",
+      "sr_no": 2,
+      "investor_name": "LC Radiance Fund VCC",
+      "normalized_investor_name": "LC Radiance Fund VCC",
+      "shares_allocated": 216000.0,
+      "allocation_price": 139.0,
+      "allocation_amount": 30024000.0,
+      "percentage_of_anchor_portion": 40.0,
+      "anchor_bidding_date": "2023-11-07",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231107-33&attachedId=c2a6fa5b-2f9e-42b3-9c7d-0d48ccf4e6ed",
+      "document_date": "2023-11-07"
+    },
+    {
+      "ipo_id": "hist-2023-1fc770bfc4",
+      "sr_no": 3,
+      "investor_name": "Next Orbit Ventures Fund",
+      "normalized_investor_name": "Next Orbit Ventures Fund",
+      "shares_allocated": 144000.0,
+      "allocation_price": 139.0,
+      "allocation_amount": 20016000.0,
+      "percentage_of_anchor_portion": 26.67,
+      "anchor_bidding_date": "2023-11-07",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231107-33&attachedId=c2a6fa5b-2f9e-42b3-9c7d-0d48ccf4e6ed",
+      "document_date": "2023-11-07"
+    },
+    {
+      "ipo_id": "hist-2023-1fc770bfc4",
+      "sr_no": 4,
+      "investor_name": "Resonance Opportunities",
+      "normalized_investor_name": "Resonance Opportunities",
+      "shares_allocated": 108000.0,
+      "allocation_price": 139.0,
+      "allocation_amount": 15012000.0,
+      "percentage_of_anchor_portion": 20.0,
+      "anchor_bidding_date": "2023-11-07",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231107-33&attachedId=c2a6fa5b-2f9e-42b3-9c7d-0d48ccf4e6ed",
+      "document_date": "2023-11-07"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-1fc770bfc4",
+      "company_name": "KALYANI CAST TECH LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of Kalyani Cast-Tech Limited-Allocation to Anchor Investors (Anchor Intimation Letter_Kalyani.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231107-33&attachedId=c2a6fa5b-2f9e-42b3-9c7d-0d48ccf4e6ed",
+      "notice_no": "20231107-33",
+      "document_date": "2023-11-07",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20231107-33"
+    }
+  ],
+  "updated_at": "2026-12-24T07:38:38.090885+00:00"
+}

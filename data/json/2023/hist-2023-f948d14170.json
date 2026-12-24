@@ -1,0 +1,431 @@
+{
+  "ipo_id": "hist-2023-f948d14170",
+  "company_name": "BONDADA ENGINEERING LIMITED",
+  "slug": "bondada-engineering-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6237",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-08-18",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-08-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-08-25",
+    "source": "rhp",
+    "source_page": 224,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-08-28",
+    "source": "rhp",
+    "source_page": 224,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-08-29",
+    "source": "rhp",
+    "source_page": 224,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-08-30",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 75.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 427200000.0,
+      "raw": "₹42.72 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 233,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "RAGHAVENDRA RAO BONDADA",
+      "NEELIMA BONDADA AND"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Unless otherwise stated, references in this section to “we”, “our” or “us” (including in the context of any",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2012,
+    "source": "rhp",
+    "source_page": 212,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "1-1-27/37, Ashok Manoj Nagar,",
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.bondada.net",
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "providing EPC",
+    "source": "rhp",
+    "source_page": 20,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 1260000000.0,
+        "raw": "126"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 860000000.0,
+        "raw": "86"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "VIVRO FINANCIAL SERVICES PRIVATE LIMITED",
+      "Vivro Financial"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFIN TECHNOLOGIES LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": "The SME platform of BSE Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_price_final": {
+    "value": 75.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 74.62,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 149.62,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID and Prospectus_160820231206.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/corporates/download/337568/SME_IPO%20Open/Annexure%20I%20-%20Prospectus_20230810151253.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0Q8P01029",
+  "exchange_symbol": "3112",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6237",
+      "source_identifier": "3112",
+      "raw_payload_path": "data/raw/bse/2023/3112.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "bondada-engineering-limited",
+      "raw_payload_path": "data/raw/bse/2023/bondada-engineering-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/bondada-engineering-ipo/1481/",
+      "source_identifier": "ch-INE0Q8P01029",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0Q8P01029.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "VIVRO FINANCIAL SERVICES PRIVATE LIMITED",
+      "normalized_name": "VIVRO FINANCIAL SERVICES PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010122",
+      "website": "https://www.vivro.net",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6237",
+      "source_identifier": "3112",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Vivro Financial",
+      "normalized_name": "Vivro Financial",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010122",
+      "website": "https://www.vivro.net",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/bondada-engineering-ipo/1481/",
+      "source_identifier": "ch-INE0Q8P01029",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "roe": "22.77",
+    "roce": "35.63",
+    "merchant_banker_sebi_reg": "INM000010122",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.vivro.net",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "126.0",
+    "net_worth_in_cr": "78.38",
+    "pat_in_cr": "18.25",
+    "pat_margin": "4.92"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-08-30",
+      "drhp_value": "2012-01-20",
+      "note": "source=rhp page=58"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Unless otherwise stated, references in this section to “we”, “our” or “us” (including in the context of any",
+      "drhp_value": "25 permits and the ability to continue operating our current manufacturing facilities. Moreover, catastrophic events could also destroy any inventory and capital assets located at our facilities. If there is any prolonged disruption or shutdown of operations at our manufacturing facilities attributed to various reasons as stated above, we may not be able to replace the equipment or inventories or use different facilities to continue our operations in a timely and cost-effective manner or at all. We may not be able to recover from damages or interruptions caused to our manufacturing facilities in a timely manner or at all. The occurrence of any such event could result in temporary or long-term closure of any of our manufacturing facilities, severely disrupt our business operations and could have a material adverse effect on our business, results of operations and financial condition. For details of our manufacturing facilities, see “Our Business” on page 102 of this Prospectus. 11. Our funding requirements and the proposed deployment of Net Proceeds are not appraised by any independent agency and deployment of funds raised through this Issue shall not be subject to monitoring by any",
+      "note": "source=rhp page=29"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2023', metric='Revenue', value=1260000000.0, raw='126'), FinancialRow(period='Fiscal 2021', metric='Revenue', value=860000000.0, raw='86')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2023', metric='Net Worth', value=783754000.0, raw='7,837.54'), FinancialRow(period='March 31, 2022', metric='Net Worth', value=578941000.0, raw='5,789.41'), FinancialRow(period='March 31,2021', metric='Net Worth', value=477588000.0, raw='4,775.88'), FinancialRow(period='March 31, 2023', metric='Revenue', value=3709577000.0, raw='37,095.77'), FinancialRow(period='March 31, 2022', metric='Revenue', value=3342096000.0, raw='33,420.96'), FinancialRow(period='March 31,2021', metric='Revenue', value=2883229000.0, raw='28,832.29'), FinancialRow(period='March 31, 2023', metric='PAT', value=182519000.0, raw='1,825.19'), FinancialRow(period='March 31, 2022', metric='PAT', value=101353000.0, raw='1,013.53'), FinancialRow(period='March 31,2021', metric='PAT', value=92055000.0, raw='920.55'), FinancialRow(period='March 31, 2023', metric='Total Borrowings', value=842265000.0, raw='8,422.65'), FinancialRow(period='March 31, 2022', metric='Total Borrowings', value=380323000.0, raw='3,803.23'), FinancialRow(period='March 31,2021', metric='Total Borrowings', value=466731000.0, raw='4,667.31')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "a43af939f12db58fd40a39338c86d58fe59961593ef0747a82ee3d1437fb1a55",
+  "valid": true,
+  "validation_errors": []
+}

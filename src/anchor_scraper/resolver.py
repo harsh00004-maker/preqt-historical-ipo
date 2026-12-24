@@ -25,7 +25,7 @@ DEFAULT_OUT_CSV = Path("data/anchor_step1_preview.csv")
 
 # Ordered from most specific to more general so multi-word brands match first.
 PARENT_RULES: list[tuple[str, str, str]] = [
-    (r"\bADITYA\s*BIRLA\b|\bABSL\b", "Aditya Birla Sun Life", "Mutual Fund / Insurance"),
+    (r"\bADITYA\s*BIRLA\b|\bBIRLA\s*SUN\s*LIFE\b|\bABSL\b", "Aditya Birla Sun Life", "Mutual Fund / Insurance"),
     (r"\bICICI\s*PRU(?:DENTIAL)?\b|\bICICI\b", "ICICI Group", "Mutual Fund / Insurance"),
     (r"\bHDFC\b", "HDFC Group", "Mutual Fund / Insurance"),
     (r"\bSBI\b|\bSTATE\s*BANK\s*OF\s*INDIA\b", "SBI", "Mutual Fund / Insurance"),
@@ -50,7 +50,7 @@ PARENT_RULES: list[tuple[str, str, str]] = [
     (r"\bSUNDARAM\b", "Sundaram", "Mutual Fund"),
     (r"\bUTI\b", "UTI", "Mutual Fund"),
     (r"\bJM\s*FINANCIAL\b", "JM Financial", "Mutual Fund / AIF"),
-    (r"\bUNION\s*MUTUAL\b|\bUNION\s*MF\b", "Union", "Mutual Fund"),
+    (r"\bUNION\s*(?:MUTUAL|MF|FLEXI|LARGE|MID|SMALL|MULTI|HYBRID|BALANCED|VALUE|EQUITY|ELSS|FOCUSED|INNOVATION|BUSINESS)\b", "Union", "Mutual Fund"),
     (r"\bBANK\s*OF\s*INDIA\b", "Bank of India", "Mutual Fund"),
     (r"\b360\s*ONE\b", "360 ONE", "Mutual Fund / AIF"),
     (r"\b3P\s*INDIA\b", "3P India", "AIF"),
@@ -68,7 +68,7 @@ PARENT_RULES: list[tuple[str, str, str]] = [
     (r"\bALLIANZ\b", "Allianz Global", "FPI"),
     (r"\bAMUNDI\b", "Amundi", "FPI"),
     (r"\bABU\s*DHABI\s*INVESTMENT\b|\bADIA\b", "Abu Dhabi Investment Authority", "Sovereign Fund"),
-    (r"\bLIFE\s*INSURANCE\s*CORPORATION\b|\bLIC\b", "LIC", "Insurance"),
+    (r"\bLIFE\s*INSURANCE\s*CORPORATION\b|\bLIC\s*MF\b|\bLIC\b", "LIC", "Insurance"),
     (r"\bRAJASTHAN\s*GLOBAL\b", "Rajasthan Global", "Domestic Institutional / NBFC"),
     (r"\bVIKASA\b", "Vikasa Capital", "FPI"),
     (r"\bSAINT\s*CAPITAL\b", "Saint Capital", "FPI"),
@@ -130,6 +130,38 @@ PARENT_RULES: list[tuple[str, str, str]] = [
     (r"\bLC\s*PHAROS\b|\bLCPHA\b", "LC Pharos", "FPI"),
     (r"\bSHAMYAK\b", "Shamyak Investment", "Domestic Institutional / NBFC"),
     (r"\bVIJIT\s*GROWTH\b", "Vijit Growth Fund", "AIF"),
+    (r"\bHELIOS\b", "Helios", "Mutual Fund"),
+    (r"\bITI\s+(?:LARGE|MID|MULTI|FLEXI|SMALL|VALUE|BALANCED|FOCUSED|BANKING|PHARMA)\b", "ITI Mutual Fund", "Mutual Fund"),
+    (r"\bTAURUS\b", "Taurus", "Mutual Fund"),
+    (r"\bGROWW\b", "Groww", "Mutual Fund"),
+    (r"\bHOLANI\b", "Holani Venture Capital", "AIF"),
+    (r"\bBENGAL\s+FINANCE\b", "Bengal Finance and Investment", "Domestic Institutional / NBFC"),
+    (r"\bCHHATISGARH\b", "Chhattisgarh Investments", "Domestic Institutional / NBFC"),
+    (r"\bABERDEEN\b", "Aberdeen", "FPI"),
+    (r"\bMANULIFE\b", "Manulife", "FPI"),
+    (r"\bFIAM\s+GROUP\b", "FIAM Group", "FPI"),
+    (r"\bBORDER\s+TO\s*COAST\b", "Border to Coast", "FPI"),
+    (r"\bGOVERNMENT\s+PENSION\s+FUND\b", "Government Pension Fund Global (Norway)", "Sovereign Fund"),
+    (r"\bSANSHI\s+FUND\b", "Sanshi Fund", "AIF"),
+    (r"\bEKAMYA\b", "Ekamya Pragati", "AIF"),
+    (r"\bWINRO\s+COMMERCIAL\b", "Winro Commercial", "Domestic Institutional / NBFC"),
+    (r"\bINDIA\s+MAX\s+INVESTMENT\b", "India Max Investment", "FPI"),
+    (r"\bAMUNDSEN\s+DIVERSIFIED\b", "Amundsen Diversified Master", "FPI"),
+    (r"\bAMERICAN\s+FUNDS\b", "American Funds", "FPI"),
+    (r"\bSMALL\s*CAP\s*WORLD\s*FUND\b", "Smallcap World Fund", "FPI"),
+    (r"\bTOCU\s+EUROPE\b", "TOCU Europe", "FPI"),
+    (r"\bSCHRODER\b", "Schroder", "FPI"),
+    (r"\bSWYOM\b", "Swyom India Alpha Fund", "AIF"),
+    (r"\bVINEY\s+GROWTH\b", "Viney Growth Fund", "AIF"),
+    (r"\bGROBIZ\b", "Grobiz SME Opportunity Fund", "AIF"),
+    (r"\bTATTVAM\b", "Tattvam AIF", "AIF"),
+    (r"\bARNEST\b", "Arnesta Global", "FPI"),
+    (r"\bZEAL\s+GLOBAL\b", "Zeal Global Opportunities", "FPI"),
+    (r"\bYR\s+INVESTMENT\b", "YR Investment Opportunities Fund", "AIF"),
+    (r"\bGHISALLO\b", "Ghisallo Master Fund", "FPI"),
+    (r"\bINTI\s+CAPITAL\b", "Inti Capital VCC", "FPI"),
+    (r"\bMILI\s+CAPITAL\b", "Mili Capital", "FPI"),
+    (r"\bNARNOLIA\b", "Narnolia", "AIF"),
 ]
 
 # Common OCR typos / spaced-out brand tokens seen in BSE/NSE anchor PDFs
@@ -176,6 +208,41 @@ _OCR_REPLACEMENTS: list[tuple[str, str]] = [
     (r"\bSOCIETEGENERALE\b", "SOCIETE GENERALE"),
     (r"\bPRIVATELIMITED\b", "PRIVATE LIMITED"),
     (r"\bADITYABIRLASUNLIFEMNCFUND\b", "ADITYA BIRLA SUN LIFE MNC FUND"),
+    (r"\bFIN\s+SER\s+V\b", "FINSERV"),
+    (r"\bSING\s+PORE\b", "SINGAPORE"),
+    (r"\bCHAN\s+A\s+K[AY]*\s+A\b", "CHANAKYA"),
+    (r"\bABUD\s*HAB\s*I\b|\bA\s+BUD\s+HAB\s+I\b", "ABU DHABI"),
+    (r"\bA\s+SHIK\s+A\b", "ASHIKA"),
+    (r"\bA\s+STORNE\b", "ASTORNE"),
+    (r"\bCAP\s*IT\s*A\s*L\b", "CAPITAL"),
+    (r"\bOPPOR\s*TUN\s*IT\s*(?:IES|TES)\b", "OPPORTUNITIES"),
+    (r"\bCO\s*MMERC(?:IAL|LAL)\b", "COMMERCIAL"),
+    (r"\bGHIS\s+A\s+LLO\b", "GHISALLO"),
+    (r"\bFUN\s+DLP\b", "FUND LP"),
+    (r"\bFIN\s+AN\s+CE\b", "FINANCE"),
+    (r"\bSANSH\s+I\b", "SANSHI"),
+    (r"\bEKAMY\s*APR\s*A\s*GAT\s*I\b", "EKAMYA PRAGATI"),
+    (r"\bSWYO\s*MIND\s*I\s*A\b", "SWYOM INDIA"),
+    (r"\bV\s*I\s*NEY\b", "VINEY"),
+    (r"\bGROB\s*I\s*Z\b", "GROBIZ"),
+    (r"\bTAT\s+TVAM\b", "TATTVAM"),
+    (r"\bA\s*RNEST\s*A\b", "ARNESTA"),
+    (r"\bINT\s+I\s+CAP\b", "INTI CAP"),
+    (r"\bMIL\s+I\s+CAP\b", "MILI CAP"),
+    (r"\bNARNOL\s+I\s+A\b", "NARNOLIA"),
+    (r"\bHOL\s+AN\s+I\b", "HOLANI"),
+    (r"\bPMORG\s*AN\s+FUNDS\b", "JPMORGAN FUNDS"),
+    (r"^C\s+ITI\b", "ITI"),
+    (r"\bADITYABIRLASUNLIFE", "ADITYA BIRLA SUN LIFE "),
+    (r"\bNIPPONLIFEINDIA", "NIPPON LIFE INDIA "),
+    (r"\bAXISMUTUALFUND", "AXIS MUTUAL FUND "),
+    (r"\bICICIPRUDENTIAL", "ICICI PRUDENTIAL "),
+    (r"\bKOTAKMAHINDRA", "KOTAK MAHINDRA "),
+    (r"\bKOTAK(?=[A-Z]{4,})", "KOTAK "),
+    (r"\bTATAMUTUALFUND", "TATA MUTUAL FUND "),
+    (r"\bSBIMUTUALFUND", "SBI MUTUAL FUND "),
+    (r"\bHDFCMUTUALFUND", "HDFC MUTUAL FUND "),
+    (r"\bFIDELITYSECURITIESFUND", "FIDELITY SECURITIES FUND "),
 ]
 
 
@@ -190,16 +257,17 @@ def _collapse_spaced_letters(text: str) -> str:
 
 def clean_investor_name(raw: str) -> str:
     """Normalize PDF/OCR noise while keeping scheme-level identity intact."""
-    s = (raw or "").strip().upper()
+    s = re.sub(r"[\u200b\u200c\u200d\ufeff]", "", (raw or "")).strip().upper()
     # Normalize unicode dashes/quotes to ASCII
     s = s.replace("\u2010", "-").replace("\u2013", "-").replace("\u2014", "-")
     s = s.replace("\u2018", "'").replace("\u2019", "'")
 
-    # Strip leaked leading serial numbers like "1. ", "11 ", "6 "
-    # Careful not to strip "360" or "3P"
+    # Strip leaked leading list markers like "(A) ", "1. ", "11 ", "6 "
+    s = re.sub(r"^\([A-Z0-9]+\)\s*", "", s)
     s = re.sub(r"^\d{1,2}\.\s*", "", s)
     if not re.match(r"^(?:360|3P|3\s+6\s+0)\b", s):
         s = re.sub(r"^\d{1,2}\s+(?=[A-Z])", "", s)
+    s = re.sub(r"\s+152/\s*$", "", s)
 
     for pattern, repl in _OCR_REPLACEMENTS:
         s = re.sub(pattern, repl, s)
@@ -296,7 +364,44 @@ def infer_parent_and_type(cleaned: str) -> tuple[str, str]:
 
 
 def _fuzzy_canonical_key(name: str) -> str:
-    return re.sub(r"[^A-Z0-9]", "", name)
+    return re.sub(r"[^A-Z0-9]", "", name.upper())
+
+
+def _resolve_canonical_parent(
+    parent: str,
+    parent_key_map: dict[str, str],
+    parent_pool: list[tuple[str, str]],
+) -> str:
+    """Resolve a parent_entity against existing parents by alphanumeric key or high-confidence fuzzy match."""
+    key = _fuzzy_canonical_key(parent)
+    if not key:
+        return parent
+    existing = parent_key_map.get(key)
+    if existing is not None:
+        return existing
+
+    if len(key) >= 10:
+        best_score = 0.0
+        best_parent = None
+        klen = len(key)
+        for cand_key, cand_parent in parent_pool:
+            clen = len(cand_key)
+            if clen < 10 or abs(klen - clen) > 0.12 * max(klen, clen):
+                continue
+            sm = SequenceMatcher(None, key, cand_key)
+            if sm.quick_ratio() < 0.90:
+                continue
+            score = sm.ratio()
+            if score > best_score:
+                best_score = score
+                best_parent = cand_parent
+        if best_parent is not None and best_score >= 0.90:
+            parent_key_map[key] = best_parent
+            return best_parent
+
+    parent_key_map[key] = parent
+    parent_pool.append((key, parent))
+    return parent
 
 
 def resolve_step1(db_path: Path = DEFAULT_DB_PATH, out_csv: Path = DEFAULT_OUT_CSV) -> list[dict]:
@@ -317,11 +422,14 @@ def resolve_step1(db_path: Path = DEFAULT_DB_PATH, out_csv: Path = DEFAULT_OUT_C
     enriched: list[dict] = []
     canonical_pool: list[str] = []
     key_to_canonical: dict[str, str] = {}
+    parent_key_map: dict[str, str] = {}
+    parent_pool: list[tuple[str, str]] = []
 
     for r in rows:
         cleaned = clean_investor_name(r["normalized_investor_name"] or r["investor_name"])
         scheme = extract_scheme_name(cleaned)
-        parent, inv_type = infer_parent_and_type(cleaned)
+        raw_parent, inv_type = infer_parent_and_type(cleaned)
+        parent = _resolve_canonical_parent(raw_parent, parent_key_map, parent_pool)
 
         # Cluster near-identical scheme names (e.g. minor spacing/punctuation diffs)
         key = _fuzzy_canonical_key(scheme)
@@ -425,12 +533,19 @@ def resolve_investor_in_session(session: Session, raw_name: str) -> int:
     confidence = 1.0
 
     if investor is None:
-        # Fuzzy match against existing canonical names
+        # Fuzzy match against existing canonical names and canonicalize parent_entity
         existing_rows = session.execute(select(AnchorInvestorRow)).scalars().all()
         best_score = 0.0
         best_row = None
+        slen = len(scheme)
         for cand in existing_rows:
-            score = SequenceMatcher(None, scheme, cand.canonical_name).ratio()
+            clen = len(cand.canonical_name)
+            if abs(slen - clen) > 0.10 * max(slen, clen, 1):
+                continue
+            sm = SequenceMatcher(None, scheme, cand.canonical_name)
+            if sm.quick_ratio() < 0.93:
+                continue
+            score = sm.ratio()
             if score > best_score:
                 best_score = score
                 best_row = cand
@@ -438,6 +553,16 @@ def resolve_investor_in_session(session: Session, raw_name: str) -> int:
             investor = best_row
             match_method = "fuzzy"
             confidence = round(best_score, 4)
+        else:
+            parent_key_map: dict[str, str] = {}
+            parent_pool: list[tuple[str, str]] = []
+            for cand in existing_rows:
+                if cand.parent_entity:
+                    pk = _fuzzy_canonical_key(cand.parent_entity)
+                    if pk and pk not in parent_key_map:
+                        parent_key_map[pk] = cand.parent_entity
+                        parent_pool.append((pk, cand.parent_entity))
+            parent = _resolve_canonical_parent(parent, parent_key_map, parent_pool)
 
     if investor is None:
         investor = AnchorInvestorRow(
@@ -463,12 +588,18 @@ def resolve_investor_in_session(session: Session, raw_name: str) -> int:
     return investor.id
 
 
-def sync_anchor_mappings(db_path: Path = DEFAULT_DB_PATH) -> tuple[int, int, int]:
+def sync_anchor_mappings(db_path: Path = DEFAULT_DB_PATH, rebuild: bool = False) -> tuple[int, int, int]:
     """Backfill anchor_investors, anchor_investor_aliases, and ipo_anchor_investors.anchor_investor_id."""
     engine = create_engine(f"sqlite:///{db_path}", pool_pre_ping=True)
     ensure_anchor_mapping_schema(engine)
 
     with Session(engine) as session:
+        if rebuild:
+            session.execute(text("UPDATE ipo_anchor_investors SET anchor_investor_id = NULL"))
+            session.execute(text("DELETE FROM anchor_investor_aliases"))
+            session.execute(text("DELETE FROM anchor_investors"))
+            session.flush()
+
         rows = session.execute(select(IpoAnchorInvestorRow)).scalars().all()
         cache: dict[str, int] = {}
         linked = 0
@@ -484,7 +615,6 @@ def sync_anchor_mappings(db_path: Path = DEFAULT_DB_PATH) -> tuple[int, int, int
         session.commit()
 
         total_investors = session.execute(select(AnchorInvestorRow)).scalars().all()
-        total_aliases = session.execute(select(AnchorInvestorAliasRow)).scalars().all()
         parent_count = len({r.parent_entity for r in total_investors})
 
     engine.dispose()
@@ -492,7 +622,12 @@ def sync_anchor_mappings(db_path: Path = DEFAULT_DB_PATH) -> tuple[int, int, int
 
 
 def main() -> None:
-    total_rows, canonical_count, parent_count = sync_anchor_mappings()
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Sync anchor investor canonical and parent mappings.")
+    parser.add_argument("--rebuild", action="store_true", help="Clear and rebuild all anchor_investors and aliases.")
+    args = parser.parse_args()
+    total_rows, canonical_count, parent_count = sync_anchor_mappings(rebuild=args.rebuild)
     print(f"Synced {total_rows} allocation rows -> {canonical_count} canonical investors -> {parent_count} parent groups.")
 
 

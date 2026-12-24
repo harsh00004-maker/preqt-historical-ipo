@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0QHG01026",
+    "company_name": "Supreme Power Equipment",
+    "issue_year": 2023,
+    "isin": "INE0QHG01026",
+    "exchange_symbol": "SUPREMEPWR",
+    "total_anchor_shares": 1870000.0,
+    "total_anchor_amount": 121550000.0,
+    "anchor_allocation_price": 65.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2023-12-21",
+    "document_date": "2023-12-21",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SUPREMEPWR.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (SUPREMEPWR)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0QHG01026_559bbbc09c.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0QHG01026",
+      "sr_no": null,
+      "investor_name": "1. Zeal Global Opportunities Fund",
+      "normalized_investor_name": "1. Zeal Global Opportunities Fund",
+      "shares_allocated": 316000.0,
+      "allocation_price": 65.0,
+      "allocation_amount": 20540000.0,
+      "percentage_of_anchor_portion": 16.9,
+      "anchor_bidding_date": "2023-12-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SUPREMEPWR.zip",
+      "document_date": "2023-12-21"
+    },
+    {
+      "ipo_id": "hist-INE0QHG01026",
+      "sr_no": null,
+      "investor_name": "2. Nova Global Opportunities Fund PCC-Touchstone",
+      "normalized_investor_name": "2. Nova Global Opportunities Fund PCC-Touchstone",
+      "shares_allocated": 314000.0,
+      "allocation_price": 65.0,
+      "allocation_amount": 20410000.0,
+      "percentage_of_anchor_portion": 16.79,
+      "anchor_bidding_date": "2023-12-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SUPREMEPWR.zip",
+      "document_date": "2023-12-21"
+    },
+    {
+      "ipo_id": "hist-INE0QHG01026",
+      "sr_no": null,
+      "investor_name": "3. Vikasa I India EIF Fund-Incube Global Opportunities",
+      "normalized_investor_name": "3. Vikasa I India EIF Fund-Incube Global Opportunities",
+      "shares_allocated": 924000.0,
+      "allocation_price": 65.0,
+      "allocation_amount": 60060000.0,
+      "percentage_of_anchor_portion": 49.41,
+      "anchor_bidding_date": "2023-12-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SUPREMEPWR.zip",
+      "document_date": "2023-12-21"
+    },
+    {
+      "ipo_id": "hist-INE0QHG01026",
+      "sr_no": null,
+      "investor_name": "4. Silver Stallion Limited",
+      "normalized_investor_name": "4. Silver Stallion Limited",
+      "shares_allocated": 316000.0,
+      "allocation_price": 65.0,
+      "allocation_amount": 20540000.0,
+      "percentage_of_anchor_portion": 16.9,
+      "anchor_bidding_date": "2023-12-21",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_SUPREMEPWR.zip",
+      "document_date": "2023-12-21"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0QHG01026",
+      "company_name": "Supreme Power Equipment",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (SUPREMEPWR)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_SUPREMEPWR.zip",
+      "notice_no": null,
+      "document_date": "2023-12-21",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=SUPREMEPWR&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T08:00:11.987063+00:00"
+}

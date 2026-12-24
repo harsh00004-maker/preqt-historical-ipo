@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-851f7b8ce4",
+    "company_name": "AMIC FORGING LIMITED",
+    "issue_year": 2023,
+    "isin": "INE0P9J01013",
+    "exchange_symbol": "3214",
+    "total_anchor_shares": 786000.0,
+    "total_anchor_amount": 99036000.0,
+    "anchor_allocation_price": 126.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 4,
+    "anchor_bidding_date": "2023-11-28",
+    "document_date": "2023-11-28",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231128-17&attachedId=bbd8964c-0e08-4e02-baf6-dd8d981f9958",
+    "source_priority": 1,
+    "document_title": "Public Issue of AMIC FORGING LTD. -Allocation to Anchor Investors (Company Anchor.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-851f7b8ce4_455823d288.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-851f7b8ce4",
+      "sr_no": null,
+      "investor_name": "Chhatisgarh Investments Limited",
+      "normalized_investor_name": "Chhatisgarh Investments Limited",
+      "shares_allocated": 96000.0,
+      "allocation_price": 126.0,
+      "allocation_amount": 12096000.0,
+      "percentage_of_anchor_portion": 12.21,
+      "anchor_bidding_date": "2023-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231128-17&attachedId=bbd8964c-0e08-4e02-baf6-dd8d981f9958",
+      "document_date": "2023-11-28"
+    },
+    {
+      "ipo_id": "hist-2023-851f7b8ce4",
+      "sr_no": null,
+      "investor_name": "Persistent Growth Fund-Varsu",
+      "normalized_investor_name": "Persistent Growth Fund-Varsu",
+      "shares_allocated": 175000.0,
+      "allocation_price": 126.0,
+      "allocation_amount": 22050000.0,
+      "percentage_of_anchor_portion": 22.26,
+      "anchor_bidding_date": "2023-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231128-17&attachedId=bbd8964c-0e08-4e02-baf6-dd8d981f9958",
+      "document_date": "2023-11-28"
+    },
+    {
+      "ipo_id": "hist-2023-851f7b8ce4",
+      "sr_no": 2,
+      "investor_name": "India Growth Story Scheme 1 Meru Investment Fund PCC-",
+      "normalized_investor_name": "India Growth Story Scheme 1 Meru Investment Fund PCC-",
+      "shares_allocated": 309000.0,
+      "allocation_price": 126.0,
+      "allocation_amount": 38934000.0,
+      "percentage_of_anchor_portion": 39.31,
+      "anchor_bidding_date": "2023-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231128-17&attachedId=bbd8964c-0e08-4e02-baf6-dd8d981f9958",
+      "document_date": "2023-11-28"
+    },
+    {
+      "ipo_id": "hist-2023-851f7b8ce4",
+      "sr_no": 4,
+      "investor_name": "SAINT Capital Fund",
+      "normalized_investor_name": "SAINT Capital Fund",
+      "shares_allocated": 206000.0,
+      "allocation_price": 126.0,
+      "allocation_amount": 25956000.0,
+      "percentage_of_anchor_portion": 26.21,
+      "anchor_bidding_date": "2023-11-28",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231128-17&attachedId=bbd8964c-0e08-4e02-baf6-dd8d981f9958",
+      "document_date": "2023-11-28"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-851f7b8ce4",
+      "company_name": "AMIC FORGING LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of AMIC FORGING LTD. -Allocation to Anchor Investors (Company Anchor.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231128-17&attachedId=bbd8964c-0e08-4e02-baf6-dd8d981f9958",
+      "notice_no": "20231128-17",
+      "document_date": "2023-11-28",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20231128-17"
+    }
+  ],
+  "updated_at": "2026-12-24T07:36:55.167897+00:00"
+}

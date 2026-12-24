@@ -1,0 +1,450 @@
+{
+  "ipo_id": "hist-INE0QG301017",
+  "company_name": "Canarys Automations",
+  "slug": "canarys-automations",
+  "detail_url": "https://www.chittorgarh.com/ipo/canarys-automations-ipo/1536/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-09-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-10-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-10-06",
+    "source": "rhp",
+    "source_page": 76,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-10-09",
+    "source": "rhp",
+    "source_page": 76,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-10-10",
+    "source": "rhp",
+    "source_page": 76,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-10-11",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 4000,
+    "source": "rhp",
+    "source_page": 9,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 470300000.0,
+      "raw": "₹47.03 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "The Promoters of our Company are:"
+    ],
+    "source": "rhp",
+    "source_page": 213,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "This section should be read in conjunction with, and is qualified in its entirety by, the more detailed information about our",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2021,
+    "source": "rhp",
+    "source_page": 187,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "are as follows:",
+    "source": "rhp",
+    "source_page": 69,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.ecanarys.com",
+    "source": "rhp",
+    "source_page": 69,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "developing solutions",
+    "source": "rhp",
+    "source_page": 40,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2020-21",
+        "metric": "Revenue",
+        "value": 25617200000.0,
+        "raw": "2,561.72"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "Revenue",
+        "value": 51508900000.0,
+        "raw": "5,150.89"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Revenue",
+        "value": 74519300000.0,
+        "raw": "7,451.93"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "EBITDA",
+        "value": 3337200000.0,
+        "raw": "333.72"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "EBITDA",
+        "value": 7064600000.0,
+        "raw": "706.46"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "EBITDA",
+        "value": 13474600000.0,
+        "raw": "1347.46"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "PAT",
+        "value": 2104200000.0,
+        "raw": "210.42"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "PAT",
+        "value": 4558100000.0,
+        "raw": "455.81"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "PAT",
+        "value": 8525100000.0,
+        "raw": "852.51"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "Net Worth",
+        "value": 12581700000.0,
+        "raw": "1,258.17"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "Net Worth",
+        "value": 16834400000.0,
+        "raw": "1,683.44"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "Net Worth",
+        "value": 25379100000.0,
+        "raw": "2,537.91"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Indorient Financial"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "LINK INTIME INDIA PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 31.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://archives.nseindia.com/emerge/corporates/content/CanarysAutomations_RHP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0QG301017",
+  "exchange_symbol": "CANARYS",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/canarys-automations-ipo/1536/",
+      "source_identifier": "ch-INE0QG301017",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0QG301017.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Indorient Financial",
+      "normalized_name": "Indorient Financial",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012661",
+      "website": "https://www.indorient.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/canarys-automations-ipo/1536/",
+      "source_identifier": "ch-INE0QG301017",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "roe": "16.06",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012661",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.indorient.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "7451.93",
+    "ebitda_in_cr": "1347.46",
+    "pat_in_cr": "852.51",
+    "net_worth_in_cr": "2537.91",
+    "pat_margin": "11.44"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Indorient Financial']",
+      "drhp_value": "['INDORIENT FINANCIAL SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=470300000.0 raw='₹47.03 Cr'",
+      "drhp_value": "amount=10000000.0 raw='₹1.0 Cr'",
+      "note": "source=rhp page=24"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "4204b2512aa6e7eeee852af02071380e5236c7c4b081514dba79ef061b267c58",
+  "valid": true,
+  "validation_errors": []
+}

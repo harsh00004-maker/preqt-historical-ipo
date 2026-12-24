@@ -1,0 +1,419 @@
+{
+  "ipo_id": "hist-2023-dce5d3e7c3",
+  "company_name": "AEROFLEX INDUSTRIES LIMITED",
+  "slug": "aeroflex-industries-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6240",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-08-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-08-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-08-31",
+    "source": "rhp",
+    "source_page": 346,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-08-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 102.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 108.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 2.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 130,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 2507500000.0,
+      "raw": "₹250.75 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1620000000.0,
+      "raw": "₹162.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 114,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "involved in a tax proceedings which is currently pending"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in the following discussion, including information with respect to our plans and",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2016,
+    "source": "rhp",
+    "source_page": 220,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Plot No. 41, 42/13, 42/14 & 42/18,",
+    "source": "rhp",
+    "source_page": 78,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.mca.gov.in",
+    "source": "rhp",
+    "source_page": 78,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related information that is derived from the industry report titled",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 310000000.0,
+        "raw": "31,"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Pantomath Capital Advisors PrivateLimited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "LINK INTIME INDIA PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 108.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 55.15,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 163.15,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID and RHP_180820231754.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3115",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6240",
+      "source_identifier": "3115",
+      "raw_payload_path": "data/raw/bse/2023/3115.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "543972",
+      "raw_payload_path": "data/raw/bse/2023/543972.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "aeroflex-industries-limited",
+      "raw_payload_path": "data/raw/bse/2023/aeroflex-industries-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Pantomath Capital Advisors PrivateLimited",
+      "normalized_name": "Pantomath Capital Advisors PrivateLimited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012110",
+      "website": "https://www.pantomathgroup.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6240",
+      "source_identifier": "3115",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "102.0",
+    "roe": "26.43",
+    "roce": "31.91",
+    "merchant_banker_sebi_reg": "INM000012110",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.pantomathgroup.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "31.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=2507500000.0 raw='₹250.75 Cr'",
+      "drhp_value": "amount=1620000000.0 raw='₹162.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['involved in a tax proceedings which is currently pending']",
+      "drhp_value": "['engaged in the business of investing in entities carrying out diverse businesses ranging across']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Pantomath Capital Advisors PrivateLimited']",
+      "drhp_value": "['REGISTRAR TO THE OFFER PANTOMATH CAPITAL ADVISORS PRIVATE LIMITED', 'AEROFLEX INDUSTRIES LIMITED', 'Corporate Identity Number: U24110MH1993PLC074576 OUR PROMOTER- SAT INDUSTRIES LIMITED', 'AND NATIONAL STOCK EXCHANGE OF INDIA LIMITED (“BSE LIMITED', 'PANTOMATH CAPITAL ADVISORS PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-08-31",
+      "drhp_value": "2023-09-01",
+      "note": "source=rhp page=346"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in the following discussion, including information with respect to our plans and",
+      "drhp_value": "25 our business and methodologies and assumptions may vary widely among different industry sources. Accordingly, no investment decision should be made solely on the basis of such information. Such data involves risks, uncertainties and numerous assumptions and is subject to change based on various factors, including those disclosed in “Risk Factors” on page 37. D&B have required us to include the following disclaimer in connection with the D&B Report: “This study has been undertaken through extensive secondary research, which involves compiling inputs from publicly available sources, including official publications and research reports. Estimates provided by Dun & Bradstreet (“Dun & Bradstreet”) and its assumptions are based on varying levels of quantitative and qualitative analyses, including industry journals, company reports and information in the public domain. Dun & Bradstreet has prepared this study in an independent and objective manner, and it has taken all reasonable care to ensure its accuracy and completeness. We believe that this study presents a true and fair view of the industry within the limitations of, among others, secondary statistics, and research, and it does n",
+      "note": "source=rhp page=29"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "c3be814bbafc03f885d7295658890668afe8a9d633fc8789945bf56b73e60565",
+  "valid": true,
+  "validation_errors": []
+}

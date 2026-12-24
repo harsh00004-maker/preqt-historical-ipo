@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-9cecd1cf50",
+    "company_name": "PLAZA WIRES LIMITED",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "3171",
+    "total_anchor_shares": 3704044.0,
+    "total_anchor_amount": 200018376.0,
+    "anchor_allocation_price": 54.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2023-09-27",
+    "document_date": "2023-09-27",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230927-46&attachedId=c78586e3-5a3a-412f-9e88-aad6174f6db5",
+    "source_priority": 1,
+    "document_title": "Public Issue of plaza wires limited - Allocation to Anchor Investors (Company intimation letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-9cecd1cf50_d16cdf6185.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-9cecd1cf50",
+      "sr_no": 1,
+      "investor_name": "Chan a kya Opport unites Fund I",
+      "normalized_investor_name": "Chan a kya Opport unites Fund I",
+      "shares_allocated": 1852022.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 100009188.0,
+      "percentage_of_anchor_portion": 50.0,
+      "anchor_bidding_date": "2023-09-27",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230927-46&attachedId=c78586e3-5a3a-412f-9e88-aad6174f6db5",
+      "document_date": "2023-09-27"
+    },
+    {
+      "ipo_id": "hist-2023-9cecd1cf50",
+      "sr_no": 2,
+      "investor_name": "Astorne Capital UCC-ARVEN",
+      "normalized_investor_name": "Astorne Capital UCC-ARVEN",
+      "shares_allocated": 1852022.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 100009188.0,
+      "percentage_of_anchor_portion": 50.0,
+      "anchor_bidding_date": "2023-09-27",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230927-46&attachedId=c78586e3-5a3a-412f-9e88-aad6174f6db5",
+      "document_date": "2023-09-27"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-9cecd1cf50",
+      "company_name": "PLAZA WIRES LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of plaza wires limited - Allocation to Anchor Investors (Company intimation letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230927-46&attachedId=c78586e3-5a3a-412f-9e88-aad6174f6db5",
+      "notice_no": "20230927-46",
+      "document_date": "2023-09-27",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230927-46"
+    }
+  ],
+  "updated_at": "2026-12-24T07:40:50.772986+00:00"
+}

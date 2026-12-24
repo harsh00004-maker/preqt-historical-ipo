@@ -1,0 +1,451 @@
+{
+  "ipo_id": "hist-INE0ITO01014",
+  "company_name": "Essen Speciality Films",
+  "slug": "essen-speciality-films",
+  "detail_url": "https://www.chittorgarh.com/ipo/essen-speciality-films-ipo/1438/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-06-23",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-06-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-07-03",
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-07-04",
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-07-05",
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-07-06",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 1200,
+    "source": "rhp",
+    "source_page": 7,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 663300000.0,
+      "raw": "₹66.33 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 237,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "PALLAV KISHORBHAI DOSHI",
+      "KHUSHBOO CHANDRAKANT DOSHI AND KARISHMA RAJESH DOSHI"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations and diverse customer base. If we fail to continue to provide integrated and complete solutions, we might",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2002,
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located), at least two",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.essenspeciality.com",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing specialized plastic products for the home improvement",
+    "source": "rhp",
+    "source_page": 27,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 856189000.0,
+        "raw": "8,561.89"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 722465000.0,
+        "raw": "7224.65"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 670776000.0,
+        "raw": "6707.76"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 1186118000.0,
+        "raw": "11,861.18"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 1174358000.0,
+        "raw": "11,743.58"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 957770000.0,
+        "raw": "9,577.70"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 133723000.0,
+        "raw": "1,337.23"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 51690000.0,
+        "raw": "516.90"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 91373000.0,
+        "raw": "913.73"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 65740000.0,
+        "raw": "657.40"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 258300000.0,
+        "raw": "2,583.00"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 154136000.0,
+        "raw": "1,541.36"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "GYR Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 107.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/Essen_RHP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0ITO01014",
+  "exchange_symbol": "ESFL",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/essen-speciality-films-ipo/1438/",
+      "source_identifier": "ch-INE0ITO01014",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0ITO01014.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "GYR Capital",
+      "normalized_name": "GYR Capital",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012810",
+      "website": "https://www.gyrcapitaladvisors.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/essen-speciality-films-ipo/1438/",
+      "source_identifier": "ch-INE0ITO01014",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "31.0",
+    "roe": "15.62",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012810",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.gyrcapitaladvisors.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "85.62",
+    "revenue_in_cr": "118.61",
+    "pat_in_cr": "13.37",
+    "pat_margin": "11.27"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=663300000.0 raw='₹66.33 Cr'",
+      "drhp_value": "amount=35391000.0 raw='₹3.5391 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['GYR Capital']",
+      "drhp_value": "['GYR CAPITAL ADVISORS PRIVATE LIMITED', 'ESSEN SPECIALITY FILMS LIMITED']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "85a247cda8c267db6431839d494c62d3f7e1d19f6d2915d257d177edffe88938",
+  "valid": true,
+  "validation_errors": []
+}

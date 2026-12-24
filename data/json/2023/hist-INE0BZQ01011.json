@@ -1,0 +1,419 @@
+{
+  "ipo_id": "hist-INE0BZQ01011",
+  "company_name": "Rajgor Castor Derivatives",
+  "slug": "rajgor-castor-derivatives",
+  "detail_url": "https://www.chittorgarh.com/ipo/rajgor-castor-derivatives-ipo/1527/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-10-17",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-10-20",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-10-26",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-10-27",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-10-30",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-10-31",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 43,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": 3000,
+    "source": "rhp",
+    "source_page": 6,
+    "confidence": 0.75
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 478100000.0,
+      "raw": "₹47.81 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 444750000.0,
+      "raw": "₹44.475 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 33300000.0,
+      "raw": "₹3.33 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": 275,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "as follows:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations or result in a delay in the production and supply of products to our customers in a timely manner. If any of",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2022,
+    "source": "rhp",
+    "source_page": 246,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company, please refer to",
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.rajgorcastor.com",
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "trading of agro commodity",
+    "source": "rhp",
+    "source_page": 113,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 6595000000.0,
+        "raw": "65950.00"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 2217508000.0,
+        "raw": "22175.08"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "Revenue",
+        "value": 84502000.0,
+        "raw": "845.02"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 46983000.0,
+        "raw": "469.83"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 4892000.0,
+        "raw": "48.92"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "PAT",
+        "value": 90000.0,
+        "raw": "0.90"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Beeline Capital"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "LINK INTIME INDIA PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 50.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/RajgorCastor_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0BZQ01011",
+  "exchange_symbol": "RCDL",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/rajgor-castor-derivatives-ipo/1527/",
+      "source_identifier": "ch-INE0BZQ01011",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0BZQ01011.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Beeline Capital",
+      "normalized_name": "Beeline Capital",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012917",
+      "website": "https://www.beelinemb.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/rajgor-castor-derivatives-ipo/1527/",
+      "source_identifier": "ch-INE0BZQ01011",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "50.0",
+    "roe": "7.82",
+    "roce": "5.36",
+    "merchant_banker_sebi_reg": "INM000012917",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.beelinemb.com",
+    "merchant_banker_headquarters": "Ahmedabad",
+    "revenue_in_cr": "659.5",
+    "pat_in_cr": "4.7",
+    "pat_margin": "0.71"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=478100000.0 raw='₹47.81 Cr'",
+      "drhp_value": "amount=444750000.0 raw='₹44.475 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Beeline Capital']",
+      "drhp_value": "['BEELINE CAPITAL ADVISORS PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "cf8365b92ede98d8156b2530540d41a4a4dd9ab65d723a59961c69df2bdbebeb",
+  "valid": true,
+  "validation_errors": []
+}

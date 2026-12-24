@@ -1,0 +1,542 @@
+{
+  "ipo_id": "hist-2023-1fc770bfc4",
+  "company_name": "KALYANI CAST TECH LIMITED",
+  "slug": "kalyani-cast-tech-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6327",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-11-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-11-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-11-16",
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-11-17",
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-11-20",
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-11-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 137.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 139.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 226000000.0,
+      "raw": "₹22.6 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 79,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "unable or unwilling to continue in his present position",
+      "we may not be able to replace them easily or at all"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "The following information is qualified in its entirety by, and should be read together with, the detailed financial and other",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2012,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "B-144, Second Floor, DDA Shed Phase-1 Okhla Industrial Area, Phase-I, New Delhi, South Delhi, Delhi – 110020, India",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.fbil.org.in",
+    "source": "rhp",
+    "source_page": 22,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2023",
+        "metric": "Net Worth",
+        "value": 171765000.0,
+        "raw": "1,717.65"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 142401000.0,
+        "raw": "1,424.01"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 62022000.0,
+        "raw": "620.22"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 50289000.0,
+        "raw": "502.89"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "Revenue",
+        "value": 246785000.0,
+        "raw": "2,467.85"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 633646000.0,
+        "raw": "6,336.46"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 494712000.0,
+        "raw": "4,947.12"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 113526000.0,
+        "raw": "1,135.26"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "PAT",
+        "value": 29364000.0,
+        "raw": "293.64"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 80379000.0,
+        "raw": "803.79"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 11733000.0,
+        "raw": "117.33"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 3536000.0,
+        "raw": "35.36"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "Total Borrowings",
+        "value": 58192000.0,
+        "raw": "581.92"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 34205000.0,
+        "raw": "342.05"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 26987000.0,
+        "raw": "269.87"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 49854000.0,
+        "raw": "498.54"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Gretex Corporate Services Pvt Ltd",
+      "Gretex Corporate"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 139.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 138.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 277.3,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/Prospectus & GID_071120231609.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/371720/SME_IPO%20BasisOfAllotment/Prospectus_Kalyani_20231113140720.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0N6U01018",
+  "exchange_symbol": "3197",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6327",
+      "source_identifier": "3197",
+      "raw_payload_path": "data/raw/bse/2023/3197.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "kalyani-cast-tech-limited",
+      "raw_payload_path": "data/raw/bse/2023/kalyani-cast-tech-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/kalyani-cast-tech-ipo/1566/",
+      "source_identifier": "ch-INE0N6U01018",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0N6U01018.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Gretex Corporate Services Pvt Ltd",
+      "normalized_name": "Gretex Corporate Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6327",
+      "source_identifier": "3197",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Gretex Corporate",
+      "normalized_name": "Gretex Corporate",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/kalyani-cast-tech-ipo/1566/",
+      "source_identifier": "ch-INE0N6U01018",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "roe": "17.1",
+    "roce": "50.0",
+    "net_worth_in_cr": "14.24",
+    "revenue_in_cr": "63.36",
+    "pat_in_cr": "8.04",
+    "pat_margin": "12.69",
+    "pe_ratio": "137.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "137.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "139.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['unable or unwilling to continue in his present position', 'we may not be able to replace them easily or at all']",
+      "drhp_value": "['set forth in the table below:']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Gretex Corporate Services Pvt Ltd']",
+      "drhp_value": "['GRETEX CORPORATE SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-11-17",
+      "drhp_value": "2023-11-21",
+      "note": "source=rhp page=59"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=226000000.0 raw='₹22.6 Cr'",
+      "drhp_value": "amount=10000000.0 raw='₹1.0 Cr'",
+      "note": "source=rhp page=78"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "The following information is qualified in its entirety by, and should be read together with, the detailed financial and other",
+      "drhp_value": "37 we expect to allocate significant amount of resources, financial and otherwise, on establishing and maintaining our brands, no assurance can be given that our brand names will be effective in attracting and growing user and client base for our businesses or that such efforts will be cost-effective, which may negatively affect our business, financial condition and results of operations. 30. Significant disruptions in our information technology systems or breaches of data security could adversely affect our business and reputation. We may also face cyber threats such as: (i) Phishing and Trojans – targeting our customers, wherein fraudsters send unsolicited codes or mails to our customers seeking account sensitive information or to infect customer machines to search and attempt ex-filtration of account sensitive information; (ii) Hacking – wherein attackers seek to hack into our infrastructure with the primary intention of causing reputational damage to us by disrupting services; (iii) Data theft – This can be internal i.e. by someone who has access to data of our Company or external wherein unconnected cyber criminals may attempt to intrude into our network with the intention of ",
+      "note": "source=rhp page=38"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "specific",
+      "drhp_value": "manufacturing of containers",
+      "note": "source=rhp page=199"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "090855c3cd4387f416527531921f26743c595f76e53c76ca1eaf8deb4aaf3b2f",
+  "valid": true,
+  "validation_errors": []
+}

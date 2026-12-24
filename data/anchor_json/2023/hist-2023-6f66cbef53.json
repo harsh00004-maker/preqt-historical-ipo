@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-6f66cbef53",
+    "company_name": "MACFOS LIMITED",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "2929",
+    "total_anchor_shares": 660000.0,
+    "total_anchor_amount": 67320000.0,
+    "anchor_allocation_price": 102.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2023-02-16",
+    "document_date": "2023-02-16",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230216-16&attachedId=0e728908-5590-4d09-b6cb-1d0e97433b13",
+    "source_priority": 1,
+    "document_title": "Public SME Issue of Macfos Limited- Allocation to Anchor Investors (Macfos_Company Intimation Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-6f66cbef53_fd0472f0ad.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-6f66cbef53",
+      "sr_no": 1,
+      "investor_name": "MAVEN INDIA FUND",
+      "normalized_investor_name": "MAVEN INDIA FUND",
+      "shares_allocated": 330000.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 33660000.0,
+      "percentage_of_anchor_portion": 50.0,
+      "anchor_bidding_date": "2023-02-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230216-16&attachedId=0e728908-5590-4d09-b6cb-1d0e97433b13",
+      "document_date": "2023-02-16"
+    },
+    {
+      "ipo_id": "hist-2023-6f66cbef53",
+      "sr_no": 2,
+      "investor_name": "INDIA-AHEAD VENTURE FUND",
+      "normalized_investor_name": "INDIA-AHEAD VENTURE FUND",
+      "shares_allocated": 330000.0,
+      "allocation_price": 102.0,
+      "allocation_amount": 33660000.0,
+      "percentage_of_anchor_portion": 50.0,
+      "anchor_bidding_date": "2023-02-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230216-16&attachedId=0e728908-5590-4d09-b6cb-1d0e97433b13",
+      "document_date": "2023-02-16"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-6f66cbef53",
+      "company_name": "MACFOS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public SME Issue of Macfos Limited- Allocation to Anchor Investors (Macfos_Company Intimation Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230216-16&attachedId=0e728908-5590-4d09-b6cb-1d0e97433b13",
+      "notice_no": "20230216-16",
+      "document_date": "2023-02-16",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230216-16"
+    }
+  ],
+  "updated_at": "2026-12-24T07:57:11.141510+00:00"
+}

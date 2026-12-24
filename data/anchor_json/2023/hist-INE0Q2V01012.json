@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0Q2V01012",
+    "company_name": "Kaushalya Logistics",
+    "issue_year": 2023,
+    "isin": "INE0Q2V01012",
+    "exchange_symbol": "KLL",
+    "total_anchor_shares": 1334400.0,
+    "total_anchor_amount": 100080000.0,
+    "anchor_allocation_price": 75.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2023-12-24",
+    "document_date": "2023-12-24",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KLL.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (KLL)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0Q2V01012_3241299bef.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0Q2V01012",
+      "sr_no": 1,
+      "investor_name": "NEO MILE GROWTH FUND SERIES",
+      "normalized_investor_name": "NEO MILE GROWTH FUND SERIES",
+      "shares_allocated": 664000.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 49800000.0,
+      "percentage_of_anchor_portion": 49.76,
+      "anchor_bidding_date": "2023-12-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KLL.zip",
+      "document_date": "2023-12-24"
+    },
+    {
+      "ipo_id": "hist-INE0Q2V01012",
+      "sr_no": 2,
+      "investor_name": "RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED",
+      "normalized_investor_name": "RAJAS THAN GLOBAL SECURITIES PRIVATE LIMITED",
+      "shares_allocated": 134400.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 10.07,
+      "anchor_bidding_date": "2023-12-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KLL.zip",
+      "document_date": "2023-12-24"
+    },
+    {
+      "ipo_id": "hist-INE0Q2V01012",
+      "sr_no": 3,
+      "investor_name": "LRSDSE CUR I TIES PRIVATE LIMITED",
+      "normalized_investor_name": "LRSDSE CUR I TIES PRIVATE LIMITED",
+      "shares_allocated": 134400.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 10.07,
+      "anchor_bidding_date": "2023-12-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KLL.zip",
+      "document_date": "2023-12-24"
+    },
+    {
+      "ipo_id": "hist-INE0Q2V01012",
+      "sr_no": 4,
+      "investor_name": "SAINT CAPITAL FUND",
+      "normalized_investor_name": "SAINT CAPITAL FUND",
+      "shares_allocated": 267200.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 20040000.0,
+      "percentage_of_anchor_portion": 20.02,
+      "anchor_bidding_date": "2023-12-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KLL.zip",
+      "document_date": "2023-12-24"
+    },
+    {
+      "ipo_id": "hist-INE0Q2V01012",
+      "sr_no": 5,
+      "investor_name": "LCRAD I A NCE FUND VCC",
+      "normalized_investor_name": "LCRAD I A NCE FUND VCC",
+      "shares_allocated": 134400.0,
+      "allocation_price": 75.0,
+      "allocation_amount": 10080000.0,
+      "percentage_of_anchor_portion": 10.07,
+      "anchor_bidding_date": "2023-12-24",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KLL.zip",
+      "document_date": "2023-12-24"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0Q2V01012",
+      "company_name": "Kaushalya Logistics",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (KLL)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_KLL.zip",
+      "notice_no": null,
+      "document_date": "2023-12-29",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=KLL&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T07:58:48.558968+00:00"
+}

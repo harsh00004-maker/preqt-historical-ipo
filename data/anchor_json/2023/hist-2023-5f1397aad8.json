@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-5f1397aad8",
+    "company_name": "MOTISONS JEWELLERS LIMITED",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "3240",
+    "total_anchor_shares": 6600000.0,
+    "total_anchor_amount": 363000000.0,
+    "anchor_allocation_price": 55.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2023-12-15",
+    "document_date": "2023-12-15",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231215-20&attachedId=206db1d7-0e1f-4c33-aa97-f9b6e8465f0d",
+    "source_priority": 1,
+    "document_title": "Public Issue of Motisons Jewellers Limited-Allocation to Anchor Investors (Company Post Anchor Letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-5f1397aad8_de67016f02.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-5f1397aad8",
+      "sr_no": 1,
+      "investor_name": "INVESTMENT FUND PCC-CELL",
+      "normalized_investor_name": "INVESTMENT FUND PCC-CELL",
+      "shares_allocated": 4600000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 253000000.0,
+      "percentage_of_anchor_portion": 69.7,
+      "anchor_bidding_date": "2023-12-15",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231215-20&attachedId=206db1d7-0e1f-4c33-aa97-f9b6e8465f0d",
+      "document_date": "2023-12-15"
+    },
+    {
+      "ipo_id": "hist-2023-5f1397aad8",
+      "sr_no": 2,
+      "investor_name": "ZINNIA GLOBAL FUND PCC - CELL",
+      "normalized_investor_name": "ZINNIA GLOBAL FUND PCC - CELL",
+      "shares_allocated": 2000000.0,
+      "allocation_price": 55.0,
+      "allocation_amount": 110000000.0,
+      "percentage_of_anchor_portion": 30.3,
+      "anchor_bidding_date": "2023-12-15",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231215-20&attachedId=206db1d7-0e1f-4c33-aa97-f9b6e8465f0d",
+      "document_date": "2023-12-15"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-5f1397aad8",
+      "company_name": "MOTISONS JEWELLERS LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of Motisons Jewellers Limited-Allocation to Anchor Investors (Company Post Anchor Letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231215-20&attachedId=206db1d7-0e1f-4c33-aa97-f9b6e8465f0d",
+      "notice_no": "20231215-20",
+      "document_date": "2023-12-15",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20231215-20"
+    }
+  ],
+  "updated_at": "2026-12-24T07:35:18.814152+00:00"
+}

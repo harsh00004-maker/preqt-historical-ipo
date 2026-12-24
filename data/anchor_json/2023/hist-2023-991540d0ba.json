@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-991540d0ba",
+    "company_name": "Kaka Industries Limited",
+    "issue_year": 2023,
+    "isin": "INE0P3N01018",
+    "exchange_symbol": "3068",
+    "total_anchor_shares": 1038000.0,
+    "total_anchor_amount": 60204000.0,
+    "anchor_allocation_price": 58.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2023-07-07",
+    "document_date": "2023-07-07",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230707-13&attachedId=133dbb32-52c0-443a-aa0b-feb3227494e9",
+    "source_priority": 1,
+    "document_title": "Public SME Issue of Kaka Industries Limited- Allocation to Anchor Investors (Company Confirmation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-991540d0ba_b0840f3868.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-991540d0ba",
+      "sr_no": 1,
+      "investor_name": "India-Ahead Venture Fund Finance",
+      "normalized_investor_name": "India-Ahead Venture Fund Finance",
+      "shares_allocated": 346000.0,
+      "allocation_price": 58.0,
+      "allocation_amount": 20068000.0,
+      "percentage_of_anchor_portion": 33.33,
+      "anchor_bidding_date": "2023-07-07",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230707-13&attachedId=133dbb32-52c0-443a-aa0b-feb3227494e9",
+      "document_date": "2023-07-07"
+    },
+    {
+      "ipo_id": "hist-2023-991540d0ba",
+      "sr_no": 2,
+      "investor_name": "Investment Pvt.Ltd.",
+      "normalized_investor_name": "Investment Pvt.Ltd.",
+      "shares_allocated": 346000.0,
+      "allocation_price": 58.0,
+      "allocation_amount": 20068000.0,
+      "percentage_of_anchor_portion": 33.33,
+      "anchor_bidding_date": "2023-07-07",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230707-13&attachedId=133dbb32-52c0-443a-aa0b-feb3227494e9",
+      "document_date": "2023-07-07"
+    },
+    {
+      "ipo_id": "hist-2023-991540d0ba",
+      "sr_no": 3,
+      "investor_name": "Meru Investment Fund PCC-Cell1",
+      "normalized_investor_name": "Meru Investment Fund PCC-Cell1",
+      "shares_allocated": 346000.0,
+      "allocation_price": 58.0,
+      "allocation_amount": 20068000.0,
+      "percentage_of_anchor_portion": 33.33,
+      "anchor_bidding_date": "2023-07-07",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230707-13&attachedId=133dbb32-52c0-443a-aa0b-feb3227494e9",
+      "document_date": "2023-07-07"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-991540d0ba",
+      "company_name": "Kaka Industries Limited",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public SME Issue of Kaka Industries Limited- Allocation to Anchor Investors (Company Confirmation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230707-13&attachedId=133dbb32-52c0-443a-aa0b-feb3227494e9",
+      "notice_no": "20230707-13",
+      "document_date": "2023-07-07",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230707-13"
+    }
+  ],
+  "updated_at": "2026-12-24T07:50:56.773636+00:00"
+}

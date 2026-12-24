@@ -1,0 +1,442 @@
+{
+  "ipo_id": "hist-INE0PP401015",
+  "company_name": "Arrowhead Seperation Engineering",
+  "slug": "arrowhead-seperation-engineering",
+  "detail_url": "https://www.chittorgarh.com/ipo/arrowhead-seperation-engineering-ipo/1570/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-11-16",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-11-20",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-11-23",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "refund_date": {
+    "value": "2023-11-24",
+    "source": "rhp",
+    "source_page": 50,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-11-28",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "listing_date": {
+    "value": "2023-11-28",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 42,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 130000000.0,
+      "raw": "₹13.0 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 32,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "or were associated as a promoters",
+      "director or person in control",
+      "are debarred or prohibited"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "This chapter should be read in conjunction with, and is qualified in its entirety by, the more detailed information about",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1991,
+    "source": "rhp",
+    "source_page": 138,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": ", please refer the chapter “History and Certain Corporate Matters” on",
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.arrowhead-dryers.com",
+    "source": "rhp",
+    "source_page": 46,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "designing",
+    "source": "rhp",
+    "source_page": 110,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "June 30, 2023",
+        "metric": "Revenue",
+        "value": 88171000.0,
+        "raw": "881.71"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 217157000.0,
+        "raw": "2,171.57"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 109173000.0,
+        "raw": "1,091.73"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 91663000.0,
+        "raw": "916.63"
+      },
+      {
+        "period": "June 30, 2023",
+        "metric": "PAT",
+        "value": 8599000.0,
+        "raw": "85.99"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 18380000.0,
+        "raw": "183.80"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 1292000.0,
+        "raw": "12.92"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": -12305000.0,
+        "raw": "(123.05)"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Aryaman Financial"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "ARYAMAN FINANCIAL SERVICES LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": "SME Platform of BSE Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "issue_price_final": {
+    "value": 233.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/corporates/download/394119/SME_IPO%20Open/Prospectus_Final_20231109201146.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0PP401015",
+  "exchange_symbol": "544025",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/arrowhead-seperation-engineering-ipo/1570/",
+      "source_identifier": "ch-INE0PP401015",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0PP401015.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Aryaman Financial",
+      "normalized_name": "Aryaman Financial",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011344",
+      "website": "https://www.afsl.co.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/arrowhead-seperation-engineering-ipo/1570/",
+      "source_identifier": "ch-INE0PP401015",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "233.0",
+    "roe": "20.73",
+    "roce": "20.83",
+    "merchant_banker_sebi_reg": "INM000011344",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.afsl.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "21.72",
+    "pat_in_cr": "1.84",
+    "pat_margin": "8.46"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "close_date",
+      "detail_page_value": "2023-11-20",
+      "drhp_value": "2023-11-16",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=130000000.0 raw='₹13.0 Cr'",
+      "drhp_value": "amount=130014000.0 raw='₹13.0014 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Aryaman Financial']",
+      "drhp_value": "['ARYAMAN FINANCIAL SERVICES LIMITED', 'ARROWHEAD SEPERATION ENGINEERING LIMITED', 'Our Company was incorporated as Arrowhead Seperation Engineering Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-11-28",
+      "drhp_value": "2023-11-29",
+      "note": "source=rhp page=50"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "6ef37ae9b182689d0f727fdd70347e8b1abfb397eeeb4fb10eaa6d0d61af2f88",
+  "valid": true,
+  "validation_errors": []
+}

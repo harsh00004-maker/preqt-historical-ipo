@@ -1,0 +1,437 @@
+{
+  "ipo_id": "hist-2023-8e99afa5f4",
+  "company_name": "KAHAN PACKAGING LIMITED",
+  "slug": "kahan-packaging-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6263",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-09-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-09-13",
+    "source": "rhp",
+    "source_page": 197,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-09-14",
+    "source": "rhp",
+    "source_page": 197,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-09-15",
+    "source": "rhp",
+    "source_page": 197,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-09-15",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 80.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1600,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 57600000.0,
+      "raw": "₹5.76 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 9407000.0,
+      "raw": "₹0.9407 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Prashant Jitendra Dholakia",
+      "Rohit Jitendra Dholakia"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Kahan Packaging Limited 61 as economic and business conditions, increased competition and other external factors which may not be within the control of our management. This may entail rescheduling or revising the planned expenditure and funding requirements, including the expenditure for a particular purpose at the discretion of the Company’s management. For further details on the risks involved in our business plans and executing our business strategies, please see the section titled “Risk Factors” beginning on page 22 of the Prospectus. Details of Utilization of Net Proceeds The details of utilization of the Net Proceeds are set forth herein below: 1. To Meet Working Capital Requirement Our business requires working capital majorly for investment in trade receivables, inventories and payment to trade payables and funding day to day operations. The Company will meet the requirement to the extent of ₹ 400.00 Lakhs from the Net Proceeds of the Issue and balance from borrowings at an appropriate time. With the expansion of the business the company, we will be in the need of additional working capital requirements. The major capital will be invested in the trade receivables, inventori",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "registered_office": {
+    "value": "of the Issuer.Electronic Bid cum Application Forms will be available on the websites of the Stock Exchange (s) at",
+    "source": "rhp",
+    "source_page": 7,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.kpackltd.com",
+    "source": "rhp",
+    "source_page": 45,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific regulations, if any, and other applicable laws for the time",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2022-23",
+        "metric": "Revenue",
+        "value": 175593000.0,
+        "raw": "1,755.93"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "Revenue",
+        "value": 159063000.0,
+        "raw": "1,590.63"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "Revenue",
+        "value": 121281000.0,
+        "raw": "1,212.81"
+      },
+      {
+        "period": "FY 2022-23",
+        "metric": "PAT",
+        "value": 10338000.0,
+        "raw": "103.38"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "PAT",
+        "value": 1977000.0,
+        "raw": "19.77"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "PAT",
+        "value": 157000.0,
+        "raw": "1.57"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "HEM SECURITIES LIMITED",
+      "Hem Securities"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Purva Sharegistry (India) Private Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 80.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 79.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 159.6,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID AND PROSPECTUS_050920231536.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/356334/SME_IPO%20Open/Kahan%20Packaging%20Limited_Prospectus_20230901185005.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE04T901017",
+  "exchange_symbol": "3137",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6263",
+      "source_identifier": "3137",
+      "raw_payload_path": "data/raw/bse/2023/3137.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "kahan-packaging-limited",
+      "raw_payload_path": "data/raw/bse/2023/kahan-packaging-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/kahan-packaging-ipo/1495/",
+      "source_identifier": "ch-INE04T901017",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE04T901017.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "HEM SECURITIES LIMITED",
+      "normalized_name": "Hem Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010981",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6263",
+      "source_identifier": "3137",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Hem Securities",
+      "normalized_name": "Hem Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010981",
+      "website": "https://www.hemsecurities.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/kahan-packaging-ipo/1495/",
+      "source_identifier": "ch-INE04T901017",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "ofs_only",
+    "pe_ratio": "54.43",
+    "roe": "59.79",
+    "roce": "19.77",
+    "merchant_banker_sebi_reg": "INM000010981",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.hemsecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "17.56",
+    "pat_in_cr": "1.03",
+    "pat_margin": "5.89"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "679d8ffb6ec2f4926f7c23c1380d296bf4fca21f87724ba447b5e753e160dad1",
+  "valid": true,
+  "validation_errors": []
+}

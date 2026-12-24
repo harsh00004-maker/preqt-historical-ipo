@@ -1,0 +1,404 @@
+{
+  "ipo_id": "hist-INE0QBU01012",
+  "company_name": "C P S Shapers",
+  "slug": "c-p-s-shapers",
+  "detail_url": "https://www.chittorgarh.com/ipo/c-p-s-shapers-ipo/1489/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-08-29",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-08-31",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-09-05",
+    "source": "rhp",
+    "source_page": 270,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-09-06",
+    "source": "rhp",
+    "source_page": 270,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-09-07",
+    "source": "rhp",
+    "source_page": 270,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-09-07",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 59,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 111000000.0,
+      "raw": "₹11.1 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 111000000.0,
+      "raw": "₹11.1 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "as under:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 84.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "43 to us, in time or at all. Accordingly, we may experience business disruption, and this may materially and adversely affect our business, financial condition and result of operations. 54. Our Group Companies has incurred losses in past financial years. Our Group Companies, CP&S Orthotics Private Limited and Dayal Hoseiry Private Limited have incurred losses in the following financial years for which their respective audited financial statements were available, as set forth in the table below- CP&S Orthotics Private Limited (₹. In Lakhs) Particulars March 31, 2022 March 31, 2021 March 31, 2020 Profit/Loss after tax (0.32) (0.15) (0.18) Net Worth 8.35 8.67 8.83 Dayal Hoseiry Private Limited (₹. In Lakhs) Particulars March 31, 2022 March 31, 2021 March 31, 2020 Profit/Loss after tax (0.56) (0.19) (0.41) Net Worth 8.16 8.72 8.91 55. There may be potential conflict of interests between Our Company and other venture or enterprises promoted by our promoter or directors. The main business object/activities of our group companies, CP&S Orthotics Private Limited and Dayal Hoseiry Private Limited permit it to undertake similar business to that of our business, which may create a potential c",
+    "source": "rhp",
+    "source_page": 48,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2011,
+    "source": "rhp",
+    "source_page": 186,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "C P S Shapers Limited",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.cpsshapersltd.com",
+    "source": "rhp",
+    "source_page": 63,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing of Shapewear for Men",
+    "source": "rhp",
+    "source_page": 22,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 368145000.0,
+        "raw": "3,681.45"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 143912000.0,
+        "raw": "1,439.12"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 24609000.0,
+        "raw": "246.09"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 3805000.0,
+        "raw": "38.05"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Shreni Shares"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PVT LTD",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 185.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/CPSShapers_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0QBU01012",
+  "exchange_symbol": "CPS",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/c-p-s-shapers-ipo/1489/",
+      "source_identifier": "ch-INE0QBU01012",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0QBU01012.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Shreni Shares",
+      "normalized_name": "Shreni Shares Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012759",
+      "website": "https://www.cpsshapersltd.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/c-p-s-shapers-ipo/1489/",
+      "source_identifier": "ch-INE0QBU01012",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "185.0",
+    "roe": "141.0",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012759",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.cpsshapersltd.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "36.81",
+    "pat_in_cr": "2.46",
+    "pat_margin": "6.68"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Shreni Shares']",
+      "drhp_value": "['SHRENI SHARES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-09-07",
+      "drhp_value": "2023-09-08",
+      "note": "source=rhp page=270"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "c81c3947104f165eae51e9c4f2d22d09833f9e68192c7b717aee98d07b0d0e30",
+  "valid": true,
+  "validation_errors": []
+}

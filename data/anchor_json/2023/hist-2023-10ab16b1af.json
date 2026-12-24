@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-10ab16b1af",
+    "company_name": "SIYARAM RECYCLING INDUSTRIES LIMITED",
+    "issue_year": 2023,
+    "isin": "INE0QSK01017",
+    "exchange_symbol": "3233",
+    "total_anchor_shares": 1422000.0,
+    "total_anchor_amount": 65412000.0,
+    "anchor_allocation_price": 46.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2023-12-13",
+    "document_date": "2023-12-13",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231213-9&attachedId=617934a4-c2c5-4dd9-a2bc-4c972318f1e0",
+    "source_priority": 1,
+    "document_title": "Public Issue of SIYARAM RECYCLING INDUSTIRES LIMITED-Allocation to Anchor Investors (Company - Anchor allocation letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-10ab16b1af_02f6606d1f.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-10ab16b1af",
+      "sr_no": 1,
+      "investor_name": "CHH A TTISGARH INVESTMENTS LIMITED",
+      "normalized_investor_name": "CHH A TTISGARH INVESTMENTS LIMITED",
+      "shares_allocated": 384000.0,
+      "allocation_price": 46.0,
+      "allocation_amount": 17664000.0,
+      "percentage_of_anchor_portion": 27.0,
+      "anchor_bidding_date": "2023-12-13",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231213-9&attachedId=617934a4-c2c5-4dd9-a2bc-4c972318f1e0",
+      "document_date": "2023-12-13"
+    },
+    {
+      "ipo_id": "hist-2023-10ab16b1af",
+      "sr_no": 2,
+      "investor_name": "INDIA-A HEAD VENTURE FUND",
+      "normalized_investor_name": "INDIA-A HEAD VENTURE FUND",
+      "shares_allocated": 381000.0,
+      "allocation_price": 46.0,
+      "allocation_amount": 17526000.0,
+      "percentage_of_anchor_portion": 26.79,
+      "anchor_bidding_date": "2023-12-13",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231213-9&attachedId=617934a4-c2c5-4dd9-a2bc-4c972318f1e0",
+      "document_date": "2023-12-13"
+    },
+    {
+      "ipo_id": "hist-2023-10ab16b1af",
+      "sr_no": 3,
+      "investor_name": "RAJAS THAN GLOBAL SECURITIES PVT.LTD. NAV CAP IT A LVCC-NAV CAPITAL",
+      "normalized_investor_name": "RAJAS THAN GLOBAL SECURITIES PVT.LTD. NAV CAP IT A LVCC-NAV CAPITAL",
+      "shares_allocated": 219000.0,
+      "allocation_price": 46.0,
+      "allocation_amount": 10074000.0,
+      "percentage_of_anchor_portion": 15.4,
+      "anchor_bidding_date": "2023-12-13",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231213-9&attachedId=617934a4-c2c5-4dd9-a2bc-4c972318f1e0",
+      "document_date": "2023-12-13"
+    },
+    {
+      "ipo_id": "hist-2023-10ab16b1af",
+      "sr_no": 4,
+      "investor_name": "EMERGING STAR FUND",
+      "normalized_investor_name": "EMERGING STAR FUND",
+      "shares_allocated": 219000.0,
+      "allocation_price": 46.0,
+      "allocation_amount": 10074000.0,
+      "percentage_of_anchor_portion": 15.4,
+      "anchor_bidding_date": "2023-12-13",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231213-9&attachedId=617934a4-c2c5-4dd9-a2bc-4c972318f1e0",
+      "document_date": "2023-12-13"
+    },
+    {
+      "ipo_id": "hist-2023-10ab16b1af",
+      "sr_no": 5,
+      "investor_name": "LCRAD I A NCE FUND VCC",
+      "normalized_investor_name": "LCRAD I A NCE FUND VCC",
+      "shares_allocated": 219000.0,
+      "allocation_price": 46.0,
+      "allocation_amount": 10074000.0,
+      "percentage_of_anchor_portion": 15.4,
+      "anchor_bidding_date": "2023-12-13",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231213-9&attachedId=617934a4-c2c5-4dd9-a2bc-4c972318f1e0",
+      "document_date": "2023-12-13"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-10ab16b1af",
+      "company_name": "SIYARAM RECYCLING INDUSTRIES LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public Issue of SIYARAM RECYCLING INDUSTIRES LIMITED-Allocation to Anchor Investors (Company - Anchor allocation letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20231213-9&attachedId=617934a4-c2c5-4dd9-a2bc-4c972318f1e0",
+      "notice_no": "20231213-9",
+      "document_date": "2023-12-13",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20231213-9"
+    }
+  ],
+  "updated_at": "2026-12-24T07:36:30.211651+00:00"
+}

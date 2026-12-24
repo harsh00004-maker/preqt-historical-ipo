@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0ORS01017",
+    "company_name": "Pentagon Rubber",
+    "issue_year": 2023,
+    "isin": "INE0ORS01017",
+    "exchange_symbol": "PENTAGON",
+    "total_anchor_shares": 656000.0,
+    "total_anchor_amount": 45920000.0,
+    "anchor_allocation_price": 70.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2023-06-23",
+    "document_date": "2023-06-23",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PENTAGON.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (PENTAGON)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0ORS01017_016e270035.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0ORS01017",
+      "sr_no": 1,
+      "investor_name": "Miner v a Ventures Fund",
+      "normalized_investor_name": "Miner v a Ventures Fund",
+      "shares_allocated": 286000.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 20020000.0,
+      "percentage_of_anchor_portion": 43.6,
+      "anchor_bidding_date": "2023-06-23",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PENTAGON.zip",
+      "document_date": "2023-06-23"
+    },
+    {
+      "ipo_id": "hist-INE0ORS01017",
+      "sr_no": 2,
+      "investor_name": "NAV Capital VCC-NAV Capital Emerging Star Fund",
+      "normalized_investor_name": "NAV Capital VCC-NAV Capital Emerging Star Fund",
+      "shares_allocated": 370000.0,
+      "allocation_price": 70.0,
+      "allocation_amount": 25900000.0,
+      "percentage_of_anchor_portion": 56.4,
+      "anchor_bidding_date": "2023-06-23",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_PENTAGON.zip",
+      "document_date": "2023-06-23"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0ORS01017",
+      "company_name": "Pentagon Rubber",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (PENTAGON)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_PENTAGON.zip",
+      "notice_no": null,
+      "document_date": "2023-06-26",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=PENTAGON&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T08:14:30.379842+00:00"
+}

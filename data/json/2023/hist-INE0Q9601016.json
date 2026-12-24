@@ -1,0 +1,470 @@
+{
+  "ipo_id": "hist-INE0Q9601016",
+  "company_name": "WomanCart",
+  "slug": "womancart",
+  "detail_url": "https://www.chittorgarh.com/ipo/womancart-ipo/1541/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-10-16",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-10-18",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-10-23",
+    "source": "rhp",
+    "source_page": 307,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-10-25",
+    "source": "rhp",
+    "source_page": 307,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-10-26",
+    "source": "rhp",
+    "source_page": 307,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-10-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 51,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 95600000.0,
+      "raw": "₹9.56 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "under pledge"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": [
+      {
+        "purpose": "Branding & Marketing",
+        "amount": null
+      },
+      {
+        "purpose": "App Development",
+        "amount": null
+      },
+      {
+        "purpose": "Working Capital Requirement",
+        "amount": null
+      },
+      {
+        "purpose": "General Corporate Purposes**",
+        "amount": null
+      },
+      {
+        "purpose": "Issue Expenses*",
+        "amount": null
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our plans and strategies, contain",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2018,
+    "source": "rhp",
+    "source_page": 240,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "House No. 57, 3rd Floor, Block F-14, Model Town, New Delhi – 110009",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.womancart.in",
+    "source": "rhp",
+    "source_page": 60,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 22-23",
+        "metric": "Revenue",
+        "value": 874091200000.0,
+        "raw": "87,409.12"
+      },
+      {
+        "period": "FY 21-22",
+        "metric": "Revenue",
+        "value": 423370700000.0,
+        "raw": "42,337.07"
+      },
+      {
+        "period": "FY 22-23",
+        "metric": "Revenue",
+        "value": 21779900000000.0,
+        "raw": "2177990.00"
+      },
+      {
+        "period": "FY 21-22",
+        "metric": "Revenue",
+        "value": 18769900000000.0,
+        "raw": "1876990.00"
+      },
+      {
+        "period": "FY 22-23",
+        "metric": "EBITDA",
+        "value": 77274900000.0,
+        "raw": "7727.49"
+      },
+      {
+        "period": "FY 21-22",
+        "metric": "EBITDA",
+        "value": 32355200000.0,
+        "raw": "3235.52"
+      },
+      {
+        "period": "FY 22-23",
+        "metric": "EBITDA",
+        "value": 9514100000000.0,
+        "raw": "951410.00"
+      },
+      {
+        "period": "FY 21-22",
+        "metric": "EBITDA",
+        "value": 13226300000000.0,
+        "raw": "1322630.00"
+      },
+      {
+        "period": "FY 22-23",
+        "metric": "PAT",
+        "value": 47010300000.0,
+        "raw": "4,701.03"
+      },
+      {
+        "period": "FY 21-22",
+        "metric": "PAT",
+        "value": 20741300000.0,
+        "raw": "2,074.13"
+      },
+      {
+        "period": "FY 22-23",
+        "metric": "PAT",
+        "value": 6130900000000.0,
+        "raw": "613090.00"
+      },
+      {
+        "period": "FY 21-22",
+        "metric": "PAT",
+        "value": 10351300000000.0,
+        "raw": "1035130.00"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Narnolia Financial"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Narnolia Financial Services Limited",
+    "source": "rhp",
+    "source_page": 61,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 86.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/WomancartLimited_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0Q9601016",
+  "exchange_symbol": "WOMANCART",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/womancart-ipo/1541/",
+      "source_identifier": "ch-INE0Q9601016",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0Q9601016.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Narnolia Financial",
+      "normalized_name": "Narnolia Financial",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010791",
+      "website": "https://www.narnolia.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/womancart-ipo/1541/",
+      "source_identifier": "ch-INE0Q9601016",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "86.0",
+    "roce": "7.7",
+    "merchant_banker_sebi_reg": "INM000010791",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.narnolia.com",
+    "merchant_banker_headquarters": "Kolkata",
+    "revenue_in_cr": "1876990.0",
+    "ebitda_in_cr": "1322630.0",
+    "pat_in_cr": "1035130.0",
+    "pat_margin": "55.15"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=95600000.0 raw='₹9.56 Cr'",
+      "drhp_value": "amount=95632000.0 raw='₹9.5632 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Narnolia Financial']",
+      "drhp_value": "['NARNOLIA FINANCIAL SERVICES LIMITED', 'MAASHITLA SECURITIES PRIVATE LIMITED', 'WOMANCART LIMITED']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "4758a7e5f2b1ca8a5d470b756afb8c54a8171738b3caa7c310665b556856ed36",
+  "valid": true,
+  "validation_errors": []
+}

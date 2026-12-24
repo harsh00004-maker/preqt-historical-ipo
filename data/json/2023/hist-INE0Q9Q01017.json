@@ -1,0 +1,450 @@
+{
+  "ipo_id": "hist-INE0Q9Q01017",
+  "company_name": "Shanthala FMCG Products",
+  "slug": "shanthala-fmcg-products",
+  "detail_url": "https://www.chittorgarh.com/ipo/shanthala-fmcg-products-ipo/1549/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-10-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-10-31",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-11-03",
+    "source": "rhp",
+    "source_page": 173,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-11-06",
+    "source": "rhp",
+    "source_page": 173,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-11-07",
+    "source": "rhp",
+    "source_page": 173,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-11-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 38,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 160700000.0,
+      "raw": "₹16.07 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "pledged"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Shanthala FMCG Products Limited – Draft Prospectus 58 Details of the Objects of the Fresh Issue 1. Funding Additional Working Capital Requirements Our business is working capital intensive and we fund a majority of our working capital requirements in the ordinary course of our business from banks, financial institutions and our internal accruals. (a) Existing Working Capital: Our Company’s existing working capital based on the Restated Financial Information is stated below: (₹ in lakhs) Particulars 31-Mar-21 31-Mar-22 31-Mar-23 Actuals No. of Days Actuals No. of Days Actuals No. of Days Current Assets Inventories 79.08 8 111.04 13 107.50 10 Trade Receivables 171.37 16 75.50 9 99.85 9 Short Term Loans & Advances and Others 33.19 68.25 14.21 Total 283.64 254.79 221.56 Current Liabilities Trade payables 19.83 2 14.70 2 37.96 4 Other Current Liabilities & Provisions 23.31 9.41 28.93 Total 43.14 24.11 66.89 Working Capital Gap 240.50 230.68 154.67 Less: Existing Borrowings 142.67 154.11 170.00 Net Working Capital Requirement 97.83 76.57 -15.33 Funded through Internal Accruals and Equity 97.83 76.57 -15.33 (b) Future Working Capital Requirements Our Company proposes to utilize ₹1,150 lak",
+    "source": "rhp",
+    "source_page": 62,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2014,
+    "source": "rhp",
+    "source_page": 160,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and other details, please refer “History and Certain Other",
+    "source": "rhp",
+    "source_page": 42,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.shanthalafmcg.com",
+    "source": "rhp",
+    "source_page": 42,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 158558000.0,
+        "raw": "1,585.58"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 407725000.0,
+        "raw": "4,077.25"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 325457000.0,
+        "raw": "3,254.57"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "EBITDA",
+        "value": 3042000.0,
+        "raw": "30.42"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "EBITDA",
+        "value": 6895000.0,
+        "raw": "68.95"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "EBITDA",
+        "value": 4799000.0,
+        "raw": "47.99"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 1015000.0,
+        "raw": "10.15"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 1773000.0,
+        "raw": "17.73"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 452000.0,
+        "raw": "4.52"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 49317000.0,
+        "raw": "493.17"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 5000000.0,
+        "raw": "50.00"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Net Worth",
+        "value": 5000000.0,
+        "raw": "50.00"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "First Overseas"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "FIRST OVERSEAS CAPITAL LIMITED",
+    "source": "rhp",
+    "source_page": 43,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 91.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/ShanthalaFMCG_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0Q9Q01017",
+  "exchange_symbol": "SHANTHALA",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/shanthala-fmcg-products-ipo/1549/",
+      "source_identifier": "ch-INE0Q9Q01017",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0Q9Q01017.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "First Overseas",
+      "normalized_name": "First Overseas",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003671",
+      "website": "https://www.focl.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/shanthala-fmcg-products-ipo/1549/",
+      "source_identifier": "ch-INE0Q9Q01017",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "91.0",
+    "roe": "1.85",
+    "merchant_banker_sebi_reg": "INM000003671",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.focl.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "15.86",
+    "ebitda_in_cr": "0.3",
+    "pat_in_cr": "0.1",
+    "net_worth_in_cr": "4.93",
+    "pat_margin": "0.64"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=160700000.0 raw='₹16.07 Cr'",
+      "drhp_value": "amount=160742000.0 raw='₹16.0742 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-11-03",
+      "drhp_value": "2023-11-08",
+      "note": "source=rhp page=173"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "2a7317a5a32041bcf780ab87035e64b87251314964e50941188de516d71ac0cb",
+  "valid": true,
+  "validation_errors": []
+}

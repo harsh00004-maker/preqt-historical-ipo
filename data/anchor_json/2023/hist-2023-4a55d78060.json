@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-4a55d78060",
+    "company_name": "ASARFI HOSPITAL LIMITED",
+    "issue_year": 2023,
+    "isin": "INE0DN001027",
+    "exchange_symbol": "3075",
+    "total_anchor_shares": 1476000.0,
+    "total_anchor_amount": 76752000.0,
+    "anchor_allocation_price": 52.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2023-07-14",
+    "document_date": "2023-07-14",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230714-7&attachedId=0d20b0cc-058f-4d80-8a4e-eb20615d30e5",
+    "source_priority": 1,
+    "document_title": "Public SME Issue of Asarfi Hospital Limited- Allocation to Anchor Investors (Company intimation letter.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-4a55d78060_59765332f2.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-4a55d78060",
+      "sr_no": 1,
+      "investor_name": "India-Ahead Venture Fund",
+      "normalized_investor_name": "India-Ahead Venture Fund",
+      "shares_allocated": 364000.0,
+      "allocation_price": 52.0,
+      "allocation_amount": 18928000.0,
+      "percentage_of_anchor_portion": 24.66,
+      "anchor_bidding_date": "2023-07-14",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230714-7&attachedId=0d20b0cc-058f-4d80-8a4e-eb20615d30e5",
+      "document_date": "2023-07-14"
+    },
+    {
+      "ipo_id": "hist-2023-4a55d78060",
+      "sr_no": 2,
+      "investor_name": "Money wise Financial Services Pvt.",
+      "normalized_investor_name": "Money wise Financial Services Pvt.",
+      "shares_allocated": 362000.0,
+      "allocation_price": 52.0,
+      "allocation_amount": 18824000.0,
+      "percentage_of_anchor_portion": 24.53,
+      "anchor_bidding_date": "2023-07-14",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230714-7&attachedId=0d20b0cc-058f-4d80-8a4e-eb20615d30e5",
+      "document_date": "2023-07-14"
+    },
+    {
+      "ipo_id": "hist-2023-4a55d78060",
+      "sr_no": 3,
+      "investor_name": "Rajas than Global Securities Private",
+      "normalized_investor_name": "Rajas than Global Securities Private",
+      "shares_allocated": 362000.0,
+      "allocation_price": 52.0,
+      "allocation_amount": 18824000.0,
+      "percentage_of_anchor_portion": 24.53,
+      "anchor_bidding_date": "2023-07-14",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230714-7&attachedId=0d20b0cc-058f-4d80-8a4e-eb20615d30e5",
+      "document_date": "2023-07-14"
+    },
+    {
+      "ipo_id": "hist-2023-4a55d78060",
+      "sr_no": 4,
+      "investor_name": "Negen Undiscovered Value Fund",
+      "normalized_investor_name": "Negen Undiscovered Value Fund",
+      "shares_allocated": 194000.0,
+      "allocation_price": 52.0,
+      "allocation_amount": 10088000.0,
+      "percentage_of_anchor_portion": 13.14,
+      "anchor_bidding_date": "2023-07-14",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230714-7&attachedId=0d20b0cc-058f-4d80-8a4e-eb20615d30e5",
+      "document_date": "2023-07-14"
+    },
+    {
+      "ipo_id": "hist-2023-4a55d78060",
+      "sr_no": 5,
+      "investor_name": "Chhatisgarh Investments Limited",
+      "normalized_investor_name": "Chhatisgarh Investments Limited",
+      "shares_allocated": 194000.0,
+      "allocation_price": 52.0,
+      "allocation_amount": 10088000.0,
+      "percentage_of_anchor_portion": 13.14,
+      "anchor_bidding_date": "2023-07-14",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230714-7&attachedId=0d20b0cc-058f-4d80-8a4e-eb20615d30e5",
+      "document_date": "2023-07-14"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-4a55d78060",
+      "company_name": "ASARFI HOSPITAL LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public SME Issue of Asarfi Hospital Limited- Allocation to Anchor Investors (Company intimation letter.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230714-7&attachedId=0d20b0cc-058f-4d80-8a4e-eb20615d30e5",
+      "notice_no": "20230714-7",
+      "document_date": "2023-07-14",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230714-7"
+    }
+  ],
+  "updated_at": "2026-12-24T07:49:56.275655+00:00"
+}

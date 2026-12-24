@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0RCG01017",
+    "company_name": "Kay Cee Energy & Infra",
+    "issue_year": 2023,
+    "isin": "INE0RCG01017",
+    "exchange_symbol": "KCEIL",
+    "total_anchor_shares": 800000.0,
+    "total_anchor_amount": 43200000.0,
+    "anchor_allocation_price": 54.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 2,
+    "anchor_bidding_date": "2023-12-28",
+    "document_date": "2023-12-28",
+    "source": "nse_anchor",
+    "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KCEIL.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (KCEIL)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0RCG01017_4da7f658aa.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0RCG01017",
+      "sr_no": 1,
+      "investor_name": "Fin a venue Capital Trust Growth Fund",
+      "normalized_investor_name": "Fin a venue Capital Trust Growth Fund",
+      "shares_allocated": 186000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 10044000.0,
+      "percentage_of_anchor_portion": 23.25,
+      "anchor_bidding_date": "2023-12-28",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KCEIL.zip",
+      "document_date": "2023-12-28"
+    },
+    {
+      "ipo_id": "hist-INE0RCG01017",
+      "sr_no": 2,
+      "investor_name": "Ativir Alternative Investment Fund",
+      "normalized_investor_name": "Ativir Alternative Investment Fund",
+      "shares_allocated": 614000.0,
+      "allocation_price": 54.0,
+      "allocation_amount": 33156000.0,
+      "percentage_of_anchor_portion": 76.75,
+      "anchor_bidding_date": "2023-12-28",
+      "source": "nse_anchor",
+      "source_url": "https://archives.nseindia.com/content/ipo/ANCHOR_KCEIL.zip",
+      "document_date": "2023-12-28"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0RCG01017",
+      "company_name": "Kay Cee Energy & Infra",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (KCEIL)",
+      "url": "https://archives.nseindia.com/content/ipo/ANCHOR_KCEIL.zip",
+      "notice_no": null,
+      "document_date": "2023-12-28",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=KCEIL&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T07:59:03.098622+00:00"
+}

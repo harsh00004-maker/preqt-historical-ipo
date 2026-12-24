@@ -1,0 +1,437 @@
+{
+  "ipo_id": "hist-2023-609ca92606",
+  "company_name": "IKIO LIGHTING LIMITED",
+  "slug": "ikio-lighting-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6155",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-06-06",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-06-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-06-13",
+    "source": "rhp",
+    "source_page": 491,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-06-15",
+    "source": "rhp",
+    "source_page": 491,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-06-16",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 270.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 285.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 52,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4338900000.0,
+      "raw": "₹433.89 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 3500000000.0,
+      "raw": "₹350.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "HARDEEP SINGH AND SURMEET KAUR"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "1. Since September 12, 2022 our Company owns 100% of the equity shareholding of our Subsidiaries. As our",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2018,
+    "source": "rhp",
+    "source_page": 106,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "IKIO Lighting Limited",
+    "source": "rhp",
+    "source_page": 83,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.motilaloswalgroup.com",
+    "source": "rhp",
+    "source_page": 84,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "wide competition for market share of various products can result in aggressive p",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2020",
+        "metric": "Revenue",
+        "value": 22024700000.0,
+        "raw": "2,202.47"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 15966300000.0,
+        "raw": "1,596.63"
+      },
+      {
+        "period": "Fiscal 2020",
+        "metric": "EBITDA",
+        "value": 3730700000.0,
+        "raw": "373.07"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "EBITDA",
+        "value": 3028200000.0,
+        "raw": "302.82"
+      },
+      {
+        "period": "Fiscal 2020",
+        "metric": "PAT",
+        "value": 2140700000.0,
+        "raw": "214.07"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 2058000000.0,
+        "raw": "205.80"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Motilal Oswal Investment Advisors Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "rhp",
+    "source_page": 85,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 285.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 118.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 403.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP _ IKIO_050620231447.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3031",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6155",
+      "source_identifier": "3031",
+      "raw_payload_path": "data/raw/bse/2023/3031.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "543923",
+      "raw_payload_path": "data/raw/bse/2023/543923.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "ikio-lighting-limited",
+      "raw_payload_path": "data/raw/bse/2023/ikio-lighting-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Motilal Oswal Investment Advisors Limited",
+      "normalized_name": "Motilal Oswal Investment Advisors Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011005",
+      "website": "https://www.motilaloswalgroup.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6155",
+      "source_identifier": "3031",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "90.93",
+    "roe": "27.31",
+    "roce": "18.1",
+    "merchant_banker_sebi_reg": "INM000011005",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.motilaloswalgroup.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "1596.63",
+    "ebitda_in_cr": "302.82",
+    "pat_in_cr": "205.8",
+    "pat_margin": "12.89"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=4338900000.0 raw='₹433.89 Cr'",
+      "drhp_value": "amount=3500000000.0 raw='₹350.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Motilal Oswal Investment Advisors Limited']",
+      "drhp_value": "['Motilal Oswal Investment Advisors Limited', 'KFin Technologies Limited', 'IKIO LIGHTING LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "1. Since September 12, 2022 our Company owns 100% of the equity shareholding of our Subsidiaries. As our",
+      "drhp_value": "50 steps taken by the GoI and the RBI to mitigate the economic impacts in response to the pandemic, the effects on our customers, counterparties, employees and third-party service providers, and the time it takes for economic activities to return to pre-pandemic levels. As of the date of this Red Herring Prospectus, there is significant uncertainty relating to the severity of long-term adverse impact of the ongoing COVID-19 pandemic on the domestic and global economy, domestic and global financial markets, and we are unable to accurately predict the long-term impact of the COVID-19 pandemic on our LED lighting and other product lines. To the extent that the COVID-19 pandemic adversely affects our business and operations, it may also have the effect of heightening many of the other risks described in this section. 24. The markets we serve are subject to cyclical demand and vulnerable to economic downturn, which could harm our business and make it difficult to project long-term performance. In addition, our business is seasonal. Demand for our products depends in large part upon the level of capital and maintenance expenditures by many of our customers and end-users, in particular th",
+      "note": "source=rhp page=50"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "52af533c7e317a043cad919d0060beef1934e56728be2e510bcdf01da5166b0c",
+  "valid": true,
+  "validation_errors": []
+}

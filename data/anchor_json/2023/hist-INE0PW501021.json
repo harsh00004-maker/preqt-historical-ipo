@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ipo_id": "hist-INE0PW501021",
+    "company_name": "Newjaisa Technologies",
+    "issue_year": 2023,
+    "isin": "INE0PW501021",
+    "exchange_symbol": "NEWJAISA",
+    "total_anchor_shares": 2418000.0,
+    "total_anchor_amount": 113646000.0,
+    "anchor_allocation_price": 47.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 5,
+    "anchor_bidding_date": "2023-09-22",
+    "document_date": "2023-09-22",
+    "source": "nse_anchor",
+    "source_url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_NEWJAISA.zip",
+    "source_priority": 1,
+    "document_title": "NSE Anchor Allocation Report (NEWJAISA)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-INE0PW501021_d207e67a8d.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-INE0PW501021",
+      "sr_no": 1,
+      "investor_name": "Negen Undiscovered Value Fund",
+      "normalized_investor_name": "Negen Undiscovered Value Fund",
+      "shares_allocated": 426000.0,
+      "allocation_price": 47.0,
+      "allocation_amount": 20022000.0,
+      "percentage_of_anchor_portion": 17.62,
+      "anchor_bidding_date": "2023-09-22",
+      "source": "nse_anchor",
+      "source_url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_NEWJAISA.zip",
+      "document_date": "2023-09-22"
+    },
+    {
+      "ipo_id": "hist-INE0PW501021",
+      "sr_no": 2,
+      "investor_name": "Augment a Value Trust - Series 1",
+      "normalized_investor_name": "Augment a Value Trust - Series 1",
+      "shares_allocated": 852000.0,
+      "allocation_price": 47.0,
+      "allocation_amount": 40044000.0,
+      "percentage_of_anchor_portion": 35.24,
+      "anchor_bidding_date": "2023-09-22",
+      "source": "nse_anchor",
+      "source_url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_NEWJAISA.zip",
+      "document_date": "2023-09-22"
+    },
+    {
+      "ipo_id": "hist-INE0PW501021",
+      "sr_no": 3,
+      "investor_name": "Saint Capital Fund",
+      "normalized_investor_name": "Saint Capital Fund",
+      "shares_allocated": 714000.0,
+      "allocation_price": 47.0,
+      "allocation_amount": 33558000.0,
+      "percentage_of_anchor_portion": 29.53,
+      "anchor_bidding_date": "2023-09-22",
+      "source": "nse_anchor",
+      "source_url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_NEWJAISA.zip",
+      "document_date": "2023-09-22"
+    },
+    {
+      "ipo_id": "hist-INE0PW501021",
+      "sr_no": 4,
+      "investor_name": "India Equity Fund 1",
+      "normalized_investor_name": "India Equity Fund 1",
+      "shares_allocated": 213000.0,
+      "allocation_price": 47.0,
+      "allocation_amount": 10011000.0,
+      "percentage_of_anchor_portion": 8.81,
+      "anchor_bidding_date": "2023-09-22",
+      "source": "nse_anchor",
+      "source_url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_NEWJAISA.zip",
+      "document_date": "2023-09-22"
+    },
+    {
+      "ipo_id": "hist-INE0PW501021",
+      "sr_no": 5,
+      "investor_name": "Neo mile Growth Fund - Series 1",
+      "normalized_investor_name": "Neo mile Growth Fund - Series 1",
+      "shares_allocated": 213000.0,
+      "allocation_price": 47.0,
+      "allocation_amount": 10011000.0,
+      "percentage_of_anchor_portion": 8.81,
+      "anchor_bidding_date": "2023-09-22",
+      "source": "nse_anchor",
+      "source_url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_NEWJAISA.zip",
+      "document_date": "2023-09-22"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-INE0PW501021",
+      "company_name": "Newjaisa Technologies",
+      "source": "nse_anchor",
+      "priority": 1,
+      "title": "NSE Anchor Allocation Report (NEWJAISA)",
+      "url": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_NEWJAISA.zip",
+      "notice_no": null,
+      "document_date": "2023-09-25",
+      "page_url": "https://www.nseindia.in/market-data/issue-information?symbol=NEWJAISA&series=SME&type=Past"
+    }
+  ],
+  "updated_at": "2026-12-24T08:07:57.183907+00:00"
+}

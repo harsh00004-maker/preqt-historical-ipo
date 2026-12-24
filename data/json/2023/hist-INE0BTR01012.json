@@ -1,0 +1,435 @@
+{
+  "ipo_id": "hist-INE0BTR01012",
+  "company_name": "Synoptics Technologies",
+  "slug": "synoptics-technologies",
+  "detail_url": "https://www.chittorgarh.com/ipo/synoptics-technologies-ipo/1451/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-06-30",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-07-05",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-07-10",
+    "source": "rhp",
+    "source_page": 234,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-07-11",
+    "source": "rhp",
+    "source_page": 234,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-07-12",
+    "source": "rhp",
+    "source_page": 234,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-07-13",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 43,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 540400000.0,
+      "raw": "₹54.04 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 350800000.0,
+      "raw": "₹35.08 Cr"
+    },
+    "source": "rhp",
+    "source_page": 9,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "set forth in the table below:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "23 projects and to continue to expand existing projects may result in loss of revenue and an inability to expand our business. Our ability to execute and expand existing projects and obtain new customers depends largely on our ability to hire, train and retain highly-skilled IT professionals, particularly project managers, IT engineers and other senior technical personnel. Given our recent growth and strong demand for IT professionals from our competitors, we cannot assure you that we will be able to hire or retain the number of technical personnel necessary to satisfy our current and future customer needs. We also may not be able to hire and retain enough skilled and experienced IT professionals to replace those who leave. If we have to replace personnel who have left our employment, we will incur increased costs not only in hiring replacements but also in training such replacements until their productivity is enhanced. We tend to hire IT professionals for particular projects as and when needed and as such there is no assurance that we will be able to find such IT professionals in time, or at all. Further, due to the growing demand for IT professionals in India, we may have to inc",
+    "source": "rhp",
+    "source_page": 27,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2008,
+    "source": "rhp",
+    "source_page": 156,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": ", please refer to the",
+    "source": "rhp",
+    "source_page": 48,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.synoptics.co.in",
+    "source": "rhp",
+    "source_page": 48,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "FY 2021-22",
+        "metric": "Revenue",
+        "value": 50923200000.0,
+        "raw": "5,092.32"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "Revenue",
+        "value": 34758600000.0,
+        "raw": "3,475.86"
+      },
+      {
+        "period": "FY 2019-20",
+        "metric": "Revenue",
+        "value": 22078100000.0,
+        "raw": "2,207.81"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "EBITDA",
+        "value": 10999500000.0,
+        "raw": "1,099.95"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "EBITDA",
+        "value": 7791400000.0,
+        "raw": "779.14"
+      },
+      {
+        "period": "FY 2019-20",
+        "metric": "EBITDA",
+        "value": 6137700000.0,
+        "raw": "613.77"
+      },
+      {
+        "period": "FY 2021-22",
+        "metric": "PAT",
+        "value": 4323600000.0,
+        "raw": "432.36"
+      },
+      {
+        "period": "FY 2020-21",
+        "metric": "PAT",
+        "value": 2360200000.0,
+        "raw": "236.02"
+      },
+      {
+        "period": "FY 2019-20",
+        "metric": "PAT",
+        "value": 1820600000.0,
+        "raw": "182.06"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "First Overseas"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 237.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/SynopticsTechnologies_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0BTR01012",
+  "exchange_symbol": "SYNOPTICS",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/synoptics-technologies-ipo/1451/",
+      "source_identifier": "ch-INE0BTR01012",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0BTR01012.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "First Overseas",
+      "normalized_name": "First Overseas",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000003671",
+      "website": "https://www.synoptics.co.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/synoptics-technologies-ipo/1451/",
+      "source_identifier": "ch-INE0BTR01012",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "237.0",
+    "roe": "21.87",
+    "roce": "14.25",
+    "merchant_banker_sebi_reg": "INM000003671",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.synoptics.co.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "5092.32",
+    "ebitda_in_cr": "1099.95",
+    "pat_in_cr": "432.36",
+    "pat_margin": "8.49"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=540400000.0 raw='₹54.04 Cr'",
+      "drhp_value": "amount=350760000.0 raw='₹35.076 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['First Overseas']",
+      "drhp_value": "['FIRST OVERSEAS CAPITAL LIMITED']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "cb6fc79d7a6e65a09979a7ffe9c855f8d9020692a9cafc18181bc29dd6c2fbca",
+  "valid": true,
+  "validation_errors": []
+}

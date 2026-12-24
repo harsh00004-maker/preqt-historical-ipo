@@ -1,0 +1,481 @@
+{
+  "ipo_id": "hist-INE0NVI01020",
+  "company_name": "Transteel Seating Technologies",
+  "slug": "transteel-seating-technologies",
+  "detail_url": "https://www.chittorgarh.com/ipo/transteel-seating-technologies-ipo/1555/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-10-30",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-11-01",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-06-22",
+    "source": "rhp",
+    "source_page": 12,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-11-07",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-11-08",
+    "source": "rhp",
+    "source_page": 64,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-11-06",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 20.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "price_band_high": {
+    "value": 24.0,
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 12,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 499799999.99999994,
+      "raw": "₹49.98 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 24920000.0,
+      "raw": "₹2.492 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 24920000.0,
+      "raw": "₹2.492 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "nii_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": 250,
+    "confidence": 0.7
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Company to the extent (i) that they have promoted our Company",
+      "and (ii) to the extent"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "34 to be paid to such contract labourers, limitations on the number of hours of work or provision of improved facilities, such as food or safety equipment, may adversely affect our business and results of our operations. Further, there can be no assurance that disruptions in our business will not be experienced if there are strikes, work stoppages, disputes or other problems with sub-contractors or contract labourers deployed at our projects. This may adversely affect our business and cash flows and results of operations. 10. Our business is capital intensive. If we experience insufficient cash flows to meet required payments on our debt and working capital requirements, there may be an adverse effect on our operations. Our business requires a significant amount of working capital which is based on certain assumptions, and therefore, any change of such assumptions would result in changes to our working capital requirements. In many contracts, significant amounts of working capital are required to finance the purchase or manufacturing of materials, mobilization of resources and other work on projects before payment is received from clients. Our working capital requirements may incre",
+    "source": "rhp",
+    "source_page": 35,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 1995,
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and other details, please refer to the chapter titled “Our",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.transteel.com",
+    "source": "rhp",
+    "source_page": 56,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing of furniture",
+    "source": "rhp",
+    "source_page": 40,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2023",
+        "metric": "Net Worth",
+        "value": 286086000.0,
+        "raw": "2,860.86"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 244411000.0,
+        "raw": "2,444.11"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 62971000.0,
+        "raw": "629.71"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 47063000.0,
+        "raw": "470.63"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Revenue",
+        "value": 313339000.0,
+        "raw": "3,133.39"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 596143000.0,
+        "raw": "5,961.43"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 280674000.0,
+        "raw": "2,806.74"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 228774000.0,
+        "raw": "2,287.74"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "PAT",
+        "value": 41764000.0,
+        "raw": "417.64"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 90936000.0,
+        "raw": "909.36"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 15908000.0,
+        "raw": "159.08"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": -59000.0,
+        "raw": "(0.59)"
+      },
+      {
+        "period": "September 30, 2023",
+        "metric": "Total Borrowings",
+        "value": 385315000.0,
+        "raw": "3,853.15"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 269110000.0,
+        "raw": "2,691.10"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 132675000.0,
+        "raw": "1,326.75"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 98855000.0,
+        "raw": "988.55"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Gretex Corporate"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Name and Logo Contact Person Email & Telephone BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 70.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/TransteelSeating_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0NVI01020",
+  "exchange_symbol": "TRANSTEEL",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/transteel-seating-technologies-ipo/1555/",
+      "source_identifier": "ch-INE0NVI01020",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0NVI01020.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Gretex Corporate",
+      "normalized_name": "Gretex Corporate",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012177",
+      "website": "https://www.gretexcorporate.com",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/transteel-seating-technologies-ipo/1555/",
+      "source_identifier": "ch-INE0NVI01020",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "67.0",
+    "roe": "14.6",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012177",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.gretexcorporate.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "24.44",
+    "revenue_in_cr": "59.61",
+    "pat_in_cr": "9.09",
+    "pat_margin": "15.25"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=499799999.99999994 raw='₹49.98 Cr'",
+      "drhp_value": "amount=474880000.0 raw='₹47.488 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-11-06",
+      "drhp_value": "2023-11-09",
+      "note": "source=rhp page=64"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "eee726d4856c88eb6a883748b36a667a2bc078357bc48efed3df5fc600c48402",
+  "valid": true,
+  "validation_errors": []
+}

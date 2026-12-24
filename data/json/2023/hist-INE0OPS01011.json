@@ -1,0 +1,484 @@
+{
+  "ipo_id": "hist-INE0OPS01011",
+  "company_name": "Oneclick Logistics India",
+  "slug": "oneclick-logistics-india",
+  "detail_url": "https://www.chittorgarh.com/ipo/oneclick-logistics-india-ipo/1535/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-09-27",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-10-03",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-10-06",
+    "source": "rhp",
+    "source_page": 247,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-10-09",
+    "source": "rhp",
+    "source_page": 247,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-10-10",
+    "source": "rhp",
+    "source_page": 247,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-10-11",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 99100000.0,
+      "raw": "₹9.91 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 99079000.0,
+      "raw": "₹9.9079 Cr"
+    },
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "MAHESH LILADHAR BHANUSHALI AND RAJAN SHIVRAM MOTE"
+    ],
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "29 4. Our business could be significantly affected by changes in global economic conditions. We are engaged in business of integrated logistics services and solutions provider across geographies and are thus significantly dependent on international trade between countries. Any adverse economic or political developments in geographies where we operate or provide our services, especially in our key markets of India, as a result of a global economic slowdown or otherwise, could lead to a general decline in domestic consumption and a slowdown in international trade, which could have a significant impact on our businesses. These factors could have a negative impact on the volume and freight rates of inbound and outbound freight from regions where we operate. If these regions continue to experience slower growth or a decline in trade, our business, financial condition and results of operations could be materially and adversely affected. Further, the operating results of our Company depend on the import and export volumes to and from India as well as worldwide trade volumes. The volumes of international trade and India’s imports and exports will be affected by changes and developments in ",
+    "source": "rhp",
+    "source_page": 31,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2017,
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "from 11.00 a.m. to 5.00 p.m. on working days.",
+    "source": "rhp",
+    "source_page": 65,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.1click.co.in",
+    "source": "rhp",
+    "source_page": 57,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "wide challenges, including challenges",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "December 14, 2022",
+        "metric": "Revenue",
+        "value": 38885000.0,
+        "raw": "388.85"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 351440000.0,
+        "raw": "3,514.40"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 132907000.0,
+        "raw": "1,329.07"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "Revenue",
+        "value": 116693000.0,
+        "raw": "1,166.93"
+      },
+      {
+        "period": "December 14, 2022",
+        "metric": "EBITDA",
+        "value": 217000.0,
+        "raw": "2.17"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "EBITDA",
+        "value": 20356000.0,
+        "raw": "203.56"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "EBITDA",
+        "value": 15830000.0,
+        "raw": "158.3"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "EBITDA",
+        "value": 5071000.0,
+        "raw": "50.71"
+      },
+      {
+        "period": "December 14, 2022",
+        "metric": "PAT",
+        "value": 1935000.0,
+        "raw": "19.35"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 12969000.0,
+        "raw": "129.69"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 10183000.0,
+        "raw": "101.83"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "PAT",
+        "value": 3261000.0,
+        "raw": "32.61"
+      },
+      {
+        "period": "December 14, 2022",
+        "metric": "Net Worth",
+        "value": 2035000.0,
+        "raw": "20.35"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 26585000.0,
+        "raw": "265.85"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 18550000.0,
+        "raw": "185.50"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "Net Worth",
+        "value": 6542000.0,
+        "raw": "65.42"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.85
+  },
+  "lead_managers": {
+    "value": [
+      "Fedex Securities"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 99.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/Oneclick_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0OPS01011",
+  "exchange_symbol": "OLIL",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/oneclick-logistics-india-ipo/1535/",
+      "source_identifier": "ch-INE0OPS01011",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0OPS01011.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Fedex Securities",
+      "normalized_name": "Fedex Securities",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010163",
+      "website": "https://www.fedsec.in",
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/oneclick-logistics-india-ipo/1535/",
+      "source_identifier": "ch-INE0OPS01011",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_only",
+    "pe_ratio": "99.0",
+    "roe": "95.09",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000010163",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.fedsec.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "35.14",
+    "ebitda_in_cr": "2.04",
+    "pat_in_cr": "1.3",
+    "net_worth_in_cr": "2.66",
+    "pat_margin": "3.69"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=99100000.0 raw='₹9.91 Cr'",
+      "drhp_value": "amount=99079000.0 raw='₹9.9079 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Fedex Securities']",
+      "drhp_value": "['FEDEX SECURITIES PRIVATE LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-10-11",
+      "drhp_value": "2023-04-07",
+      "note": "source=rhp page=159"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "22912cad1ff43fba74c3143fce60e8b4f0de07d81c3c1a5b347974bd50cef5d7",
+  "valid": true,
+  "validation_errors": []
+}

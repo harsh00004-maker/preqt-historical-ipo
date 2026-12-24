@@ -1,0 +1,474 @@
+{
+  "ipo_id": "hist-2023-8b9f2a86e8",
+  "company_name": "RETINA PAINTS LIMITED",
+  "slug": "retina-paints-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6108",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-04-19",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-04-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-04-27",
+    "source": "rhp",
+    "source_page": 212,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-04-28",
+    "source": "rhp",
+    "source_page": 212,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-05-02",
+    "source": "rhp",
+    "source_page": 212,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-05-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 30.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 4000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 111000000.0,
+      "raw": "₹11.1 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 1000000000.0,
+      "raw": "₹100.0 Cr"
+    },
+    "source": "rhp",
+    "source_page": 85,
+    "confidence": 0.7
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Company to the extent (i) that they have promoted our Company",
+      "and (ii) to the extent"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "and operational performance in the near future. The global impact of the COVID-19 pandemic has been rapidly evolving",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2010,
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "and other details, please refer to the chapter titled “Our",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.retinapaints.com",
+    "source": "rhp",
+    "source_page": 52,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "specific",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 124073000.0,
+        "raw": "1,240.73"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 21974000.0,
+        "raw": "219.74"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "Net Worth",
+        "value": 9541000.0,
+        "raw": "95.41"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 53388000.0,
+        "raw": "533.88"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 64724000.0,
+        "raw": "647.24"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "Revenue",
+        "value": 68599000.0,
+        "raw": "685.99"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 3999000.0,
+        "raw": "39.99"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 1133000.0,
+        "raw": "11.33"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "PAT",
+        "value": 455000.0,
+        "raw": "4.55"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 43344000.0,
+        "raw": "433.44"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 58801000.0,
+        "raw": "588.01"
+      },
+      {
+        "period": "March 31, 2020",
+        "metric": "Total Borrowings",
+        "value": 61411000.0,
+        "raw": "614.11"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Gretex Corporate Services Pvt Ltd"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 30.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 0.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 30.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID and Prospectus_130420231702.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "2986",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6108",
+      "source_identifier": "2986",
+      "raw_payload_path": "data/raw/bse/2023/2986.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "retina-paints-limited",
+      "raw_payload_path": "data/raw/bse/2023/retina-paints-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Gretex Corporate Services Pvt Ltd",
+      "normalized_name": "Gretex Corporate Services Private Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012177",
+      "website": "https://www.gretexcorporate.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6108",
+      "source_identifier": "2986",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "30.0",
+    "roe": "3.22",
+    "roce": "50.0",
+    "merchant_banker_sebi_reg": "INM000012177",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.gretexcorporate.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "12.41",
+    "revenue_in_cr": "5.34",
+    "pat_in_cr": "0.4",
+    "pat_margin": "7.49"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Gretex Corporate Services Pvt Ltd']",
+      "drhp_value": "['GRETEX CORPORATE SERVICES LIMITED']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['interested in our Company to the extent (i) that they have promoted our Company', 'and (ii) to the extent']",
+      "drhp_value": "['NIL']",
+      "note": "source=rhp page=189"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "and operational performance in the near future. The global impact of the COVID-19 pandemic has been rapidly evolving",
+      "drhp_value": "39 potentially lead to material losses. In addition, if there is a customer dispute regarding our performance or workmanship, the customer may delay or withhold payment to us. 47. Employee fraud or misconduct could harm us by impairing our ability to attract and retain clients and subject us to significant legal liability and reputational harm. Our business is exposed to the risk of employee misappropriation, fraud or misconduct. Our employees could make improper use or disclose confidential information, which could result in regulatory sanctions and serious reputational or financial harm. While we strive to monitor, detect and prevent fraud or misappropriation by our employees, through various internal control measures, we may be unable to adequately prevent or deter such activities in all cases. Our dependence upon automated systems to record and process transactions may further increase the risk that technical system flaws or employee tampering or manipulation of those systems will result in losses that are difficult to detect. While we have not been able to identify such issues in the past, there could be instances of fraud and misconduct by our employees, which may go unnotice",
+      "note": "source=rhp page=40"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "specific",
+      "drhp_value": "paint industry",
+      "note": "source=rhp page=30"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "694d50170b21b64dc609f41b2cce1a57dae4b33dce57b8f09a18f62dcd3757c8",
+  "valid": true,
+  "validation_errors": []
+}

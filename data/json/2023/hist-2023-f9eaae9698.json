@@ -1,0 +1,424 @@
+{
+  "ipo_id": "hist-2023-f9eaae9698",
+  "company_name": "EARTHSTAHL & ALLOYS LIMITED",
+  "slug": "earthstahl-alloys-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6021",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.8
+  },
+  "open_date": {
+    "value": "2023-01-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-01-31",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-02-03",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "refund_date": {
+    "value": "2023-02-06",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-02-07",
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-02-08",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 38.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 40.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 3000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 129600000.00000001,
+      "raw": "₹12.96 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 30.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Ravi Thakurdasji Laddha",
+      "Rajesh Somani",
+      "Prawin Somani",
+      "Padam Kumar Jain"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "operations and adversely affect our results of operations, cash flows, financial condition and reputation. We could also face claims",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2009,
+    "source": "rhp",
+    "source_page": 145,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Merlin Jayshree Vihar, Mohani 5 B, Pandri Tarai, Mandi Gate Raipur Chhattisgarh-",
+    "source": "rhp",
+    "source_page": 49,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.earthstahl.com",
+    "source": "rhp",
+    "source_page": 49,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "manufacturing Cast Iron Lumps",
+    "source": "rhp",
+    "source_page": 95,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 48246800000.0,
+        "raw": "4,824.68"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 5804700000.0,
+        "raw": "580.47"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 16375000000.0,
+        "raw": "1,637.50"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "HEM SECURITIES LIMITED"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 40.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 17.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 57.75,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/RHP And GID_240120231729.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "2906",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6021",
+      "source_identifier": "2906",
+      "raw_payload_path": "data/raw/bse/2023/2906.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "earthstahl-&-alloys-limited",
+      "raw_payload_path": "data/raw/bse/2023/earthstahl-_-alloys-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "HEM SECURITIES LIMITED",
+      "normalized_name": "Hem Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000010981",
+      "website": "https://www.hemsecurities.com",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6021",
+      "source_identifier": "2906",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "roe": "70.9",
+    "roce": "24.54",
+    "merchant_banker_sebi_reg": "INM000010981",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.hemsecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "4824.68",
+    "pat_in_cr": "580.47",
+    "net_worth_in_cr": "1637.5",
+    "pat_margin": "12.03"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_low",
+      "detail_page_value": "38.0",
+      "drhp_value": "20.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "price_band_high",
+      "detail_page_value": "40.0",
+      "drhp_value": "24.0",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "operations and adversely affect our results of operations, cash flows, financial condition and reputation. We could also face claims",
+      "drhp_value": "Some of the information contained in the following discussion, including information with respect to our plans and strategies,",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=129600000.00000001 raw='₹12.96 Cr'",
+      "drhp_value": "amount=122400000.0 raw='₹12.24 Cr'",
+      "note": "source=rhp page=200"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='March 31, 2022', metric='Revenue', value=48246800000.0, raw='4,824.68'), FinancialRow(period='March 31, 2022', metric='PAT', value=5804700000.0, raw='580.47'), FinancialRow(period='March 31, 2022', metric='Net Worth', value=16375000000.0, raw='1,637.50')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2022', metric='Net Worth', value=105703000.0, raw='1,057.03'), FinancialRow(period='March 31, 2021', metric='Net Worth', value=31155000.0, raw='311.55'), FinancialRow(period='March 31, 2020', metric='Net Worth', value=4424000.0, raw='44.24'), FinancialRow(period='March 31, 2022', metric='Revenue', value=490754000.0, raw='4,907.54'), FinancialRow(period='March 31, 2021', metric='Revenue', value=245753000.0, raw='2,457.53'), FinancialRow(period='March 31, 2020', metric='Revenue', value=318158000.0, raw='3,181.58'), FinancialRow(period='March 31, 2022', metric='PAT', value=74548000.0, raw='745.48'), FinancialRow(period='March 31, 2021', metric='PAT', value=26731000.0, raw='267.31'), FinancialRow(period='March 31, 2020', metric='PAT', value=-3349000.0, raw='(33.49)'), FinancialRow(period='March 31, 2022', metric='Total Borrowings', value=139997000.0, raw='1,399.97'), FinancialRow(period='March 31, 2021', metric='Total Borrowings', value=139682000.0, raw='1,396.82'), FinancialRow(period='March 31, 2020', metric='Total Borrowings', value=173371000.0, raw='1,733.71')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "96ee92484ac91e4c6fb118aad81820ba454267952cc175f62831bfedb430b432",
+  "valid": true,
+  "validation_errors": []
+}

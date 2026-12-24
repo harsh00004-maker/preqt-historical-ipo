@@ -1,0 +1,473 @@
+{
+  "ipo_id": "hist-2023-7375ced184",
+  "company_name": "BRIGHT OUTDOOR MEDIA LIMITED",
+  "slug": "bright-outdoor-media-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6078",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-03-14",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-03-17",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-03-22",
+    "source": "rhp",
+    "source_page": 285,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-03-23",
+    "source": "rhp",
+    "source_page": 285,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-03-24",
+    "source": "rhp",
+    "source_page": 285,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-03-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 146.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 1000,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 554800000.0,
+      "raw": "₹55.48 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 554800000.0,
+      "raw": "₹55.48 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "Yogesh Jiwanlal Lakhani",
+      "Jagruti Yogesh Lakhani"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": 99.96,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "objects_of_issue": {
+    "value": [
+      {
+        "purpose": "Prepayment/repayment",
+        "amount": null
+      },
+      {
+        "purpose": "Purchase of LED Hoardings",
+        "amount": null
+      },
+      {
+        "purpose": "Funding working capital requirements",
+        "amount": null
+      },
+      {
+        "purpose": "General Corporate Purpose#",
+        "amount": null
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_about": {
+    "value": "activities or investments, the monetary and fiscal policies of India and other jurisdictions in which we operate,",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2005,
+    "source": "rhp",
+    "source_page": 271,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our company, please refer to the chapter titled",
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.bsesme.com",
+    "source": "rhp",
+    "source_page": 58,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Advertising",
+    "source": "rhp",
+    "source_page": 176,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "September 30, 2022",
+        "metric": "Net Worth",
+        "value": 409165000.0,
+        "raw": "4,091.65"
+      },
+      {
+        "period": "March 31 2022",
+        "metric": "Net Worth",
+        "value": 367947000.0,
+        "raw": "3,679.47"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "Revenue",
+        "value": 451846000.0,
+        "raw": "4518.46"
+      },
+      {
+        "period": "March 31 2022",
+        "metric": "Revenue",
+        "value": 508971000.0,
+        "raw": "5089.71"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "PAT",
+        "value": 41969000.0,
+        "raw": "419.69"
+      },
+      {
+        "period": "March 31 2022",
+        "metric": "PAT",
+        "value": 25920000.0,
+        "raw": "259.20"
+      },
+      {
+        "period": "September 30, 2022",
+        "metric": "Total Borrowings",
+        "value": 299704000.0,
+        "raw": "2,997.04"
+      },
+      {
+        "period": "March 31 2022",
+        "metric": "Total Borrowings",
+        "value": 408290000.0,
+        "raw": "4,082.90"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "SHRENI SHARES PRIVATE LTD"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Bigshare Services Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 146.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 11.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 157.5,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GIDP_100320231341.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "2956",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6078",
+      "source_identifier": "2956",
+      "raw_payload_path": "data/raw/bse/2023/2956.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "bright-outdoor-media-limited",
+      "raw_payload_path": "data/raw/bse/2023/bright-outdoor-media-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "SHRENI SHARES PRIVATE LTD",
+      "normalized_name": "SHRENI SHARES PRIVATE Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012759",
+      "website": "https://www.shreni.in",
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6078",
+      "source_identifier": "2956",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "146.0",
+    "roe": "5.74",
+    "roce": "17.23",
+    "merchant_banker_sebi_reg": "INM000012759",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.shreni.in",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "36.79",
+    "revenue_in_cr": "50.9",
+    "pat_in_cr": "2.59",
+    "pat_margin": "5.09"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['Yogesh Jiwanlal Lakhani', 'Jagruti Yogesh Lakhani']",
+      "drhp_value": "['as under:']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities or investments, the monetary and fiscal policies of India and other jurisdictions in which we operate,",
+      "drhp_value": "This chapter should be read in conjunction with, and is qualified in its entirety by, the more detailed information about",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['SHRENI SHARES PRIVATE LTD']",
+      "drhp_value": "['Shreni Shares Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "objects_of_issue",
+      "detail_page_value": "[ObjectOfIssue(purpose='Prepayment/repayment', amount=None), ObjectOfIssue(purpose='Purchase of LED Hoardings', amount=None), ObjectOfIssue(purpose='Funding working capital requirements', amount=None), ObjectOfIssue(purpose='General Corporate Purpose#', amount=None)]",
+      "drhp_value": "[ObjectOfIssue(purpose='individual applicants other than Retail Individual Investors; and', amount=None), ObjectOfIssue(purpose='other investors including corporate bodies or institutions, irrespective of the number of specified', amount=None)]",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-03-24",
+      "drhp_value": "2023-03-27",
+      "note": "source=rhp page=285"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "07bbead97d431e250ad85add57295c2d4e2843e3bcea14483386fe6d2a4b81c4",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,501 @@
+{
+  "ipo_id": "hist-2023-4aee8ae452",
+  "company_name": "VISHNU PRAKASH R PUNGLIA LIMITED",
+  "slug": "vishnu-prakash-r-punglia-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6243",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-08-24",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-08-28",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-08-31",
+    "source": "rhp",
+    "source_page": 453,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-09-04",
+    "source": "rhp",
+    "source_page": 453,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-09-05",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 94.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 99.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 150,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 2171100000.0,
+      "raw": "₹217.11 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 50.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 35.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "interested in our Company to the extent (a) that they have promoted our"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "We are an ISO 9001:2015 certified integrated engineering, procurement and construction (“EPC”)",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2009,
+    "source": "rhp",
+    "source_page": 312,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "is located) at least two",
+    "source": "rhp",
+    "source_page": 125,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.vprp.co.in",
+    "source": "rhp",
+    "source_page": 115,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "Report",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Net Worth",
+        "value": 3145070000.0,
+        "raw": "3,145.07"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Net Worth",
+        "value": 1586900000.0,
+        "raw": "1,586.90"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Net Worth",
+        "value": 1136140000.0,
+        "raw": "1,136.14"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 11684040000.0,
+        "raw": "11,684.04"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 7856130000.0,
+        "raw": "7,856.13"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Revenue",
+        "value": 4857310000.0,
+        "raw": "4,857.31"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "PAT",
+        "value": 906430000.0,
+        "raw": "906.43"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "PAT",
+        "value": 448470000.0,
+        "raw": "448.47"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "PAT",
+        "value": 189820000.0,
+        "raw": "189.82"
+      },
+      {
+        "period": "March 31, 2023",
+        "metric": "Total Borrowings",
+        "value": 2503740000.0,
+        "raw": "2,503.74"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Total Borrowings",
+        "value": 1765770000.0,
+        "raw": "1,765.77"
+      },
+      {
+        "period": "March 31, 2021",
+        "metric": "Total Borrowings",
+        "value": 1107820000.0,
+        "raw": "1,107.82"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "CHOICE CAPITAL ADVISORS PRIVATE LIMITED",
+      "Pantomath Capital Advisors PrivateLimited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Link Intime India Private Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 99.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 46.93,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 145.93,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID and RHP_210820231808.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3118",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6243",
+      "source_identifier": "3118",
+      "raw_payload_path": "data/raw/bse/2023/3118.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "543974",
+      "raw_payload_path": "data/raw/bse/2023/543974.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "vishnu-prakash-r-punglia-limited",
+      "raw_payload_path": "data/raw/bse/2023/vishnu-prakash-r-punglia-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "CHOICE CAPITAL ADVISORS PRIVATE LIMITED",
+      "normalized_name": "CHOICE CAPITAL ADVISORS PRIVATE LIMITED",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6243",
+      "source_identifier": "3118",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Pantomath Capital Advisors PrivateLimited",
+      "normalized_name": "Pantomath Capital Advisors PrivateLimited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6243",
+      "source_identifier": "3118",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "25.62",
+    "roe": "38.31",
+    "roce": "33.72",
+    "merchant_banker_sebi_reg": "INM000011872",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.choiceindia.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "net_worth_in_cr": "314.51",
+    "revenue_in_cr": "1168.4",
+    "pat_in_cr": "90.64",
+    "pat_margin": "7.76"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "promoters",
+      "detail_page_value": "['interested in our Company to the extent (a) that they have promoted our']",
+      "drhp_value": "['held in dematerialised form']",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "We are an ISO 9001:2015 certified integrated engineering, procurement and construction (“EPC”)",
+      "drhp_value": "and have a material adverse effect on our financial condition and results of operations.",
+      "note": "source=rhp page=None"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['CHOICE CAPITAL ADVISORS PRIVATE LIMITED', 'Pantomath Capital Advisors PrivateLimited']",
+      "drhp_value": "['Choice Capital Advisors Private Limited', 'Pantomath Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-09-05",
+      "drhp_value": "2023-09-04",
+      "note": "source=rhp page=453"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=2171100000.0 raw='₹217.11 Cr'",
+      "drhp_value": "amount=61835800000.0 raw='₹6183.58 Cr'",
+      "note": "source=rhp page=217"
+    },
+    {
+      "field": "industry",
+      "detail_page_value": "Report",
+      "drhp_value": "construction industry where there are low entry barriers",
+      "note": "source=rhp page=73"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "6f2d7174e0e9bf01ed8070dabd06ca8a0445afec83a9ab79316126d8738bd5ff",
+  "valid": true,
+  "validation_errors": []
+}

@@ -1,0 +1,415 @@
+{
+  "ipo_id": "hist-2023-4ac6d3a2cf",
+  "company_name": "AHASOLAR TECHNOLOGIES LIMITED",
+  "slug": "ahasolar-technologies-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6196",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-07-10",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-07-13",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-07-18",
+    "source": "rhp",
+    "source_page": 211,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-07-19",
+    "source": "rhp",
+    "source_page": 211,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-07-19",
+    "source": "rhp",
+    "source_page": 211,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-07-21",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": 157.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 800,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 128500000.0,
+      "raw": "₹12.85 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "BSE_SME",
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "lower than the Issue price"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "activities. As on the date of this Prospectus, our Company does not have a formal dividend policy.",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 2014,
+    "source": "rhp",
+    "source_page": 194,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "Registered Office of the Company is presently situated at Office No. 207, Kalasagar Shopping Hub, Opp. Saibaba Temple,",
+    "source": "rhp",
+    "source_page": 128,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.ahasolar.in",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "CleanTech enabling Energy Transition through Digital Transformation",
+    "source": "rhp",
+    "source_page": 14,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "2021-22",
+        "metric": "Revenue",
+        "value": 230000000.0,
+        "raw": "23"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "Beeline Broking Ltd",
+      "Beeline Capital"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "KFin Technologies Limited",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 157.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 56.15,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 213.15,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GIDP_070720231727.zip"
+      },
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bsesme.com/download/371084/SME_IPO%20Open/1.%20Prospectus%20-%20AHASolar%20Technologies%20Limited_20230707104835.pdf"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0NEV01011",
+  "exchange_symbol": "3071",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6196",
+      "source_identifier": "3071",
+      "raw_payload_path": "data/raw/bse/2023/3071.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "ahasolar-technologies-limited",
+      "raw_payload_path": "data/raw/bse/2023/ahasolar-technologies-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/ahasolar-technologies-ipo/1455/",
+      "source_identifier": "ch-INE0NEV01011",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0NEV01011.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Beeline Broking Ltd",
+      "normalized_name": "Beeline Broking Limited",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6196",
+      "source_identifier": "3071",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    },
+    {
+      "raw_name": "Beeline Capital",
+      "normalized_name": "Beeline Capital",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/ahasolar-technologies-ipo/1455/",
+      "source_identifier": "ch-INE0NEV01011",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "157.0",
+    "roe": "72.92",
+    "roce": "63.53",
+    "revenue_in_cr": "23.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE_SME', 'BSE']",
+      "drhp_value": "['BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=128500000.0 raw='₹12.85 Cr'",
+      "drhp_value": "amount=128489000.0 raw='₹12.8489 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Beeline Broking Ltd']",
+      "drhp_value": "['Beeline Capital Advisors Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "activities. As on the date of this Prospectus, our Company does not have a formal dividend policy.",
+      "drhp_value": "Page | 22 Prospectus Our business requires significant working capital, part of which would be met through additional borrowings in the future. In many cases, significant amounts of working capital are required to finance the procurement of branded products before payments are received from customers. Our working capital requirements may increase, under certain conditions, where payment terms do not include advance payments or include delayed payments from customers. Additionally, our working capital requirements have increased in recent years due to the general growth of our business. All these factors may result, or have resulted, in increases in our working capital needs. The details of working capital requirements are as follows: (Amount in ₹ Lakhs) Particulars As per Restated financial statement Projected 31-Mar-20 31-Mar-21 31-Mar-22 31-Mar-23 31-Mar-24 31-Mar-25 Current Assets Inventories ➢ Raw Material NA NA NA NA NA NA ➢ Work in Progress / Finished Goods NA NA NA NA NA NA ➢ Stock in Trade 11.24 0 0 0 0.00 0.00 Trade receivables 34.69 21.13 137.26 282.32 344.46 349.46 Cash and cash equivalents 0.48 11.51 23.21 48.19 113.40 68.71 loans and advances 74.23 10.00 0.00 17.60 33.",
+      "note": "source=rhp page=25"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "7675d2e705f4cc2739c95c71edb4157a8598a3d9f1718fb96473fcd754bc929f",
+  "valid": true,
+  "validation_errors": []
+}

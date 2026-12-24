@@ -770,6 +770,8 @@ def _extract_from_tsv_tables(
                         _flush_row()
                         stop_all = True
                         break
+                # Flush any prior row and clear letterhead/header fragments before starting new page/table header
+                _flush_row()
                 band_words = list(line_words)
                 for b in range(1, 4):
                     if idx - b >= 0:
@@ -799,7 +801,7 @@ def _extract_from_tsv_tables(
                             or _SR_NO_RE.match(vis_lines[idx + j][0]["text"])
                         ):
                             break
-                        if any(k in nxt_txt for k in ("allocated", "portion", "price", "share", "each)", "amount", "(rs.)", "equity", "no.of", "no. of", "%", "investor")):
+                        if any(k in nxt_txt for k in ("no.", "allocated", "portion", "price", "share", "each)", "amount", "(rs.)", "equity", "no.of", "no. of", "%", "investor")):
                             band_words.extend(vis_lines[idx + j])
                             extra_advance = j
                         else:
@@ -922,6 +924,9 @@ def _extract_from_tsv_tables(
             # a mid-cell Sr. No. belongs to the current multi-line row rather than starting a new row.
             has_new_sh = bool(sh_txt and any(to_float(t) is not None for t in sh_txt.split()))
             has_new_amt = bool(amt_txt and any(to_float(t) is not None for t in amt_txt.split()))
+            if m_sr and cur_sr is not None and int(m_sr.group(1)) < cur_sr and int(m_sr.group(1)) != 1 and cur_shares is None:
+                name_txt = f"{m_sr.group(1)} {name_txt}".strip()
+                m_sr = None
             is_next_sr = bool(m_sr and cur_sr is not None and int(m_sr.group(1)) != cur_sr)
             is_complete_prev_entity = bool(
                 cur_sr is not None
@@ -950,7 +955,6 @@ def _extract_from_tsv_tables(
             centered_sr_for_cur_row = (
                 m_sr is not None
                 and cur_sr is None
-                and not name_txt
                 and not has_new_sh
                 and not has_new_amt
                 and (cur_shares is not None or cur_amount is not None)
@@ -1026,10 +1030,14 @@ def _extract_from_tsv_tables(
     return _fill_missing_price_and_amount(res)
 
 
-def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractionResult:
+def _fill_missing_price_and_amount(
+    res: TableExtractionResult,
+    ref_total_shares: Optional[float] = None,
+) -> TableExtractionResult:
     """Infer missing allocation_price/shares/amount, fix %/price swaps, and fix OCR scaling."""
     if res.table_total_shares is not None and res.table_total_shares < 1000:
         res.table_total_shares = None
+    eff_total = ref_total_shares or res.table_total_shares
     res.investors = [
         inv for inv in res.investors
         if not _NOISE_ROW_RE.search(inv.investor_name or "")
@@ -1157,6 +1165,12 @@ def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractio
                 sh > expected_sh * 1.5
                 and abs(inv.allocation_amount - expected_sh * inv.allocation_price) <= max(2.0, inv.allocation_price * 0.05)
                 and str(int(round(sh))).startswith(str(expected_sh))
+                and not (
+                    eff_total
+                    and eff_total > 0
+                    and inv.percentage_of_anchor_portion is not None
+                    and abs(sh - eff_total * inv.percentage_of_anchor_portion / 100.0) <= max(1000.0, sh * 0.02)
+                )
             ):
                 inv.shares_allocated = float(expected_sh)
                 inv.allocation_amount = round(expected_sh * inv.allocation_price, 2)
@@ -1193,6 +1207,70 @@ def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractio
         ):
             inv.allocation_amount = round(inv.shares_allocated * inv.allocation_price, 2)
 
+        # Recover shares when percentage digits were concatenated onto shares (e.g. Accent Microcell: 715000 + 44800)
+        if (
+            eff_total
+            and eff_total > 0
+            and inv.shares_allocated is not None
+            and inv.shares_allocated > eff_total
+            and inv.percentage_of_anchor_portion is not None
+            and 0.0 < inv.percentage_of_anchor_portion <= 100.0
+        ):
+            expected_from_pct = eff_total * inv.percentage_of_anchor_portion / 100.0
+            sh_str = str(int(round(inv.shares_allocated)))
+            exp_len = len(str(int(round(expected_from_pct))))
+            if 1 <= exp_len < len(sh_str):
+                prefix_sh = float(sh_str[:exp_len])
+                if abs(prefix_sh - expected_from_pct) <= max(50.0, expected_from_pct * 0.02):
+                    inv.shares_allocated = prefix_sh
+                    if inv.allocation_price:
+                        inv.allocation_amount = round(prefix_sh * inv.allocation_price, 2)
+
+        # Recover when shares landed in allocation_amount and extractor divided shares by price (e.g. Comrade, Trident)
+        if (
+            eff_total
+            and eff_total > 0
+            and inv.percentage_of_anchor_portion is not None
+            and 0.0 < inv.percentage_of_anchor_portion <= 100.0
+            and inv.allocation_price
+            and inv.allocation_price >= 5.0
+            and inv.allocation_amount is not None
+            and inv.shares_allocated is not None
+        ):
+            expected_from_pct = eff_total * inv.percentage_of_anchor_portion / 100.0
+            if (
+                abs(inv.allocation_amount - expected_from_pct) <= max(50.0, expected_from_pct * 0.02)
+                and abs(inv.shares_allocated - expected_from_pct) > max(50.0, expected_from_pct * 0.10)
+            ):
+                inv.shares_allocated = float(round(inv.allocation_amount))
+                inv.allocation_amount = round(inv.shares_allocated * inv.allocation_price, 2)
+            elif (
+                abs(inv.shares_allocated - expected_from_pct) > max(50.0, expected_from_pct * 0.10)
+                and abs((inv.shares_allocated * 1000.0 / inv.allocation_price) - expected_from_pct) <= max(50.0, expected_from_pct * 0.01)
+            ):
+                # Recover when truncated amount (x1000) landed in shares_allocated (e.g. Vinsys: 10240 -> 10240000 / 128 = 80000)
+                inv.shares_allocated = float(round(inv.shares_allocated * 1000.0 / inv.allocation_price))
+                inv.allocation_amount = round(inv.shares_allocated * inv.allocation_price, 2)
+
+    # Drop duplicate sub-scheme rows (sr_no=None) when removing them makes sum(shares) == eff_total (e.g. Avalon)
+    if eff_total and eff_total > 0 and len(res.investors) > 1:
+        total_sh = sum((inv.shares_allocated or 0.0) for inv in res.investors)
+        excess = total_sh - eff_total
+        if excess > 0:
+            for idx in range(1, len(res.investors)):
+                cur = res.investors[idx]
+                prev = res.investors[idx - 1]
+                if (
+                    cur.sr_no is None
+                    and prev.sr_no is not None
+                    and cur.shares_allocated is not None
+                    and prev.shares_allocated is not None
+                    and cur.shares_allocated < prev.shares_allocated
+                    and abs(cur.shares_allocated - excess) <= max(5.0, eff_total * 0.001)
+                ):
+                    res.investors.pop(idx)
+                    break
+
     # Repair shifted/leaked allocation_amount when shares & consistent price are verified
     if all_implied and agree >= max(2, int(len(all_implied) * 0.5)):
         sum_sh_all = sum((inv.shares_allocated or 0.0) for inv in res.investors)
@@ -1215,7 +1293,15 @@ def _fill_missing_price_and_amount(res: TableExtractionResult) -> TableExtractio
             ):
                 exp = inv.shares_allocated * inv.allocation_price
                 if abs(exp - inv.allocation_amount) > max(5.0, inv.allocation_amount * 0.005):
-                    if total_verified or amt_counts.get(inv.allocation_amount, 0) > 1:
+                    pct_verified = bool(
+                        eff_total
+                        and eff_total > 0
+                        and inv.percentage_of_anchor_portion is not None
+                        and abs(inv.shares_allocated - eff_total * inv.percentage_of_anchor_portion / 100.0)
+                        <= max(1000.0, inv.shares_allocated * 0.02)
+                        and str(int(round(exp))).startswith(str(int(round(inv.allocation_amount)))[:5])
+                    )
+                    if total_verified or amt_counts.get(inv.allocation_amount, 0) > 1 or pct_verified:
                         inv.allocation_amount = round(exp, 2)
 
     for inv in res.investors:
@@ -1567,7 +1653,7 @@ def extract_anchor_table(
             return False
         processed = _repair_sandwiched_sr_nos(
             _merge_split_rows(
-                _fill_missing_price_and_amount(raw_res),
+                _fill_missing_price_and_amount(raw_res, ref_total_shares=analysis.total_anchor_shares),
                 reported_total=analysis.total_anchor_shares,
             )
         )

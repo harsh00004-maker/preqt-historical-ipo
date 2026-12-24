@@ -1,0 +1,382 @@
+{
+  "ipo_id": "hist-INE0N5H01017",
+  "company_name": "Jiwanram Sheoduttrai Industries",
+  "slug": "jiwanram-sheoduttrai-industries",
+  "detail_url": "https://www.chittorgarh.com/ipo/jiwanram-sheoduttrai-industries-ipo/1498/",
+  "board_type": "sme",
+  "scraped_at": "2026-12-24T06:33:53.716631+00:00",
+  "status": {
+    "value": "listed",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "fixed_price",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "open_date": {
+    "value": "2023-09-08",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-12",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-09-15",
+    "source": "rhp",
+    "source_page": 266,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": "2023-09-18",
+    "source": "rhp",
+    "source_page": 266,
+    "confidence": 0.75
+  },
+  "credit_date": {
+    "value": "2023-09-20",
+    "source": "rhp",
+    "source_page": 266,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-09-18",
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "price_band_high": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "face_value": {
+    "value": 10.0,
+    "source": "rhp",
+    "source_page": 54,
+    "confidence": 0.8
+  },
+  "lot_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 170700000.0,
+      "raw": "₹17.07 Cr"
+    },
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "offer_for_sale_size": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listed_at": {
+    "value": [
+      "NSE_EMERGE"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "nii_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "retail_reservation": {
+    "value": 50.0,
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.7
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "disclosed as below:"
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "33 Our business is dependent on our ability to effectively manage the execution of our projects. An inability to effectively manage our operations, including ineffective or inefficient project management procedures could increase our costs and expenses, resulting in project delays and thereby materially and adversely affect our profitability. Further, our purchase order / contracts typically provide specified milestones to be achieved within a specific timeframe, and we may be liable to our clients for any failure to meet such project milestones within the stipulated schedule in accordance with the terms of the relevant purchase order / contract. The effectiveness of our project management processes and our ability to execute projects in a timely manner may be affected by various factors, including:  delays in receipt of work schedules and engineering inputs, approvals and decisions required from the client;  delays in delivery of raw materials, components or equipment;  changes to project plans and process requirements;  delays due to interface issues;  delays due to environmental considerations;  onsite accidents and accidents during delivery and installation of our product",
+    "source": "rhp",
+    "source_page": 37,
+    "confidence": 0.65
+  },
+  "incorporation_year": {
+    "value": 2009,
+    "source": "rhp",
+    "source_page": 185,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "of our Company is situated at 30D Jawaharlal Nehru Road, Kolkata – 700016. The",
+    "source": "rhp",
+    "source_page": 2,
+    "confidence": 0.65
+  },
+  "company_website": {
+    "value": "https://www.fbil.org.in",
+    "source": "rhp",
+    "source_page": 17,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "delivering automation solutions",
+    "source": "rhp",
+    "source_page": 115,
+    "confidence": 0.6
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "March 31, 2023",
+        "metric": "Revenue",
+        "value": 1658060000000.0,
+        "raw": "165,806"
+      },
+      {
+        "period": "March 31, 2022",
+        "metric": "Revenue",
+        "value": 889530000000.0,
+        "raw": "88,953"
+      }
+    ],
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.75
+  },
+  "lead_managers": {
+    "value": [
+      "Affinity Global"
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "Cameo Corporate Services Limited",
+    "source": "rhp",
+    "source_page": 1,
+    "confidence": 0.75
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 23.0,
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_day_close": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://nsearchives.nseindia.in/emerge/corporates/content/JiwanramSheoduttrai_PROSP.pdf"
+      }
+    ],
+    "source": "chittorgarh",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": "INE0N5H01017",
+  "exchange_symbol": "JIWANRAM",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/jiwanram-sheoduttrai-industries-ipo/1498/",
+      "source_identifier": "ch-INE0N5H01017",
+      "raw_payload_path": "data/raw/chittorgarh/2023/ch-INE0N5H01017.json",
+      "fetched_at": "2026-12-24T06:33:53.716631+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "Affinity Global",
+      "normalized_name": "Affinity Global",
+      "role": "BRLM",
+      "sebi_registration_no": null,
+      "website": null,
+      "source": "chittorgarh",
+      "source_url": "https://www.chittorgarh.com/ipo/jiwanram-sheoduttrai-industries-ipo/1498/",
+      "source_identifier": "ch-INE0N5H01017",
+      "review_status": "pending_review",
+      "confidence": 0.75
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "23.0",
+    "roce": "50.0",
+    "revenue_in_cr": "165806.0"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['NSE_EMERGE']",
+      "drhp_value": "['NSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=170700000.0 raw='₹17.07 Cr'",
+      "drhp_value": "amount=170706000.0 raw='₹17.0706 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['Affinity Global']",
+      "drhp_value": "['Affinity Global Capital Market Private Limited', 'JIWANRAM SHEODUTTRAI INDUSTRIES LIMITED', 'Our Company was originally incorporated as a Private Limited', 'Company in 1997 in the name and style of Jiwanram Sheoduttrai Industries Private Limited', 'changed to a Public Limited']",
+      "note": "source=rhp page=1"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:33:53.716631+00:00",
+  "last_updated_at": "2026-12-24T06:33:53.716631+00:00",
+  "content_hash": "ec1aae08a40313d226c97afbcad51a4ef193f99f201a2d8d4df63f8d542cdd56",
+  "valid": true,
+  "validation_errors": []
+}

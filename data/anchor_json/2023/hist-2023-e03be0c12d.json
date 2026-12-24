@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "ipo_id": "hist-2023-e03be0c12d",
+    "company_name": "SEALMATIC INDIA LIMITED",
+    "issue_year": 2023,
+    "isin": null,
+    "exchange_symbol": "2933",
+    "total_anchor_shares": 569400.0,
+    "total_anchor_amount": 128115000.0,
+    "anchor_allocation_price": 225.0,
+    "reported_investor_count": null,
+    "extracted_investor_count": 3,
+    "anchor_bidding_date": "2023-02-16",
+    "document_date": "2023-02-16",
+    "source": "bse_notice",
+    "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230216-22&attachedId=09f4baf1-1053-4d1c-b708-8108a4f6cf71",
+    "source_priority": 1,
+    "document_title": "Public SME Issue of Sealmatic India Limited- Allocation to Anchor Investors (Company Anchor Intimation.pdf)",
+    "local_pdf_path": "data/cache/anchor/2023/hist-2023-e03be0c12d_64dbc83c8a.pdf"
+  },
+  "investors": [
+    {
+      "ipo_id": "hist-2023-e03be0c12d",
+      "sr_no": 1,
+      "investor_name": "India Equity Fund 1",
+      "normalized_investor_name": "India Equity Fund 1",
+      "shares_allocated": 400200.0,
+      "allocation_price": 225.0,
+      "allocation_amount": 90045000.0,
+      "percentage_of_anchor_portion": 70.28,
+      "anchor_bidding_date": "2023-02-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230216-22&attachedId=09f4baf1-1053-4d1c-b708-8108a4f6cf71",
+      "document_date": "2023-02-16"
+    },
+    {
+      "ipo_id": "hist-2023-e03be0c12d",
+      "sr_no": 2,
+      "investor_name": "Money wise Financial Service",
+      "normalized_investor_name": "Money wise Financial Service",
+      "shares_allocated": 133200.0,
+      "allocation_price": 225.0,
+      "allocation_amount": 29970000.0,
+      "percentage_of_anchor_portion": 23.39,
+      "anchor_bidding_date": "2023-02-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230216-22&attachedId=09f4baf1-1053-4d1c-b708-8108a4f6cf71",
+      "document_date": "2023-02-16"
+    },
+    {
+      "ipo_id": "hist-2023-e03be0c12d",
+      "sr_no": 3,
+      "investor_name": "Rajas than Global Securities Private Limited",
+      "normalized_investor_name": "Rajas than Global Securities Private Limited",
+      "shares_allocated": 36000.0,
+      "allocation_price": 225.0,
+      "allocation_amount": 8100000.0,
+      "percentage_of_anchor_portion": 6.32,
+      "anchor_bidding_date": "2023-02-16",
+      "source": "bse_notice",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230216-22&attachedId=09f4baf1-1053-4d1c-b708-8108a4f6cf71",
+      "document_date": "2023-02-16"
+    }
+  ],
+  "validation_status": "pass",
+  "validation_reasons": [],
+  "discovered_documents": [
+    {
+      "ipo_id": "hist-2023-e03be0c12d",
+      "company_name": "SEALMATIC INDIA LIMITED",
+      "source": "bse_notice",
+      "priority": 1,
+      "title": "Public SME Issue of Sealmatic India Limited- Allocation to Anchor Investors (Company Anchor Intimation.pdf)",
+      "url": "https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?id=20230216-22&attachedId=09f4baf1-1053-4d1c-b708-8108a4f6cf71",
+      "notice_no": "20230216-22",
+      "document_date": "2023-02-16",
+      "page_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20230216-22"
+    }
+  ],
+  "updated_at": "2026-12-24T07:57:26.189781+00:00"
+}

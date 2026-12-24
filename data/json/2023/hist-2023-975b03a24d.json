@@ -1,0 +1,506 @@
+{
+  "ipo_id": "hist-2023-975b03a24d",
+  "company_name": "SIGNATUREGLOBAL INDIA LIMITED",
+  "slug": "signatureglobal-india-limited",
+  "detail_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6287",
+  "board_type": "mainboard",
+  "scraped_at": "2026-12-24T06:08:59.806955+00:00",
+  "status": {
+    "value": "closed",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_type": {
+    "value": "book_built",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "open_date": {
+    "value": "2023-09-20",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "close_date": {
+    "value": "2023-09-22",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "allotment_date": {
+    "value": "2023-09-27",
+    "source": "rhp",
+    "source_page": 492,
+    "confidence": 0.75
+  },
+  "refund_date": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "credit_date": {
+    "value": "2023-10-03",
+    "source": "rhp",
+    "source_page": 492,
+    "confidence": 0.75
+  },
+  "listing_date": {
+    "value": "2023-09-27",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_low": {
+    "value": 366.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "price_band_high": {
+    "value": 385.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "face_value": {
+    "value": 1.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lot_size": {
+    "value": 38,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_size_total": {
+    "value": {
+      "amount": 4328600000.0,
+      "raw": "₹432.86 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "fresh_issue_size": {
+    "value": {
+      "amount": 6030000000.0,
+      "raw": "₹603.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "offer_for_sale_size": {
+    "value": {
+      "amount": 1270000000.0,
+      "raw": "₹127.0 Cr"
+    },
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listed_at": {
+    "value": [
+      "BSE"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "qib_reservation": {
+    "value": 75.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "nii_reservation": {
+    "value": 15.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "retail_reservation": {
+    "value": 10.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "employee_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "other_reservation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "lot_tiers": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_total": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "anchor_investors": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_overall": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "subscription_rows": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_value": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "gmp_as_of": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "promoters": {
+    "value": [
+      "PRADEEP KUMAR AGGARWAL",
+      "LALIT KUMAR AGGARWAL",
+      "RAVI AGGARWAL",
+      "DEVENDER AGGARWAL",
+      "PRADEEP KUMAR"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "pre_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "post_issue_promoter_holding": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "objects_of_issue": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "company_about": {
+    "value": "Some of the information in this section, including information with respect to our business plans and strategies, contain forward-",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "incorporation_year": {
+    "value": 1995,
+    "source": "rhp",
+    "source_page": 267,
+    "confidence": 0.8
+  },
+  "registered_office": {
+    "value": "+91 11 4928 1700",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "company_website": {
+    "value": "https://www.icicisecurities.com",
+    "source": "rhp",
+    "source_page": 78,
+    "confidence": 0.7
+  },
+  "industry": {
+    "value": "related statistical",
+    "source": "rhp",
+    "source_page": null,
+    "confidence": 0.65
+  },
+  "financials": {
+    "value": [
+      {
+        "period": "Fiscal 2021",
+        "metric": "Revenue",
+        "value": 151500000.0,
+        "raw": "15.15"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "PAT",
+        "value": 11049600000.0,
+        "raw": "1,104.96"
+      },
+      {
+        "period": "Fiscal 2021",
+        "metric": "Net Worth",
+        "value": 729200000.0,
+        "raw": "72.92"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Revenue",
+        "value": 202000000.0,
+        "raw": "20.20"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "PAT",
+        "value": 16223300000.0,
+        "raw": "1,622.33"
+      },
+      {
+        "period": "Fiscal 2022",
+        "metric": "Net Worth",
+        "value": 803500000.0,
+        "raw": "80.35"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Revenue",
+        "value": 1470100000.0,
+        "raw": "147.01"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "PAT",
+        "value": 97584100000.0,
+        "raw": "9,758.41"
+      },
+      {
+        "period": "Fiscal 2023",
+        "metric": "Net Worth",
+        "value": 663800000.0,
+        "raw": "66.38"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "lead_managers": {
+    "value": [
+      "ICICI Securities Limited",
+      "AXIS CAPITAL LIMITED",
+      "Kotak Mahindra Capital Company Limited"
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "registrar": {
+    "value": "LINK INTIME INDIA PRIVATE LIMITED",
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "market_maker": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "issue_price_final": {
+    "value": 385.0,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_price": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 0.0
+  },
+  "listing_gain_pct": {
+    "value": 73.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "listing_day_close": {
+    "value": 458.4,
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "recommendation": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "review_summary": {
+    "value": null,
+    "source": "detail_page",
+    "source_page": null,
+    "confidence": 1.0
+  },
+  "documents": {
+    "value": [
+      {
+        "doc_type": "RHP",
+        "url": "https://www.bseindia.com/downloads/ipo/GID and RHP_180920231228.zip"
+      }
+    ],
+    "source": "bse",
+    "source_page": null,
+    "confidence": 0.9
+  },
+  "issue_year": 2023,
+  "isin": null,
+  "exchange_symbol": "3157",
+  "validation_status": "conflicting",
+  "source_references": [
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6287",
+      "source_identifier": "3157",
+      "raw_payload_path": "data/raw/bse/2023/3157.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "543990",
+      "raw_payload_path": "data/raw/bse/2023/543990.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    },
+    {
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/PublicIssues/IPOIssues_new",
+      "source_identifier": "signatureglobal-(india)-limited",
+      "raw_payload_path": "data/raw/bse/2023/signatureglobal-_india_-limited.json",
+      "fetched_at": "2026-12-24T06:08:59.806955+00:00"
+    }
+  ],
+  "merchant_banker_assignments": [
+    {
+      "raw_name": "ICICI Securities Limited",
+      "normalized_name": "ICICI Securities Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000011179",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6287",
+      "source_identifier": "3157",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "AXIS CAPITAL LIMITED",
+      "normalized_name": "Axis Capital Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000012029",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6287",
+      "source_identifier": "3157",
+      "review_status": "verified",
+      "confidence": 0.98
+    },
+    {
+      "raw_name": "Kotak Mahindra Capital Company Limited",
+      "normalized_name": "Kotak Mahindra Capital Company Limited",
+      "role": "BRLM",
+      "sebi_registration_no": "INM000008704",
+      "website": null,
+      "source": "bse",
+      "source_url": "https://www.bseindia.com/markets/publicissues/displayipo?IPONo=6287",
+      "source_identifier": "3157",
+      "review_status": "verified",
+      "confidence": 0.98
+    }
+  ],
+  "extras": {
+    "sale_type": "fresh_and_ofs",
+    "pe_ratio": "137.03",
+    "roce": "75.0",
+    "merchant_banker_sebi_reg": "INM000011179",
+    "merchant_banker_category": "Category I",
+    "merchant_banker_website": "https://www.icicisecurities.com",
+    "merchant_banker_headquarters": "Mumbai",
+    "revenue_in_cr": "147.01",
+    "pat_in_cr": "9758.41",
+    "net_worth_in_cr": "66.38",
+    "pat_margin": "6637.92",
+    "roe": "14700.83"
+  },
+  "still_missing": [],
+  "conflicts": [
+    {
+      "field": "listed_at",
+      "detail_page_value": "['BSE']",
+      "drhp_value": "['NSE', 'BSE']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "issue_size_total",
+      "detail_page_value": "amount=4328600000.0 raw='₹432.86 Cr'",
+      "drhp_value": "amount=6030000000.0 raw='₹603.0 Cr'",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "lead_managers",
+      "detail_page_value": "['ICICI Securities Limited', 'AXIS CAPITAL LIMITED', 'Kotak Mahindra Capital Company Limited']",
+      "drhp_value": "['ICICI SECURITIES LIMITED', 'AXIS CAPITAL LIMITED', 'KOTAK MAHINDRA CAPITAL COMPANY LIMITED', 'SIGNATUREGLOBAL (INDIA) LIMITED', 'ICICI Securities Limited', 'Axis Capital Limited', 'Kotak Mahindra Capital Company Limited', 'Link Intime India Private Limited']",
+      "note": "source=rhp page=1"
+    },
+    {
+      "field": "listing_date",
+      "detail_page_value": "2023-09-27",
+      "drhp_value": "2023-10-04",
+      "note": "source=rhp page=492"
+    },
+    {
+      "field": "issue_price_final",
+      "detail_page_value": "385.0",
+      "drhp_value": "630.0",
+      "note": "source=rhp page=484"
+    },
+    {
+      "field": "company_about",
+      "detail_page_value": "Some of the information in this section, including information with respect to our business plans and strategies, contain forward-",
+      "drhp_value": "52 have adequate qualified personnel, we may not be able to continuously attract or retain such personnel, or retain them on acceptable terms, given the demand for such personnel. The loss of the services of our qualified personnel may adversely affect our business, results of operations and financial condition. As of March 31, 2023, we had 963 employees. In Fiscal 2021, 2022 and 2023, the overall attrition rate of our employees was at 23.99%, 26.16% and 27.97%, respectively while the attrition rate at the top management level was 12.77%, 11.54% and 18.87% in the corresponding periods. We may require a long period of time to hire and train replacement personnel when qualified personnel terminate their employment with our Company. We may also be required to increase our levels of employee compensation more rapidly than in the past to remain competitive in attracting the qualified employees that our business requires. Any loss of our senior management or key personnel or our inability to recruit further senior managers or other key personnel could impede our growth by impairing our day-to-day operations and hindering the development of Ongoing and Forthcoming Projects and our ability",
+      "note": "source=rhp page=56"
+    },
+    {
+      "field": "financials",
+      "detail_page_value": "[FinancialRow(period='Fiscal 2021', metric='Revenue', value=151500000.0, raw='15.15'), FinancialRow(period='Fiscal 2021', metric='PAT', value=11049600000.0, raw='1,104.96'), FinancialRow(period='Fiscal 2021', metric='Net Worth', value=729200000.0, raw='72.92'), FinancialRow(period='Fiscal 2022', metric='Revenue', value=202000000.0, raw='20.20'), FinancialRow(period='Fiscal 2022', metric='PAT', value=16223300000.0, raw='1,622.33'), FinancialRow(period='Fiscal 2022', metric='Net Worth', value=803500000.0, raw='80.35'), FinancialRow(period='Fiscal 2023', metric='Revenue', value=1470100000.0, raw='147.01'), FinancialRow(period='Fiscal 2023', metric='PAT', value=97584100000.0, raw='9,758.41'), FinancialRow(period='Fiscal 2023', metric='Net Worth', value=663800000.0, raw='66.38')]",
+      "drhp_value": "[FinancialRow(period='March 31, 2023', metric='Revenue', value=155357000000.0, raw='15,535.70'), FinancialRow(period='March 31, 2022', metric='Revenue', value=90129800000.0, raw='9,012.98'), FinancialRow(period='March 31, 2021', metric='Revenue', value=8205700000.0, raw='820.57')]",
+      "note": "source=rhp page=None"
+    }
+  ],
+  "first_seen_at": "2026-12-24T06:08:59.806955+00:00",
+  "last_updated_at": "2026-12-24T06:08:59.806955+00:00",
+  "content_hash": "3a351f214edb64f64ceee5f2ad262b8361a3f32c2bea508796ddd0fb0c951e5f",
+  "valid": true,
+  "validation_errors": []
+}
